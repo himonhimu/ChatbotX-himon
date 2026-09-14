@@ -256,6 +256,11 @@ export const handleCallback = async (
 
   // Parse state params to get workspace info
   const url = new URL(getPublicUrlFromRequest(req))
+  const hasProviderOAuthError = Boolean(
+    url.searchParams.get("error") ||
+      url.searchParams.get("error_code") ||
+      url.searchParams.get("error_message"),
+  )
   let rawState: unknown
   try {
     rawState = JSON.parse(
@@ -266,11 +271,19 @@ export const handleCallback = async (
       { url: url.toString() },
       "state param is not valid base64/JSON",
     )
+    // Meta "Invalid Scopes" often returns error_code/error_message with no
+    // state. Send the user back to the picker instead of a raw 404.
+    if (hasProviderOAuthError) {
+      return redirect("/channels/create")
+    }
     return notFound()
   }
   const { data: stateParams } = stateValidationSchema.safeParse(rawState)
   if (!stateParams) {
     logger.debug({ url: url.toString() }, "state is not valid")
+    if (hasProviderOAuthError) {
+      return redirect("/channels/create")
+    }
     return notFound()
   }
 
@@ -296,8 +309,8 @@ export const handleCallback = async (
     return redirect(relayTarget)
   }
 
-  // Facebook returns ?error=access_denied when the user cancels
-  if (url.searchParams.get("error")) {
+  // Facebook cancel: ?error=access_denied. Invalid scopes: ?error_code=100
+  if (hasProviderOAuthError) {
     const cancelReferer = await sanitizeReferer(stateParams.referer)
     // A cancelled reconnect must still surface a toast on the settings page,
     // like every other reconnect outcome.

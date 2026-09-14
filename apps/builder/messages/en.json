@@ -3434,6 +3434,29 @@
       "notEligible": "This number is not eligible for historical sync.",
       "triggerFailed": "Could not start the sync. Please try again later.",
       "unknown": "Could not enable sync. Please try again later."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "Starting sync…",
+        "contacts": "Importing contacts…",
+        "messages": "Importing chat history…",
+        "waiting": "Waiting for more chat history…"
+      },
+      "counts": "{contacts, plural, one {# contact} other {# contacts}} · {messages, plural, one {# message} other {# messages}}",
+      "page": "Page {page}",
+      "stale": "No progress for {minutes, plural, one {# minute} other {# minutes}}. Waiting to resume…",
+      "resume": "Fetch now",
+      "resumeStarted": "Sync resumed. New pages will appear shortly.",
+      "resumeFailed": "Could not resume the sync. Try again in a moment.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "This is not a Facebook conversation limit. Large inboxes import in 4-minute chunks, and Meta may pause the job when rate-limited.",
+      "stalledUnknown": "No error was recorded. The worker stopped reporting progress.",
+      "copyDetails": "Copy details",
+      "diagnosticHeader": "ChatbotX coexist sync"
     }
   },
   "messenger": {

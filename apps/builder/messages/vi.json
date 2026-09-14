@@ -3247,6 +3247,29 @@
       "notEligible": "Số này không đủ điều kiện đồng bộ lịch sử.",
       "triggerFailed": "Không thể bắt đầu đồng bộ. Vui lòng thử lại sau.",
       "unknown": "Không thể bật đồng bộ. Vui lòng thử lại sau."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "Đang bắt đầu đồng bộ…",
+        "contacts": "Đang nhập liên hệ…",
+        "messages": "Đang nhập lịch sử trò chuyện…",
+        "waiting": "Đang chờ thêm lịch sử trò chuyện…"
+      },
+      "counts": "{contacts, plural, other {# liên hệ}} · {messages, plural, other {# tin nhắn}}",
+      "page": "Trang {page}",
+      "stale": "Không có tiến triển trong {minutes, plural, other {# phút}}. Đang chờ tiếp tục…",
+      "resume": "Tải ngay",
+      "resumeStarted": "Đã tiếp tục đồng bộ. Các trang mới sẽ xuất hiện ngay.",
+      "resumeFailed": "Không thể tiếp tục đồng bộ. Hãy thử lại sau giây lát.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "Đây không phải giới hạn hội thoại Facebook. Hộp thư lớn được nhập theo từng khối 4 phút, và Meta có thể tạm dừng khi bị giới hạn tốc độ.",
+      "stalledUnknown": "Không ghi nhận lỗi. Worker đã ngừng báo tiến trình.",
+      "copyDetails": "Sao chép chi tiết",
+      "diagnosticHeader": "Đồng bộ coexist ChatbotX"
     }
   },
   "messenger": {

@@ -948,7 +948,30 @@
     "toggleHelperWhatsapp": "仅当Meta 有缓冲数据时（启动后 24 小时内），重新激活才有效。否则，请断开并重新连接WhatsApp号码。",
     "aiReadsSyncedHistoryLabel": "AI 读取同步历史",
     "aiReadsSyncedHistoryHelper": "关闭时，AI 仅查看新消息。",
-    "toggleLabel": "同步现有联系人与聊天记录"
+    "toggleLabel": "同步现有联系人与聊天记录",
+    "inbox": {
+      "phase": {
+        "starting": "正在开始同步…",
+        "contacts": "正在导入联系人…",
+        "messages": "正在导入聊天记录…",
+        "waiting": "正在等待更多聊天记录…"
+      },
+      "counts": "{contacts, plural, other {# 位联系人}} · {messages, plural, other {# 条消息}}",
+      "page": "第 {page} 页",
+      "stale": "{minutes, plural, other {# 分钟}}没有新进度。正在等待恢复…",
+      "resume": "立即获取",
+      "resumeStarted": "同步已恢复。新页面即将出现。",
+      "resumeFailed": "无法恢复同步。请稍后再试。",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "这不是 Facebook 会话数量限制。大型收件箱按 4 分钟分块导入，Meta 在限速时可能会暂停任务。",
+      "stalledUnknown": "未记录错误。工作进程已停止报告进度。",
+      "copyDetails": "复制详情",
+      "diagnosticHeader": "ChatbotX coexist 同步"
+    }
   },
   "condition": {
     "ctwaRetarget": {

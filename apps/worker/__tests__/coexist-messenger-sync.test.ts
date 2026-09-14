@@ -204,6 +204,8 @@ const makeMessage = (
 
 const defaultRunRow = () => ({
   lastSyncedAt: null as Date | null,
+  resumeCursor: null as string | null,
+  currentPageNumber: 0,
   attempts: 0,
   importedContactCount: 0,
   importedMessageCount: 0,
@@ -264,7 +266,13 @@ const wireSelectChain = (
   }> = [],
 ) => {
   mockFindLastSyncedAt.mockResolvedValue(
-    runRow ? { lastSyncedAt: runRow.lastSyncedAt } : null,
+    runRow
+      ? {
+          lastSyncedAt: runRow.lastSyncedAt,
+          resumeCursor: runRow.resumeCursor,
+          currentPageNumber: runRow.currentPageNumber,
+        }
+      : null,
   )
   mockListContactLinksBySourceIds.mockResolvedValue(contactLinks)
 }
@@ -903,13 +911,17 @@ describe("coexistMessengerSync", () => {
     })
 
     // Spy on global.setTimeout to capture the sleep delay without actually
-    // blocking the test.
+    // blocking the test. Advance Date.now by the delay so respectPause's
+    // heartbeat loop can exit (it sleeps in 30s slices while paused).
     const delays: number[] = []
+    let nowMs = Date.now()
     const origSetTimeout = global.setTimeout
+    vi.spyOn(Date, "now").mockImplementation(() => nowMs)
     vi.spyOn(global, "setTimeout").mockImplementation(
       (fn: TimerHandler, delay?: number, ...args: unknown[]) => {
         if (delay !== undefined) {
           delays.push(delay)
+          nowMs += delay
         }
         if (typeof fn === "function") {
           fn(...(args as []))
@@ -923,9 +935,11 @@ describe("coexistMessengerSync", () => {
     vi.restoreAllMocks()
 
     // The pause triggered by applyBucThrottle must be capped at 300 000 ms.
-    const pauseDelay = delays.find((d) => d > 0)
-    expect(pauseDelay).toBeDefined()
-    expect(pauseDelay).toBeLessThanOrEqual(300_000)
+    const pauseTotal = delays
+      .filter((delay) => delay > 0)
+      .reduce((sum, delay) => sum + delay, 0)
+    expect(pauseTotal).toBeGreaterThan(0)
+    expect(pauseTotal).toBeLessThanOrEqual(300_000)
   })
 
   // ---------------------------------------------------------------------------
@@ -967,5 +981,115 @@ describe("coexistMessengerSync", () => {
     expect(calls[0]?.[0]?.messages[0]?.sourceId).toBe("msg-1")
     expect(calls[1]?.[0]?.messages[0]?.sourceId).toBe("msg-2")
     expect(calls[2]?.[0]?.messages[0]?.sourceId).toBe("msg-3")
+  })
+
+  it("resumes Graph pagination from the persisted resumeCursor and page number", async () => {
+    mockFindByIdMessenger.mockResolvedValue(fakeIntegration)
+    mockFindOrFail.mockResolvedValue(fakeInbox)
+    mockFindInitState.mockResolvedValue({
+      attempts: 0,
+      currentError: null,
+      messengerSyncPhase: "contacts",
+    })
+    wireSelectChain({
+      ...defaultRunRow(),
+      messengerSyncPhase: "contacts",
+      resumeCursor: "after-page-61",
+      currentPageNumber: 61,
+    })
+    mockFindLastSyncedAt
+      .mockResolvedValueOnce({
+        lastSyncedAt: null,
+        resumeCursor: "after-page-61",
+        currentPageNumber: 61,
+      })
+      .mockResolvedValue({
+        lastSyncedAt: null,
+        resumeCursor: null,
+        currentPageNumber: 0,
+      })
+
+    mockListConversations
+      .mockResolvedValueOnce({
+        data: [makeConversation("conv-next", "user-999")],
+        after: "after-page-62",
+      })
+      .mockResolvedValue({
+        data: [makeConversation("conv-last", "user-999")],
+        after: undefined,
+      })
+
+    await coexistMessengerSync({ runId, integrationId, workspaceId })
+
+    expect(mockListConversations).toHaveBeenNthCalledWith(
+      1,
+      expect.objectContaining({ after: "after-page-61" }),
+    )
+    expect(mockListConversations).toHaveBeenNthCalledWith(
+      2,
+      expect.objectContaining({ after: "after-page-62" }),
+    )
+    const persistCall = mockIncrementProgress.mock.calls
+      .map((args) => args[0] as { fields?: Record<string, unknown> })
+      .find((payload) => payload.fields?.currentPageNumber === 62)
+    expect(persistCall?.fields).toEqual(
+      expect.objectContaining({
+        resumeCursor: "after-page-62",
+        currentPageNumber: 62,
+        currentStep: "phase=contacts page 62 processed",
+      }),
+    )
+  })
+
+  it("clears a rejected resumeCursor and restarts the conversations walk from page 1", async () => {
+    mockFindByIdMessenger.mockResolvedValue(fakeIntegration)
+    mockFindOrFail.mockResolvedValue(fakeInbox)
+    mockFindInitState.mockResolvedValue({
+      attempts: 0,
+      currentError: null,
+      messengerSyncPhase: "contacts",
+    })
+    wireSelectChain({
+      ...defaultRunRow(),
+      messengerSyncPhase: "contacts",
+      resumeCursor: "stale-cursor",
+      currentPageNumber: 61,
+    })
+    mockFindLastSyncedAt
+      .mockResolvedValueOnce({
+        lastSyncedAt: null,
+        resumeCursor: "stale-cursor",
+        currentPageNumber: 61,
+      })
+      .mockResolvedValue({
+        lastSyncedAt: null,
+        resumeCursor: null,
+        currentPageNumber: 0,
+      })
+
+    mockListConversations
+      .mockRejectedValueOnce(new Error("(#100) Invalid cursor"))
+      .mockResolvedValue({
+        data: [makeConversation("conv-restart", "user-999")],
+        after: undefined,
+      })
+
+    await coexistMessengerSync({ runId, integrationId, workspaceId })
+
+    expect(mockUpdateProgress).toHaveBeenCalledWith(
+      expect.objectContaining({
+        fields: expect.objectContaining({ resumeCursor: null }),
+      }),
+    )
+    expect(mockListConversations).toHaveBeenNthCalledWith(
+      2,
+      expect.objectContaining({ after: undefined }),
+    )
+    const persistCall = mockIncrementProgress.mock.calls
+      .map((args) => args[0] as { fields?: Record<string, unknown> })
+      .find((payload) => payload.fields?.currentPageNumber === 1)
+    expect(persistCall?.fields?.currentStep).toBe(
+      "phase=contacts page 1 processed",
+    )
   })
 })

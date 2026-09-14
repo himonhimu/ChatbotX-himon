@@ -17,6 +17,7 @@ import { useIsMobileState } from "@chatbotx.io/ui/hooks/use-mobile"
 import { Loader2Icon } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { useEffect, useState } from "react"
+import { InboxCoexistSyncBanner } from "../coexist/components/inbox-coexist-sync-banner"
 import { useConversationIdParam } from "../conversations/hooks/use-conversation-id-param"
 import type { ConversationResource } from "../conversations/schema/resource"
 import {
@@ -108,85 +109,96 @@ export const ChatLayout = (props: ChatLayoutProps) => {
           <Loader2Icon className="animate-spin" />
         </div>
       )}
-      {isMobile === true && (
-        // Fills the height `FullBleed` derives from the shell rather than
-        // naming a viewport unit of its own — see the desktop group below.
+      {isMobile !== undefined && (
         <div className="flex min-h-0 flex-1 flex-col">
-          {activeConversationId ? (
-            <MessageThreadPane
-              {...paneState}
-              onBack={() => {
-                conversationIdParam.clear()
-                setActiveConversationId(null)
-              }}
-              onOpenContact={() => setIsContactSheetOpen(true)}
-              workspaceId={workspaceId}
-            />
-          ) : (
-            <div className="min-h-0 flex-1 overflow-y-auto p-3">
-              <ConversationListPane
-                autoSelectFirstConversation={false}
-                canViewEmailAndPhone={canViewEmailAndPhone}
-                workspaceId={workspaceId}
-              />
+          <InboxCoexistSyncBanner workspaceId={workspaceId} />
+          {isMobile === true && (
+            // Fills the height `FullBleed` derives from the shell rather than
+            // naming a viewport unit of its own — see the desktop group below.
+            <div className="flex min-h-0 flex-1 flex-col">
+              {activeConversationId ? (
+                <MessageThreadPane
+                  {...paneState}
+                  onBack={() => {
+                    conversationIdParam.clear()
+                    setActiveConversationId(null)
+                  }}
+                  onOpenContact={() => setIsContactSheetOpen(true)}
+                  workspaceId={workspaceId}
+                />
+              ) : (
+                <div className="min-h-0 flex-1 overflow-y-auto p-3">
+                  <ConversationListPane
+                    autoSelectFirstConversation={false}
+                    canViewEmailAndPhone={canViewEmailAndPhone}
+                    workspaceId={workspaceId}
+                  />
+                </div>
+              )}
+
+              <Sheet
+                onOpenChange={setIsContactSheetOpen}
+                open={isContactSheetOpen}
+              >
+                <SheetContent
+                  className="w-[85vw] overflow-y-auto px-4 py-3 sm:max-w-sm"
+                  side="right"
+                >
+                  <SheetHeader className="sr-only">
+                    <SheetTitle>{t("fields.contact.label")}</SheetTitle>
+                    <SheetDescription>
+                      {t("messages.selectConversationContactDescription")}
+                    </SheetDescription>
+                  </SheetHeader>
+                  <ContactDetailPane {...paneState} workspaceId={workspaceId} />
+                </SheetContent>
+              </Sheet>
             </div>
           )}
+          {isMobile === false && (
+            // Height comes from `flex-1`, never a `height` class: `PanelGroup`
+            // hard-codes an inline `height: 100%`, which beats any stylesheet
+            // rule, so `h-[100dvh]`/`h-full` here are silently dead and the
+            // group collapses to its panes' content height — a short inbox
+            // with dead space under it on a tall viewport.
+            <ResizablePanelGroup className="min-h-0 flex-1 items-stretch">
+              {/* CONVERSATION LIST */}
+              <ResizablePanel
+                className="p-3"
+                defaultSize={`${layout[0] ?? 25}%`}
+                maxSize={"30%"}
+                minSize={"20%"}
+              >
+                <ConversationListPane
+                  canViewEmailAndPhone={canViewEmailAndPhone}
+                  workspaceId={workspaceId}
+                />
+              </ResizablePanel>
 
-          <Sheet onOpenChange={setIsContactSheetOpen} open={isContactSheetOpen}>
-            <SheetContent
-              className="w-[85vw] overflow-y-auto px-4 py-3 sm:max-w-sm"
-              side="right"
-            >
-              <SheetHeader className="sr-only">
-                <SheetTitle>{t("fields.contact.label")}</SheetTitle>
-                <SheetDescription>
-                  {t("messages.selectConversationContactDescription")}
-                </SheetDescription>
-              </SheetHeader>
-              <ContactDetailPane {...paneState} workspaceId={workspaceId} />
-            </SheetContent>
-          </Sheet>
+              <ResizableHandle withHandle />
+
+              {/* MESSAGE LIST */}
+              <ResizablePanel
+                className="pt-3"
+                defaultSize={`${layout[1] ?? 50}%`}
+              >
+                <MessageThreadPane {...paneState} workspaceId={workspaceId} />
+              </ResizablePanel>
+
+              <ResizableHandle withHandle />
+
+              {/* CONTACT DETAIL */}
+              <ResizablePanel
+                className="overflow-y-auto! h-full min-h-0 px-4 py-3"
+                defaultSize={`${layout[2] ?? 25}%`}
+                maxSize={"30%"}
+                minSize={"20%"}
+              >
+                <ContactDetailPane {...paneState} workspaceId={workspaceId} />
+              </ResizablePanel>
+            </ResizablePanelGroup>
+          )}
         </div>
-      )}
-      {isMobile === false && (
-        // Height comes from `flex-1`, never a `height` class: `PanelGroup`
-        // hard-codes an inline `height: 100%`, which beats any stylesheet rule,
-        // so `h-[100dvh]`/`h-full` here are silently dead and the group
-        // collapses to its panes' content height — a short inbox with dead
-        // space under it on a tall viewport.
-        <ResizablePanelGroup className="min-h-0 flex-1 items-stretch">
-          {/* CONVERSATION LIST */}
-          <ResizablePanel
-            className="p-3"
-            defaultSize={`${layout[0] ?? 25}%`}
-            maxSize={"30%"}
-            minSize={"20%"}
-          >
-            <ConversationListPane
-              canViewEmailAndPhone={canViewEmailAndPhone}
-              workspaceId={workspaceId}
-            />
-          </ResizablePanel>
-
-          <ResizableHandle withHandle />
-
-          {/* MESSAGE LIST */}
-          <ResizablePanel className="pt-3" defaultSize={`${layout[1] ?? 50}%`}>
-            <MessageThreadPane {...paneState} workspaceId={workspaceId} />
-          </ResizablePanel>
-
-          <ResizableHandle withHandle />
-
-          {/* CONTACT DETAIL */}
-          <ResizablePanel
-            className="overflow-y-auto! h-full min-h-0 px-4 py-3"
-            defaultSize={`${layout[2] ?? 25}%`}
-            maxSize={"30%"}
-            minSize={"20%"}
-          >
-            <ContactDetailPane {...paneState} workspaceId={workspaceId} />
-          </ResizablePanel>
-        </ResizablePanelGroup>
       )}
     </>
   )

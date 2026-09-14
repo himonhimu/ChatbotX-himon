@@ -167,6 +167,70 @@ describe("CoexistSyncRun type-discriminator scoping", () => {
     )
   })
 
+  test("listLiveRunsForWorkspace filters type: coexist", async () => {
+    const findMany = vi.fn().mockResolvedValue([])
+    const repository = new CoexistSyncRunRepository()
+
+    await repository.listLiveRunsForWorkspace({
+      workspaceId: "workspace-1",
+      tx: { query: { coexistSyncRunModel: { findMany } } } as never,
+    })
+
+    expect(findMany).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: expect.objectContaining({
+          workspaceId: "workspace-1",
+          type: "coexist",
+        }),
+      }),
+    )
+  })
+
+  test("findLiveInboxRun filters type: coexist and workspaceId", async () => {
+    const findFirst = vi.fn().mockResolvedValue(null)
+    const repository = new CoexistSyncRunRepository()
+
+    await repository.findLiveInboxRun({
+      workspaceId: "workspace-1",
+      runId: "run-1",
+      tx: { query: { coexistSyncRunModel: { findFirst } } } as never,
+    })
+
+    expect(findFirst).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: expect.objectContaining({
+          id: "run-1",
+          workspaceId: "workspace-1",
+          type: "coexist",
+        }),
+      }),
+    )
+  })
+
+  test("markLiveRunDueForResume filters type: coexist and workspaceId", async () => {
+    const returning = vi.fn().mockResolvedValue([])
+    const where = vi.fn(() => ({ returning }))
+    const set = vi.fn(() => ({ where }))
+    const update = vi.fn(() => ({ set }))
+    const repository = new CoexistSyncRunRepository()
+
+    await repository.markLiveRunDueForResume({
+      workspaceId: "workspace-1",
+      runId: "run-1",
+      tx: { update } as never,
+    })
+
+    expect(where).toHaveBeenCalledWith(
+      expect.objectContaining({
+        and: expect.arrayContaining([
+          { eq: ["type", "coexist"] },
+          { eq: ["workspaceId", "workspace-1"] },
+          { eq: ["runId", "run-1"] },
+        ]),
+      }),
+    )
+  })
+
   test("findResumeCeiling filters type: coexist", async () => {
     const findFirst = vi.fn().mockResolvedValue(null)
     const repository = new CoexistSyncRunRepository()

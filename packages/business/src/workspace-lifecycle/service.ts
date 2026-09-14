@@ -86,7 +86,7 @@ export type WorkspaceTeardownIntegrations = Record<
 export type WorkspaceTeardownLevel = "pause" | "disconnect"
 
 /**
- * High-volume tables that carry a direct `workspaceId` FK, ordered
+ * High-volume tables that carry a direct `workspaceId`, ordered
  * children-before-parents so each batched delete respects referential
  * integrity on its own (independent of the deferred cascade). A workspace can
  * hold millions of messages/contacts; deleting them via the single
@@ -94,6 +94,10 @@ export type WorkspaceTeardownLevel = "pause" | "disconnect"
  * transaction, holding locks and bloating WAL. Instead we drain these tables
  * in small `ctid`-bounded chunks — one short autocommit statement each — and
  * leave the remaining low-volume tables to the final cascade.
+ *
+ * `CoexistSyncRun` has a `workspaceId` column but no FK, so the workspace-row
+ * delete would leave Meta history-import watermarks behind. Drain it here so
+ * a later reconnect cannot resume from a ghost ceiling.
  *
  * Table names are the physical PG identifiers (not Drizzle models) because the
  * delete is a raw `ctid IN (... LIMIT ...)` statement the query builder cannot
@@ -107,6 +111,7 @@ export type WorkspaceTeardownLevel = "pause" | "disconnect"
  * same technique as `messageCleanupService.purgeRow`.
  */
 const HEAVY_WORKSPACE_TABLES = [
+  "CoexistSyncRun",
   "AIConversationEmbedding",
   "AIEmbedding",
   "Conversation",

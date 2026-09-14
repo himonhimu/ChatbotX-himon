@@ -1470,6 +1470,29 @@
       "notEligible": "מספר זה אינו זכאי לסנכרון היסטורי.",
       "triggerFailed": "לא ניתן היה להתחיל את הסנכרון. נסו שוב מאוחר יותר.",
       "unknown": "לא ניתן היה להפעיל את הסנכרון. נסו שוב מאוחר יותר."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "מתחילים סנכרון…",
+        "contacts": "מייבאים אנשי קשר…",
+        "messages": "מייבאים היסטוריית צ'אט…",
+        "waiting": "ממתינים להיסטוריית צ'אט נוספת…"
+      },
+      "counts": "{contacts, plural, one {# איש קשר} other {# אנשי קשר}} · {messages, plural, one {# הודעה} other {# הודעות}}",
+      "page": "עמוד {page}",
+      "stale": "אין התקדמות כבר {minutes, plural, one {# דקה} other {# דקות}}. ממתין להמשך…",
+      "resume": "משוך עכשיו",
+      "resumeStarted": "הסנכרון התחדש. עמודים חדשים יופיעו בקרוב.",
+      "resumeFailed": "לא ניתן היה לחדש את הסנכרון. נסו שוב בעוד רגע.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "זה אינו מגבלת שיחות של פייסבוק. תיבות דואר גדולות מיובאות במקטעים של 4 דקות, ו-Meta עשויה להשהות את המשימה במגבלת קצב.",
+      "stalledUnknown": "לא נרשמה שגיאה. ה-worker הפסיק לדווח על התקדמות.",
+      "copyDetails": "העתק פרטים",
+      "diagnosticHeader": "סנכרון coexist של ChatbotX"
     }
   },
   "omnichannel": {

@@ -3247,6 +3247,29 @@
       "notEligible": "Ce numéro n’est pas admissible à la synchronisation de l’historique.",
       "triggerFailed": "Impossible de démarrer la synchronisation. Réessayez ultérieurement.",
       "unknown": "Impossible d’activer la synchronisation. Réessayez ultérieurement."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "Démarrage de la synchronisation…",
+        "contacts": "Import des contacts…",
+        "messages": "Import de l’historique des discussions…",
+        "waiting": "En attente de davantage d’historique…"
+      },
+      "counts": "{contacts, plural, one {# contact} other {# contacts}} · {messages, plural, one {# message} other {# messages}}",
+      "page": "Page {page}",
+      "stale": "Aucun progrès depuis {minutes, plural, one {# minute} other {# minutes}}. En attente de reprise…",
+      "resume": "Récupérer maintenant",
+      "resumeStarted": "Synchronisation relancée. Les nouvelles pages apparaîtront sous peu.",
+      "resumeFailed": "Impossible de relancer la synchronisation. Réessayez dans un instant.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "Ce n’est pas une limite de conversations Facebook. Les grandes boîtes sont importées par blocs de 4 minutes, et Meta peut mettre le job en pause en cas de limitation de débit.",
+      "stalledUnknown": "Aucune erreur n’a été enregistrée. Le worker a cessé de signaler la progression.",
+      "copyDetails": "Copier les détails",
+      "diagnosticHeader": "Synchronisation coexist ChatbotX"
     }
   },
   "messenger": {

@@ -1,0 +1,6 @@
+# Local-only: system PostgreSQL 18 already owns host port 5432.
+# This file is auto-loaded by Docker Compose and should not be committed.
+services:
+  postgres:
+    ports: !override
+      - "5433:5432"

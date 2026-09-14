@@ -3,6 +3,7 @@ import type { CoexistRunType } from "@chatbotx.io/database/partials"
 import {
   type CoexistChannel,
   type CoexistIntegrationRow,
+  type CoexistManualResumeRunRow,
   type CoexistRunCreateInput,
   type CoexistRunProgressInput,
   type CoexistRunStatus,
@@ -14,12 +15,26 @@ import {
   type PullCoexistChannel,
 } from "@chatbotx.io/database/repositories"
 import type { CoexistSyncRunModel } from "@chatbotx.io/database/types"
-import { IntegrationJobAction } from "@chatbotx.io/worker-config"
+import {
+  buildCoexistRunJobId,
+  IntegrationJobAction,
+  integrationQueue,
+} from "@chatbotx.io/worker-config"
 import { BaseService } from "../base.service"
+import { logger } from "../logger"
 import {
   COEXIST_HISTORY_TIMEOUT_ERROR,
   WHATSAPP_COEXIST_HISTORY_WINDOW_MS,
 } from "./history-window"
+import {
+  type InboxCoexistProgress,
+  isInboxCoexistHeartbeatStale,
+  toInboxCoexistProgress,
+} from "./inbox-progress"
+
+export type CoexistResumeInboxRunResult =
+  | { success: true }
+  | { success: false; reason: "not_found" }
 
 export type CoexistEnableInput = {
   workspaceId: string
@@ -207,6 +222,50 @@ class CoexistService extends BaseService {
     return coexistSyncRunRepository.findLiveRun(input)
   }
 
+  /**
+   * Live history-import runs for the inbox banner. Contact-scan rows are
+   * excluded in the repository (`type: "coexist"`).
+   */
+  async listLiveInboxProgress(input: {
+    workspaceId: string
+  }): Promise<InboxCoexistProgress[]> {
+    const runs = await coexistSyncRunRepository.listLiveRunsForWorkspace(input)
+    return runs.map(toInboxCoexistProgress)
+  }
+
+  /**
+   * Operator-forced resume from the inbox banner. A `running` job whose
+   * worker died stays `running` until `pickDueRuns` sees a 1-hour-stale
+   * heartbeat; this parks it in `init` and enqueues immediately.
+   */
+  async resumeStaleInboxRun(input: {
+    workspaceId: string
+    runId: string
+  }): Promise<CoexistResumeInboxRunResult> {
+    const run = await coexistSyncRunRepository.findLiveInboxRun(input)
+    if (!run) {
+      return { success: false, reason: "not_found" }
+    }
+    if (!isInboxCoexistHeartbeatStale(run.lastHeartbeatAt)) {
+      return { success: true }
+    }
+
+    const due = await coexistSyncRunRepository.markLiveRunDueForResume(input)
+    if (!due) {
+      return { success: false, reason: "not_found" }
+    }
+
+    try {
+      await enqueueInboxCoexistResume(due)
+    } catch (err) {
+      logger.error(
+        { err, runId: due.id },
+        "inbox force-resume enqueue failed — run is init for the scheduler",
+      )
+    }
+    return { success: true }
+  }
+
   findIntegrationForCoexist(input: {
     workspaceId: string
     integrationId: string
@@ -373,6 +432,57 @@ class CoexistService extends BaseService {
   }): ReturnType<typeof coexistSyncRunRepository.findTerminalCounters> {
     return coexistSyncRunRepository.findTerminalCounters(input)
   }
+}
+
+const enqueueInboxCoexistResume = async (
+  run: CoexistManualResumeRunRow,
+): Promise<void> => {
+  const jobId = buildCoexistRunJobId({
+    runId: run.id,
+    attempts: run.attempts,
+    suffix: `-manual-${crypto.randomUUID()}`,
+  })
+  const jobOptions = {
+    jobId,
+    attempts: 1,
+    removeOnComplete: true,
+    removeOnFail: { count: 100 },
+  } as const
+
+  if (run.channel === "whatsapp") {
+    const integration =
+      await coexistSyncRunRepository.findIntegrationForCoexist({
+        workspaceId: run.workspaceId,
+        integrationId: run.integrationId,
+        channel: "whatsapp",
+      })
+    if (integration?.channel !== "whatsapp" || !integration.phoneNumberId) {
+      return
+    }
+    await integrationQueue.add(
+      IntegrationJobAction.coexistWhatsappFlush,
+      {
+        type: IntegrationJobAction.coexistWhatsappFlush,
+        data: { runId: run.id, phoneNumberId: integration.phoneNumberId },
+      },
+      jobOptions,
+    )
+    return
+  }
+
+  const action = coexistJobStrategies[run.channel].action
+  await integrationQueue.add(
+    action,
+    {
+      type: action,
+      data: {
+        runId: run.id,
+        integrationId: run.integrationId,
+        workspaceId: run.workspaceId,
+      },
+    },
+    jobOptions,
+  )
 }
 
 export const coexistService = new CoexistService()

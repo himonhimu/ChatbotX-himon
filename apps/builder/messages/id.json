@@ -3247,6 +3247,29 @@
       "notEligible": "Nomor ini tidak memenuhi syarat untuk sinkronisasi historis.",
       "triggerFailed": "Sinkronisasi tidak dapat dimulai. Silakan coba lagi nanti.",
       "unknown": "Sinkronisasi tidak dapat diaktifkan. Silakan coba lagi nanti."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "Memulai sinkronisasi…",
+        "contacts": "Mengimpor kontak…",
+        "messages": "Mengimpor riwayat obrolan…",
+        "waiting": "Menunggu riwayat obrolan lainnya…"
+      },
+      "counts": "{contacts, plural, one {# kontak} other {# kontak}} · {messages, plural, one {# pesan} other {# pesan}}",
+      "page": "Halaman {page}",
+      "stale": "Tidak ada progres selama {minutes, plural, one {# menit} other {# menit}}. Menunggu dilanjutkan…",
+      "resume": "Ambil sekarang",
+      "resumeStarted": "Sinkronisasi dilanjutkan. Halaman baru akan muncul segera.",
+      "resumeFailed": "Tidak dapat melanjutkan sinkronisasi. Coba lagi sebentar.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "Ini bukan batas percakapan Facebook. Kotak masuk besar diimpor dalam potongan 4 menit, dan Meta dapat menjeda pekerjaan saat rate-limited.",
+      "stalledUnknown": "Tidak ada error yang tercatat. Worker berhenti melaporkan progres.",
+      "copyDetails": "Salin detail",
+      "diagnosticHeader": "Sinkronisasi coexist ChatbotX"
     }
   },
   "messenger": {

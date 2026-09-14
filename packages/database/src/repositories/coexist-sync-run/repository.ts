@@ -31,6 +31,32 @@ export type PullCoexistChannel = Extract<
   "messenger" | "instagram"
 >
 export type CoexistRunStatus = CoexistSyncRunModel["status"]
+
+/** Columns the inbox progress banner needs — never `claimToken`. */
+export type CoexistLiveInboxRunRow = Pick<
+  CoexistSyncRunModel,
+  | "id"
+  | "channel"
+  | "status"
+  | "currentStep"
+  | "currentError"
+  | "currentPageNumber"
+  | "importedContactCount"
+  | "importedMessageCount"
+  | "messengerSyncPhase"
+  | "lastHeartbeatAt"
+>
+
+export type CoexistManualResumeRunRow = Pick<
+  CoexistSyncRunModel,
+  | "id"
+  | "channel"
+  | "status"
+  | "integrationId"
+  | "workspaceId"
+  | "attempts"
+  | "lastHeartbeatAt"
+>
 export type CoexistTriggerSource =
   | "popup-enable"
   | "buffer-chain"
@@ -132,7 +158,8 @@ export type CoexistRunProgressInput = {
       | "lastPhase"
       | "lastChunkOrder"
       | "syncProgress"
-      // Contact-scan-only: provider `after` cursor for continuation resume.
+      // Provider `after` cursor for continuation resume (contact-scan and
+      // Messenger coexist pull).
       | "resumeCursor"
     >
   >
@@ -317,6 +344,108 @@ export class CoexistSyncRunRepository {
     )
   }
 
+  /**
+   * Live coexist runs for a workspace (inbox progress). MUST stay
+   * `type: "coexist"` — a contact-scan row on the same workspace must never
+   * appear as history-import progress.
+   */
+  async listLiveRunsForWorkspace(input: {
+    workspaceId: string
+    tx?: DatabaseClient
+  }): Promise<CoexistLiveInboxRunRow[]> {
+    const { tx = db } = input
+    return await tx.query.coexistSyncRunModel.findMany({
+      where: {
+        workspaceId: input.workspaceId,
+        status: { in: LIVE_RUN_STATUSES },
+        // MUST scope: without this, a running contact-scan would show up as
+        // coexist history import in the inbox.
+        type: "coexist",
+      },
+      columns: {
+        id: true,
+        channel: true,
+        status: true,
+        currentStep: true,
+        currentError: true,
+        currentPageNumber: true,
+        importedContactCount: true,
+        importedMessageCount: true,
+        messengerSyncPhase: true,
+        lastHeartbeatAt: true,
+      },
+      orderBy: { createdAt: "desc" },
+    })
+  }
+
+  /**
+   * One live coexist run in a workspace, by id. MUST stay `type: "coexist"`
+   * and `workspaceId`-scoped so a contact-scan row or another tenant's run
+   * cannot be force-resumed from the inbox.
+   */
+  async findLiveInboxRun(input: {
+    workspaceId: string
+    runId: string
+    tx?: DatabaseClient
+  }): Promise<CoexistManualResumeRunRow | null> {
+    const { tx = db } = input
+    return (
+      (await tx.query.coexistSyncRunModel.findFirst({
+        where: {
+          id: input.runId,
+          workspaceId: input.workspaceId,
+          status: { in: LIVE_RUN_STATUSES },
+          type: "coexist",
+        },
+        columns: {
+          id: true,
+          channel: true,
+          status: true,
+          integrationId: true,
+          workspaceId: true,
+          attempts: true,
+          lastHeartbeatAt: true,
+        },
+      })) ?? null
+    )
+  }
+
+  /**
+   * Parks a live inbox run back in `init` so a worker can reclaim it without
+   * waiting for `pickDueRuns`' 1-hour stale-`running` window.
+   */
+  async markLiveRunDueForResume(input: {
+    workspaceId: string
+    runId: string
+    tx?: DatabaseClient
+  }): Promise<CoexistManualResumeRunRow | null> {
+    const { tx = db } = input
+    const [row] = await tx
+      .update(coexistSyncRunModel)
+      .set({
+        status: "init",
+        updatedAt: new Date(),
+      })
+      .where(
+        and(
+          eq(coexistSyncRunModel.id, input.runId),
+          eq(coexistSyncRunModel.workspaceId, input.workspaceId),
+          eq(coexistSyncRunModel.type, "coexist"),
+          inArray(coexistSyncRunModel.status, LIVE_RUN_STATUSES),
+        ),
+      )
+      .returning({
+        id: coexistSyncRunModel.id,
+        channel: coexistSyncRunModel.channel,
+        status: coexistSyncRunModel.status,
+        integrationId: coexistSyncRunModel.integrationId,
+        workspaceId: coexistSyncRunModel.workspaceId,
+        attempts: coexistSyncRunModel.attempts,
+        lastHeartbeatAt: coexistSyncRunModel.lastHeartbeatAt,
+      })
+    return row ?? null
+  }
+
   async findRunById(input: {
     runId: string
     tx?: DatabaseClient
@@ -419,8 +548,7 @@ export class CoexistSyncRunRepository {
         status: "failed",
         currentError: "Max scheduler retries exceeded",
         finishedAt: new Date(),
-        // Terminal write clears the scan continuation cursor (no-op for
-        // coexist rows, which never set it).
+        // Terminal write clears the continuation cursor (scan + Messenger).
         resumeCursor: null,
         updatedAt: new Date(),
       })
@@ -769,16 +897,24 @@ export class CoexistSyncRunRepository {
     })
   }
 
-  /** Read `lastSyncedAt` for phase resume. */
+  /** Read the within-run watermark + Graph page cursor for phase resume. */
   async findLastSyncedAt(input: {
     runId: string
     tx?: DatabaseClient
-  }): Promise<{ lastSyncedAt: Date | null } | null> {
+  }): Promise<{
+    lastSyncedAt: Date | null
+    resumeCursor: string | null
+    currentPageNumber: number
+  } | null> {
     const { tx = db } = input
     return (
       (await tx.query.coexistSyncRunModel.findFirst({
         where: { id: input.runId },
-        columns: { lastSyncedAt: true },
+        columns: {
+          lastSyncedAt: true,
+          resumeCursor: true,
+          currentPageNumber: true,
+        },
       })) ?? null
     )
   }

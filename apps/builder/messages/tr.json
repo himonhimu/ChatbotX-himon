@@ -3247,6 +3247,29 @@
       "notEligible": "Bu numara geçmiş verilerin senkronizasyonu için uygun değil.",
       "triggerFailed": "Senkronizasyon başlatılamadı. Lütfen daha sonra tekrar deneyin.",
       "unknown": "Senkronizasyon etkinleştirilemedi. Lütfen daha sonra tekrar deneyin."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "Senkronizasyon başlatılıyor…",
+        "contacts": "Kişiler içe aktarılıyor…",
+        "messages": "Sohbet geçmişi içe aktarılıyor…",
+        "waiting": "Daha fazla sohbet geçmişi bekleniyor…"
+      },
+      "counts": "{contacts, plural, one {# kişi} other {# kişi}} · {messages, plural, one {# mesaj} other {# mesaj}}",
+      "page": "Sayfa {page}",
+      "stale": "{minutes, plural, one {# dakikadır} other {# dakikadır}} ilerleme yok. Devam edilmesi bekleniyor…",
+      "resume": "Şimdi getir",
+      "resumeStarted": "Senkronizasyon devam etti. Yeni sayfalar kısa süre içinde görünecek.",
+      "resumeFailed": "Senkronizasyon sürdürülemedi. Biraz sonra yeniden deneyin.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "Bu bir Facebook konuşma limiti değil. Büyük gelen kutuları 4 dakikalık parçalar halinde içe aktarılır ve Meta hız sınırında işi duraklatabilir.",
+      "stalledUnknown": "Hata kaydedilmedi. Worker ilerlemeyi bildirmeyi durdurdu.",
+      "copyDetails": "Ayrıntıları kopyala",
+      "diagnosticHeader": "ChatbotX coexist senkronizasyonu"
     }
   },
   "messenger": {

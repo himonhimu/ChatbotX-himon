@@ -6,6 +6,7 @@ const mocks = vi.hoisted(() => ({
   workspaceInsert: vi.fn(),
   workspaceInsertValues: vi.fn(),
   workspaceDelete: vi.fn(),
+  workspaceFindFirst: vi.fn(),
   tryConsume: vi.fn(),
   createMember: vi.fn(),
   getForUser: vi.fn(),
@@ -13,6 +14,8 @@ const mocks = vi.hoisted(() => ({
   dbTransaction: vi.fn(),
   purgeWorkspaceHeavyData: vi.fn(),
   dispatchAuditRecord: vi.fn(),
+  listUserIdsByWorkspaceId: vi.fn(),
+  reconcileOwnerPoolUsage: vi.fn(),
 }))
 
 vi.mock("@chatbotx.io/analytics", () => ({
@@ -22,7 +25,10 @@ vi.mock("@chatbotx.io/analytics", () => ({
 
 vi.mock("@chatbotx.io/database/client", () => ({
   db: {
-    query: { userModel: { findFirst: vi.fn(async () => undefined) } },
+    query: {
+      userModel: { findFirst: vi.fn(async () => undefined) },
+      workspaceModel: { findFirst: mocks.workspaceFindFirst },
+    },
     insert: mocks.workspaceInsert,
     delete: mocks.workspaceDelete,
     transaction: mocks.dbTransaction,
@@ -110,7 +116,7 @@ vi.mock("../../quota-enforcement/service", () => ({
 vi.mock("../../user-quota/service", () => ({
   userQuotaService: {
     getForUser: mocks.getForUser,
-    reconcileOwnerPoolUsage: vi.fn(async () => undefined),
+    reconcileOwnerPoolUsage: mocks.reconcileOwnerPoolUsage,
   },
 }))
 
@@ -131,7 +137,7 @@ vi.mock("../../workspace-member/service", () => ({
   workspaceMemberCacheTag: vi.fn((userId: string) => `member:${userId}`),
   workspaceMemberService: {
     create: mocks.createMember,
-    listUserIdsByWorkspaceId: vi.fn(async () => []),
+    listUserIdsByWorkspaceId: mocks.listUserIdsByWorkspaceId,
   },
 }))
 
@@ -152,6 +158,12 @@ beforeEach(() => {
   mocks.purgeWorkspaceHeavyData.mockReset()
   mocks.purgeWorkspaceHeavyData.mockResolvedValue(0)
   mocks.dispatchAuditRecord.mockReset()
+  mocks.workspaceFindFirst.mockReset()
+  mocks.workspaceFindFirst.mockResolvedValue(undefined)
+  mocks.listUserIdsByWorkspaceId.mockReset()
+  mocks.listUserIdsByWorkspaceId.mockResolvedValue([])
+  mocks.reconcileOwnerPoolUsage.mockReset()
+  mocks.reconcileOwnerPoolUsage.mockResolvedValue(undefined)
 
   mocks.workspaceInsert.mockReturnValue({
     values: mocks.workspaceInsertValues.mockReturnValue({
@@ -333,5 +345,55 @@ describe("WorkspaceService.purgeDueScheduled", () => {
       }),
       "workspace-purge: teardown failed, deferring to next run",
     )
+  })
+})
+
+describe("WorkspaceService.purgeNow", () => {
+  test("returns false when the workspace does not exist", async () => {
+    mocks.workspaceFindFirst.mockResolvedValue(undefined)
+
+    await expect(
+      workspaceService.purgeNow({ workspaceId: "missing" }),
+    ).resolves.toBe(false)
+    expect(mocks.purgeWorkspaceHeavyData).not.toHaveBeenCalled()
+    expect(mocks.workspaceDelete).not.toHaveBeenCalled()
+  })
+
+  test("tears down the workspace, invalidates cache, and reconciles quota", async () => {
+    mocks.workspaceFindFirst.mockResolvedValue({
+      id: "w1",
+      ownerId: "o1",
+      tenantId: "t1",
+    })
+    mocks.listUserIdsByWorkspaceId.mockResolvedValue(["user-a"])
+
+    await expect(
+      workspaceService.purgeNow({ workspaceId: "w1" }),
+    ).resolves.toBe(true)
+
+    expect(mocks.purgeWorkspaceHeavyData).toHaveBeenCalledWith({
+      workspaceId: "w1",
+    })
+    expect(mocks.workspaceDelete).toHaveBeenCalledTimes(1)
+    expect(mocks.invalidateCacheByTags).toHaveBeenCalledWith([
+      "workspaces:w1",
+      "member:user-a",
+    ])
+    expect(mocks.reconcileOwnerPoolUsage).toHaveBeenCalledWith("o1", "t1")
+  })
+
+  test("returns false and keeps the row when teardown fails", async () => {
+    mocks.workspaceFindFirst.mockResolvedValue({
+      id: "w1",
+      ownerId: "o1",
+      tenantId: "t1",
+    })
+    mocks.purgeWorkspaceHeavyData.mockRejectedValue(new Error("teardown boom"))
+
+    await expect(
+      workspaceService.purgeNow({ workspaceId: "w1" }),
+    ).resolves.toBe(false)
+    expect(mocks.workspaceDelete).not.toHaveBeenCalled()
+    expect(mocks.reconcileOwnerPoolUsage).not.toHaveBeenCalled()
   })
 })

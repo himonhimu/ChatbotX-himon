@@ -197,14 +197,17 @@ const WorkspacesList = async ({
   const createLabel = t("actions.createFeature", {
     feature: t("fields.workspace.label"),
   })
-  const showCreateCard = !isCommunity()
+  const hasWorkspaces = workspaces.length > 0
+  // Community allows one workspace, created by connecting the first channel
+  // at `/channels/create`. Hide the extra-workspace card after that, but
+  // still show it on an empty home so a new account is not a dead end.
+  const showCreateCard = !(isCommunity() && hasWorkspaces)
   const ownerIds = new Set(ownerWorkspaceIds)
   const superAdminIds = new Set(superAdminWorkspaceIds)
   const ownerLabel = t("home.owner")
 
   const usedCount = workspaces.length
   const greetingName = user.name?.trim() || user.email
-  const hasWorkspaces = workspaces.length > 0
 
   return (
     // `4rem` is 2x the host page's `py-8` (top inset + matching bottom

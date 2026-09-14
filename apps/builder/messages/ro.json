@@ -3247,6 +3247,29 @@
       "notEligible": "Acest număr nu este eligibil pentru sincronizarea istoricului.",
       "triggerFailed": "Sincronizarea nu a putut fi pornită. Te rugăm să încerci din nou mai târziu.",
       "unknown": "Sincronizarea nu a putut fi activată. Te rugăm să încerci din nou mai târziu."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "Se pornește sincronizarea…",
+        "contacts": "Se importă contactele…",
+        "messages": "Se importă istoricul conversațiilor…",
+        "waiting": "Se așteaptă mai mult istoric al conversațiilor…"
+      },
+      "counts": "{contacts, plural, one {# contact} other {# contacte}} · {messages, plural, one {# mesaj} other {# mesaje}}",
+      "page": "Pagina {page}",
+      "stale": "Niciun progres de {minutes, plural, one {# minut} other {# minute}}. Se așteaptă reluarea…",
+      "resume": "Preia acum",
+      "resumeStarted": "Sincronizarea a fost reluată. Paginile noi vor apărea în curând.",
+      "resumeFailed": "Sincronizarea nu a putut fi reluată. Încearcă din nou imediat.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "Aceasta nu este o limită de conversații Facebook. Inboxurile mari se importă în blocuri de 4 minute, iar Meta poate întrerupe jobul la rate limit.",
+      "stalledUnknown": "Nu a fost înregistrată nicio eroare. Workerul a încetat să raporteze progresul.",
+      "copyDetails": "Copiază detaliile",
+      "diagnosticHeader": "Sincronizare coexist ChatbotX"
     }
   },
   "messenger": {

@@ -3247,6 +3247,29 @@
       "notEligible": "Denne nummer er ikke eligible for historical synkroniser.",
       "triggerFailed": "Could ikke start den synkroniser. Prøv igen senere.",
       "unknown": "Could ikke aktivér synkroniser. Prøv igen senere."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "Starter synkronisering…",
+        "contacts": "Importerer kontakter…",
+        "messages": "Importerer chat-historik…",
+        "waiting": "Venter på mere chat-historik…"
+      },
+      "counts": "{contacts, plural, one {# kontakt} other {# kontakter}} · {messages, plural, one {# besked} other {# beskeder}}",
+      "page": "Side {page}",
+      "stale": "Ingen fremgang i {minutes, plural, one {# minut} other {# minutter}}. Venter på at genoptage…",
+      "resume": "Hent nu",
+      "resumeStarted": "Synkronisering genoptaget. Nye sider vises snart.",
+      "resumeFailed": "Kunne ikke genoptage synkroniseringen. Prøv igen om et øjeblik.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "Dette er ikke en Facebook-samtalegrænse. Store indbakker importeres i 4-minutters bidder, og Meta kan pause jobbet ved rate limit.",
+      "stalledUnknown": "Ingen fejl blev registreret. Workeren stoppede med at rapportere fremgang.",
+      "copyDetails": "Kopiér detaljer",
+      "diagnosticHeader": "ChatbotX coexist-synkronisering"
     }
   },
   "messenger": {

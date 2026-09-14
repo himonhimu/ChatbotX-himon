@@ -3247,6 +3247,29 @@
       "notEligible": "هذا الرقم غير مؤهل لمزامنة البيانات السابقة.",
       "triggerFailed": "تعذّر بدء المزامنة. يُرجى المحاولة لاحقًا.",
       "unknown": "تعذّر تفعيل المزامنة. يُرجى المحاولة لاحقًا."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "جارٍ بدء المزامنة…",
+        "contacts": "جارٍ استيراد جهات الاتصال…",
+        "messages": "جارٍ استيراد سجل الدردشة…",
+        "waiting": "في انتظار المزيد من سجل الدردشة…"
+      },
+      "counts": "{contacts, plural, one {# جهة اتصال} other {# جهة اتصال}} · {messages, plural, one {# رسالة} other {# رسائل}}",
+      "page": "الصفحة {page}",
+      "stale": "لا تقدم منذ {minutes, plural, one {# دقيقة} other {# دقيقة}}. في انتظار الاستئناف…",
+      "resume": "جلب الآن",
+      "resumeStarted": "استؤنفت المزامنة. ستظهر الصفحات الجديدة قريبًا.",
+      "resumeFailed": "تعذّر استئناف المزامنة. حاول مرة أخرى بعد قليل.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "هذا ليس حد محادثات فيسبوك. يتم استيراد صناديق الوارد الكبيرة على دفعات مدتها 4 دقائق، وقد يوقف ميتا المهمة عند تجاوز حد المعدل.",
+      "stalledUnknown": "لم يُسجَّل خطأ. توقف العامل عن الإبلاغ عن التقدم.",
+      "copyDetails": "نسخ التفاصيل",
+      "diagnosticHeader": "مزامنة ChatbotX coexist"
     }
   },
   "messenger": {

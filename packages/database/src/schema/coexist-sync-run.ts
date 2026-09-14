@@ -228,9 +228,11 @@ export const coexistSyncRunModel = pgTable(
       onUpdate: "cascade",
     }),
     // Provider `after` cursor of the next page, persisted every progress
-    // write so a continuation resumes from where it left off instead of
-    // re-walking page 1. Cleared on terminal write. Coexist keeps its cursor
-    // in memory, unchanged — this column is scan-only.
+    // write so a continuation (or inbox Fetch now) resumes from where it
+    // left off instead of re-walking page 1. Cleared on terminal write and
+    // on the Messenger contacts → messages phase flip (phase 2 re-walks
+    // `/conversations` from newest). Used by contact-scan and Messenger
+    // coexist pull.
     resumeCursor: text(),
   },
   (t) => [

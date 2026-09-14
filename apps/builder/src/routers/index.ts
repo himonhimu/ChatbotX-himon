@@ -86,6 +86,11 @@ export const router = {
       default: m.contactScanAPIs,
     })),
   ),
+  coexistAPIs: lazy(() =>
+    import("@/features/coexist/api").then((m) => ({
+      default: m.coexistAPIs,
+    })),
+  ),
   botFieldAPIs: lazy(() =>
     import("@/features/bot-fields/api").then((m) => ({
       default: m.botFieldAPIs,

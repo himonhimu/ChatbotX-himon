@@ -341,6 +341,63 @@ class WorkspaceService extends BaseService {
     return totalDeleted
   }
 
+  /**
+   * Immediately tear down one workspace — same path as the hourly
+   * `purgeWorkspaces` cron, without waiting for `scheduledDeletionAt`.
+   * Disconnects Meta/channel integrations, drains contacts/conversations/
+   * messages plus CoexistSyncRun watermarks, then deletes the workspace row.
+   *
+   * Returns false when the workspace is missing or teardown fails (row kept).
+   */
+  async purgeNow(props: {
+    workspaceId: string
+    integrations?: WorkspaceTeardownIntegrations
+  }): Promise<boolean> {
+    const workspace = await this.findForAuth({ id: props.workspaceId })
+    if (!workspace) {
+      return false
+    }
+
+    const memberUserIds = await workspaceMemberService.listUserIdsByWorkspaceId(
+      { workspaceId: workspace.id },
+    )
+
+    const deleted = await this.teardownDueWorkspace(
+      {
+        id: workspace.id,
+        ownerId: workspace.ownerId,
+        tenantId: workspace.tenantId,
+      },
+      props.integrations,
+    )
+    if (!deleted) {
+      return false
+    }
+
+    await this.invalidateCacheTags([
+      `workspaces:${workspace.id}`,
+      ...memberUserIds.map(workspaceMemberCacheTag),
+    ])
+
+    try {
+      await userQuotaService.reconcileOwnerPoolUsage(
+        workspace.ownerId,
+        workspace.tenantId,
+      )
+    } catch (err) {
+      logger.error(
+        {
+          err,
+          ownerId: workspace.ownerId,
+          tenantId: workspace.tenantId,
+        },
+        "workspace-purge: failed to reconcile owner pool usage",
+      )
+    }
+
+    return true
+  }
+
   private async teardownDueWorkspace(
     workspace: DueWorkspace,
     integrations?: WorkspaceTeardownIntegrations,

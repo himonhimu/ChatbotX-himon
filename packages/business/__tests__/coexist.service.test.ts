@@ -4,6 +4,10 @@ const mocks = vi.hoisted(() => ({
   createRun: vi.fn(),
   findLiveRun: vi.fn(),
   findIntegrationForCoexist: vi.fn(),
+  findLiveInboxRun: vi.fn(),
+  listLiveRunsForWorkspace: vi.fn(),
+  markLiveRunDueForResume: vi.fn(),
+  integrationQueueAdd: vi.fn(),
   setIntegrationCoexistEnabled: vi.fn(),
   tearDownActiveRunsForIntegration: vi.fn(),
   transaction: vi.fn(),
@@ -21,6 +25,9 @@ vi.mock("@chatbotx.io/database/repositories", () => ({
     createRun: mocks.createRun,
     findIntegrationForCoexist: mocks.findIntegrationForCoexist,
     findLiveRun: mocks.findLiveRun,
+    findLiveInboxRun: mocks.findLiveInboxRun,
+    listLiveRunsForWorkspace: mocks.listLiveRunsForWorkspace,
+    markLiveRunDueForResume: mocks.markLiveRunDueForResume,
     findResumeCeiling: vi.fn(),
     findRunById: vi.fn(),
     markFailed: vi.fn(),
@@ -38,13 +45,31 @@ vi.mock("@chatbotx.io/redis", () => ({
   invalidateCacheByTags: vi.fn(),
 }))
 
+vi.mock("../src/logger", () => ({
+  logger: { error: vi.fn(), warn: vi.fn(), info: vi.fn(), debug: vi.fn() },
+}))
+
 vi.mock("@chatbotx.io/worker-config", () => ({
   IntegrationJobAction: {
     coexistInstagramSync: "coexistInstagramSync",
     coexistMessengerSync: "coexistMessengerSync",
     coexistWhatsappFlush: "coexistWhatsappFlush",
   },
+  integrationQueue: {
+    add: (...args: unknown[]) => mocks.integrationQueueAdd(...args),
+  },
+  buildCoexistRunJobId: ({
+    runId,
+    attempts,
+    suffix,
+  }: {
+    runId: string
+    attempts: number
+    suffix?: string
+  }) => `coexist-run-${runId}-${attempts}${suffix ?? ""}`,
 }))
+
+const MANUAL_RESUME_JOB_ID = /^coexist-run-run-2-2-manual-/
 
 const { coexistJobStrategies, coexistService } = await import(
   "../src/coexist/service"
@@ -216,5 +241,156 @@ describe("coexistService", () => {
       instagram: { mode: "pull", action: "coexistInstagramSync" },
       whatsapp: { mode: "buffered", action: "coexistWhatsappFlush" },
     })
+  })
+
+  test("listLiveInboxProgress maps live rows into inbox DTO fields", async () => {
+    mocks.listLiveRunsForWorkspace.mockResolvedValue([
+      {
+        id: "run-2",
+        channel: "messenger",
+        status: "running",
+        currentStep: "phase=contacts page 2 processed",
+        currentError:
+          "Facebook rate limit (BUC). Waiting 40s before the next page.",
+        currentPageNumber: 0,
+        importedContactCount: 3,
+        importedMessageCount: 0,
+        messengerSyncPhase: "contacts",
+        lastHeartbeatAt: null,
+      },
+    ])
+
+    await expect(
+      coexistService.listLiveInboxProgress({ workspaceId: "workspace-1" }),
+    ).resolves.toEqual([
+      {
+        id: "run-2",
+        channel: "messenger",
+        status: "running",
+        phase: "contacts",
+        importedContactCount: 3,
+        importedMessageCount: 0,
+        currentPageNumber: 2,
+        currentStep: "phase=contacts page 2 processed",
+        currentError:
+          "Facebook rate limit (BUC). Waiting 40s before the next page.",
+        lastHeartbeatAt: null,
+      },
+    ])
+    expect(mocks.listLiveRunsForWorkspace).toHaveBeenCalledWith({
+      workspaceId: "workspace-1",
+    })
+  })
+
+  test("resumeStaleInboxRun parks a stale run in init and enqueues Messenger sync", async () => {
+    const staleAt = new Date(Date.now() - 5 * 60 * 1000)
+    mocks.findLiveInboxRun.mockResolvedValue({
+      id: "run-2",
+      channel: "messenger",
+      status: "running",
+      integrationId: "integration-1",
+      workspaceId: "workspace-1",
+      attempts: 2,
+      lastHeartbeatAt: staleAt,
+    })
+    mocks.markLiveRunDueForResume.mockResolvedValue({
+      id: "run-2",
+      channel: "messenger",
+      status: "init",
+      integrationId: "integration-1",
+      workspaceId: "workspace-1",
+      attempts: 2,
+      lastHeartbeatAt: staleAt,
+    })
+    mocks.integrationQueueAdd.mockResolvedValue(undefined)
+
+    await expect(
+      coexistService.resumeStaleInboxRun({
+        workspaceId: "workspace-1",
+        runId: "run-2",
+      }),
+    ).resolves.toEqual({ success: true })
+
+    expect(mocks.markLiveRunDueForResume).toHaveBeenCalledWith({
+      workspaceId: "workspace-1",
+      runId: "run-2",
+    })
+    expect(mocks.integrationQueueAdd).toHaveBeenCalledWith(
+      "coexistMessengerSync",
+      {
+        type: "coexistMessengerSync",
+        data: {
+          runId: "run-2",
+          integrationId: "integration-1",
+          workspaceId: "workspace-1",
+        },
+      },
+      expect.objectContaining({
+        jobId: expect.stringMatching(MANUAL_RESUME_JOB_ID),
+      }),
+    )
+  })
+
+  test("resumeStaleInboxRun is a no-op when the run is still heartbeating", async () => {
+    mocks.findLiveInboxRun.mockResolvedValue({
+      id: "run-2",
+      channel: "messenger",
+      status: "running",
+      integrationId: "integration-1",
+      workspaceId: "workspace-1",
+      attempts: 2,
+      lastHeartbeatAt: new Date(),
+    })
+
+    await expect(
+      coexistService.resumeStaleInboxRun({
+        workspaceId: "workspace-1",
+        runId: "run-2",
+      }),
+    ).resolves.toEqual({ success: true })
+
+    expect(mocks.markLiveRunDueForResume).not.toHaveBeenCalled()
+    expect(mocks.integrationQueueAdd).not.toHaveBeenCalled()
+  })
+
+  test("resumeStaleInboxRun returns not_found when the run is not in the workspace", async () => {
+    mocks.findLiveInboxRun.mockResolvedValue(null)
+
+    await expect(
+      coexistService.resumeStaleInboxRun({
+        workspaceId: "workspace-1",
+        runId: "missing",
+      }),
+    ).resolves.toEqual({ success: false, reason: "not_found" })
+  })
+
+  test("resumeStaleInboxRun still succeeds when enqueue fails after parking init", async () => {
+    const staleAt = new Date(Date.now() - 5 * 60 * 1000)
+    mocks.findLiveInboxRun.mockResolvedValue({
+      id: "run-2",
+      channel: "messenger",
+      status: "running",
+      integrationId: "integration-1",
+      workspaceId: "workspace-1",
+      attempts: 2,
+      lastHeartbeatAt: staleAt,
+    })
+    mocks.markLiveRunDueForResume.mockResolvedValue({
+      id: "run-2",
+      channel: "messenger",
+      status: "init",
+      integrationId: "integration-1",
+      workspaceId: "workspace-1",
+      attempts: 2,
+      lastHeartbeatAt: staleAt,
+    })
+    mocks.integrationQueueAdd.mockRejectedValue(new Error("Redis down"))
+
+    await expect(
+      coexistService.resumeStaleInboxRun({
+        workspaceId: "workspace-1",
+        runId: "run-2",
+      }),
+    ).resolves.toEqual({ success: true })
   })
 })

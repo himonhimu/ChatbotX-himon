@@ -3247,6 +3247,29 @@
       "notEligible": "This number es not eligible para historical sync.",
       "triggerFailed": "Could not start el sync. Por favor, try again later.",
       "unknown": "Could not Activar sync. Por favor, try again later."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "Iniciando sincronización…",
+        "contacts": "Importando contactos…",
+        "messages": "Importando historial del chat…",
+        "waiting": "Esperando más historial del chat…"
+      },
+      "counts": "{contacts, plural, one {# contacto} other {# contactos}} · {messages, plural, one {# mensaje} other {# mensajes}}",
+      "page": "Página {page}",
+      "stale": "Sin progreso durante {minutes, plural, one {# minuto} other {# minutos}}. Esperando para reanudar…",
+      "resume": "Obtener ahora",
+      "resumeStarted": "Sincronización reanudada. Las páginas nuevas aparecerán en breve.",
+      "resumeFailed": "No se pudo reanudar la sincronización. Inténtalo de nuevo en un momento.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "Esto no es un límite de conversaciones de Facebook. Las bandejas grandes se importan en bloques de 4 minutos, y Meta puede pausar el trabajo si hay límite de velocidad.",
+      "stalledUnknown": "No se registró ningún error. El worker dejó de informar el progreso.",
+      "copyDetails": "Copiar detalles",
+      "diagnosticHeader": "Sincronización coexist de ChatbotX"
     }
   },
   "messenger": {

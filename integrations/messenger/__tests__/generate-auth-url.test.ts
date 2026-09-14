@@ -11,4 +11,15 @@ describe("generateAuthUrl", () => {
 
     expect(new URL(authUrl).searchParams.get("auth_type")).toBe("rerequest")
   })
+
+  test("does not request page_events (invalid on apps without the Events use case)", () => {
+    const authUrl = generateAuthUrl({
+      clientId: "client-id",
+      redirectUrl: "https://example.com/callback",
+    })
+
+    expect(
+      new URL(authUrl).searchParams.get("scope")?.split(","),
+    ).not.toContain("page_events")
+  })
 })

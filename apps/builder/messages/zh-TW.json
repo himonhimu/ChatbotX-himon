@@ -3280,6 +3280,29 @@
       "notEligible": "此號碼不符合歷史同步條件。",
       "triggerFailed": "無法啟動同步。請稍後重試。",
       "unknown": "無法啟用同步。請稍後重試。"
+    },
+    "inbox": {
+      "phase": {
+        "starting": "正在開始同步…",
+        "contacts": "正在匯入聯絡人…",
+        "messages": "正在匯入聊天記錄…",
+        "waiting": "正在等待更多聊天記錄…"
+      },
+      "counts": "{contacts, plural, other {# 位聯絡人}} · {messages, plural, other {# 則訊息}}",
+      "page": "第 {page} 頁",
+      "stale": "{minutes, plural, other {# 分鐘}}沒有新進度。正在等待恢復…",
+      "resume": "立即取得",
+      "resumeStarted": "同步已恢復。新頁面即將出現。",
+      "resumeFailed": "無法恢復同步。請稍後再試。",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "這不是 Facebook 對話數量限制。大型收件匣會以 4 分鐘區塊匯入，Meta 在限速時可能會暫停工作。",
+      "stalledUnknown": "未記錄錯誤。工作行程已停止回報進度。",
+      "copyDetails": "複製詳細資料",
+      "diagnosticHeader": "ChatbotX coexist 同步"
     }
   },
   "messenger": {

@@ -51,6 +51,8 @@ const DEFAULT_CONCURRENCY = 5
  * either hot-chains a continuation enqueue or yields to the scheduler.
  */
 const CHUNK_BUDGET_MS = 4 * 60 * 1000
+/** Keep the inbox banner alive while Graph BUC forces a pause. */
+const PAUSE_HEARTBEAT_MS = 30 * 1000
 
 type ConvFilter = {
   convsToProcess: MessengerConversation[]
@@ -139,13 +141,19 @@ type PageHandler = (args: {
 async function walkConversationsPages(
   ctx: SyncContext,
   phaseName: "contacts" | "messages",
-  frontier: Date | null,
+  resume: {
+    frontier: Date | null
+    resumeCursor: string | null
+    currentPageNumber: number
+  },
   onPage: PageHandler,
 ): Promise<PhaseResult> {
   const { runId, pageId, jobStart } = ctx
+  const { frontier } = resume
   let oldestConvProcessed: Date | null = frontier
-  let pageCursor: string | undefined
-  let pageNumber = 0
+  let pageCursor = resume.resumeCursor ?? undefined
+  let pageNumber = pageCursor ? resume.currentPageNumber : 0
+  let firstPageCursorRecoveryAvailable = Boolean(pageCursor)
 
   while (true) {
     if (Date.now() - jobStart >= CHUNK_BUDGET_MS) {
@@ -155,14 +163,34 @@ async function walkConversationsPages(
     await ctx.respectPause()
     pageNumber += 1
 
-    const conversations = await withInlineRetry(() =>
-      listConversations({
-        pageId,
-        accessToken: ctx.accessToken,
-        version: ctx.version,
-        after: pageCursor,
-      }),
-    )
+    let conversations: ListConversationsPage
+    try {
+      conversations = await withInlineRetry(() =>
+        listConversations({
+          pageId,
+          accessToken: ctx.accessToken,
+          version: ctx.version,
+          after: pageCursor,
+        }),
+      )
+    } catch (error) {
+      if (firstPageCursorRecoveryAvailable) {
+        firstPageCursorRecoveryAvailable = false
+        await coexistService.updateProgress({
+          runId,
+          fields: { resumeCursor: null },
+        })
+        logger.warn(
+          { err: error, runId, phaseName },
+          "[coexist] persisted resumeCursor rejected — restarting conversations from page 1",
+        )
+        pageCursor = undefined
+        pageNumber = 0
+        continue
+      }
+      throw error
+    }
+    firstPageCursorRecoveryAvailable = false
     ctx.applyBucThrottle(conversations.bucUsage)
     // Honour any BUC-imposed pause immediately — including when this is the
     // final page and the loop will exit without a subsequent respectPause().
@@ -214,8 +242,12 @@ async function runContactsPhase(ctx: SyncContext): Promise<PhaseResult> {
   return walkConversationsPages(
     ctx,
     "contacts",
-    runRow.lastSyncedAt,
-    async ({ filtered, pageNumber }) => {
+    {
+      frontier: runRow.lastSyncedAt,
+      resumeCursor: runRow.resumeCursor,
+      currentPageNumber: runRow.currentPageNumber,
+    },
+    async ({ conversations, filtered, pageNumber }) => {
       const contactBatch: IncomingContact[] = []
       for (const conv of filtered.convsToProcess) {
         const participant = participantSourceId(conv, pageId)
@@ -273,6 +305,8 @@ async function runContactsPhase(ctx: SyncContext): Promise<PhaseResult> {
         },
         fields: {
           lastSyncedAt: filtered.oldestConvProcessed,
+          resumeCursor: conversations.after ?? null,
+          currentPageNumber: pageNumber,
           currentStep: `phase=contacts page ${pageNumber} processed`,
           currentError: ctx.errorRef.current ?? null,
           lastHeartbeatAt: new Date(),
@@ -309,8 +343,12 @@ async function runMessagesPhase(ctx: SyncContext): Promise<PhaseResult> {
   return walkConversationsPages(
     ctx,
     "messages",
-    runRow.lastSyncedAt,
-    async ({ filtered, pageNumber, currentOldest }) => {
+    {
+      frontier: runRow.lastSyncedAt,
+      resumeCursor: runRow.resumeCursor,
+      currentPageNumber: runRow.currentPageNumber,
+    },
+    async ({ conversations, filtered, pageNumber, currentOldest }) => {
       // Single pass: extract participant per conversation.
       const convsByParticipant = new Map<string, MessengerConversation>()
       for (const conv of filtered.convsToProcess) {
@@ -509,6 +547,8 @@ async function runMessagesPhase(ctx: SyncContext): Promise<PhaseResult> {
         },
         fields: {
           lastSyncedAt: pageOldest,
+          resumeCursor: conversations.after ?? null,
+          currentPageNumber: pageNumber,
           currentStep: `phase=messages page ${pageNumber} processed`,
           currentError: ctx.errorRef.current ?? null,
           lastHeartbeatAt: new Date(),
@@ -662,10 +702,24 @@ export const coexistMessengerSync = async (
   }
 
   const respectPause = async (): Promise<void> => {
-    if (Date.now() < pauseUntil) {
-      await new Promise<void>((resolve) =>
-        setTimeout(resolve, pauseUntil - Date.now()),
-      )
+    while (Date.now() < pauseUntil) {
+      const remainingMs = pauseUntil - Date.now()
+      const waitMs = Math.min(remainingMs, PAUSE_HEARTBEAT_MS)
+      await new Promise<void>((resolve) => {
+        setTimeout(resolve, waitMs)
+      })
+      if (Date.now() >= pauseUntil) {
+        break
+      }
+      const remainingSec = Math.ceil((pauseUntil - Date.now()) / 1000)
+      await coexistService.updateProgress({
+        runId,
+        fields: {
+          currentStep: `rate-limited — waiting ${remainingSec}s`,
+          currentError: `Facebook rate limit (BUC). Waiting ${remainingSec}s before the next page.`,
+          lastHeartbeatAt: new Date(),
+        },
+      })
     }
   }
 
@@ -715,6 +769,8 @@ export const coexistMessengerSync = async (
           fields: {
             messengerSyncPhase: "messages",
             lastSyncedAt: null,
+            resumeCursor: null,
+            currentPageNumber: 0,
             currentStep: "contacts done — start message phase",
             lastHeartbeatAt: new Date(),
           },

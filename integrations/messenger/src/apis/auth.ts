@@ -182,7 +182,6 @@ export const MESSENGER_SCOPES = [
   "pages_show_list",
   "business_management",
   "pages_utility_messaging",
-  "page_events",
 ]
 
 /**
@@ -191,10 +190,13 @@ export const MESSENGER_SCOPES = [
  * every token). Used to decide whether a Facebook SSO token already carries
  * every permission the Messenger connect flow would otherwise request, so the
  * page-connect step can reuse it instead of re-running OAuth.
+ *
+ * `page_events` is intentionally omitted from `MESSENGER_SCOPES`: Meta treats
+ * it as invalid unless the Events use case is added, and it is not required
+ * to connect Messenger or comment automation.
  */
 export const MESSENGER_REUSE_REQUIRED_SCOPES = MESSENGER_SCOPES.filter(
-  (scope) =>
-    scope !== "email" && scope !== "public_profile" && scope !== "page_events",
+  (scope) => scope !== "email" && scope !== "public_profile",
 )
 
 /**

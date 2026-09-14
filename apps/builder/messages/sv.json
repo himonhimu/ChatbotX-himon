@@ -762,7 +762,30 @@
     "toggleHelperWhatsapp": "Återaktivering fungerar endast om Meta har buffrad data (inom 24 timmar efter introduktionen). Annars behöver du koppla från och återansluta WhatsApp-numret.",
     "aiReadsSyncedHistoryLabel": "AI läser synkad historik",
     "aiReadsSyncedHistoryHelper": "När av ser AI endast nya meddelanden.",
-    "toggleLabel": "Synkronisera befintliga kontakter och chatthistorik"
+    "toggleLabel": "Synkronisera befintliga kontakter och chatthistorik",
+    "inbox": {
+      "phase": {
+        "starting": "Startar synkronisering…",
+        "contacts": "Importerar kontakter…",
+        "messages": "Importerar chatthistorik…",
+        "waiting": "Väntar på mer chatthistorik…"
+      },
+      "counts": "{contacts, plural, one {# kontakt} other {# kontakter}} · {messages, plural, one {# meddelande} other {# meddelanden}}",
+      "page": "Sida {page}",
+      "stale": "Ingen utveckling på {minutes, plural, one {# minut} other {# minuter}}. Väntar på att återuppta…",
+      "resume": "Hämta nu",
+      "resumeStarted": "Synkroniseringen återupptogs. Nya sidor visas strax.",
+      "resumeFailed": "Kunde inte återuppta synkroniseringen. Försök igen om en stund.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "Detta är inte en Facebook-konversationsgräns. Stora inkorgar importeras i 4-minutersblock, och Meta kan pausa jobbet vid rate limit.",
+      "stalledUnknown": "Inget fel registrerades. Workern slutade rapportera framsteg.",
+      "copyDetails": "Kopiera detaljer",
+      "diagnosticHeader": "ChatbotX coexist-synk"
+    }
   },
   "condition": {
     "datePlaceholder": "YYYY-MM-DD",

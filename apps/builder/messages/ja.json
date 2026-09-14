@@ -3226,6 +3226,29 @@
       "notEligible": "この番号は履歴同期の対象ではありません。",
       "triggerFailed": "同期を開始できませんでした。しばらくしてからもう一度お試しください。",
       "unknown": "同期を有効にできませんでした。しばらくしてからもう一度お試しください。"
+    },
+    "inbox": {
+      "phase": {
+        "starting": "同期を開始しています…",
+        "contacts": "連絡先をインポートしています…",
+        "messages": "チャット履歴をインポートしています…",
+        "waiting": "追加のチャット履歴を待っています…"
+      },
+      "counts": "{contacts, plural, other {# 件の連絡先}} · {messages, plural, other {# 件のメッセージ}}",
+      "page": "{page} ページ",
+      "stale": "{minutes, plural, other {# 分間}}進捗がありません。再開を待っています…",
+      "resume": "今すぐ取得",
+      "resumeStarted": "同期を再開しました。新しいページはまもなく表示されます。",
+      "resumeFailed": "同期を再開できませんでした。しばらくしてから再試行してください。",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "これは Facebook の会話数制限ではありません。大きな受信箱は 4 分ごとのチャンクで取り込み、Meta がレート制限するとジョブを一時停止します。",
+      "stalledUnknown": "エラーは記録されていません。ワーカーが進捗の報告を停止しました。",
+      "copyDetails": "詳細をコピー",
+      "diagnosticHeader": "ChatbotX coexist 同期"
     }
   },
   "messenger": {

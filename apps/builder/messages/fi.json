@@ -3247,6 +3247,29 @@
       "notEligible": "Tämä numero ei täytä historiallisen synkronoinnin ehtoja.",
       "triggerFailed": "Synkronointia ei voitu aloittaa. Yritä myöhemmin uudelleen.",
       "unknown": "Synkronointia ei voitu ottaa käyttöön. Yritä myöhemmin uudelleen."
+    },
+    "inbox": {
+      "phase": {
+        "starting": "Aloitetaan synkronointi…",
+        "contacts": "Tuodaan yhteystietoja…",
+        "messages": "Tuodaan keskusteluhistoriaa…",
+        "waiting": "Odotetaan lisää keskusteluhistoriaa…"
+      },
+      "counts": "{contacts, plural, one {# yhteystieto} other {# yhteystietoa}} · {messages, plural, one {# viesti} other {# viestiä}}",
+      "page": "Sivu {page}",
+      "stale": "Ei edistystä {minutes, plural, one {# minuuttiin} other {# minuuttiin}}. Odotetaan jatkamista…",
+      "resume": "Hae nyt",
+      "resumeStarted": "Synkronointi jatkuu. Uudet sivut näkyvät pian.",
+      "resumeFailed": "Synkronointia ei voitu jatkaa. Yritä hetken kuluttua uudelleen.",
+      "channel": {
+        "messenger": "Messenger",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      },
+      "stalledHint": "Tämä ei ole Facebookin keskustelurajoitus. Suuret postilaatikot tuodaan 4 minuutin erissä, ja Meta voi keskeyttää työn nopeusrajoituksen takia.",
+      "stalledUnknown": "Virhettä ei tallennettu. Worker lopetti edistymisen ilmoittamisen.",
+      "copyDetails": "Kopioi tiedot",
+      "diagnosticHeader": "ChatbotX coexist -synkronointi"
     }
   },
   "messenger": {
