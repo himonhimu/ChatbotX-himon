@@ -1,0 +1,143 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_flow_step_development_skill",
+      "label": "Flow Step Development skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_flow_step_development_skill_step_states",
+      "label": "Step states (success/error/skip) with Handle id",
+      "file_type": "concept",
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_flow_step_development_skill_execute_step_result",
+      "label": "ExecuteStepResult status types",
+      "file_type": "code",
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_flow_step_development_skill_flow_step_handlers",
+      "label": "flowStepHandlers exhaustive Record<StepType, StepHandler>",
+      "file_type": "code",
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_flow_step_development_skill_seek_connected_node",
+      "label": "seekConnectedNode edge-based routing",
+      "file_type": "code",
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_flow_step_development_skill_base_state_viewer",
+      "label": "BaseStateViewer renders states.map",
+      "file_type": "code",
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_flow_step_development_skill",
+      "target": "_agents_skills_flow_step_development_skill_step_states",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_flow_step_development_skill_flow_step_handlers",
+      "target": "_agents_skills_flow_step_development_skill_execute_step_result",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_flow_step_development_skill_flow_step_handlers",
+      "target": "_agents_skills_flow_step_development_skill_seek_connected_node",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_flow_step_development_skill_seek_connected_node",
+      "target": "_agents_skills_flow_step_development_skill_step_states",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_flow_step_development_skill_base_state_viewer",
+      "target": "_agents_skills_flow_step_development_skill_step_states",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_flow_step_development_skill",
+      "target": "_agents_skills_worker_development_skill",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_flow_step_development_skill",
+      "target": "_agents_skills_builder_ui_i18n_skill_i18n_rule",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/flow-step-development/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

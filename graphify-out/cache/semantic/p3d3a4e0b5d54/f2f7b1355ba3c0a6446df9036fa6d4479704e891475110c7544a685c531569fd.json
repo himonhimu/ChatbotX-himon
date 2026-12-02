@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "docs_migrations_migrate_postgres_to_timescaledb",
+      "label": "Migrate pgvector to timescaledb-ha guide",
+      "file_type": "document",
+      "source_file": "docs/migrations/migrate-postgres-to-timescaledb.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_migrations_migrate_postgres_to_timescaledb_caggs",
+      "label": "Hourly continuous aggregates refresh policies",
+      "file_type": "concept",
+      "source_file": "docs/migrations/migrate-postgres-to-timescaledb.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_migrations_migrate_postgres_to_timescaledb_timescaledb_ha",
+      "label": "timescaledb-ha pg18-all image",
+      "file_type": "concept",
+      "source_file": "docs/migrations/migrate-postgres-to-timescaledb.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_migrations_migrate_postgres_to_timescaledb",
+      "target": "docs_migrations_migrate_postgres_to_timescaledb_timescaledb_ha",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/migrations/migrate-postgres-to-timescaledb.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_migrations_migrate_postgres_to_timescaledb",
+      "target": "docs_migrations_migrate_postgres_to_timescaledb_caggs",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/migrations/migrate-postgres-to-timescaledb.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_migrations_migrate_postgres_to_timescaledb_timescaledb_ha",
+      "target": "docs_tech_stack_drizzle_postgres",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/migrations/migrate-postgres-to-timescaledb.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

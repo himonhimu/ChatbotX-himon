@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260624064528_add_must_change_password_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260624064528_add_must_change_password/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "user",
+      "label": "\"User\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260624064528_add_must_change_password/migration.sql"
+    }
+  ],
+  "edges": []
+}

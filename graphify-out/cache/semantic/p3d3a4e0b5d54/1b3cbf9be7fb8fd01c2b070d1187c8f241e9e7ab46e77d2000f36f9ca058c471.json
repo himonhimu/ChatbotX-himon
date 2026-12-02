@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "docs_websocket",
+      "label": "Websocket doc",
+      "file_type": "document",
+      "source_file": "docs/websocket.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_websocket_connect_auth",
+      "label": "Browser websocket connect via session check",
+      "file_type": "concept",
+      "source_file": "docs/websocket.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_websocket_broadcast_jwt",
+      "label": "Broadcast via 60s HS256 room JWT",
+      "file_type": "concept",
+      "source_file": "docs/websocket.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_websocket_connect_auth",
+      "target": "docs_tech_stack_realtime",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/websocket.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_websocket_broadcast_jwt",
+      "target": "docs_tech_stack_realtime",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/websocket.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_websocket",
+      "target": "docs_websocket_connect_auth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/websocket.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_websocket",
+      "target": "docs_websocket_broadcast_jwt",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/websocket.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

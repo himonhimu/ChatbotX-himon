@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite",
+      "label": "\"IntegrationMailerLite\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite_workspaceid_key",
+      "label": "IntegrationMailerLite_workspaceId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite_integrationid_key",
+      "label": "IntegrationMailerLite_integrationId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L11"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql"
+    },
+    {
+      "id": "integration",
+      "label": "\"Integration\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite_workspaceid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite_workspaceid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite_integrationid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite_integrationid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260613080104_create_integration_mailer_lite_table_migration_integrationmailerlite",
+      "target": "integration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260613080104_create_integration_mailer_lite_table/migration.sql",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ]
+}

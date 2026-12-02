@@ -1,0 +1,409 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_json",
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_version",
+      "label": "version",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_exports",
+      "label": "exports",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_exports_components",
+      "label": "./components/*",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_dependencies",
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_dependencies_chatbotx_io_ui",
+      "label": "@chatbotx.io/ui@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "ref_chatbotx_io_ui",
+      "label": "@chatbotx.io/ui",
+      "file_type": "concept",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_dependencies_lucide_react",
+      "label": "lucide-react@^1.17.0",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "ref_lucide_react",
+      "label": "lucide-react",
+      "file_type": "concept",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_dependencies_react",
+      "label": "react@19.2.5",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "ref_react",
+      "label": "react",
+      "file_type": "concept",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_devdependencies",
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_devdependencies_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "ref_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config",
+      "file_type": "concept",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_devdependencies_types_react",
+      "label": "@types/react@19.2.14",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "ref_types_react",
+      "label": "@types/react",
+      "file_type": "concept",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_devdependencies_typescript",
+      "label": "typescript@^5",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "ref_typescript",
+      "label": "typescript",
+      "file_type": "concept",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_scripts",
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_packages_minigame_ui_package_scripts_check_types",
+      "label": "check-types",
+      "file_type": "code",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "$graphify-root$_packages_minigame_ui_package_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "$graphify-root$_packages_minigame_ui_package_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "$graphify-root$_packages_minigame_ui_package_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "$graphify-root$_packages_minigame_ui_package_exports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_exports",
+      "target": "$graphify-root$_packages_minigame_ui_package_exports_components",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "$graphify-root$_packages_minigame_ui_package_dependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_dependencies",
+      "target": "$graphify-root$_packages_minigame_ui_package_dependencies_chatbotx_io_ui",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "ref_chatbotx_io_ui",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_dependencies_chatbotx_io_ui",
+      "target": "ref_chatbotx_io_ui",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_dependencies",
+      "target": "$graphify-root$_packages_minigame_ui_package_dependencies_lucide_react",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "ref_lucide_react",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_dependencies_lucide_react",
+      "target": "ref_lucide_react",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_dependencies",
+      "target": "$graphify-root$_packages_minigame_ui_package_dependencies_react",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "ref_react",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_dependencies_react",
+      "target": "ref_react",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "$graphify-root$_packages_minigame_ui_package_devdependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_devdependencies",
+      "target": "$graphify-root$_packages_minigame_ui_package_devdependencies_chatbotx_io_typescript_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_devdependencies_chatbotx_io_typescript_config",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_devdependencies",
+      "target": "$graphify-root$_packages_minigame_ui_package_devdependencies_types_react",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "ref_types_react",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_devdependencies_types_react",
+      "target": "ref_types_react",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_devdependencies",
+      "target": "$graphify-root$_packages_minigame_ui_package_devdependencies_typescript",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "ref_typescript",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_devdependencies_typescript",
+      "target": "ref_typescript",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_json",
+      "target": "$graphify-root$_packages_minigame_ui_package_scripts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_minigame_ui_package_scripts",
+      "target": "$graphify-root$_packages_minigame_ui_package_scripts_check_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/minigame-ui/package.json",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ]
+}

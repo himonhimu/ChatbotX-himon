@@ -1,0 +1,29 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260709022822_add_system_field_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260709022822_add_system_field_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260709022822_add_system_field_table_migration_systemfield",
+      "label": "\"SystemField\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260709022822_add_system_field_table/migration.sql",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260709022822_add_system_field_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260709022822_add_system_field_table_migration_systemfield",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260709022822_add_system_field_table/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ]
+}

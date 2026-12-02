@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "id": "github_release_template",
+      "label": "GitHub release notes template",
+      "file_type": "document",
+      "source_file": ".github/RELEASE_TEMPLATE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "github_release_template",
+      "target": "readme",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.55,
+      "source_file": ".github/RELEASE_TEMPLATE.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

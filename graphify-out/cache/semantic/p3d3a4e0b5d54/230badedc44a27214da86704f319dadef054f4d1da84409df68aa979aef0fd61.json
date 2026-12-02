@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "id": "apps_builder_public_dynamic_image_template_3",
+      "label": "Dynamic image template 3: rounded dark card with central gold band and ornaments",
+      "file_type": "image",
+      "source_file": "apps/builder/public/dynamic-image/template-3.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "apps_builder_public_dynamic_image_template_3",
+      "target": "dynamic_image_gold_ornamental_theme",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/builder/public/dynamic-image/template-3.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

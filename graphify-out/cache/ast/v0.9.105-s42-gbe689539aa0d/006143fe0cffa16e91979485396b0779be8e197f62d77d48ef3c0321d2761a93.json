@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay",
+      "label": "\"ContactOnSmartDelay\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay_workspaceid_flowid_contactinboxid_stepid_idx",
+      "label": "ContactOnSmartDelay_workspaceId_flowId_contactInboxId_stepId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay_status_triggerat_idx",
+      "label": "ContactOnSmartDelay_status_triggerAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L19"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql"
+    },
+    {
+      "id": "conversation",
+      "label": "\"Conversation\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay_workspaceid_flowid_contactinboxid_stepid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay_workspaceid_flowid_contactinboxid_stepid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay_status_triggerat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay_status_triggerat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260421054035_create_contact_on_smart_delay_table_migration_contactonsmartdelay",
+      "target": "conversation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260421054035_create_contact_on_smart_delay_table/migration.sql",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ]
+}

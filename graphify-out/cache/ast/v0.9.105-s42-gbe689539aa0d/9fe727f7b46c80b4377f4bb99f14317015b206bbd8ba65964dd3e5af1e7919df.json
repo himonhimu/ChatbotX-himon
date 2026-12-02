@@ -1,0 +1,417 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup",
+      "label": "\"MessageCleanup\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L5"
+    },
+    {
+      "id": "attachment",
+      "label": "\"Attachment\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "message",
+      "label": "\"Message\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_aiconversationembedding_conversationid_idx",
+      "label": "AIConversationEmbedding_conversationId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L28"
+    },
+    {
+      "id": "aiconversationembedding",
+      "label": "\"AIConversationEmbedding\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_aiconversationsource_conversationid_idx",
+      "label": "AIConversationSource_conversationId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L29"
+    },
+    {
+      "id": "aiconversationsource",
+      "label": "\"AIConversationSource\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_contactnote_contactid_idx",
+      "label": "ContactNote_contactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L30"
+    },
+    {
+      "id": "contactnote",
+      "label": "\"ContactNote\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_contactonsmartdelay_conversationid_idx",
+      "label": "ContactOnSmartDelay_conversationId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L31"
+    },
+    {
+      "id": "contactonsmartdelay",
+      "label": "\"ContactOnSmartDelay\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_fbcommentautomationreply_contactid_idx",
+      "label": "FBCommentAutomationReply_contactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L32"
+    },
+    {
+      "id": "fbcommentautomationreply",
+      "label": "\"FBCommentAutomationReply\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_flowrun_conversationid_idx",
+      "label": "FlowRun_conversationId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L33"
+    },
+    {
+      "id": "flowrun",
+      "label": "\"FlowRun\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup_inboxid_sourceid_key",
+      "label": "MessageCleanup_inboxId_sourceId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup_status_createdat_idx",
+      "label": "MessageCleanup_status_createdAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup_workspaceid_idx",
+      "label": "MessageCleanup_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sequencedispatch_contactid_idx",
+      "label": "SequenceDispatch_contactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L37"
+    },
+    {
+      "id": "sequencedispatch",
+      "label": "\"SequenceDispatch\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_triggerexecution_contactid_idx",
+      "label": "TriggerExecution_contactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L38"
+    },
+    {
+      "id": "triggerexecution",
+      "label": "\"TriggerExecution\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_webhookexecution_contactid_idx",
+      "label": "WebhookExecution_contactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L39"
+    },
+    {
+      "id": "webhookexecution",
+      "label": "\"WebhookExecution\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_aiconversationembedding_conversationid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_aiconversationembedding_conversationid_idx",
+      "target": "aiconversationembedding",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_aiconversationsource_conversationid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_aiconversationsource_conversationid_idx",
+      "target": "aiconversationsource",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_contactnote_contactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_contactnote_contactid_idx",
+      "target": "contactnote",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_contactonsmartdelay_conversationid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_contactonsmartdelay_conversationid_idx",
+      "target": "contactonsmartdelay",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_fbcommentautomationreply_contactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_fbcommentautomationreply_contactid_idx",
+      "target": "fbcommentautomationreply",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_flowrun_conversationid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_flowrun_conversationid_idx",
+      "target": "flowrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup_inboxid_sourceid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup_inboxid_sourceid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup_status_createdat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup_status_createdat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_messagecleanup",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sequencedispatch_contactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sequencedispatch_contactid_idx",
+      "target": "sequencedispatch",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_triggerexecution_contactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_triggerexecution_contactid_idx",
+      "target": "triggerexecution",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_webhookexecution_contactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260717172443_bulk_contact_delete_message_cleanup_migration_webhookexecution_contactid_idx",
+      "target": "webhookexecution",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260717172443_bulk_contact_delete_message_cleanup/migration.sql",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ]
+}

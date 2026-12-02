@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo",
+      "label": "\"IntegrationKlaviyo\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo_workspaceid_key",
+      "label": "IntegrationKlaviyo_workspaceId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo_integrationid_key",
+      "label": "IntegrationKlaviyo_integrationId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L11"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql"
+    },
+    {
+      "id": "integration",
+      "label": "\"Integration\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo_workspaceid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo_workspaceid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo_integrationid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo_integrationid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260614124320_create_integration_klaviyo_table_migration_integrationklaviyo",
+      "target": "integration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260614124320_create_integration_klaviyo_table/migration.sql",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ]
+}

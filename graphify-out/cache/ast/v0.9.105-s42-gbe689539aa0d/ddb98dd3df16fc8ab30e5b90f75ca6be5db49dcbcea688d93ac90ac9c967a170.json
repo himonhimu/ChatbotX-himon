@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260709043633_add_system_field_type_column_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260709043633_add_system_field_type_column/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "systemfield",
+      "label": "\"SystemField\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260709043633_add_system_field_type_column/migration.sql"
+    }
+  ],
+  "edges": []
+}

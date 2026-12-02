@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_scripts_make_migration_sh",
+      "label": "make-migration.sh",
+      "file_type": "code",
+      "source_file": "packages/database/scripts/make-migration.sh",
+      "source_location": "L1",
+      "metadata": { "language": "bash", "kind": "file" }
+    },
+    {
+      "id": "$graphify-root$_packages_database_scripts_make_migration_sh__entry",
+      "label": "make-migration.sh script",
+      "file_type": "code",
+      "source_file": "packages/database/scripts/make-migration.sh",
+      "source_location": "L1",
+      "metadata": { "language": "bash", "kind": "bash_entrypoint" }
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_scripts_make_migration_sh",
+      "target": "$graphify-root$_packages_database_scripts_make_migration_sh__entry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/scripts/make-migration.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "language": "bash",
+      "callee": "set",
+      "caller_nid": "$graphify-root$_packages_database_scripts_make_migration_sh__entry",
+      "source_file": "packages/database/scripts/make-migration.sh",
+      "source_location": "L3"
+    },
+    {
+      "language": "bash",
+      "callee": "echo",
+      "caller_nid": "$graphify-root$_packages_database_scripts_make_migration_sh__entry",
+      "source_file": "packages/database/scripts/make-migration.sh",
+      "source_location": "L6"
+    },
+    {
+      "language": "bash",
+      "callee": "exit",
+      "caller_nid": "$graphify-root$_packages_database_scripts_make_migration_sh__entry",
+      "source_file": "packages/database/scripts/make-migration.sh",
+      "source_location": "L7"
+    },
+    {
+      "language": "bash",
+      "callee": "drizzle-kit",
+      "caller_nid": "$graphify-root$_packages_database_scripts_make_migration_sh__entry",
+      "source_file": "packages/database/scripts/make-migration.sh",
+      "source_location": "L10"
+    }
+  ],
+  "bash_sources": []
+}

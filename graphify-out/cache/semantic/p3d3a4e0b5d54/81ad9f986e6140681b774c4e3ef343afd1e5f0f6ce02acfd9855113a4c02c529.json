@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "id": "apps_builder_public_mini_game_jackpot_symbols_symbol_gem_ruby_image",
+      "label": "Jackpot symbol: red faceted ruby gem",
+      "file_type": "image",
+      "source_file": "apps/builder/public/mini-game/jackpot/symbols/symbol-gem-ruby.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "apps_builder_public_mini_game_jackpot_symbols_symbol_gem_ruby_image",
+      "target": "minigame_jackpot",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "apps/builder/public/mini-game/jackpot/symbols/symbol-gem-ruby.svg",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

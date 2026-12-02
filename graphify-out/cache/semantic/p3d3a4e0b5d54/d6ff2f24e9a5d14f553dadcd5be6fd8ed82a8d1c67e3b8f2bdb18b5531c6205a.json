@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {
+      "id": "_github_assets_readme_messenger",
+      "label": "Facebook Messenger channel icon (white bolt bubble on blue square)",
+      "file_type": "image",
+      "source_file": ".github/assets/readme/messenger.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [],
+  "hyperedges": []
+}

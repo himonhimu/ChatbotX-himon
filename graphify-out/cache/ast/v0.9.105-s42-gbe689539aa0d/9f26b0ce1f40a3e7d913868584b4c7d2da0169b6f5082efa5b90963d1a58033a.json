@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260515094234_update_organization_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260515094234_update_organization_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "organization",
+      "label": "\"Organization\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260515094234_update_organization_table/migration.sql"
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260712170535_contact_filter_w1_last_sent_index_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260712170535_contact_filter_w1_last_sent_index/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260712170535_contact_filter_w1_last_sent_index_migration_contactinbox_contactid_lastoutboundmessageat_idx",
+      "label": "ContactInbox_contactId_lastOutboundMessageAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260712170535_contact_filter_w1_last_sent_index/migration.sql",
+      "source_location": "L2"
+    },
+    {
+      "id": "contactinbox",
+      "label": "\"ContactInbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260712170535_contact_filter_w1_last_sent_index/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260712170535_contact_filter_w1_last_sent_index_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260712170535_contact_filter_w1_last_sent_index_migration_contactinbox_contactid_lastoutboundmessageat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260712170535_contact_filter_w1_last_sent_index/migration.sql",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260712170535_contact_filter_w1_last_sent_index_migration_contactinbox_contactid_lastoutboundmessageat_idx",
+      "target": "contactinbox",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260712170535_contact_filter_w1_last_sent_index/migration.sql",
+      "source_location": "L2",
+      "weight": 1.0
+    }
+  ]
+}

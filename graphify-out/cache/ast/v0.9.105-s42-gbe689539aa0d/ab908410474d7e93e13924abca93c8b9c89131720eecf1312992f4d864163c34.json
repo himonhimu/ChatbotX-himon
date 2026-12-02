@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260825130347_capi_enrichment_columns_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260825130347_capi_enrichment_columns/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "adsconversionevent",
+      "label": "\"AdsConversionEvent\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260825130347_capi_enrichment_columns/migration.sql"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260825130347_capi_enrichment_columns/migration.sql"
+    }
+  ],
+  "edges": []
+}

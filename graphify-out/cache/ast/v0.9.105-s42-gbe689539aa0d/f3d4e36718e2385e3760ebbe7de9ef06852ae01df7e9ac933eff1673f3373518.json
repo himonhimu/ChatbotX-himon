@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260902054310_add_broadcast_soft_delete_and_resume_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260902054310_add_broadcast_soft_delete_and_resume/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "broadcast",
+      "label": "\"Broadcast\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260902054310_add_broadcast_soft_delete_and_resume/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260902054310_add_broadcast_soft_delete_and_resume_migration_broadcast_deletedat_idx",
+      "label": "Broadcast_deletedAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260902054310_add_broadcast_soft_delete_and_resume/migration.sql",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260902054310_add_broadcast_soft_delete_and_resume_migration_contactonbroadcast_unsent_idx",
+      "label": "ContactOnBroadcast_unsent_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260902054310_add_broadcast_soft_delete_and_resume/migration.sql",
+      "source_location": "L4"
+    },
+    {
+      "id": "contactonbroadcast",
+      "label": "\"ContactOnBroadcast\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260902054310_add_broadcast_soft_delete_and_resume/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260902054310_add_broadcast_soft_delete_and_resume_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260902054310_add_broadcast_soft_delete_and_resume_migration_broadcast_deletedat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260902054310_add_broadcast_soft_delete_and_resume/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260902054310_add_broadcast_soft_delete_and_resume_migration_broadcast_deletedat_idx",
+      "target": "broadcast",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260902054310_add_broadcast_soft_delete_and_resume/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260902054310_add_broadcast_soft_delete_and_resume_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260902054310_add_broadcast_soft_delete_and_resume_migration_contactonbroadcast_unsent_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260902054310_add_broadcast_soft_delete_and_resume/migration.sql",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260902054310_add_broadcast_soft_delete_and_resume_migration_contactonbroadcast_unsent_idx",
+      "target": "contactonbroadcast",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260902054310_add_broadcast_soft_delete_and_resume/migration.sql",
+      "source_location": "L4",
+      "weight": 1.0
+    }
+  ]
+}

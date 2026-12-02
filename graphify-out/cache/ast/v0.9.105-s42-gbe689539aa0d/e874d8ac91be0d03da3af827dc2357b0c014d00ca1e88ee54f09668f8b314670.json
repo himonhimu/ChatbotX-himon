@@ -1,0 +1,138 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi",
+      "label": "\"IntegrationApi\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi_workspaceid_idx",
+      "label": "IntegrationApi_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi_inboxid_key",
+      "label": "IntegrationApi_inboxId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi_tokenhash_key",
+      "label": "IntegrationApi_tokenHash_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L17"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260820152925_create_channel_api/migration.sql"
+    },
+    {
+      "id": "inbox",
+      "label": "\"Inbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260820152925_create_channel_api/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi_inboxid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi_inboxid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi_tokenhash_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi_tokenhash_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820152925_create_channel_api_migration_integrationapi",
+      "target": "inbox",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820152925_create_channel_api/migration.sql",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ]
+}

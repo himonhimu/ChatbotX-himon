@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame",
+      "label": "\"Minigame\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact",
+      "label": "\"MinigameContact\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame_workspaceid_idx",
+      "label": "Minigame_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame_workspaceid_name_key",
+      "label": "Minigame_workspaceId_name_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact_minigameid_idx",
+      "label": "MinigameContact_minigameId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact_contactid_idx",
+      "label": "MinigameContact_contactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact_minigameid_contactid_key",
+      "label": "MinigameContact_minigameId_contactId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L34"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260821134316_add_minigame_play/migration.sql"
+    },
+    {
+      "id": "contact",
+      "label": "\"Contact\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260821134316_add_minigame_play/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay",
+      "label": "\"MinigamePlay\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L40"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay_minigameid_contactid_idx",
+      "label": "MinigamePlay_minigameId_contactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L51"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay_contactid_idx",
+      "label": "MinigamePlay_contactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L52"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame_workspaceid_name_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame_workspaceid_name_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact_minigameid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact_minigameid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact_contactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact_contactid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact_minigameid_contactid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact_minigameid_contactid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact",
+      "target": "contact",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigamecontact",
+      "target": "contact",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay_minigameid_contactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay_minigameid_contactid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay_contactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay_contactid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay",
+      "target": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigame",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260821134316_add_minigame_play_migration_minigameplay",
+      "target": "contact",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260821134316_add_minigame_play/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    }
+  ]
+}

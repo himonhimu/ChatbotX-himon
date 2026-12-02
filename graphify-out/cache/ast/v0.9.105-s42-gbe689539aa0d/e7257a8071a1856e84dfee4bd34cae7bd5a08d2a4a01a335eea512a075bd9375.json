@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260904032521_add_share_referral_counters_to_minigame_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260904032521_add-share-referral-counters-to-minigame/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "minigame",
+      "label": "\"Minigame\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260904032521_add-share-referral-counters-to-minigame/migration.sql"
+    },
+    {
+      "id": "minigamecontact",
+      "label": "\"MinigameContact\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260904032521_add-share-referral-counters-to-minigame/migration.sql"
+    }
+  ],
+  "edges": []
+}

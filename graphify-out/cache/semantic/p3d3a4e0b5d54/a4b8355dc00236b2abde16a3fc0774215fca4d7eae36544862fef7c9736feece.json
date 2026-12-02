@@ -1,0 +1,196 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_minigame_skill",
+      "label": "Minigame (Jackpot) skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_minigame_skill_minigame_service",
+      "label": "minigameService (CRUD, prize-quantity reconciliation)",
+      "file_type": "code",
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_minigame_skill_minigame_contact_service",
+      "label": "minigameContactService (play state, draw, dispatch)",
+      "file_type": "code",
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_minigame_skill_resolve_prize",
+      "label": "resolveMinigamePrize draw math",
+      "file_type": "code",
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_minigame_skill_play_token",
+      "label": "minigame play token (24h TTL, minted at send time)",
+      "file_type": "code",
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_minigame_skill_play_screen_registry",
+      "label": "MINIGAME_PLAY_SCREENS single playability registry",
+      "file_type": "code",
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_minigame_skill_referral_lock_order",
+      "label": "Referral lock order player row then Minigame row",
+      "file_type": "rationale",
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_minigame_skill_find_unscoped",
+      "label": "findUnscoped public route with workspace-match recheck",
+      "file_type": "code",
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_minigame_skill_no_prob_redistribution",
+      "label": "No probability redistribution on sold-out prize",
+      "file_type": "rationale",
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_minigame_skill",
+      "target": "_agents_skills_minigame_skill_minigame_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_minigame_skill",
+      "target": "_agents_skills_minigame_skill_minigame_contact_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_minigame_skill_minigame_contact_service",
+      "target": "_agents_skills_minigame_skill_resolve_prize",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_minigame_skill_resolve_prize",
+      "target": "_agents_skills_minigame_skill_no_prob_redistribution",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_minigame_skill_minigame_contact_service",
+      "target": "_agents_skills_minigame_skill_referral_lock_order",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_minigame_skill_find_unscoped",
+      "target": "_agents_skills_minigame_skill_play_token",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_minigame_skill",
+      "target": "_agents_skills_reliability_concurrency_skill",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_minigame_skill_minigame_contact_service",
+      "target": "_agents_skills_reliability_concurrency_skill_idempotent_consumers",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_minigame_skill_play_screen_registry",
+      "target": "_agents_skills_chatbotx_basecode_skill_channeltype_cascade",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": ".agents/skills/minigame/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

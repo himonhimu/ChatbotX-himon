@@ -1,0 +1,206 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_fb_comment_automation_skill",
+      "label": "Facebook & Instagram Comment Automation skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_fb_comment_automation_skill_process_comment_automation",
+      "label": "processCommentAutomation loop",
+      "file_type": "code",
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_fb_comment_automation_skill_is_comment_reply",
+      "label": "isCommentReply / normalizePostId (trailing-id compare)",
+      "file_type": "code",
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_fb_comment_automation_skill_ai_reply",
+      "label": "AIAgent reply via generateAIReplyText / processCommentAIReply",
+      "file_type": "code",
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_fb_comment_automation_skill_dedup_ledger",
+      "label": "fbCommentAutomationReplyModel dedup ledger",
+      "file_type": "code",
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_fb_comment_automation_skill_private_reply_senders",
+      "label": "PRIVATE_REPLY_TEXT_SENDERS per-channel DM dispatch",
+      "file_type": "code",
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_fb_comment_automation_skill_flow_conversation_anchor",
+      "label": "Private flow reply runs on DM conversation, public on comment conversation",
+      "file_type": "rationale",
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_fb_comment_automation_skill_ig_fb_page_node",
+      "label": "Instagram-via-Facebook private replies post to Page node",
+      "file_type": "rationale",
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_fb_comment_automation_skill_analytics_settle",
+      "label": "Async reply analytics settled in two places (settleEvent)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_fb_comment_automation_skill",
+      "target": "_agents_skills_fb_comment_automation_skill_process_comment_automation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_fb_comment_automation_skill_process_comment_automation",
+      "target": "_agents_skills_fb_comment_automation_skill_is_comment_reply",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_fb_comment_automation_skill_process_comment_automation",
+      "target": "_agents_skills_fb_comment_automation_skill_ai_reply",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_fb_comment_automation_skill_process_comment_automation",
+      "target": "_agents_skills_fb_comment_automation_skill_private_reply_senders",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_fb_comment_automation_skill_process_comment_automation",
+      "target": "_agents_skills_fb_comment_automation_skill_dedup_ledger",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_fb_comment_automation_skill_flow_conversation_anchor",
+      "target": "_agents_skills_fb_comment_automation_skill_private_reply_senders",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_fb_comment_automation_skill_ig_fb_page_node",
+      "target": "_agents_skills_fb_comment_automation_skill_private_reply_senders",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_fb_comment_automation_skill_analytics_settle",
+      "target": "_agents_skills_fb_comment_automation_skill_ai_reply",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_fb_comment_automation_skill",
+      "target": "_agents_skills_worker_development_skill",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_fb_comment_automation_skill",
+      "target": "_agents_skills_builder_ui_i18n_skill_i18n_rule",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/fb-comment-automation/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

@@ -1,0 +1,422 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "label": "\"Coupon\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic",
+      "label": "\"CouponTopic\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L15"
+    },
+    {
+      "id": "import",
+      "label": "\"Import\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_code_key",
+      "label": "Coupon_workspaceId_code_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_issuedcontactid_key",
+      "label": "Coupon_workspaceId_topicId_issuedContactId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_idx",
+      "label": "Coupon_workspaceId_topicId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_issuedcontactid_idx",
+      "label": "Coupon_workspaceId_topicId_issuedContactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_issuedcontactid_idx",
+      "label": "Coupon_issuedContactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_issuedat_idx",
+      "label": "Coupon_issuedAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_usedat_idx",
+      "label": "Coupon_usedAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_code_idx",
+      "label": "Coupon_workspaceId_code_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L37"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_issuedcontactid_usedat_idx",
+      "label": "Coupon_workspaceId_topicId_issuedContactId_usedAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L38"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic_workspaceid_status_deletedat_idx",
+      "label": "CouponTopic_workspaceId_status_deletedAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L39"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic_workspaceid_expiresat_idx",
+      "label": "CouponTopic_workspaceId_expiresAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L40"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic_workspaceid_name_idx",
+      "label": "CouponTopic_workspaceId_name_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L41"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql"
+    },
+    {
+      "id": "contact",
+      "label": "\"Contact\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql"
+    },
+    {
+      "id": "user",
+      "label": "\"User\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_code_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_code_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_issuedcontactid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_issuedcontactid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_issuedcontactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_issuedcontactid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_issuedcontactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_issuedcontactid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_issuedat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_issuedat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_usedat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_usedat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_code_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_code_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_issuedcontactid_usedat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon_workspaceid_topicid_issuedcontactid_usedat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic_workspaceid_status_deletedat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic_workspaceid_status_deletedat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic_workspaceid_expiresat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic_workspaceid_expiresat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic_workspaceid_name_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic_workspaceid_name_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "target": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupon",
+      "target": "contact",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260722161907_add_coupon_manager_migration_coupontopic",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260722161907_add_coupon_manager/migration.sql",
+      "source_location": "L46",
+      "weight": 1.0
+    }
+  ]
+}

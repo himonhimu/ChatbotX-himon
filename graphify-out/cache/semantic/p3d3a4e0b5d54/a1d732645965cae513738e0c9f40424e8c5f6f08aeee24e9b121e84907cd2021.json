@@ -1,0 +1,134 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_feature_scaffold_skill",
+      "label": "Feature Scaffold skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_feature_scaffold_skill_feature_layout",
+      "label": "Feature directory structure (no server/ dir)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_feature_scaffold_skill_action_clients",
+      "label": "Safe action clients (workspaceActionClient and variants)",
+      "file_type": "code",
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_feature_scaffold_skill_bind_args",
+      "label": ".bind(null, workspaceId) for bindArgsSchemas actions",
+      "file_type": "concept",
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_feature_scaffold_skill_tanstack_query",
+      "label": "TanStack Query for server data, zustand for client-only state",
+      "file_type": "concept",
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_feature_scaffold_skill_public_routes",
+      "label": "Public routes registered in proxy.ts publicRoutes",
+      "file_type": "concept",
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_feature_scaffold_skill_nullable_defaults",
+      "label": "Nullable text defaults use empty string with z.preprocess",
+      "file_type": "concept",
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_feature_scaffold_skill",
+      "target": "_agents_skills_builder_ui_i18n_skill",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_feature_scaffold_skill_feature_layout",
+      "target": "_agents_skills_feature_scaffold_skill",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_feature_scaffold_skill_action_clients",
+      "target": "_agents_skills_feature_scaffold_skill",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_feature_scaffold_skill_tanstack_query",
+      "target": "_agents_skills_orpc_api_skill",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_feature_scaffold_skill_public_routes",
+      "target": "_agents_skills_minigame_skill_find_unscoped",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".agents/skills/feature-scaffold/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

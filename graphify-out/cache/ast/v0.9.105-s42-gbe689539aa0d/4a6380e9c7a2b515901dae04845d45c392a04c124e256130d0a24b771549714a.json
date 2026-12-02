@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "organizationcredential",
+      "label": "\"OrganizationCredential\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql"
+    },
+    {
+      "id": "user",
+      "label": "\"User\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_platformcredential_user_type_livemode_key",
+      "label": "PlatformCredential_user_type_livemode_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L37"
+    },
+    {
+      "id": "platformcredential",
+      "label": "\"PlatformCredential\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_platformcredential_platform_type_livemode_key",
+      "label": "PlatformCredential_platform_type_livemode_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L41"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_platformcredential_userid_idx",
+      "label": "PlatformCredential_userId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "organizationcredential",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_platformcredential_user_type_livemode_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_platformcredential_user_type_livemode_key",
+      "target": "platformcredential",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_platformcredential_platform_type_livemode_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_platformcredential_platform_type_livemode_key",
+      "target": "platformcredential",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_platformcredential_userid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520060000_extend_credential_scope_migration_platformcredential_userid_idx",
+      "target": "platformcredential",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520060000_extend_credential_scope/migration.sql",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {
+      "id": "apps_builder_public_brand_icon_white",
+      "label": "Brand icon, white slashed X monogram with red (#ff1c00) center dot, for dark backgrounds",
+      "file_type": "image",
+      "source_file": "apps/builder/public/brand/icon_white.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [],
+  "hyperedges": []
+}

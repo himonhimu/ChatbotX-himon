@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260723002157_add_broadcast_cancelled_status_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260723002157_add_broadcast_cancelled_status/migration.sql",
+      "source_location": null
+    }
+  ],
+  "edges": []
+}

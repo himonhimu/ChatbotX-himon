@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_chatbotx_basecode_skill",
+      "label": "ChatbotX Basecode skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/chatbotx-basecode/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_chatbotx_basecode_skill_invariants",
+      "label": "Non-negotiable invariants (db import, i18n, triple-d middleware, ChannelType)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/chatbotx-basecode/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_chatbotx_basecode_skill_triple_d_middleware",
+      "label": "workspaceAuthorizedMidddleware / workspaceTokenAuthMidddleware (triple-d)",
+      "file_type": "code",
+      "source_file": ".agents/skills/chatbotx-basecode/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_chatbotx_basecode_skill_channeltype_cascade",
+      "label": "ChannelType cascade (Record<ChannelType,...>)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/chatbotx-basecode/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_chatbotx_basecode_skill",
+      "target": "_agents_skills_chatbotx_basecode_skill_invariants",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/chatbotx-basecode/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_chatbotx_basecode_skill_invariants",
+      "target": "_agents_skills_chatbotx_basecode_skill_triple_d_middleware",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/chatbotx-basecode/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_chatbotx_basecode_skill_invariants",
+      "target": "_agents_skills_chatbotx_basecode_skill_channeltype_cascade",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/chatbotx-basecode/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_chatbotx_basecode_skill_invariants",
+      "target": "_agents_rules_data_access",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/chatbotx-basecode/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260716150030_webchat_show_logo_default_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260716150030_webchat-show-logo-default/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "integrationwebchat",
+      "label": "\"IntegrationWebchat\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260716150030_webchat-show-logo-default/migration.sql"
+    }
+  ],
+  "edges": []
+}

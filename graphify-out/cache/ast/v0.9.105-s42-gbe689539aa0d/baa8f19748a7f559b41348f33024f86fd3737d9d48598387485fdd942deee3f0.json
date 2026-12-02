@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729023838_add_instagram_comment_automation_split_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729023838_add-instagram-comment-automation-split/migration.sql",
+      "source_location": null
+    }
+  ],
+  "edges": []
+}

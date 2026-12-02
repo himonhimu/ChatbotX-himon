@@ -1,0 +1,197 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude",
+      "label": "\"IntegrationClaude\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek",
+      "label": "\"IntegrationDeepseek\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude_workspaceid_key",
+      "label": "IntegrationClaude_workspaceId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude_integrationid_key",
+      "label": "IntegrationClaude_integrationId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek_workspaceid_key",
+      "label": "IntegrationDeepseek_workspaceId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek_integrationid_key",
+      "label": "IntegrationDeepseek_integrationId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L32"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql"
+    },
+    {
+      "id": "integration",
+      "label": "\"Integration\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude_workspaceid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude_workspaceid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude_integrationid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude_integrationid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek_workspaceid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek_workspaceid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek_integrationid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek_integrationid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationclaude",
+      "target": "integration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604151437_add_claude_deepseek_ai_migration_integrationdeepseek",
+      "target": "integration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604151437_add_claude_deepseek_ai/migration.sql",
+      "source_location": "L36",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "nodes": [
+    {
+      "id": "github_assets_readme_6_openclaw_hermes_openclaw_hermes",
+      "label": "OpenClaw & Hermes (README banner)",
+      "file_type": "image",
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_6_openclaw_hermes_ai_agent",
+      "label": "AI Agent (OpenClaw/Claude)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_6_openclaw_hermes_chatbotx_mcp_server",
+      "label": "ChatbotX MCP Server",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_6_openclaw_hermes_chatbotx_workspace",
+      "label": "ChatbotX Workspace",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_6_openclaw_hermes_chatbotx_cli",
+      "label": "ChatbotX CLI",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_6_openclaw_hermes_workspace_token",
+      "label": "Workspace Token auth",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "github_assets_readme_6_openclaw_hermes_openclaw_hermes",
+      "target": "github_assets_readme_6_openclaw_hermes_ai_agent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_6_openclaw_hermes_ai_agent",
+      "target": "github_assets_readme_6_openclaw_hermes_chatbotx_mcp_server",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_6_openclaw_hermes_chatbotx_mcp_server",
+      "target": "github_assets_readme_6_openclaw_hermes_chatbotx_workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_6_openclaw_hermes_chatbotx_cli",
+      "target": "github_assets_readme_6_openclaw_hermes_chatbotx_workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_6_openclaw_hermes_chatbotx_mcp_server",
+      "target": "github_assets_readme_6_openclaw_hermes_workspace_token",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_6_openclaw_hermes_chatbotx_mcp_server",
+      "target": "github_assets_readme_6_openclaw_hermes_chatbotx_cli",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "openclaw_mcp_tool_call_flow",
+      "label": "AI agent to MCP server to workspace tool-call flow",
+      "nodes": [
+        "github_assets_readme_6_openclaw_hermes_ai_agent",
+        "github_assets_readme_6_openclaw_hermes_chatbotx_mcp_server",
+        "github_assets_readme_6_openclaw_hermes_chatbotx_workspace"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/6-openclaw-hermes.webp"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "nodes": [
+    {
+      "id": "apps_cli_readme_chatbotxcli",
+      "label": "ChatbotX CLI",
+      "file_type": "document",
+      "source_file": "apps/cli/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_cli_readme_openapi_generated_commands",
+      "label": "OpenAPI-generated CLI commands",
+      "file_type": "rationale",
+      "source_file": "apps/cli/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_cli_readme_spec_cache",
+      "label": "OpenAPI spec cache (~/.chatbotX/openapi-cache.json, 1h TTL)",
+      "file_type": "concept",
+      "source_file": "apps/cli/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_cli_readme_contact_identifier",
+      "label": "Contact identifier formats (id/email/phone)",
+      "file_type": "concept",
+      "source_file": "apps/cli/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_cli_readme_workspace_api_key",
+      "label": "Workspace API key / token",
+      "file_type": "concept",
+      "source_file": "apps/cli/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "apps_cli_readme_chatbotxcli",
+      "target": "apps_cli_readme_openapi_generated_commands",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/cli/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_cli_readme_chatbotxcli",
+      "target": "apps_cli_readme_spec_cache",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/cli/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_cli_readme_chatbotxcli",
+      "target": "apps_cli_readme_contact_identifier",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/cli/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_cli_readme_chatbotxcli",
+      "target": "apps_cli_readme_workspace_api_key",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/cli/README.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

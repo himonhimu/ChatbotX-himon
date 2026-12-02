@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {
+      "id": "apps_builder_public_brand_favicon_web_app_manifest_512x512",
+      "label": "Web app manifest icon 512x512: X monogram",
+      "file_type": "image",
+      "source_file": "apps/builder/public/brand/favicon/web-app-manifest-512x512.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [],
+  "hyperedges": []
+}

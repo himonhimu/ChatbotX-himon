@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260903155650_add_contact_inbox_id_to_minigame_contact_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260903155650_add-contact-inbox-id-to-minigame-contact/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "minigame",
+      "label": "\"Minigame\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260903155650_add-contact-inbox-id-to-minigame-contact/migration.sql"
+    },
+    {
+      "id": "minigamecontact",
+      "label": "\"MinigameContact\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260903155650_add-contact-inbox-id-to-minigame-contact/migration.sql"
+    },
+    {
+      "id": "contactinbox",
+      "label": "\"ContactInbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260903155650_add-contact-inbox-id-to-minigame-contact/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "minigamecontact",
+      "target": "contactinbox",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260903155650_add-contact-inbox-id-to-minigame-contact/migration.sql",
+      "source_location": "L5",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "apps_builder_public_mini_game_lucky_wheel_background_image",
+      "label": "Lucky Wheel background: illustrated night carnival fairground with 'LUCKY WHEEL' marquee, carousel, lanterns, stalls",
+      "file_type": "image",
+      "source_file": "apps/builder/public/mini-game/lucky-wheel/background.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "minigame_lucky_wheel",
+      "label": "Lucky Wheel minigame",
+      "file_type": "concept",
+      "source_file": "apps/builder/public/mini-game/lucky-wheel/background.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "apps_builder_public_mini_game_lucky_wheel_background_image",
+      "target": "minigame_lucky_wheel",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "apps/builder/public/mini-game/lucky-wheel/background.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

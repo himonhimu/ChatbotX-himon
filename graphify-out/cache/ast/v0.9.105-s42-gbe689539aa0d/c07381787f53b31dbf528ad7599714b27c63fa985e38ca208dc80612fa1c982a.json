@@ -1,0 +1,941 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_integrations_messenger_package_json",
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_version",
+      "label": "version",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_private",
+      "label": "private",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies",
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_business",
+      "label": "@chatbotx.io/business@workspace:*",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "ref_chatbotx_io_business",
+      "label": "@chatbotx.io/business",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_flow_config",
+      "label": "@chatbotx.io/flow-config@workspace:*",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "ref_chatbotx_io_flow_config",
+      "label": "@chatbotx.io/flow-config",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_logger",
+      "label": "@chatbotx.io/logger@workspace:*",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "ref_chatbotx_io_logger",
+      "label": "@chatbotx.io/logger",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_sdk",
+      "label": "@chatbotx.io/sdk@workspace:*",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "ref_chatbotx_io_sdk",
+      "label": "@chatbotx.io/sdk",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_utils",
+      "label": "@chatbotx.io/utils@workspace:*",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "ref_chatbotx_io_utils",
+      "label": "@chatbotx.io/utils",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_types_node",
+      "label": "@types/node@^24.10.4",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "ref_types_node",
+      "label": "@types/node",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_cross_fetch",
+      "label": "cross-fetch@^4.1.0",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "ref_cross_fetch",
+      "label": "cross-fetch",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_image_size",
+      "label": "image-size@^2.0.2",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "ref_image_size",
+      "label": "image-size",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_ky",
+      "label": "ky@^2.0.2",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "ref_ky",
+      "label": "ky",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_remeda",
+      "label": "remeda@^2.34.0",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "ref_remeda",
+      "label": "remeda",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_dependencies_zod",
+      "label": "zod@^4.3.6",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "ref_zod",
+      "label": "zod",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_devdependencies",
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_devdependencies_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config@workspace:*",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "ref_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_devdependencies_chatbotx_io_vitest_config",
+      "label": "@chatbotx.io/vitest-config@workspace:*",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "ref_chatbotx_io_vitest_config",
+      "label": "@chatbotx.io/vitest-config",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_devdependencies_msw",
+      "label": "msw@^2.7.3",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "ref_msw",
+      "label": "msw",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_devdependencies_typescript",
+      "label": "typescript@^5",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "ref_typescript",
+      "label": "typescript",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_devdependencies_vitest",
+      "label": "vitest@^4.1.0",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "ref_vitest",
+      "label": "vitest",
+      "file_type": "concept",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_exports",
+      "label": "exports",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_exports_apis",
+      "label": "./apis/*",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_exports_messenger_ads",
+      "label": "./messenger-ads",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_exports_schema",
+      "label": "./schema",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_exports_test_handlers",
+      "label": "./test-handlers",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_exports_exception",
+      "label": "./exception",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_scripts",
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_scripts_check_types",
+      "label": "check-types",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_scripts_test",
+      "label": "test",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_integrations_messenger_package_scripts_test_watch",
+      "label": "test:watch",
+      "file_type": "code",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L37"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "$graphify-root$_integrations_messenger_package_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "$graphify-root$_integrations_messenger_package_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "$graphify-root$_integrations_messenger_package_private",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "$graphify-root$_integrations_messenger_package_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_business",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_chatbotx_io_business",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_business",
+      "target": "ref_chatbotx_io_business",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_flow_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_chatbotx_io_flow_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_flow_config",
+      "target": "ref_chatbotx_io_flow_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_logger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_chatbotx_io_logger",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_logger",
+      "target": "ref_chatbotx_io_logger",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_sdk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_chatbotx_io_sdk",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_sdk",
+      "target": "ref_chatbotx_io_sdk",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_utils",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_chatbotx_io_utils",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_chatbotx_io_utils",
+      "target": "ref_chatbotx_io_utils",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_types_node",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_types_node",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_types_node",
+      "target": "ref_types_node",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_cross_fetch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_cross_fetch",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_cross_fetch",
+      "target": "ref_cross_fetch",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_image_size",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_image_size",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_image_size",
+      "target": "ref_image_size",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_ky",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_ky",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_ky",
+      "target": "ref_ky",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_remeda",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_remeda",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_remeda",
+      "target": "ref_remeda",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies",
+      "target": "$graphify-root$_integrations_messenger_package_dependencies_zod",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_zod",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_dependencies_zod",
+      "target": "ref_zod",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "$graphify-root$_integrations_messenger_package_devdependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies",
+      "target": "$graphify-root$_integrations_messenger_package_devdependencies_chatbotx_io_typescript_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies_chatbotx_io_typescript_config",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies",
+      "target": "$graphify-root$_integrations_messenger_package_devdependencies_chatbotx_io_vitest_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_chatbotx_io_vitest_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies_chatbotx_io_vitest_config",
+      "target": "ref_chatbotx_io_vitest_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies",
+      "target": "$graphify-root$_integrations_messenger_package_devdependencies_msw",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_msw",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies_msw",
+      "target": "ref_msw",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies",
+      "target": "$graphify-root$_integrations_messenger_package_devdependencies_typescript",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_typescript",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies_typescript",
+      "target": "ref_typescript",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies",
+      "target": "$graphify-root$_integrations_messenger_package_devdependencies_vitest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "ref_vitest",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_devdependencies_vitest",
+      "target": "ref_vitest",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "$graphify-root$_integrations_messenger_package_exports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_exports",
+      "target": "$graphify-root$_integrations_messenger_package_exports_apis",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_exports",
+      "target": "$graphify-root$_integrations_messenger_package_exports_messenger_ads",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_exports",
+      "target": "$graphify-root$_integrations_messenger_package_exports_schema",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_exports",
+      "target": "$graphify-root$_integrations_messenger_package_exports_test_handlers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_exports",
+      "target": "$graphify-root$_integrations_messenger_package_exports_exception",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_json",
+      "target": "$graphify-root$_integrations_messenger_package_scripts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_scripts",
+      "target": "$graphify-root$_integrations_messenger_package_scripts_check_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_scripts",
+      "target": "$graphify-root$_integrations_messenger_package_scripts_test",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_integrations_messenger_package_scripts",
+      "target": "$graphify-root$_integrations_messenger_package_scripts_test_watch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "integrations/messenger/package.json",
+      "source_location": "L37",
+      "weight": 1.0
+    }
+  ]
+}

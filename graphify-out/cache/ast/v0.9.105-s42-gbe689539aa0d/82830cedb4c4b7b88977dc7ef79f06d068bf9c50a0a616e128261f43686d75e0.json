@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260717190748_add_contact_inbox_last_user_input_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260717190748_add_contact_inbox_last_user_input/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "contactinbox",
+      "label": "\"ContactInbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260717190748_add_contact_inbox_last_user_input/migration.sql"
+    }
+  ],
+  "edges": []
+}

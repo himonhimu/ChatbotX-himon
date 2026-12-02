@@ -1,0 +1,190 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_turbo_json",
+      "label": "turbo.json",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_extends",
+      "label": "extends",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "ref",
+      "label": "//",
+      "file_type": "concept",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_tasks",
+      "label": "tasks",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_tasks_db_migrate",
+      "label": "db:migrate",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_db_migrate_cache",
+      "label": "cache",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_tasks_db_studio",
+      "label": "db:studio",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_db_studio_cache",
+      "label": "cache",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_tasks_db_seed",
+      "label": "db:seed",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_db_seed_cache",
+      "label": "cache",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_tasks_db_reset",
+      "label": "db:reset",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_packages_database_turbo_db_reset_cache",
+      "label": "cache",
+      "file_type": "code",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_turbo_json",
+      "target": "$graphify-root$_packages_database_turbo_extends",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_extends",
+      "target": "ref",
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_json",
+      "target": "$graphify-root$_packages_database_turbo_tasks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_tasks",
+      "target": "$graphify-root$_packages_database_turbo_tasks_db_migrate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_tasks_db_migrate",
+      "target": "$graphify-root$_packages_database_turbo_db_migrate_cache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_tasks",
+      "target": "$graphify-root$_packages_database_turbo_tasks_db_studio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_tasks_db_studio",
+      "target": "$graphify-root$_packages_database_turbo_db_studio_cache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_tasks",
+      "target": "$graphify-root$_packages_database_turbo_tasks_db_seed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_tasks_db_seed",
+      "target": "$graphify-root$_packages_database_turbo_db_seed_cache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_tasks",
+      "target": "$graphify-root$_packages_database_turbo_tasks_db_reset",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_turbo_tasks_db_reset",
+      "target": "$graphify-root$_packages_database_turbo_db_reset_cache",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/turbo.json",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ]
+}

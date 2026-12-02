@@ -1,0 +1,298 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file",
+      "label": "\"File\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "label": "\"Import\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file_path_key",
+      "label": "File_path_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L43"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file_workspaceid_contexttype_idx",
+      "label": "File_workspaceId_contextType_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L44"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file_workspaceid_subtype_idx",
+      "label": "File_workspaceId_subType_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L45"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_workspaceid_status_idx",
+      "label": "Import_workspaceId_status_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L46"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_workspaceid_type_idx",
+      "label": "Import_workspaceId_type_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L47"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_inboxid_type_idx",
+      "label": "Import_inboxId_type_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L48"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_fileid_idx",
+      "label": "Import_fileId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L49"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql"
+    },
+    {
+      "id": "user",
+      "label": "\"User\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql"
+    },
+    {
+      "id": "inbox",
+      "label": "\"Inbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file_path_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file_path_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file_workspaceid_contexttype_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file_workspaceid_contexttype_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file_workspaceid_subtype_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file_workspaceid_subtype_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_workspaceid_status_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_workspaceid_status_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_workspaceid_type_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_workspaceid_type_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_inboxid_type_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_inboxid_type_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_fileid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import_fileid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "target": "inbox",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_import",
+      "target": "$graphify-root$_packages_database_drizzle_20260520193536_create_import_and_file_table_migration_file",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260520193536_create_import_and_file_table/migration.sql",
+      "source_location": "L55",
+      "weight": 1.0
+    }
+  ]
+}

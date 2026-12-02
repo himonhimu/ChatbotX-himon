@@ -1,0 +1,116 @@
+{
+  "nodes": [
+    {
+      "id": "github_assets_readme_1_ai_agents_and_flows",
+      "label": "README banner: AI Agents + Flows",
+      "file_type": "image",
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_1_ai_agents_and_flows_visual_flow_builder",
+      "label": "Visual Flow Builder (drag-and-drop canvas with branching, conditions, actions)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_1_ai_agents_and_flows_multi_llm",
+      "label": "Multi-LLM Intelligence (Gemini, OpenAI, Claude, DeepSeek, OpenRouter, custom local model)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_1_ai_agents_and_flows_autonomous_execution",
+      "label": "Autonomous Execution (actions, webhooks, tool calls in flows)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_1_ai_agents_and_flows_flow_step_types",
+      "label": "Flow step types: Send Message, Start Flow, Perform Action, Condition, Send Mail, Split Traffic, Wait, Follow Up",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "github_assets_readme_1_ai_agents_and_flows",
+      "target": "github_assets_readme_1_ai_agents_and_flows_visual_flow_builder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_1_ai_agents_and_flows",
+      "target": "github_assets_readme_1_ai_agents_and_flows_multi_llm",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_1_ai_agents_and_flows",
+      "target": "github_assets_readme_1_ai_agents_and_flows_autonomous_execution",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_1_ai_agents_and_flows_visual_flow_builder",
+      "target": "github_assets_readme_1_ai_agents_and_flows_flow_step_types",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "readme_feature_banners",
+      "label": "ChatbotX README feature banners",
+      "nodes": [
+        "github_assets_readme_1_ai_agents_and_flows",
+        "github_assets_readme_2_live_chat_and_team",
+        "github_assets_readme_3_broadcast_and_sequence"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".github/assets/readme/1-ai-agents-and-flows.webp"
+    }
+  ]
+}

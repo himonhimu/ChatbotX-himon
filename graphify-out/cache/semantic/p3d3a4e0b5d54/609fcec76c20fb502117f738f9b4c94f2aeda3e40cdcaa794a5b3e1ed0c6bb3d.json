@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "docs_request_workflow",
+      "label": "Request workflows doc",
+      "file_type": "document",
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_request_workflow_orpc_flow",
+      "label": "oRPC request flow (/rpc vs /api publicRouter)",
+      "file_type": "concept",
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_request_workflow_server_action_flow",
+      "label": "Server action mutation flow (next-safe-action)",
+      "file_type": "concept",
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_request_workflow_bullmq_flow",
+      "label": "BullMQ background job flow",
+      "file_type": "concept",
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_request_workflow_push_flow",
+      "label": "Push notification sequence (webhook to Expo)",
+      "file_type": "concept",
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_request_workflow_push_flow",
+      "target": "docs_push_notifications_notification_worker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_request_workflow",
+      "target": "docs_request_workflow_orpc_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_request_workflow",
+      "target": "docs_request_workflow_server_action_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_request_workflow",
+      "target": "docs_request_workflow_bullmq_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_request_workflow",
+      "target": "docs_request_workflow_push_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_request_workflow_orpc_flow",
+      "target": "docs_tech_stack_orpc",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_request_workflow_bullmq_flow",
+      "target": "docs_tech_stack_bullmq_redis",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docs/request-workflow.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

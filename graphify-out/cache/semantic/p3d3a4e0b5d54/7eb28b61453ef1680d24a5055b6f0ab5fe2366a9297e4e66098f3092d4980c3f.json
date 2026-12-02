@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "id": "packages_database_drizzle_readme_snapshotprovenance",
+      "label": "Migration snapshots provenance note",
+      "file_type": "document",
+      "source_file": "packages/database/drizzle/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_database_drizzle_readme_synthesized_snapshots",
+      "label": "Hand-synthesized merge snapshots (three-head DAG fix)",
+      "file_type": "rationale",
+      "source_file": "packages/database/drizzle/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_database_drizzle_readme_run_migrations",
+      "label": "scripts/run-migrations.mjs (reads migration.sql only)",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "packages_database_drizzle_readme_snapshotprovenance",
+      "target": "packages_database_drizzle_readme_synthesized_snapshots",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/database/drizzle/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_database_drizzle_readme_snapshotprovenance",
+      "target": "packages_database_drizzle_readme_run_migrations",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/database/drizzle/README.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

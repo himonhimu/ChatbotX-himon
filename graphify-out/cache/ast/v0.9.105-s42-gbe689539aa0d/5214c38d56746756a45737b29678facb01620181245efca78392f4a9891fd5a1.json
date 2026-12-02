@@ -1,0 +1,79 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604090000_dedup_link_stat_unique_index_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604090000_dedup_link_stat_unique_index/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604090000_dedup_link_stat_unique_index_migration_magiclinkstat_workspaceid_linkid_occurredat_contactinboxid_key",
+      "label": "MagicLinkStat_workspaceId_linkId_occurredAt_contactInboxId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604090000_dedup_link_stat_unique_index/migration.sql",
+      "source_location": "L3"
+    },
+    {
+      "id": "magiclinkstat",
+      "label": "\"MagicLinkStat\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260604090000_dedup_link_stat_unique_index/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260604090000_dedup_link_stat_unique_index_migration_reflinkstat_workspaceid_linkid_occurredat_contactinboxid_key",
+      "label": "RefLinkStat_workspaceId_linkId_occurredAt_contactInboxId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260604090000_dedup_link_stat_unique_index/migration.sql",
+      "source_location": "L4"
+    },
+    {
+      "id": "reflinkstat",
+      "label": "\"RefLinkStat\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260604090000_dedup_link_stat_unique_index/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604090000_dedup_link_stat_unique_index_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260604090000_dedup_link_stat_unique_index_migration_magiclinkstat_workspaceid_linkid_occurredat_contactinboxid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604090000_dedup_link_stat_unique_index/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604090000_dedup_link_stat_unique_index_migration_magiclinkstat_workspaceid_linkid_occurredat_contactinboxid_key",
+      "target": "magiclinkstat",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604090000_dedup_link_stat_unique_index/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604090000_dedup_link_stat_unique_index_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260604090000_dedup_link_stat_unique_index_migration_reflinkstat_workspaceid_linkid_occurredat_contactinboxid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604090000_dedup_link_stat_unique_index/migration.sql",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260604090000_dedup_link_stat_unique_index_migration_reflinkstat_workspaceid_linkid_occurredat_contactinboxid_key",
+      "target": "reflinkstat",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260604090000_dedup_link_stat_unique_index/migration.sql",
+      "source_location": "L4",
+      "weight": 1.0
+    }
+  ]
+}

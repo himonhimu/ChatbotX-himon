@@ -1,0 +1,180 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram",
+      "label": "\"IntegrationInstagram\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_workspaceid_idx",
+      "label": "IntegrationInstagram_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_welcomeflowid_idx",
+      "label": "IntegrationInstagram_welcomeFlowId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_inboxid_key",
+      "label": "IntegrationInstagram_inboxId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_igid_key",
+      "label": "IntegrationInstagram_igId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L20"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql"
+    },
+    {
+      "id": "inbox",
+      "label": "\"Inbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql"
+    },
+    {
+      "id": "flow",
+      "label": "\"Flow\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_welcomeflowid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_welcomeflowid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_inboxid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_inboxid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_igid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram_igid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram",
+      "target": "inbox",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260416020006_create_integration_instagram_table_migration_integrationinstagram",
+      "target": "flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260416020006_create_integration_instagram_table/migration.sql",
+      "source_location": "L23",
+      "weight": 1.0
+    }
+  ]
+}

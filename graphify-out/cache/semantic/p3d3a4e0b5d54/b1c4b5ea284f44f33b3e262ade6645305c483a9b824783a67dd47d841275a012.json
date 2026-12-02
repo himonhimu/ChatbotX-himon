@@ -1,0 +1,101 @@
+{
+  "nodes": [
+    {
+      "id": "github_assets_readme_3_broadcast_and_sequence",
+      "label": "README banner: Broadcast & Sequences",
+      "file_type": "image",
+      "source_file": ".github/assets/readme/3-broadcast-and-sequence.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_3_broadcast_and_sequence_multi_channel_broadcast",
+      "label": "Multi-Channel Broadcast (bulk templates and flows, scheduling, delivery stats)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/3-broadcast-and-sequence.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_3_broadcast_and_sequence_drip_sequences",
+      "label": "Drip Sequences (timed multi-step follow-ups)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/3-broadcast-and-sequence.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_3_broadcast_and_sequence_realtime_analytics",
+      "label": "Real-time Analytics (sent, delivered, seen, clicked, failed)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/3-broadcast-and-sequence.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "github_assets_readme_3_broadcast_and_sequence",
+      "target": "github_assets_readme_3_broadcast_and_sequence_multi_channel_broadcast",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/3-broadcast-and-sequence.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_3_broadcast_and_sequence",
+      "target": "github_assets_readme_3_broadcast_and_sequence_drip_sequences",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/3-broadcast-and-sequence.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_3_broadcast_and_sequence",
+      "target": "github_assets_readme_3_broadcast_and_sequence_realtime_analytics",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/3-broadcast-and-sequence.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_3_broadcast_and_sequence_multi_channel_broadcast",
+      "target": "github_assets_readme_3_broadcast_and_sequence_realtime_analytics",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".github/assets/readme/3-broadcast-and-sequence.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_3_broadcast_and_sequence_multi_channel_broadcast",
+      "target": "github_assets_readme_1_ai_agents_and_flows_visual_flow_builder",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".github/assets/readme/3-broadcast-and-sequence.webp",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

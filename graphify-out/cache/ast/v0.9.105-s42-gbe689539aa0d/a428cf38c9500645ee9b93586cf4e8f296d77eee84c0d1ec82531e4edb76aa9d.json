@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260911010059_drop_ai_trigger_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260911010059_drop_ai_trigger/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "aitriggertointegrationopenai",
+      "label": "\"AITriggerToIntegrationOpenai\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260911010059_drop_ai_trigger/migration.sql"
+    }
+  ],
+  "edges": []
+}

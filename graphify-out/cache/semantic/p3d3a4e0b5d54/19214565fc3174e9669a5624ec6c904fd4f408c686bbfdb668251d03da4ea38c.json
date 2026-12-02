@@ -1,0 +1,175 @@
+{
+  "nodes": [
+    {
+      "id": "docs_support_access",
+      "label": "Platform support access doc",
+      "file_type": "document",
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_support_access_supportaccessuntil",
+      "label": "Workspace.supportAccessUntil consent window",
+      "file_type": "concept",
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_support_access_resolveworkspaceaccess",
+      "label": "resolveWorkspaceAccess",
+      "file_type": "code",
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_support_access_synthetic_membership",
+      "label": "Synthetic membership (never a WorkspaceMember row)",
+      "file_type": "rationale",
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_support_access_toggle_action",
+      "label": "toggleSupportAccessAction (rejects support sessions)",
+      "file_type": "code",
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_support_access_clearexpired_cron",
+      "label": "clearExpiredSupportAccess cron",
+      "file_type": "code",
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_support_access_audit",
+      "label": "Support access audit records",
+      "file_type": "concept",
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_support_access_push_device_token_gate",
+      "label": "Device-token registration gated on real membership only",
+      "file_type": "rationale",
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_support_access_synthetic_membership",
+      "target": "docs_developer_workspace_permission_guards_member_permissions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_support_access_toggle_action",
+      "target": "docs_support_access_supportaccessuntil",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_support_access_push_device_token_gate",
+      "target": "docs_push_notifications_userdevicetoken",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_support_access",
+      "target": "docs_support_access_supportaccessuntil",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_support_access_resolveworkspaceaccess",
+      "target": "docs_support_access_supportaccessuntil",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_support_access_synthetic_membership",
+      "target": "docs_support_access_resolveworkspaceaccess",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_support_access_clearexpired_cron",
+      "target": "docs_support_access_supportaccessuntil",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_support_access_audit",
+      "target": "docs_support_access_supportaccessuntil",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/support-access.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

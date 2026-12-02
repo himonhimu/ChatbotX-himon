@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "github_assets_readme_5_import_contacts_import_contact_list",
+      "label": "Import Contact List (README banner)",
+      "file_type": "image",
+      "source_file": ".github/assets/readme/5-import-contacts.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_5_import_contacts_manual_csv_import",
+      "label": "Manual CSV Import (field mapping)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/5-import-contacts.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_5_import_contacts_automatic_contact_sync",
+      "label": "Automatic Contact Sync (contacts + up to 6 months chat history)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/5-import-contacts.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_5_import_contacts_import_history",
+      "label": "Import history table (status, progress, success/failed)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/5-import-contacts.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "github_assets_readme_5_import_contacts_import_contact_list",
+      "target": "github_assets_readme_5_import_contacts_manual_csv_import",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/5-import-contacts.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_5_import_contacts_import_contact_list",
+      "target": "github_assets_readme_5_import_contacts_automatic_contact_sync",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/5-import-contacts.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_5_import_contacts_manual_csv_import",
+      "target": "github_assets_readme_5_import_contacts_import_history",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".github/assets/readme/5-import-contacts.webp",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

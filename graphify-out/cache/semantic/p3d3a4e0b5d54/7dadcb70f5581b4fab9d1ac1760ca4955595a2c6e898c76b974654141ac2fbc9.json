@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "apps_builder_public_chat_widget_demo_chatwidgetdemo",
+      "label": "Chat Widget Demo Page",
+      "file_type": "document",
+      "source_file": "apps/builder/public/chat-widget/demo.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_builder_public_chat_widget_demo_pluginjs",
+      "label": "chat-widget/plugin.js (csmChatWidget.init)",
+      "file_type": "concept",
+      "source_file": "apps/builder/public/chat-widget/demo.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "apps_builder_public_chat_widget_demo_chatwidgetdemo",
+      "target": "apps_builder_public_chat_widget_demo_pluginjs",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/builder/public/chat-widget/demo.html",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

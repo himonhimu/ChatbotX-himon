@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_business_data_access_skill",
+      "label": "Business Data Access skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_business_data_access_skill_service_pattern",
+      "label": "Service pattern (BaseService, tx passthrough, cache tags)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_business_data_access_skill_repository_pattern",
+      "label": "Repository pattern (raw only, no cache/events/validation)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_business_data_access_skill_contact_service_list",
+      "label": "contactService.list shared by public and private paths",
+      "file_type": "code",
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_business_data_access_skill",
+      "target": "_agents_rules_data_access",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_business_data_access_skill",
+      "target": "_agents_rules_data_access_service_chain",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_business_data_access_skill",
+      "target": "_agents_skills_business_data_access_skill_service_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_business_data_access_skill",
+      "target": "_agents_skills_business_data_access_skill_repository_pattern",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_business_data_access_skill_contact_service_list",
+      "target": "_agents_rules_data_access_shared_service_method",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_business_data_access_skill_service_pattern",
+      "target": "_agents_skills_drizzle_database_skill_transactions",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".agents/skills/business-data-access/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

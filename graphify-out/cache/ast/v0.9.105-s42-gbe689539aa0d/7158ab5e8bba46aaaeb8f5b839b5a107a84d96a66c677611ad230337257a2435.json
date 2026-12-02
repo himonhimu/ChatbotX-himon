@@ -1,0 +1,96 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink",
+      "label": "\"MagicLink\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink_workspaceid_name_key",
+      "label": "MagicLink_workspaceId_name_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink_workspaceid_idx",
+      "label": "MagicLink_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": "L11"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink_workspaceid_name_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink_workspaceid_name_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260413051151_create_magic_link_table_migration_magiclink",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260413051151_create_magic_link_table/migration.sql",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible",
+      "label": "\"IntegrationOpenaiCompatible\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible_workspaceid_idx",
+      "label": "IntegrationOpenaiCompatible_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible_integrationid_key",
+      "label": "IntegrationOpenaiCompatible_integrationId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible_workspaceid_preset_key",
+      "label": "IntegrationOpenaiCompatible_workspaceId_preset_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L18"
+    },
+    {
+      "id": "integration",
+      "label": "\"Integration\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible_integrationid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible_integrationid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible_workspaceid_preset_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible_workspaceid_preset_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible",
+      "target": "integration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260705000000_add_integration_openai_compatible_migration_integrationopenaicompatible",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260705000000_add_integration_openai_compatible/migration.sql",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ]
+}

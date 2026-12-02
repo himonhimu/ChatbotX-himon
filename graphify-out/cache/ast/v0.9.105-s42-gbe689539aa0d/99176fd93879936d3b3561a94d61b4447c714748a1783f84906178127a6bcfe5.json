@@ -1,0 +1,861 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_filesystem_package_json",
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_version",
+      "label": "version",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_devdependencies",
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_devdependencies_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "ref_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_devdependencies_chatbotx_io_vitest_config",
+      "label": "@chatbotx.io/vitest-config@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "ref_chatbotx_io_vitest_config",
+      "label": "@chatbotx.io/vitest-config",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_devdependencies_types_node",
+      "label": "@types/node@^24.10.4",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "ref_types_node",
+      "label": "@types/node",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_devdependencies_types_probe_image_size",
+      "label": "@types/probe-image-size@^7.2.5",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "ref_types_probe_image_size",
+      "label": "@types/probe-image-size",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_devdependencies_typescript",
+      "label": "typescript@^5",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "ref_typescript",
+      "label": "typescript",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_devdependencies_vitest",
+      "label": "vitest@^4.1.0",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "ref_vitest",
+      "label": "vitest",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies",
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_aws_sdk_client_s3",
+      "label": "@aws-sdk/client-s3@^3.1039.0",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "ref_aws_sdk_client_s3",
+      "label": "@aws-sdk/client-s3",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_aws_sdk_lib_storage",
+      "label": "@aws-sdk/lib-storage@^3.1039.0",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "ref_aws_sdk_lib_storage",
+      "label": "@aws-sdk/lib-storage",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_chatbotx_io_database",
+      "label": "@chatbotx.io/database@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "ref_chatbotx_io_database",
+      "label": "@chatbotx.io/database",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_chatbotx_io_logger",
+      "label": "@chatbotx.io/logger@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "ref_chatbotx_io_logger",
+      "label": "@chatbotx.io/logger",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_chatbotx_io_utils",
+      "label": "@chatbotx.io/utils@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "ref_chatbotx_io_utils",
+      "label": "@chatbotx.io/utils",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_t3_oss_env_core",
+      "label": "@t3-oss/env-core@^0.13.11",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "ref_t3_oss_env_core",
+      "label": "@t3-oss/env-core",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_aws4fetch",
+      "label": "aws4fetch@^1.0.20",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "ref_aws4fetch",
+      "label": "aws4fetch",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_image_size",
+      "label": "image-size@^2.0.2",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "ref_image_size",
+      "label": "image-size",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_probe_image_size",
+      "label": "probe-image-size@^7.2.3",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "ref_probe_image_size",
+      "label": "probe-image-size",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_dependencies_zod",
+      "label": "zod@^4.3.6",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "ref_zod",
+      "label": "zod",
+      "file_type": "concept",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_exports",
+      "label": "exports",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_exports_node_upload",
+      "label": "./node-upload",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_scripts",
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_scripts_check_types",
+      "label": "check-types",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_scripts_test",
+      "label": "test",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_packages_filesystem_package_scripts_test_watch",
+      "label": "test:watch",
+      "file_type": "code",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L32"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "$graphify-root$_packages_filesystem_package_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "$graphify-root$_packages_filesystem_package_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "$graphify-root$_packages_filesystem_package_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "$graphify-root$_packages_filesystem_package_devdependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies",
+      "target": "$graphify-root$_packages_filesystem_package_devdependencies_chatbotx_io_typescript_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies_chatbotx_io_typescript_config",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies",
+      "target": "$graphify-root$_packages_filesystem_package_devdependencies_chatbotx_io_vitest_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_chatbotx_io_vitest_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies_chatbotx_io_vitest_config",
+      "target": "ref_chatbotx_io_vitest_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies",
+      "target": "$graphify-root$_packages_filesystem_package_devdependencies_types_node",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_types_node",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies_types_node",
+      "target": "ref_types_node",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies",
+      "target": "$graphify-root$_packages_filesystem_package_devdependencies_types_probe_image_size",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_types_probe_image_size",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies_types_probe_image_size",
+      "target": "ref_types_probe_image_size",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies",
+      "target": "$graphify-root$_packages_filesystem_package_devdependencies_typescript",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_typescript",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies_typescript",
+      "target": "ref_typescript",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies",
+      "target": "$graphify-root$_packages_filesystem_package_devdependencies_vitest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_vitest",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_devdependencies_vitest",
+      "target": "ref_vitest",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_aws_sdk_client_s3",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_aws_sdk_client_s3",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_aws_sdk_client_s3",
+      "target": "ref_aws_sdk_client_s3",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_aws_sdk_lib_storage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_aws_sdk_lib_storage",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_aws_sdk_lib_storage",
+      "target": "ref_aws_sdk_lib_storage",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_chatbotx_io_database",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_chatbotx_io_database",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_chatbotx_io_database",
+      "target": "ref_chatbotx_io_database",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_chatbotx_io_logger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_chatbotx_io_logger",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_chatbotx_io_logger",
+      "target": "ref_chatbotx_io_logger",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_chatbotx_io_utils",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_chatbotx_io_utils",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_chatbotx_io_utils",
+      "target": "ref_chatbotx_io_utils",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_t3_oss_env_core",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_t3_oss_env_core",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_t3_oss_env_core",
+      "target": "ref_t3_oss_env_core",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_aws4fetch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_aws4fetch",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_aws4fetch",
+      "target": "ref_aws4fetch",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_image_size",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_image_size",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_image_size",
+      "target": "ref_image_size",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_probe_image_size",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_probe_image_size",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_probe_image_size",
+      "target": "ref_probe_image_size",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies",
+      "target": "$graphify-root$_packages_filesystem_package_dependencies_zod",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "ref_zod",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_dependencies_zod",
+      "target": "ref_zod",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "$graphify-root$_packages_filesystem_package_exports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_exports",
+      "target": "$graphify-root$_packages_filesystem_package_exports_node_upload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_json",
+      "target": "$graphify-root$_packages_filesystem_package_scripts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_scripts",
+      "target": "$graphify-root$_packages_filesystem_package_scripts_check_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_scripts",
+      "target": "$graphify-root$_packages_filesystem_package_scripts_test",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_filesystem_package_scripts",
+      "target": "$graphify-root$_packages_filesystem_package_scripts_test_watch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/filesystem/package.json",
+      "source_location": "L32",
+      "weight": 1.0
+    }
+  ]
+}

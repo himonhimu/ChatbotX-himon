@@ -1,0 +1,126 @@
+{
+  "nodes": [
+    {
+      "id": "github_assets_readme_4_growth_tools_growth_tools",
+      "label": "Growth Tools (README banner)",
+      "file_type": "image",
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_4_growth_tools_social_automation",
+      "label": "Social Automation (FB/IG comment auto-reply, story replies, DM triggers)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_4_growth_tools_lead_capture_links",
+      "label": "Lead Capture & Links (FB Lead Ads, QR Code, Magic Ref Links, Entry Point Links)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_4_growth_tools_engagement_commerce",
+      "label": "Engagement & Commerce (Questionnaires, Poll Manager, Appointment Scheduling, Coupons, Ecommerce, Bot Simulator)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_4_growth_tools_meta_business_partner",
+      "label": "Meta Business Partner badge",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "github_assets_readme_4_growth_tools_growth_tools",
+      "target": "github_assets_readme_4_growth_tools_social_automation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_4_growth_tools_growth_tools",
+      "target": "github_assets_readme_4_growth_tools_lead_capture_links",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_4_growth_tools_growth_tools",
+      "target": "github_assets_readme_4_growth_tools_engagement_commerce",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_4_growth_tools_growth_tools",
+      "target": "github_assets_readme_4_growth_tools_meta_business_partner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_4_growth_tools_social_automation",
+      "target": "github_assets_readme_chatbotx_hero_supported_channels",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".github/assets/readme/4-growth-tools.webp",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "growth_tools_categories",
+      "label": "Growth tools categories",
+      "nodes": [
+        "github_assets_readme_4_growth_tools_social_automation",
+        "github_assets_readme_4_growth_tools_lead_capture_links",
+        "github_assets_readme_4_growth_tools_engagement_commerce"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/4-growth-tools.webp"
+    }
+  ]
+}

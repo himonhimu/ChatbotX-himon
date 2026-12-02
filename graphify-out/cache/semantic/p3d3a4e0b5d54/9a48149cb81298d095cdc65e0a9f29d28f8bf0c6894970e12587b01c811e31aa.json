@@ -1,0 +1,184 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_orpc_api_skill",
+      "label": "oRPC API Development skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_orpc_api_skill_auth_stacks",
+      "label": "Auth stacks (authorizedAPI, workspaceTokenAuthAPIForScope, channelApiTokenAPI)",
+      "file_type": "code",
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_orpc_api_skill_public_router",
+      "label": "publicRouter (routers/public.ts) feeding OpenAPI and MCP tool names",
+      "file_type": "code",
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_orpc_api_skill_lazy_router",
+      "label": "Lazy router branches in routers/index.ts",
+      "file_type": "code",
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_orpc_api_skill_declared_errors",
+      "label": "Declared errors (commonApiErrors + possibleErrorsOn*Resource)",
+      "file_type": "code",
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_orpc_api_skill_public_key_naming",
+      "label": "Public procedure key naming (list/get/create, no resource prefix)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_orpc_api_skill_mcp_summary",
+      "label": "summary becomes MCP tool description",
+      "file_type": "concept",
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_orpc_api_skill_lazy_router",
+      "target": "_agents_rules_no_dynamic_import_builder_allowed",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_chatbotx_basecode_skill_triple_d_middleware",
+      "target": "_agents_skills_orpc_api_skill_auth_stacks",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_orpc_api_skill",
+      "target": "_agents_skills_orpc_api_skill_auth_stacks",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_orpc_api_skill",
+      "target": "_agents_skills_orpc_api_skill_public_router",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_orpc_api_skill",
+      "target": "_agents_skills_orpc_api_skill_lazy_router",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_orpc_api_skill",
+      "target": "_agents_skills_orpc_api_skill_declared_errors",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_orpc_api_skill_public_router",
+      "target": "_agents_skills_orpc_api_skill_public_key_naming",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_orpc_api_skill_public_router",
+      "target": "_agents_skills_orpc_api_skill_mcp_summary",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_orpc_api_skill",
+      "target": "_agents_rules_data_access_shared_service_method",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_orpc_api_skill_auth_stacks",
+      "target": "_agents_skills_security_review_skill_api_tokens",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".agents/skills/orpc-api/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

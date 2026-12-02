@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812160037_add_message_send_error_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812160037_add-message-send-error/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "message",
+      "label": "\"Message\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260812160037_add-message-send-error/migration.sql"
+    }
+  ],
+  "edges": []
+}

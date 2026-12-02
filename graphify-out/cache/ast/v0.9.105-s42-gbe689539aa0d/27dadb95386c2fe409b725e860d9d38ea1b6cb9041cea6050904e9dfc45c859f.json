@@ -1,0 +1,368 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory",
+      "label": "\"ProductCategory\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog",
+      "label": "\"IntegrationMetaCatalog\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem",
+      "label": "\"MetaCatalogItem\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L37"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogsyncrun",
+      "label": "\"MetaCatalogSyncRun\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L49"
+    },
+    {
+      "id": "import",
+      "label": "\"Import\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql"
+    },
+    {
+      "id": "product",
+      "label": "\"Product\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory_workspaceid_idx",
+      "label": "ProductCategory_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L277"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory_parentid_idx",
+      "label": "ProductCategory_parentId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L278"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_product_categoryid_idx",
+      "label": "Product_categoryId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L281"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_product_subcategoryid_idx",
+      "label": "Product_subcategoryId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L282"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog_workspaceid_key",
+      "label": "IntegrationMetaCatalog_workspaceId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L283"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog_integrationid_key",
+      "label": "IntegrationMetaCatalog_integrationId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L284"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem_integration_retailer_key",
+      "label": "MetaCatalogItem_integration_retailer_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L288"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem_integration_product_key",
+      "label": "MetaCatalogItem_integration_product_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L290"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem_productid_idx",
+      "label": "MetaCatalogItem_productId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L291"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogsyncrun_active_idx",
+      "label": "MetaCatalogSyncRun_active_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L292"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_import_products_active_idx",
+      "label": "Import_products_active_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L293"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogsyncrun",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L277",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L277",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory_parentid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L278",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory_parentid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_productcategory",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L278",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_product_categoryid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L281",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_product_categoryid_idx",
+      "target": "product",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L281",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_product_subcategoryid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L282",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_product_subcategoryid_idx",
+      "target": "product",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L282",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog_workspaceid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L283",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog_workspaceid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L283",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog_integrationid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L284",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog_integrationid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_integrationmetacatalog",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L284",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem_integration_retailer_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L288",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem_integration_retailer_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L288",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem_integration_product_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L290",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem_integration_product_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L290",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem_productid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L291",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem_productid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogitem",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L291",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogsyncrun_active_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L292",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogsyncrun_active_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_metacatalogsyncrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L292",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_import_products_active_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L293",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260729190100_products_categories_and_meta_catalog_migration_import_products_active_idx",
+      "target": "import",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260729190100_products_categories_and_meta_catalog/migration.sql",
+      "source_location": "L293",
+      "weight": 1.0
+    }
+  ]
+}

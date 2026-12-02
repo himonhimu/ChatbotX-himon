@@ -1,0 +1,261 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun",
+      "label": "\"CoexistSyncRun\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging",
+      "label": "\"WhatsappCoexistStaging\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L33"
+    },
+    {
+      "id": "integrationmessenger",
+      "label": "\"IntegrationMessenger\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260528035311_coexist/migration.sql"
+    },
+    {
+      "id": "integrationwhatsapp",
+      "label": "\"IntegrationWhatsapp\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260528035311_coexist/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_workspace_idx",
+      "label": "CoexistSyncRun_workspace_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L48"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_integration_idx",
+      "label": "CoexistSyncRun_integration_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L49"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_active_idx",
+      "label": "CoexistSyncRun_active_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L50"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_integration_resume_idx",
+      "label": "CoexistSyncRun_integration_resume_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L51"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_integration_init_uq",
+      "label": "CoexistSyncRun_integration_init_uq",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L52"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging_phonenumberid_idx",
+      "label": "WhatsappCoexistStaging_phoneNumberId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L53"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging_phone_hash_uq",
+      "label": "WhatsappCoexistStaging_phone_hash_uq",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L54"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging_processedat_idx",
+      "label": "WhatsappCoexistStaging_processedAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L55"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_workspace_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_workspace_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_integration_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_integration_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_active_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_active_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_integration_resume_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_integration_resume_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_integration_init_uq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun_integration_init_uq",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_coexistsyncrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging_phonenumberid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging_phonenumberid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging_phone_hash_uq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging_phone_hash_uq",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging_processedat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging_processedat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260528035311_coexist_migration_whatsappcoexiststaging",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260528035311_coexist/migration.sql",
+      "source_location": "L55",
+      "weight": 1.0
+    }
+  ]
+}

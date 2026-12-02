@@ -1,0 +1,446 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent",
+      "label": "\"AnalyticsBotMessageEvent\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent",
+      "label": "\"AnalyticsContactEvent\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L42"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent",
+      "label": "\"AnalyticsConversationEvent\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L59"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent",
+      "label": "\"AnalyticsMessageEvent\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L73"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent_workspaceid_occurredat_idx",
+      "label": "AnalyticsBotMessageEvent_workspaceId_occurredAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L89"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent_workspaceid_aiprovider_occurredat_idx",
+      "label": "AnalyticsBotMessageEvent_workspaceId_aiProvider_occurredAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L90"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent_workspaceid_hasresponse_result_occurredat_idx",
+      "label": "AnalyticsBotMessageEvent_workspaceId_hasResponse_result_occurredAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L91"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_occurredat_eventtype_idx",
+      "label": "AnalyticsContactEvent_workspaceId_occurredAt_eventType_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L92"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_eventtype_occurredat_idx",
+      "label": "AnalyticsContactEvent_workspaceId_eventType_occurredAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L93"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_adminid_occurredat_idx",
+      "label": "AnalyticsContactEvent_workspaceId_adminId_occurredAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L94"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent_workspaceid_occurredat_eventtype_idx",
+      "label": "AnalyticsConversationEvent_workspaceId_occurredAt_eventType_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L95"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent_workspaceid_toassignee_occurredat_idx",
+      "label": "AnalyticsConversationEvent_workspaceId_toAssignee_occurredAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L96"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_occurredat_eventtype_idx",
+      "label": "AnalyticsMessageEvent_workspaceId_occurredAt_eventType_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L97"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_eventtype_occurredat_idx",
+      "label": "AnalyticsMessageEvent_workspaceId_eventType_occurredAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L98"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_adminid_occurredat_idx",
+      "label": "AnalyticsMessageEvent_workspaceId_adminId_occurredAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L99"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_sendertype_occurredat_idx",
+      "label": "AnalyticsMessageEvent_workspaceId_senderType_occurredAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L100"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_eventtype_occurredat_covering_idx",
+      "label": "AnalyticsContactEvent_workspaceId_eventType_occurredAt_covering_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L109"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent_workspaceid_occurredat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent_workspaceid_occurredat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent_workspaceid_aiprovider_occurredat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent_workspaceid_aiprovider_occurredat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent_workspaceid_hasresponse_result_occurredat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent_workspaceid_hasresponse_result_occurredat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_occurredat_eventtype_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_occurredat_eventtype_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_eventtype_occurredat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_eventtype_occurredat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_adminid_occurredat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_adminid_occurredat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent_workspaceid_occurredat_eventtype_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent_workspaceid_occurredat_eventtype_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent_workspaceid_toassignee_occurredat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent_workspaceid_toassignee_occurredat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_occurredat_eventtype_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_occurredat_eventtype_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_eventtype_occurredat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_eventtype_occurredat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_adminid_occurredat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_adminid_occurredat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_sendertype_occurredat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent_workspaceid_sendertype_occurredat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsbotmessageevent",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsconversationevent",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticsmessageevent",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_eventtype_occurredat_covering_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent_workspaceid_eventtype_occurredat_covering_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260517074023_migrate_analytics_to_timescaledb_table_migration_analyticscontactevent",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260517074023_migrate_analytics_to_timescaledb_table/migration.sql",
+      "source_location": "L109",
+      "weight": 1.0
+    }
+  ]
+}

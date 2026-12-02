@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "packages_utils_readme_utils",
+      "label": "@chatbotx.io/utils",
+      "file_type": "document",
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_utils_readme_zero_internal_deps",
+      "label": "Zero internal workspace dependencies rule",
+      "file_type": "rationale",
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_utils_readme_channeltype_enum",
+      "label": "ChannelType / CHANNEL_CAPABILITIES enum",
+      "file_type": "code",
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_utils_readme_customfieldtype_enum",
+      "label": "CustomFieldType enum",
+      "file_type": "code",
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_utils_readme_circular_dep_avoidance",
+      "label": "Avoid database to flow-config circular dependency",
+      "file_type": "rationale",
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "packages_utils_readme_utils",
+      "target": "packages_utils_readme_zero_internal_deps",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_utils_readme_utils",
+      "target": "packages_utils_readme_channeltype_enum",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_utils_readme_utils",
+      "target": "packages_utils_readme_customfieldtype_enum",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_utils_readme_circular_dep_avoidance",
+      "target": "packages_utils_readme_channeltype_enum",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_utils_readme_circular_dep_avoidance",
+      "target": "packages_utils_readme_customfieldtype_enum",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/utils/README.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

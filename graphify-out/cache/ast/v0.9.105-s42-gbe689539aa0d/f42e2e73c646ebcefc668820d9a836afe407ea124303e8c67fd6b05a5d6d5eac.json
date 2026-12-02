@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260707061000_backfill_contact_inbox_source_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260707061000_backfill_contact_inbox_source/migration.sql",
+      "source_location": null
+    }
+  ],
+  "edges": []
+}

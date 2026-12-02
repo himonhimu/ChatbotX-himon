@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "docs_tech_stack",
+      "label": "Tech stack doc",
+      "file_type": "document",
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tech_stack_drizzle_postgres",
+      "label": "Drizzle ORM + PostgreSQL + pgvector",
+      "file_type": "concept",
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tech_stack_orpc",
+      "label": "oRPC API layer",
+      "file_type": "concept",
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tech_stack_bullmq_redis",
+      "label": "BullMQ on Redis/Dragonfly + Kafka",
+      "file_type": "concept",
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tech_stack_realtime",
+      "label": "Realtime server (apps/realtime)",
+      "file_type": "concept",
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_tech_stack",
+      "target": "docs_tech_stack_drizzle_postgres",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tech_stack",
+      "target": "docs_tech_stack_orpc",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tech_stack",
+      "target": "docs_tech_stack_bullmq_redis",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tech_stack",
+      "target": "docs_tech_stack_realtime",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tech_stack",
+      "target": "docs_push_notifications_expo_push_service",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tech-stack.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

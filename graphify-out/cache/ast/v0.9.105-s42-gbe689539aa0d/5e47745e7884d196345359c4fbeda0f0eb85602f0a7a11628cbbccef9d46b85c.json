@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260818081114_add_template_install_folder_and_autoupdate_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260818081114_add_template_install_folder_and_autoupdate/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "template",
+      "label": "\"Template\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260818081114_add_template_install_folder_and_autoupdate/migration.sql"
+    },
+    {
+      "id": "templateinstallation",
+      "label": "\"TemplateInstallation\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260818081114_add_template_install_folder_and_autoupdate/migration.sql"
+    },
+    {
+      "id": "folder",
+      "label": "\"Folder\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260818081114_add_template_install_folder_and_autoupdate/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "templateinstallation",
+      "target": "folder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260818081114_add_template_install_folder_and_autoupdate/migration.sql",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ]
+}

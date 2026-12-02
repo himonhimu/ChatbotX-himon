@@ -1,0 +1,73 @@
+{
+  "nodes": [
+    {
+      "id": "omp_commands_review_diff",
+      "label": "/review-diff command (round 1)",
+      "file_type": "document",
+      "source_file": ".omp/commands/review-diff.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "omp_commands_review_findings_file",
+      "label": "review-findings.md findings table",
+      "file_type": "concept",
+      "source_file": ".omp/commands/review-diff.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "omp_commands_review_diff",
+      "target": "omp_commands_review_findings_file",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".omp/commands/review-diff.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "omp_commands_review_diff",
+      "target": "github_copilot_instructions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".omp/commands/review-diff.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "omp_commands_review_diff",
+      "target": "agents_data_access_chain",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".omp/commands/review-diff.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "three_round_review_workflow",
+      "label": "Review, fix, re-review workflow",
+      "nodes": [
+        "omp_commands_review_diff",
+        "omp_commands_fix_findings",
+        "omp_commands_review_fixes"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".omp/commands/review-diff.md"
+    }
+  ]
+}

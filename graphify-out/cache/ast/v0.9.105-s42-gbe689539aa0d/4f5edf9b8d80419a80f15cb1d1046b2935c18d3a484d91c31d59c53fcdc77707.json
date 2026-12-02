@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260818130926_add_default_reply_frequency_to_workspace_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260818130926_add_default_reply_frequency_to_workspace/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260818130926_add_default_reply_frequency_to_workspace/migration.sql"
+    }
+  ],
+  "edges": []
+}

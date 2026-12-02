@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260727145920_add_whatsapp_phone_number_unique_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260727145920_add_whatsapp_phone_number_unique/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260727145920_add_whatsapp_phone_number_unique_migration_integrationwhatsapp_phonenumberid_key",
+      "label": "IntegrationWhatsapp_phoneNumberId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260727145920_add_whatsapp_phone_number_unique/migration.sql",
+      "source_location": "L26"
+    },
+    {
+      "id": "integrationwhatsapp",
+      "label": "\"IntegrationWhatsapp\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260727145920_add_whatsapp_phone_number_unique/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260727145920_add_whatsapp_phone_number_unique_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260727145920_add_whatsapp_phone_number_unique_migration_integrationwhatsapp_phonenumberid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260727145920_add_whatsapp_phone_number_unique/migration.sql",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260727145920_add_whatsapp_phone_number_unique_migration_integrationwhatsapp_phonenumberid_key",
+      "target": "integrationwhatsapp",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260727145920_add_whatsapp_phone_number_unique/migration.sql",
+      "source_location": "L26",
+      "weight": 1.0
+    }
+  ]
+}

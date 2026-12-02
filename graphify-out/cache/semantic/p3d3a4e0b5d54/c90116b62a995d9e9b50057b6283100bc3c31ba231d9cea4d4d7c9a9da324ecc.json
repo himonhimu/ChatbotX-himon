@@ -1,0 +1,233 @@
+{
+  "nodes": [
+    {
+      "id": "docs_fb_comment_automation",
+      "label": "FB & IG comment automation doc",
+      "file_type": "document",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_tables",
+      "label": "FBCommentAutomation / Reply / Event tables",
+      "file_type": "concept",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_processcommentautomation",
+      "label": "processCommentAutomation",
+      "file_type": "code",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_receivecomment",
+      "label": "receiveComment",
+      "file_type": "code",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_iscommentreply",
+      "label": "isCommentReply / normalizePostId (composite FB ids)",
+      "file_type": "code",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_processcommentaireply",
+      "label": "processCommentAIReply / generateAIReplyText",
+      "file_type": "code",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_private_reply_senders",
+      "label": "PRIVATE_REPLY_TEXT_SENDERS",
+      "file_type": "code",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_commentanchor",
+      "label": "commentAnchor (public vs private reply channel)",
+      "file_type": "concept",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_flow_conversation_routing",
+      "label": "Private flow reply must run on DM conversation",
+      "file_type": "rationale",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_ig_fb_private_reply_page_node",
+      "label": "Instagram-via-Facebook private replies post to Page node",
+      "file_type": "rationale",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_fb_comment_automation_analytics",
+      "label": "Comment automation analytics (FBCommentAutomationEvent)",
+      "file_type": "concept",
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_fb_comment_automation",
+      "target": "docs_fb_comment_automation_tables",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_fb_comment_automation_receivecomment",
+      "target": "docs_fb_comment_automation_processcommentautomation",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_fb_comment_automation_processcommentautomation",
+      "target": "docs_fb_comment_automation_iscommentreply",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_fb_comment_automation_processcommentautomation",
+      "target": "docs_fb_comment_automation_private_reply_senders",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_fb_comment_automation_processcommentautomation",
+      "target": "docs_fb_comment_automation_processcommentaireply",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_fb_comment_automation_processcommentautomation",
+      "target": "docs_fb_comment_automation_commentanchor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_fb_comment_automation_flow_conversation_routing",
+      "target": "docs_fb_comment_automation_commentanchor",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_fb_comment_automation_ig_fb_private_reply_page_node",
+      "target": "docs_fb_comment_automation_private_reply_senders",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_fb_comment_automation_analytics",
+      "target": "docs_fb_comment_automation_tables",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/fb-comment-automation.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "comment_automation_pipeline",
+      "label": "Comment automation reply pipeline",
+      "nodes": [
+        "docs_fb_comment_automation_receivecomment",
+        "docs_fb_comment_automation_processcommentautomation",
+        "docs_fb_comment_automation_processcommentaireply",
+        "docs_fb_comment_automation_private_reply_senders"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "docs/fb-comment-automation.md"
+    }
+  ]
+}

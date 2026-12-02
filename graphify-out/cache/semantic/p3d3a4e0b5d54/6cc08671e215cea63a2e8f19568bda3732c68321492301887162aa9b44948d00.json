@@ -1,0 +1,431 @@
+{
+  "nodes": [
+    {
+      "id": "docs_developer_workspace_api_tokens",
+      "label": "Workspace API tokens doc",
+      "file_type": "document",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_workspaceapitoken",
+      "label": "WorkspaceApiToken table (hash-only storage)",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scopes",
+      "label": "Token scopes allow-list (workspaceApiTokenScopes)",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_tokenauth_middleware",
+      "label": "workspaceTokenAuthMidddleware",
+      "file_type": "code",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_authapiforscope",
+      "label": "workspaceTokenAuthAPIForScope",
+      "file_type": "code",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_default_token",
+      "label": "Default token and {{api_key}}",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_credentials_module",
+      "label": "business workspace-api-token credentials module (generate/hash)",
+      "file_type": "code",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scope_contacts",
+      "label": "Contacts scope (messages split to inbox/automation)",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scope_automation",
+      "label": "Automation scope (flows, triggers, keywords, comments, questionnaires)",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scope_appointments",
+      "label": "Appointments scope",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scope_inbox",
+      "label": "Inbox scope",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scope_broadcasts",
+      "label": "Broadcasts scope (broadcasts, sequences, email topics, templates)",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scope_media",
+      "label": "Media scope (presigned upload handshake)",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scope_channels",
+      "label": "Channels scope",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scope_minigames",
+      "label": "Minigames scope",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_scope_ads",
+      "label": "Ads scope",
+      "file_type": "concept",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_developer_workspace_api_tokens_no_member_permissions",
+      "label": "Token APIs authenticate workspace not member (no PII masking)",
+      "file_type": "rationale",
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_ads",
+      "target": "docs_ads_conversion_tracking_adsconversionrule",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_contacts",
+      "target": "docs_contact_scan",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens",
+      "target": "docs_developer_workspace_api_tokens_workspaceapitoken",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_workspaceapitoken",
+      "target": "docs_developer_workspace_api_tokens_credentials_module",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_tokenauth_middleware",
+      "target": "docs_developer_workspace_api_tokens_credentials_module",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_authapiforscope",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_authapiforscope",
+      "target": "docs_developer_workspace_api_tokens_tokenauth_middleware",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_default_token",
+      "target": "docs_developer_workspace_api_tokens_workspaceapitoken",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_no_member_permissions",
+      "target": "docs_developer_workspace_api_tokens_tokenauth_middleware",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_contacts",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_automation",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_appointments",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_inbox",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_broadcasts",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_media",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_channels",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_minigames",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_ads",
+      "target": "docs_developer_workspace_api_tokens_scopes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_automation",
+      "target": "docs_fb_comment_automation_tables",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_automation",
+      "target": "docs_flows",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens_scope_channels",
+      "target": "docs_tenancy_channel_visibility",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_developer_workspace_api_tokens",
+      "target": "docs_developer_workspace_permission_guards",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/developer/workspace-api-tokens.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "workspace_token_scope_family",
+      "label": "Workspace API token resource scopes",
+      "nodes": [
+        "docs_developer_workspace_api_tokens_scope_contacts",
+        "docs_developer_workspace_api_tokens_scope_automation",
+        "docs_developer_workspace_api_tokens_scope_inbox",
+        "docs_developer_workspace_api_tokens_scope_broadcasts",
+        "docs_developer_workspace_api_tokens_scope_channels",
+        "docs_developer_workspace_api_tokens_scope_ads"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "docs/developer/workspace-api-tokens.md"
+    }
+  ]
+}

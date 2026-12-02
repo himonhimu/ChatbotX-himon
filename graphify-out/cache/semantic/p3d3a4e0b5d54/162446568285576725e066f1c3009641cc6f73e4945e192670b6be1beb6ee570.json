@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "id": "apps_builder_public_mini_game_scratch_off_button_image",
+      "label": "Scratch-off button: blue 'SCRATCH ALL' button with yellow rim",
+      "file_type": "image",
+      "source_file": "apps/builder/public/mini-game/scratch-off/button.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "apps_builder_public_mini_game_scratch_off_button_image",
+      "target": "minigame_scratch_off",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "apps/builder/public/mini-game/scratch-off/button.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

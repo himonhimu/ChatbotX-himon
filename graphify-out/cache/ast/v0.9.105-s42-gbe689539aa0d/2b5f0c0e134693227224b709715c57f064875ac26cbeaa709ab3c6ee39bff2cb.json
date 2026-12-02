@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260503021425_delete_greeting_message_column_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260503021425_delete_greeting_message_column/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "integrationmessenger",
+      "label": "\"IntegrationMessenger\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260503021425_delete_greeting_message_column/migration.sql"
+    }
+  ],
+  "edges": []
+}

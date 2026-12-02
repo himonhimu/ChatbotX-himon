@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260522091003_change_platform_logo_field_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260522091003_change_platform_logo_field/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "platformsetting",
+      "label": "\"PlatformSetting\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260522091003_change_platform_logo_field/migration.sql"
+    }
+  ],
+  "edges": []
+}

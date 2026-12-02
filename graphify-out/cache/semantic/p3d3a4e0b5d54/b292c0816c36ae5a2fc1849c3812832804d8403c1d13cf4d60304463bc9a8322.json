@@ -1,0 +1,292 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_integration_channel_skill",
+      "label": "Integration Channel Development skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_integration_channel_skill_precreation",
+      "label": "Pre-creation confirmation (name, auth fields, platform credentials)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_integration_channel_skill_integration_definition",
+      "label": "IntegrationDefinition contract (@chatbotx.io/sdk)",
+      "file_type": "code",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_integration_channel_skill_phases",
+      "label": "Four-phase new channel plan (package, database, registration, builder)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_integration_channel_skill_webhook_flow",
+      "label": "Webhook flow (platform -> builder route -> BullMQ -> worker)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_integration_channel_skill_inbox_disconnect",
+      "label": "Channel delete service must call inboxService.disconnect in same transaction",
+      "file_type": "rationale",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_integration_channel_skill_channel_capabilities",
+      "label": "CHANNEL_CAPABILITIES and requireVisibleChannel gate",
+      "file_type": "code",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_integration_channel_skill_broker_host",
+      "label": "White-label webhook URLs on broker host",
+      "file_type": "rationale",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_integration_channel_skill_multi_account_picker",
+      "label": "Multi-account picker (channel-connect feature, CONNECT_CHANNEL_REGISTRY)",
+      "file_type": "code",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_integration_channel_skill_comment_handler",
+      "label": "Comment handler pattern (sendComment, hide, like, delete)",
+      "file_type": "code",
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_chatbotx_basecode_skill_channeltype_cascade",
+      "target": "_agents_skills_integration_channel_skill_phases",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_phases",
+      "target": "_agents_skills_drizzle_database_skill_relations_two_edits",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_phases",
+      "target": "_agents_skills_drizzle_database_skill_schema_registration",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_comment_handler",
+      "target": "_agents_skills_fb_comment_automation_skill_process_comment_automation",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill",
+      "target": "_agents_skills_integration_channel_skill_precreation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill",
+      "target": "_agents_skills_integration_channel_skill_phases",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill",
+      "target": "_agents_skills_integration_channel_skill_webhook_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_phases",
+      "target": "_agents_skills_integration_channel_skill_integration_definition",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_phases",
+      "target": "_agents_skills_integration_channel_skill_channel_capabilities",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_phases",
+      "target": "_agents_skills_integration_channel_skill_inbox_disconnect",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_phases",
+      "target": "_agents_skills_turborepo_workflow_skill_new_package",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_phases",
+      "target": "_agents_skills_feature_scaffold_skill",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_webhook_flow",
+      "target": "_agents_skills_worker_development_skill_queue_names",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_broker_host",
+      "target": "_agents_skills_integration_channel_skill_webhook_flow",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill_multi_account_picker",
+      "target": "_agents_skills_orpc_api_skill_auth_stacks",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_integration_channel_skill",
+      "target": "_agents_rules_data_access",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/integration-channel/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "new_channel_registration_cascade",
+      "label": "New channel registration cascade (enum, schema, relations, builder UI)",
+      "nodes": [
+        "_agents_skills_integration_channel_skill_phases",
+        "_agents_skills_chatbotx_basecode_skill_channeltype_cascade",
+        "_agents_skills_drizzle_database_skill_relations_two_edits",
+        "_agents_skills_integration_channel_skill_channel_capabilities"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": ".agents/skills/integration-channel/SKILL.md"
+    }
+  ]
+}

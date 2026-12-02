@@ -1,0 +1,133 @@
+{
+  "nodes": [
+    {
+      "id": "packages_vitest_config_readme_vitestconfig",
+      "label": "@chatbotx.io/vitest-config",
+      "file_type": "document",
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_vitest_config_readme_presets",
+      "label": "Vitest presets (node, react, nextjs)",
+      "file_type": "concept",
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_vitest_config_readme_msw_server",
+      "label": "Shared MSW server (onUnhandledRequest error)",
+      "file_type": "concept",
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_vitest_config_readme_test_handlers",
+      "label": "Per-integration ./test-handlers exports",
+      "file_type": "concept",
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_vitest_config_readme_coverage_thresholds",
+      "label": "80% coverage thresholds",
+      "file_type": "concept",
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_vitest_config_readme_database_side_effects",
+      "label": "Database client import side-effects (mock or env default)",
+      "file_type": "concept",
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "packages_vitest_config_readme_vitestconfig",
+      "target": "packages_vitest_config_readme_presets",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_vitest_config_readme_vitestconfig",
+      "target": "packages_vitest_config_readme_msw_server",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_vitest_config_readme_msw_server",
+      "target": "packages_vitest_config_readme_test_handlers",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_vitest_config_readme_vitestconfig",
+      "target": "packages_vitest_config_readme_coverage_thresholds",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_vitest_config_readme_vitestconfig",
+      "target": "packages_vitest_config_readme_database_side_effects",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_vitest_config_readme_test_handlers",
+      "target": "integrations_instagram_facebook_readme_integration",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.2,
+      "source_file": "packages/vitest-config/README.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

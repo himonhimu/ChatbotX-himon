@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "apps_builder_public_mini_game_jackpot_symbols_symbol_red_seven_image",
+      "label": "Jackpot symbol: red number 7 with gold rim (duplicate of symbol-7)",
+      "file_type": "image",
+      "source_file": "apps/builder/public/mini-game/jackpot/symbols/symbol-red-seven.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "apps_builder_public_mini_game_jackpot_symbols_symbol_red_seven_image",
+      "target": "minigame_jackpot",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "apps/builder/public/mini-game/jackpot/symbols/symbol-red-seven.svg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_builder_public_mini_game_jackpot_symbols_symbol_red_seven_image",
+      "target": "apps_builder_public_mini_game_jackpot_symbols_symbol_7_image",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "apps/builder/public/mini-game/jackpot/symbols/symbol-red-seven.svg",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

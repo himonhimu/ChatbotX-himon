@@ -1,0 +1,36 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260818153651_coexist_ai_reads_synced_history_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260818153651_coexist-ai-reads-synced-history/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "integrationinstagram",
+      "label": "\"IntegrationInstagram\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260818153651_coexist-ai-reads-synced-history/migration.sql"
+    },
+    {
+      "id": "integrationmessenger",
+      "label": "\"IntegrationMessenger\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260818153651_coexist-ai-reads-synced-history/migration.sql"
+    },
+    {
+      "id": "integrationwhatsapp",
+      "label": "\"IntegrationWhatsapp\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260818153651_coexist-ai-reads-synced-history/migration.sql"
+    }
+  ],
+  "edges": []
+}

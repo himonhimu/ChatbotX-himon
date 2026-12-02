@@ -1,0 +1,196 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_contact_filter_skill",
+      "label": "Contact Filter skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_contact_filter_skill_field_definitions",
+      "label": "CONTACT_FILTER_FIELD_DEFINITIONS single source",
+      "file_type": "code",
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_contact_filter_skill_operator_rules",
+      "label": "STATIC_OPERATOR_RULES and staticFieldRules (two sources in sync)",
+      "file_type": "code",
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_contact_filter_skill_build_condition_where",
+      "label": "buildConditionWhere (per-field SQL dispatch)",
+      "file_type": "code",
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_contact_filter_skill_null_negation",
+      "label": "NULL / negation three-valued logic",
+      "file_type": "concept",
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_contact_filter_skill_relation_exists",
+      "label": "Relation fields as correlated RAW EXISTS subqueries",
+      "file_type": "concept",
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_contact_filter_skill_exclude_fields",
+      "label": "excludeFields per-context hiding",
+      "file_type": "concept",
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_contact_filter_skill_24h_window",
+      "label": "contactInboxInteractedWithin24hSQL shared 24h predicate",
+      "file_type": "code",
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_contact_filter_skill_no_forced_conditions",
+      "label": "No forced/default condition injection; enforce in backend query",
+      "file_type": "rationale",
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_contact_filter_skill",
+      "target": "_agents_skills_contact_filter_skill_field_definitions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_contact_filter_skill_field_definitions",
+      "target": "_agents_skills_contact_filter_skill_operator_rules",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_contact_filter_skill_field_definitions",
+      "target": "_agents_skills_contact_filter_skill_build_condition_where",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_contact_filter_skill_build_condition_where",
+      "target": "_agents_skills_contact_filter_skill_null_negation",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_contact_filter_skill_build_condition_where",
+      "target": "_agents_skills_contact_filter_skill_relation_exists",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_contact_filter_skill_build_condition_where",
+      "target": "_agents_skills_contact_filter_skill_24h_window",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_contact_filter_skill_no_forced_conditions",
+      "target": "_agents_skills_contact_filter_skill_24h_window",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_contact_filter_skill_exclude_fields",
+      "target": "_agents_skills_contact_filter_skill_field_definitions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_contact_filter_skill",
+      "target": "_agents_rules_data_access",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/contact-filter/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

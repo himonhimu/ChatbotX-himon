@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260903042613_add_meta_capi_event_action_source_content_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260903042613_add_meta_capi_event_action_source_content/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "metacapievent",
+      "label": "\"MetaCapiEvent\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260903042613_add_meta_capi_event_action_source_content/migration.sql"
+    }
+  ],
+  "edges": []
+}

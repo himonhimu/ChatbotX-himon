@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260716180335_add_follow_up_active_smart_delay_key_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260716180335_add_follow_up_active_smart_delay_key/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260716180335_add_follow_up_active_smart_delay_key_migration_contactonsmartdelay_followup_active_key",
+      "label": "ContactOnSmartDelay_followUp_active_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260716180335_add_follow_up_active_smart_delay_key/migration.sql",
+      "source_location": "L10"
+    },
+    {
+      "id": "contactonsmartdelay",
+      "label": "\"ContactOnSmartDelay\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260716180335_add_follow_up_active_smart_delay_key/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260716180335_add_follow_up_active_smart_delay_key_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260716180335_add_follow_up_active_smart_delay_key_migration_contactonsmartdelay_followup_active_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260716180335_add_follow_up_active_smart_delay_key/migration.sql",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260716180335_add_follow_up_active_smart_delay_key_migration_contactonsmartdelay_followup_active_key",
+      "target": "contactonsmartdelay",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260716180335_add_follow_up_active_smart_delay_key/migration.sql",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_rules_data_access",
+      "label": "Data Access Layer Rule",
+      "file_type": "document",
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_rules_data_access_service_chain",
+      "label": "action/API handler -> service -> repository -> DB chain",
+      "file_type": "rationale",
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_rules_data_access_query_file_contract",
+      "label": ".query.ts file contract (thin request adapter)",
+      "file_type": "rationale",
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_rules_data_access_shared_service_method",
+      "label": "Public API and private paths share one service method",
+      "file_type": "rationale",
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_rules_data_access_pure_read_exception",
+      "label": "Pure-read repository-from-app-layer exception",
+      "file_type": "concept",
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_rules_data_access",
+      "target": "_agents_rules_data_access_service_chain",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_rules_data_access",
+      "target": "_agents_rules_data_access_query_file_contract",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_rules_data_access",
+      "target": "_agents_rules_data_access_shared_service_method",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_rules_data_access_pure_read_exception",
+      "target": "_agents_rules_data_access_service_chain",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_rules_data_access_query_file_contract",
+      "target": "_agents_rules_data_access_service_chain",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/data-access.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "data_access_chain_docs",
+      "label": "Documents defining the service/repository data-access chain",
+      "nodes": [
+        "_agents_rules_data_access",
+        "_agents_skills_business_data_access_skill",
+        "_agents_skills_orpc_api_skill",
+        "_agents_skills_feature_scaffold_skill"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": ".agents/rules/data-access.md"
+    }
+  ]
+}

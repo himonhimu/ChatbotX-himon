@@ -1,0 +1,1277 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_version",
+      "label": "version",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_exports",
+      "label": "exports",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_exports_schemas",
+      "label": "./schemas",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_exports_components",
+      "label": "./components/*",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_exports_routes",
+      "label": "./routes",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_exports_provider_analysis_store_context",
+      "label": "./provider/analysis-store-context",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_exports_provider_analysis_store",
+      "label": "./provider/analysis-store",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_exports_provider_analytics_api_context",
+      "label": "./provider/analytics-api-context",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_analytics",
+      "label": "@chatbotx.io/analytics@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "ref_chatbotx_io_analytics",
+      "label": "@chatbotx.io/analytics",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_database",
+      "label": "@chatbotx.io/database@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "ref_chatbotx_io_database",
+      "label": "@chatbotx.io/database",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_logger",
+      "label": "@chatbotx.io/logger@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "ref_chatbotx_io_logger",
+      "label": "@chatbotx.io/logger",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_redis",
+      "label": "@chatbotx.io/redis@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "ref_chatbotx_io_redis",
+      "label": "@chatbotx.io/redis",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_ui",
+      "label": "@chatbotx.io/ui@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "ref_chatbotx_io_ui",
+      "label": "@chatbotx.io/ui",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_hookform_resolvers",
+      "label": "@hookform/resolvers@^5.2.2",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "ref_hookform_resolvers",
+      "label": "@hookform/resolvers",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_orpc_client",
+      "label": "@orpc/client@^1.14.0",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "ref_orpc_client",
+      "label": "@orpc/client",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_orpc_server",
+      "label": "@orpc/server@^1.14.0",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "ref_orpc_server",
+      "label": "@orpc/server",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_t3_oss_env_nextjs",
+      "label": "@t3-oss/env-nextjs@^0.13.11",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "ref_t3_oss_env_nextjs",
+      "label": "@t3-oss/env-nextjs",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_date_fns",
+      "label": "date-fns@^4.1.0",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "ref_date_fns",
+      "label": "date-fns",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_lucide_react",
+      "label": "lucide-react@^1.14.0",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "ref_lucide_react",
+      "label": "lucide-react",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_next_intl",
+      "label": "next-intl@^4.11.0",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "ref_next_intl",
+      "label": "next-intl",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_react",
+      "label": "react@19.2.5",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "ref_react",
+      "label": "react",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_react_hook_form",
+      "label": "react-hook-form@^7.74.0",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "ref_react_hook_form",
+      "label": "react-hook-form",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_zod",
+      "label": "zod@^4.3.6",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "ref_zod",
+      "label": "zod",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_dependencies_zustand",
+      "label": "zustand@^5.0.12",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "ref_zustand",
+      "label": "zustand",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "ref_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_chatbotx_io_vitest_config",
+      "label": "@chatbotx.io/vitest-config@workspace:*",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "ref_chatbotx_io_vitest_config",
+      "label": "@chatbotx.io/vitest-config",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_types_node",
+      "label": "@types/node@^24.10.1",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "ref_types_node",
+      "label": "@types/node",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_types_react",
+      "label": "@types/react@19.2.14",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "ref_types_react",
+      "label": "@types/react",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_types_react_dom",
+      "label": "@types/react-dom@19.2.3",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "ref_types_react_dom",
+      "label": "@types/react-dom",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_react_dom",
+      "label": "react-dom@19.2.5",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "ref_react_dom",
+      "label": "react-dom",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_tsx",
+      "label": "tsx@^4.23.0",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "ref_tsx",
+      "label": "tsx",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_vitest",
+      "label": "vitest@^4.1.0",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "ref_vitest",
+      "label": "vitest",
+      "file_type": "concept",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_scripts",
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_scripts_check_types",
+      "label": "check-types",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L43"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_scripts_test",
+      "label": "test",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L44"
+    },
+    {
+      "id": "$graphify-root$_packages_analytics_nextjs_package_scripts_test_watch",
+      "label": "test:watch",
+      "file_type": "code",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_exports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_exports",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_exports_schemas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_exports",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_exports_components",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_exports",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_exports_routes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_exports",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_exports_provider_analysis_store_context",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_exports",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_exports_provider_analysis_store",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_exports",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_exports_provider_analytics_api_context",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_analytics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_chatbotx_io_analytics",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_analytics",
+      "target": "ref_chatbotx_io_analytics",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_database",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_chatbotx_io_database",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_database",
+      "target": "ref_chatbotx_io_database",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_logger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_chatbotx_io_logger",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_logger",
+      "target": "ref_chatbotx_io_logger",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_redis",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_chatbotx_io_redis",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_redis",
+      "target": "ref_chatbotx_io_redis",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_ui",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_chatbotx_io_ui",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_chatbotx_io_ui",
+      "target": "ref_chatbotx_io_ui",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_hookform_resolvers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_hookform_resolvers",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_hookform_resolvers",
+      "target": "ref_hookform_resolvers",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_orpc_client",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_orpc_client",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_orpc_client",
+      "target": "ref_orpc_client",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_orpc_server",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_orpc_server",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_orpc_server",
+      "target": "ref_orpc_server",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_t3_oss_env_nextjs",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_t3_oss_env_nextjs",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_t3_oss_env_nextjs",
+      "target": "ref_t3_oss_env_nextjs",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_date_fns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_date_fns",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_date_fns",
+      "target": "ref_date_fns",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_lucide_react",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_lucide_react",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_lucide_react",
+      "target": "ref_lucide_react",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_next_intl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_next_intl",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_next_intl",
+      "target": "ref_next_intl",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_react",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_react",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_react",
+      "target": "ref_react",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_react_hook_form",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_react_hook_form",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L28",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_react_hook_form",
+      "target": "ref_react_hook_form",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_zod",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_zod",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L29",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_zod",
+      "target": "ref_zod",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_dependencies_zustand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_zustand",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_dependencies_zustand",
+      "target": "ref_zustand",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_chatbotx_io_typescript_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_chatbotx_io_typescript_config",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_chatbotx_io_vitest_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_chatbotx_io_vitest_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L34",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_chatbotx_io_vitest_config",
+      "target": "ref_chatbotx_io_vitest_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_types_node",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_types_node",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L35",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_types_node",
+      "target": "ref_types_node",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_types_react",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_types_react",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L36",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_types_react",
+      "target": "ref_types_react",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_types_react_dom",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_types_react_dom",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L37",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_types_react_dom",
+      "target": "ref_types_react_dom",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_react_dom",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_react_dom",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L38",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_react_dom",
+      "target": "ref_react_dom",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_tsx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_tsx",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L39",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_tsx",
+      "target": "ref_tsx",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_vitest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "ref_vitest",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L40",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_devdependencies_vitest",
+      "target": "ref_vitest",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_json",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_scripts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_scripts",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_scripts_check_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_scripts",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_scripts_test",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_analytics_nextjs_package_scripts",
+      "target": "$graphify-root$_packages_analytics_nextjs_package_scripts_test_watch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/analytics-nextjs/package.json",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ]
+}

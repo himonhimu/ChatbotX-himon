@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260816085646_audit_log_where_and_index_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260816085646_audit_log_where_and_index/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "auditlog",
+      "label": "\"AuditLog\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260816085646_audit_log_where_and_index/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260816085646_audit_log_where_and_index_migration_auditlog_workspaceid_createdat_id_idx",
+      "label": "AuditLog_workspaceId_createdAt_id_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260816085646_audit_log_where_and_index/migration.sql",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260816085646_audit_log_where_and_index_migration_auditlog_workspaceid_userid_createdat_id_idx",
+      "label": "AuditLog_workspaceId_userId_createdAt_id_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260816085646_audit_log_where_and_index/migration.sql",
+      "source_location": "L5"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260816085646_audit_log_where_and_index_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260816085646_audit_log_where_and_index_migration_auditlog_workspaceid_createdat_id_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260816085646_audit_log_where_and_index/migration.sql",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260816085646_audit_log_where_and_index_migration_auditlog_workspaceid_createdat_id_idx",
+      "target": "auditlog",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260816085646_audit_log_where_and_index/migration.sql",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260816085646_audit_log_where_and_index_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260816085646_audit_log_where_and_index_migration_auditlog_workspaceid_userid_createdat_id_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260816085646_audit_log_where_and_index/migration.sql",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260816085646_audit_log_where_and_index_migration_auditlog_workspaceid_userid_createdat_id_idx",
+      "target": "auditlog",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260816085646_audit_log_where_and_index/migration.sql",
+      "source_location": "L5",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic",
+      "label": "\"EmailTopic\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic_workspaceid_name_key",
+      "label": "EmailTopic_workspaceId_name_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic_folderid_idx",
+      "label": "EmailTopic_folderId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L16"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260519075836_create_email_topic/migration.sql"
+    },
+    {
+      "id": "folder",
+      "label": "\"Folder\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260519075836_create_email_topic/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic_workspaceid_name_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic_workspaceid_name_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic_folderid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic_folderid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260519075836_create_email_topic_migration_emailtopic",
+      "target": "folder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260519075836_create_email_topic/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    }
+  ]
+}

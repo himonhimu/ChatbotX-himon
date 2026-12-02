@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_rules_no_dynamic_import",
+      "label": "Dynamic Imports Rule",
+      "file_type": "document",
+      "source_file": ".agents/rules/no-dynamic-import.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_rules_no_dynamic_import_tsdown_constraint",
+      "label": "No dynamic import() in tsdown-built code",
+      "file_type": "rationale",
+      "source_file": ".agents/rules/no-dynamic-import.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_rules_no_dynamic_import_builder_allowed",
+      "label": "Dynamic imports allowed in apps/builder (Next.js)",
+      "file_type": "concept",
+      "source_file": ".agents/rules/no-dynamic-import.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_rules_no_dynamic_import",
+      "target": "_agents_rules_no_dynamic_import_tsdown_constraint",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/no-dynamic-import.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_rules_no_dynamic_import",
+      "target": "_agents_rules_no_dynamic_import_builder_allowed",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/no-dynamic-import.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

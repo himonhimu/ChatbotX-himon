@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation",
+      "label": "\"FBCommentAutomation\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomationreply",
+      "label": "\"FBCommentAutomationReply\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation_workspaceid_idx",
+      "label": "FBCommentAutomation_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation_folderid_idx",
+      "label": "FBCommentAutomation_folderId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomationreply_dedup_idx",
+      "label": "FBCommentAutomationReply_dedup_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L37"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql"
+    },
+    {
+      "id": "folder",
+      "label": "\"Folder\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql"
+    },
+    {
+      "id": "contact",
+      "label": "\"Contact\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomationreply",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation_folderid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation_folderid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomationreply_dedup_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomationreply_dedup_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomationreply",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation",
+      "target": "folder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomationreply",
+      "target": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomationreply",
+      "target": "contact",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260706022151_add_fb_comment_automations_table_migration_fbcommentautomationreply",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260706022151_add_fb_comment_automations_table/migration.sql",
+      "source_location": "L42",
+      "weight": 1.0
+    }
+  ]
+}

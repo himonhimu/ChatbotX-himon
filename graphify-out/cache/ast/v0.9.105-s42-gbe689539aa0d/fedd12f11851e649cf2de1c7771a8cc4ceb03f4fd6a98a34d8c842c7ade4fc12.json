@@ -1,0 +1,173 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_yml",
+      "label": "compose.base.yml",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_include",
+      "label": "include",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_services",
+      "label": "services",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_services_kafka_ui",
+      "label": "kafka-ui",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_image",
+      "label": "image",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_container_name",
+      "label": "container_name",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_depends_on",
+      "label": "depends_on",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_ports",
+      "label": "ports",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_environment",
+      "label": "environment",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_networks",
+      "label": "networks",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_restart",
+      "label": "restart",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L24"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_yml",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_include",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_yml",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_services",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_services",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_services_kafka_ui",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_services_kafka_ui",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_image",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_services_kafka_ui",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_container_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_services_kafka_ui",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_depends_on",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_services_kafka_ui",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_ports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_services_kafka_ui",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_environment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_services_kafka_ui",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_networks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_compose_base_services_kafka_ui",
+      "target": "$graphify-root$_packages_scheduler_docker_compose_base_kafka_ui_restart",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/compose.base.yml",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260413060000_drop_sequence_event_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260413060000_drop_sequence_event/migration.sql",
+      "source_location": null
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,163 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_security_review_skill",
+      "label": "Security Review skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_security_review_skill_tenant_isolation",
+      "label": "Tenant isolation via workspaceId scoping",
+      "file_type": "concept",
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_security_review_skill_member_permissions",
+      "label": "Workspace member permission enforcement (route guard, nav filter, data scope)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_security_review_skill_api_tokens",
+      "label": "Workspace API tokens hash-only storage",
+      "file_type": "concept",
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_security_review_skill_prompt_injection",
+      "label": "Prompt injection via untrusted channel content",
+      "file_type": "concept",
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_security_review_skill_permission_allowlist",
+      "label": "Tool permission allowlist hygiene (.claude/settings.local.json)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_security_review_skill",
+      "target": "_agents_skills_security_review_skill_tenant_isolation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_security_review_skill",
+      "target": "_agents_skills_security_review_skill_member_permissions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_security_review_skill",
+      "target": "_agents_skills_security_review_skill_api_tokens",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_security_review_skill",
+      "target": "_agents_skills_security_review_skill_prompt_injection",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_security_review_skill",
+      "target": "_agents_skills_security_review_skill_permission_allowlist",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_security_review_skill_tenant_isolation",
+      "target": "_agents_rules_data_access",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_security_review_skill_tenant_isolation",
+      "target": "_agents_skills_chatbotx_basecode_skill_triple_d_middleware",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_security_review_skill_member_permissions",
+      "target": "_agents_skills_business_data_access_skill_contact_service_list",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_security_review_skill_permission_allowlist",
+      "target": "_agents_rules_git_staging_rules",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": ".agents/skills/security-review/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

@@ -1,0 +1,168 @@
+{
+  "nodes": [
+    {
+      "id": "apps_mcp_server_readme_mcpserver",
+      "label": "ChatbotX MCP Server",
+      "file_type": "document",
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_mcp_server_readme_openapi_loader",
+      "label": "openapi-loader (spec to DynamicTool)",
+      "file_type": "code",
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_mcp_server_readme_public_spec",
+      "label": "public-spec.json OpenAPI endpoint",
+      "file_type": "concept",
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_mcp_server_readme_transports",
+      "label": "MCP transports (stdio, SSE, both)",
+      "file_type": "concept",
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_mcp_server_readme_token_resolution",
+      "label": "Token resolution order",
+      "file_type": "concept",
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_mcp_server_readme_generated_tools",
+      "label": "66 auto-generated MCP tools",
+      "file_type": "concept",
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "apps_mcp_server_readme_chatgpt_connector",
+      "label": "ChatGPT remote SSE connector",
+      "file_type": "concept",
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "apps_mcp_server_readme_mcpserver",
+      "target": "apps_mcp_server_readme_openapi_loader",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_mcp_server_readme_openapi_loader",
+      "target": "apps_mcp_server_readme_public_spec",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_mcp_server_readme_openapi_loader",
+      "target": "apps_mcp_server_readme_generated_tools",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_mcp_server_readme_mcpserver",
+      "target": "apps_mcp_server_readme_transports",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_mcp_server_readme_mcpserver",
+      "target": "apps_mcp_server_readme_token_resolution",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_mcp_server_readme_mcpserver",
+      "target": "apps_mcp_server_readme_chatgpt_connector",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "apps_mcp_server_readme_public_spec",
+      "target": "apps_cli_readme_openapi_generated_commands",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "apps/mcp-server/README.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "chatbotx_openapi_driven_surfaces",
+      "label": "Public OpenAPI spec drives CLI commands and MCP tools",
+      "nodes": [
+        "apps_mcp_server_readme_public_spec",
+        "apps_cli_readme_openapi_generated_commands",
+        "apps_mcp_server_readme_generated_tools"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "apps/mcp-server/README.md"
+    }
+  ]
+}

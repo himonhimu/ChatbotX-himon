@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260603000000_add_type_to_reflink_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260603000000_add_type_to_reflink/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "reflink",
+      "label": "\"Reflink\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260603000000_add_type_to_reflink/migration.sql"
+    }
+  ],
+  "edges": []
+}

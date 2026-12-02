@@ -1,0 +1,274 @@
+{
+  "nodes": [
+    {
+      "id": "docs_mac_counting",
+      "label": "MAC counting doc",
+      "file_type": "document",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_contactactivemonthly",
+      "label": "ContactActiveMonthly presence ledger",
+      "file_type": "concept",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_workspacemac",
+      "label": "WorkspaceMac rollup counter",
+      "file_type": "concept",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_contactactivehourly",
+      "label": "ContactActiveHourly analytics table",
+      "file_type": "concept",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_createnewcontactwithmac",
+      "label": "quotaEnforcementService.createNewContactWithMac (hard gate)",
+      "file_type": "code",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_mactrackingservice",
+      "label": "MacTrackingService (track, claimNewActiveContact)",
+      "file_type": "code",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_dedup_layers",
+      "label": "Four MAC dedup layers (Bloom, batch, PK conflict, RETURNING)",
+      "file_type": "concept",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_syncuserquota",
+      "label": "syncUserQuota cron (MAC reconcile)",
+      "file_type": "code",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_maintainmacpartitions",
+      "label": "maintainMacPartitions cron",
+      "file_type": "code",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_message_event_listener",
+      "label": "message:sent / message:received event listeners",
+      "file_type": "code",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_mac_counting_per_contactinbox_key",
+      "label": "MAC keyed per contactInbox not contact",
+      "file_type": "rationale",
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_mac_counting",
+      "target": "docs_mac_counting_contactactivemonthly",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_contactactivemonthly",
+      "target": "docs_mac_counting_workspacemac",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_createnewcontactwithmac",
+      "target": "docs_mac_counting_mactrackingservice",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_mactrackingservice",
+      "target": "docs_mac_counting_contactactivemonthly",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_mactrackingservice",
+      "target": "docs_mac_counting_contactactivehourly",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_message_event_listener",
+      "target": "docs_mac_counting_mactrackingservice",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_syncuserquota",
+      "target": "docs_mac_counting_contactactivemonthly",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_maintainmacpartitions",
+      "target": "docs_mac_counting_contactactivemonthly",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_dedup_layers",
+      "target": "docs_mac_counting_contactactivemonthly",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_per_contactinbox_key",
+      "target": "docs_mac_counting_contactactivemonthly",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_createnewcontactwithmac",
+      "target": "docs_tenancy_quotaenforcementservice",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting_syncuserquota",
+      "target": "docs_tenancy_syncuserquota",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_mac_counting",
+      "target": "docs_tenancy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/mac-counting.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "mac_counting_flow",
+      "label": "MAC counting pipeline",
+      "nodes": [
+        "docs_mac_counting_createnewcontactwithmac",
+        "docs_mac_counting_mactrackingservice",
+        "docs_mac_counting_contactactivemonthly",
+        "docs_mac_counting_workspacemac",
+        "docs_mac_counting_syncuserquota"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "docs/mac-counting.md"
+    }
+  ]
+}

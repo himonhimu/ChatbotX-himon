@@ -1,0 +1,77 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_docker_compose_yml",
+      "label": "docker-compose.yml",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/docker-compose.yml",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_docker_compose_include",
+      "label": "include",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/docker-compose.yml",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_docker_compose_networks",
+      "label": "networks",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/docker-compose.yml",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_docker_compose_networks_scheduler_network",
+      "label": "scheduler-network",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/docker-compose.yml",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_packages_scheduler_docker_docker_compose_scheduler_network_driver",
+      "label": "driver",
+      "file_type": "code",
+      "source_file": "packages/scheduler/docker/docker-compose.yml",
+      "source_location": "L6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_docker_compose_yml",
+      "target": "$graphify-root$_packages_scheduler_docker_docker_compose_include",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/docker-compose.yml",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_docker_compose_yml",
+      "target": "$graphify-root$_packages_scheduler_docker_docker_compose_networks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/docker-compose.yml",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_docker_compose_networks",
+      "target": "$graphify-root$_packages_scheduler_docker_docker_compose_networks_scheduler_network",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/docker-compose.yml",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_scheduler_docker_docker_compose_networks_scheduler_network",
+      "target": "$graphify-root$_packages_scheduler_docker_docker_compose_scheduler_network_driver",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/scheduler/docker/docker-compose.yml",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ]
+}

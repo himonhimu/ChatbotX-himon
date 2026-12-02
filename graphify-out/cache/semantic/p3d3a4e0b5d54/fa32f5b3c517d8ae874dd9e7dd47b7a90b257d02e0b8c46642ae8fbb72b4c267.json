@@ -1,0 +1,36 @@
+{
+  "nodes": [
+    {
+      "id": "_github_assets_readme_email",
+      "label": "Email channel icon (white envelope on amber rounded square)",
+      "file_type": "image",
+      "source_file": ".github/assets/readme/email.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [],
+  "hyperedges": [
+    {
+      "id": "readme_channel_icons",
+      "label": "README supported channel icons",
+      "nodes": [
+        "_github_assets_readme_email",
+        "_github_assets_readme_instagram",
+        "_github_assets_readme_messenger",
+        "_github_assets_readme_telegram",
+        "_github_assets_readme_tiktok_light",
+        "_github_assets_readme_website",
+        "_github_assets_readme_whatsapp",
+        "_github_assets_readme_zalo"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".github/assets/readme/email.svg"
+    }
+  ]
+}

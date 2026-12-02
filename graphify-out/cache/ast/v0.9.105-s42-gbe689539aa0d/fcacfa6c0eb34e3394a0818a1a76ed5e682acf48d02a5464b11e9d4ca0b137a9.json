@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260526000000_add_user_quota_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260526000000_add_user_quota_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260526000000_add_user_quota_table_migration_userquota",
+      "label": "\"UserQuota\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260526000000_add_user_quota_table/migration.sql",
+      "source_location": "L4"
+    },
+    {
+      "id": "user",
+      "label": "\"User\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260526000000_add_user_quota_table/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260526000000_add_user_quota_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260526000000_add_user_quota_table_migration_userquota",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260526000000_add_user_quota_table/migration.sql",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260526000000_add_user_quota_table_migration_userquota",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260526000000_add_user_quota_table/migration.sql",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ]
+}

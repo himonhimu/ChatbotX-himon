@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260618164155_tenant_quota_usage_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260618164155_tenant_quota_usage/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260618164155_tenant_quota_usage_migration_tenantquotausage",
+      "label": "\"TenantQuotaUsage\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260618164155_tenant_quota_usage/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "tenant",
+      "label": "\"Tenant\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260618164155_tenant_quota_usage/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260618164155_tenant_quota_usage_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260618164155_tenant_quota_usage_migration_tenantquotausage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260618164155_tenant_quota_usage/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260618164155_tenant_quota_usage_migration_tenantquotausage",
+      "target": "tenant",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260618164155_tenant_quota_usage/migration.sql",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260912074456_add_error_log_source_id_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260912074456_add_error_log_source_id/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "errorlog",
+      "label": "\"ErrorLog\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260912074456_add_error_log_source_id/migration.sql"
+    }
+  ],
+  "edges": []
+}

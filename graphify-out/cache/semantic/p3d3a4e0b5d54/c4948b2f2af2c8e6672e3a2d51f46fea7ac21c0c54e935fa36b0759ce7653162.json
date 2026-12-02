@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "apps_builder_public_mini_game_gashapon_background_image",
+      "label": "Gashapon background: pink gradient sky with floating pastel capsules",
+      "file_type": "image",
+      "source_file": "apps/builder/public/mini-game/gashapon/background.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "minigame_gashapon",
+      "label": "Gashapon minigame",
+      "file_type": "concept",
+      "source_file": "apps/builder/public/mini-game/gashapon/background.svg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "apps_builder_public_mini_game_gashapon_background_image",
+      "target": "minigame_gashapon",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "apps/builder/public/mini-game/gashapon/background.svg",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

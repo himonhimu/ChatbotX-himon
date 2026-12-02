@@ -1,0 +1,761 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "label": "\"Appointment\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "label": "\"AppointmentCalendar\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendaravailability",
+      "label": "\"AppointmentCalendarAvailability\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L56"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendarreminder",
+      "label": "\"AppointmentCalendarReminder\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L66"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "label": "\"AppointmentReminderDispatch\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L76"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationgooglecalendar",
+      "label": "\"IntegrationGoogleCalendar\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L92"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationoutlookcalendar",
+      "label": "\"IntegrationOutlookCalendar\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L103"
+    },
+    {
+      "id": "contactonsmartdelay",
+      "label": "\"ContactOnSmartDelay\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_workspaceid_idx",
+      "label": "Appointment_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L115"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_workspaceid_startat_idx",
+      "label": "Appointment_workspaceId_startAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L116"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_calendarid_status_startat_idx",
+      "label": "Appointment_calendarId_status_startAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L117"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_contactid_calendarid_status_idx",
+      "label": "Appointment_contactId_calendarId_status_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L118"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar_workspaceid_idx",
+      "label": "AppointmentCalendar_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L119"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar_workspaceid_name_key",
+      "label": "AppointmentCalendar_workspaceId_name_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L120"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar_publiclinkslug_key",
+      "label": "AppointmentCalendar_publicLinkSlug_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L121"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendaravailability_calendarid_idx",
+      "label": "AppointmentCalendarAvailability_calendarId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L122"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendarreminder_dedupe_key",
+      "label": "AppointmentCalendarReminder_dedupe_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L123"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_jobid_key",
+      "label": "AppointmentReminderDispatch_jobId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L124"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_status_sendat_idx",
+      "label": "AppointmentReminderDispatch_status_sendAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L125"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_appointmentid_idx",
+      "label": "AppointmentReminderDispatch_appointmentId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L126"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_contactinboxid_idx",
+      "label": "AppointmentReminderDispatch_contactInboxId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L127"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_contactonsmartdelay_appointmentid_idx",
+      "label": "ContactOnSmartDelay_appointmentId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L128"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationgooglecalendar_integrationid_key",
+      "label": "IntegrationGoogleCalendar_integrationId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L129"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationoutlookcalendar_integrationid_key",
+      "label": "IntegrationOutlookCalendar_integrationId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L130"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql"
+    },
+    {
+      "id": "contact",
+      "label": "\"Contact\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql"
+    },
+    {
+      "id": "conversation",
+      "label": "\"Conversation\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql"
+    },
+    {
+      "id": "flow",
+      "label": "\"Flow\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql"
+    },
+    {
+      "id": "integration",
+      "label": "\"Integration\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql"
+    },
+    {
+      "id": "contactinbox",
+      "label": "\"ContactInbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendaravailability",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendarreminder",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationgooglecalendar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationoutlookcalendar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_workspaceid_startat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_workspaceid_startat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_calendarid_status_startat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_calendarid_status_startat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_contactid_calendarid_status_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment_contactid_calendarid_status_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar_workspaceid_name_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar_workspaceid_name_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar_publiclinkslug_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar_publiclinkslug_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendaravailability_calendarid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendaravailability_calendarid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendaravailability",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendarreminder_dedupe_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendarreminder_dedupe_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendarreminder",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_jobid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_jobid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L124",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_status_sendat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_status_sendat_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_appointmentid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_appointmentid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_contactinboxid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch_contactinboxid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L127",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_contactonsmartdelay_appointmentid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_contactonsmartdelay_appointmentid_idx",
+      "target": "contactonsmartdelay",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L128",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationgooglecalendar_integrationid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationgooglecalendar_integrationid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationgooglecalendar",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L129",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationoutlookcalendar_integrationid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationoutlookcalendar_integrationid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationoutlookcalendar",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L131",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "target": "contact",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L133",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "target": "conversation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L134",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "target": "flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "target": "flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L137",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "target": "integration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendaravailability",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L139",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendarreminder",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendar",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L140",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendarreminder",
+      "target": "flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L143",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentcalendarreminder",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L144",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointmentreminderdispatch",
+      "target": "contactinbox",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L145",
+      "weight": 1.0
+    },
+    {
+      "source": "contactonsmartdelay",
+      "target": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_appointment",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L146",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationgooglecalendar",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L147",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationgooglecalendar",
+      "target": "integration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L148",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationoutlookcalendar",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L149",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260812100000_add_appointment_scheduling_migration_integrationoutlookcalendar",
+      "target": "integration",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260812100000_add-appointment-scheduling/migration.sql",
+      "source_location": "L150",
+      "weight": 1.0
+    }
+  ]
+}

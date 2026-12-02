@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260810050035_add_token_refresh_error_flag_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260810050035_add_token_refresh_error_flag/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "integrationinstagram",
+      "label": "\"IntegrationInstagram\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260810050035_add_token_refresh_error_flag/migration.sql"
+    },
+    {
+      "id": "integrationmessenger",
+      "label": "\"IntegrationMessenger\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260810050035_add_token_refresh_error_flag/migration.sql"
+    },
+    {
+      "id": "integrationtiktok",
+      "label": "\"IntegrationTiktok\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260810050035_add_token_refresh_error_flag/migration.sql"
+    },
+    {
+      "id": "integrationzalo",
+      "label": "\"IntegrationZalo\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260810050035_add_token_refresh_error_flag/migration.sql"
+    }
+  ],
+  "edges": []
+}

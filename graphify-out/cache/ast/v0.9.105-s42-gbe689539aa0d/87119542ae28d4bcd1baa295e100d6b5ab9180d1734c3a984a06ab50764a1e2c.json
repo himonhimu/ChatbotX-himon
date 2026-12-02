@@ -1,0 +1,154 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard",
+      "label": "\"MessageShard\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange",
+      "label": "\"ShardTimeRange\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard_isactive_idx",
+      "label": "MessageShard_isActive_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard_shardkey_idx",
+      "label": "MessageShard_shardKey_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange_time_lookup_idx",
+      "label": "ShardTimeRange_time_lookup_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange_shardid_idx",
+      "label": "ShardTimeRange_shardId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L33"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard_isactive_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard_isactive_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard_shardkey_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard_shardkey_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange_time_lookup_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange_time_lookup_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange_shardid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange_shardid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_shardtimerange",
+      "target": "$graphify-root$_packages_database_drizzle_20260623100000_add_message_sharding_migration_messageshard",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260623100000_add_message_sharding/migration.sql",
+      "source_location": "L41",
+      "weight": 1.0
+    }
+  ]
+}

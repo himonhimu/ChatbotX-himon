@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260506031151_create_whatsapp_flow_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260506031151_create_whatsapp_flow_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "whatsappflow",
+      "label": "\"WhatsappFlow\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260506031151_create_whatsapp_flow_table/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260506031151_create_whatsapp_flow_table_migration_whatsappflow_integrationwhatsappid_sourceid_key",
+      "label": "WhatsappFlow_integrationWhatsappId_sourceId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260506031151_create_whatsapp_flow_table/migration.sql",
+      "source_location": "L6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260506031151_create_whatsapp_flow_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260506031151_create_whatsapp_flow_table_migration_whatsappflow_integrationwhatsappid_sourceid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260506031151_create_whatsapp_flow_table/migration.sql",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260506031151_create_whatsapp_flow_table_migration_whatsappflow_integrationwhatsappid_sourceid_key",
+      "target": "whatsappflow",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260506031151_create_whatsapp_flow_table/migration.sql",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260420044432_update_broadcast_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260420044432_update_broadcast_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "broadcast",
+      "label": "\"Broadcast\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260420044432_update_broadcast_table/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260420044432_update_broadcast_table_migration_broadcast_status_idx",
+      "label": "Broadcast_status_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260420044432_update_broadcast_table/migration.sql",
+      "source_location": "L3"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260420044432_update_broadcast_table_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260420044432_update_broadcast_table_migration_broadcast_status_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260420044432_update_broadcast_table/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260420044432_update_broadcast_table_migration_broadcast_status_idx",
+      "target": "broadcast",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260420044432_update_broadcast_table/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260716180312_add_smart_delay_scheduled_status_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260716180312_add_smart_delay_scheduled_status/migration.sql",
+      "source_location": null
+    }
+  ],
+  "edges": []
+}

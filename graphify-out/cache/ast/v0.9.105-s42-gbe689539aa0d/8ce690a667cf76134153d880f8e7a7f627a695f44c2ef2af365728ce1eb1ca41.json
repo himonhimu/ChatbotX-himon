@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260616150427_add_account_tenant_id_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260616150427_add_account_tenant_id/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "account",
+      "label": "\"Account\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260616150427_add_account_tenant_id/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260616150427_add_account_tenant_id_migration_account_providerid_accountid_tenantid_idx",
+      "label": "Account_providerId_accountId_tenantId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260616150427_add_account_tenant_id/migration.sql",
+      "source_location": "L12"
+    },
+    {
+      "id": "tenant",
+      "label": "\"Tenant\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260616150427_add_account_tenant_id/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260616150427_add_account_tenant_id_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260616150427_add_account_tenant_id_migration_account_providerid_accountid_tenantid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260616150427_add_account_tenant_id/migration.sql",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260616150427_add_account_tenant_id_migration_account_providerid_accountid_tenantid_idx",
+      "target": "account",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260616150427_add_account_tenant_id/migration.sql",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "account",
+      "target": "tenant",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260616150427_add_account_tenant_id/migration.sql",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ]
+}

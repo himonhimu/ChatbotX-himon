@@ -1,0 +1,54 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260730032700_meta_catalog_lifecycle_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260730032700_meta_catalog_lifecycle/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "integrationmetacatalog",
+      "label": "\"IntegrationMetaCatalog\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260730032700_meta_catalog_lifecycle/migration.sql"
+    },
+    {
+      "id": "metacatalogsyncrun",
+      "label": "\"MetaCatalogSyncRun\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260730032700_meta_catalog_lifecycle/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260730032700_meta_catalog_lifecycle_migration_integrationmetacatalog_deletedat_idx",
+      "label": "IntegrationMetaCatalog_deletedAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260730032700_meta_catalog_lifecycle/migration.sql",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260730032700_meta_catalog_lifecycle_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260730032700_meta_catalog_lifecycle_migration_integrationmetacatalog_deletedat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260730032700_meta_catalog_lifecycle/migration.sql",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260730032700_meta_catalog_lifecycle_migration_integrationmetacatalog_deletedat_idx",
+      "target": "integrationmetacatalog",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260730032700_meta_catalog_lifecycle/migration.sql",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ]
+}

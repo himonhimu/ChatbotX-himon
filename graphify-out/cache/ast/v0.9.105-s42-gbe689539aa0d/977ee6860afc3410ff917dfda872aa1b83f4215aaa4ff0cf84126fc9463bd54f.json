@@ -1,0 +1,230 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product",
+      "label": "\"Product\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productaddon",
+      "label": "\"ProductAddon\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariant",
+      "label": "\"ProductVariant\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariantoption",
+      "label": "\"ProductVariantOption\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L43"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product_workspaceid_idx",
+      "label": "Product_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L53"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productaddon_productid_idx",
+      "label": "ProductAddon_productId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L54"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariant_productid_idx",
+      "label": "ProductVariant_productId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L55"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariantoption_productid_idx",
+      "label": "ProductVariantOption_productId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L56"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productaddon",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariant",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariantoption",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productaddon_productid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productaddon_productid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productaddon",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariant_productid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariant_productid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariant",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariantoption_productid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariantoption_productid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariantoption",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productaddon",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productaddon",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariant",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_productvariantoption",
+      "target": "$graphify-root$_packages_database_drizzle_20260505144245_update_product_inventory_policy_to_enum_rank_to_integer_migration_product",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260505144245_update_product_inventory_policy_to_enum_rank_to_integer/migration.sql",
+      "source_location": "L61",
+      "weight": 1.0
+    }
+  ]
+}

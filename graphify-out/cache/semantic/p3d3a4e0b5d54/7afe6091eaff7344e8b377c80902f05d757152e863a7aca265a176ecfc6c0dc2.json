@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    {
+      "id": "github_assets_readme_2_live_chat_and_team",
+      "label": "README banner: Live Chat & Team Management",
+      "file_type": "image",
+      "source_file": ".github/assets/readme/2-live-chat-and-team.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_2_live_chat_and_team_unified_inbox",
+      "label": "Unified Multi-Channel Inbox",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/2-live-chat-and-team.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_2_live_chat_and_team_team_assignment",
+      "label": "Team Assignment & Roles (assign to agents or inbox teams, internal notes)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/2-live-chat-and-team.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_2_live_chat_and_team_contact_management",
+      "label": "Contact Management (custom fields, history, sequences, tags, filters)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/2-live-chat-and-team.webp",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "github_assets_readme_2_live_chat_and_team",
+      "target": "github_assets_readme_2_live_chat_and_team_unified_inbox",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/2-live-chat-and-team.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_2_live_chat_and_team",
+      "target": "github_assets_readme_2_live_chat_and_team_team_assignment",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/2-live-chat-and-team.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_2_live_chat_and_team",
+      "target": "github_assets_readme_2_live_chat_and_team_contact_management",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/2-live-chat-and-team.webp",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_2_live_chat_and_team_contact_management",
+      "target": "github_assets_readme_3_broadcast_and_sequence_drip_sequences",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": ".github/assets/readme/2-live-chat-and-team.webp",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

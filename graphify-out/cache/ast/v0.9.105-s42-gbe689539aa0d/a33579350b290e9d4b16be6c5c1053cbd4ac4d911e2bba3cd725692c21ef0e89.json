@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260907180000_add_appointment_google_event_templates_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260907180000_add_appointment_google_event_templates/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "appointment",
+      "label": "\"Appointment\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260907180000_add_appointment_google_event_templates/migration.sql"
+    },
+    {
+      "id": "appointmentcalendar",
+      "label": "\"AppointmentCalendar\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260907180000_add_appointment_google_event_templates/migration.sql"
+    },
+    {
+      "id": "contactinbox",
+      "label": "\"ContactInbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260907180000_add_appointment_google_event_templates/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "appointment",
+      "target": "contactinbox",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260907180000_add_appointment_google_event_templates/migration.sql",
+      "source_location": "L7",
+      "weight": 1.0
+    }
+  ]
+}

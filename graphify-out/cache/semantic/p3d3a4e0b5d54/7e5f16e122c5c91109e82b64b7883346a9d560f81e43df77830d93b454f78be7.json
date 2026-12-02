@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "docs_multi_image_messaging",
+      "label": "Multi-image messaging channel research",
+      "file_type": "document",
+      "source_file": "docs/multi-image-messaging.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_multi_image_messaging_capability_matrix",
+      "label": "Per-channel multi-image capability matrix",
+      "file_type": "concept",
+      "source_file": "docs/multi-image-messaging.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_multi_image_messaging_sendmultipleimages",
+      "label": "sendMultipleImages flow step",
+      "file_type": "concept",
+      "source_file": "docs/multi-image-messaging.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_multi_image_messaging_album_vs_carousel",
+      "label": "Album vs carousel UX shapes",
+      "file_type": "concept",
+      "source_file": "docs/multi-image-messaging.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_multi_image_messaging",
+      "target": "docs_multi_image_messaging_capability_matrix",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/multi-image-messaging.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_multi_image_messaging_sendmultipleimages",
+      "target": "docs_multi_image_messaging_capability_matrix",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/multi-image-messaging.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_multi_image_messaging_album_vs_carousel",
+      "target": "docs_multi_image_messaging_sendmultipleimages",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/multi-image-messaging.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

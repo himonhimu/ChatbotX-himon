@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_contactonbroadcast_new",
+      "label": "\"ContactOnBroadcast_new\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_idx_contact_on_broadcast_contact_id_new",
+      "label": "idx_contact_on_broadcast_contact_id_new",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L54"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_idx_contact_on_broadcast_is_read_new",
+      "label": "idx_contact_on_broadcast_is_read_new",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L57"
+    },
+    {
+      "id": "contactonbroadcast",
+      "label": "\"ContactOnBroadcast\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql"
+    },
+    {
+      "id": "broadcast",
+      "label": "\"Broadcast\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql"
+    },
+    {
+      "id": "contact",
+      "label": "\"Contact\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql"
+    },
+    {
+      "id": "contactinbox",
+      "label": "\"ContactInbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql"
+    },
+    {
+      "id": "conversation",
+      "label": "\"Conversation\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_contactonbroadcast_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_idx_contact_on_broadcast_contact_id_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_idx_contact_on_broadcast_contact_id_new",
+      "target": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_contactonbroadcast_new",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_idx_contact_on_broadcast_is_read_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_idx_contact_on_broadcast_is_read_new",
+      "target": "$graphify-root$_packages_database_drizzle_20260612235000_partition_contact_on_broadcast_migration_contactonbroadcast_new",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "contactonbroadcast",
+      "target": "broadcast",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "contactonbroadcast",
+      "target": "contact",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "contactonbroadcast",
+      "target": "contactinbox",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "contactonbroadcast",
+      "target": "conversation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260612235000_partition_contact_on_broadcast/migration.sql",
+      "source_location": "L108",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260815042007_add_flow_import_type_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260815042007_add_flow_import_type/migration.sql",
+      "source_location": null
+    }
+  ],
+  "edges": []
+}

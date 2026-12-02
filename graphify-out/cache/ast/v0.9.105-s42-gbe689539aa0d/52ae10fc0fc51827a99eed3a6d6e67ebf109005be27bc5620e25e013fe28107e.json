@@ -1,0 +1,370 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "label": "init-message-shard.sql",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message",
+      "label": "\"Message\"",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L39"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment",
+      "label": "\"Attachment\"",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L77"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_conversation_history_idx",
+      "label": "Message_conversation_history_idx",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L108"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_workspace_created_idx",
+      "label": "Message_workspace_created_idx",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L111"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_contactinboxid_sourceid_createdat_idx",
+      "label": "Message_contactInboxId_sourceId_createdAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L114"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_source_dedup_idx",
+      "label": "Message_source_dedup_idx",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L120"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_conversationid_type_idx",
+      "label": "Message_conversationId_type_idx",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L123"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_parentid_idx",
+      "label": "Message_parentId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L126"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_message_idx",
+      "label": "Attachment_message_idx",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L132"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_workspaceid_createdat_idx",
+      "label": "Attachment_workspaceId_createdAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L135"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_conversationid_idx",
+      "label": "Attachment_conversationId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L138"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_update_updated_at_column",
+      "label": "update_updated_at_column()",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L163"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_updated_at_trigger",
+      "label": "\"Message_updated_at_trigger\"",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L172"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_updated_at_trigger",
+      "label": "\"Attachment_updated_at_trigger\"",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L178"
+    },
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_shard_meta",
+      "label": "\"_shard_meta\"",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L186"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_conversation_history_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_conversation_history_idx",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_workspace_created_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_workspace_created_idx",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_contactinboxid_sourceid_createdat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_contactinboxid_sourceid_createdat_idx",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_source_dedup_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_source_dedup_idx",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_conversationid_type_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_conversationid_type_idx",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L123",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_parentid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_parentid_idx",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_message_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_message_idx",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L132",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_workspaceid_createdat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_workspaceid_createdat_idx",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_conversationid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_conversationid_idx",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L138",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_update_updated_at_column",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L163",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_updated_at_trigger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L172",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_updated_at_trigger",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message",
+      "relation": "triggers",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L172",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_message_updated_at_trigger",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_update_updated_at_column",
+      "relation": "executes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L172",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_updated_at_trigger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_updated_at_trigger",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment",
+      "relation": "triggers",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_attachment_updated_at_trigger",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_update_updated_at_column",
+      "relation": "executes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L178",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_sql",
+      "target": "$graphify-root$_packages_database_src_sharding_scripts_init_message_shard_shard_meta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/src/sharding/scripts/init-message-shard.sql",
+      "source_location": "L186",
+      "weight": 1.0
+    }
+  ]
+}

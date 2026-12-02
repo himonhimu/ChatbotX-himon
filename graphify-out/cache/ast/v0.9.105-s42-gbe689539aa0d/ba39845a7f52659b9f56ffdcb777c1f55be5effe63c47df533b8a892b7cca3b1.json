@@ -1,0 +1,4257 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_apps_worker_package_json",
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_name",
+      "label": "name",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_version",
+      "label": "version",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L3"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_type",
+      "label": "type",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L4"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts",
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L5"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_build",
+      "label": "build",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L6"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_check_types",
+      "label": "check-types",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_dev",
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_https",
+      "label": "https",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L9"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_test",
+      "label": "test",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L10"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_test_domains",
+      "label": "test:domains",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L11"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_test_watch",
+      "label": "test:watch",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L12"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_schedule",
+      "label": "worker:schedule",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L13"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_ai_agent",
+      "label": "worker:ai-agent",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L14"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_chat",
+      "label": "worker:chat",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L15"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_default",
+      "label": "worker:default",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_events",
+      "label": "worker:events",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L17"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_heavy",
+      "label": "worker:heavy",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L18"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_integration",
+      "label": "worker:integration",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L19"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_notification",
+      "label": "worker:notification",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L20"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_sequence_consumer",
+      "label": "worker:sequence-consumer",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L21"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_sequence_producer",
+      "label": "worker:sequence-producer",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L22"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_sequence_scheduler",
+      "label": "worker:sequence-scheduler",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L23"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_trigger",
+      "label": "worker:trigger",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L24"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_worker_webhook",
+      "label": "worker:webhook",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_scripts_purge_workspace",
+      "label": "purge:workspace",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_keywords",
+      "label": "keywords",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_license",
+      "label": "license",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L29"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies",
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L30"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_anthropic",
+      "label": "@ai-sdk/anthropic@^3.0.72",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "ref_ai_sdk_anthropic",
+      "label": "@ai-sdk/anthropic",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L31"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_deepseek",
+      "label": "@ai-sdk/deepseek@^2.0.30",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "ref_ai_sdk_deepseek",
+      "label": "@ai-sdk/deepseek",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L32"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_google",
+      "label": "@ai-sdk/google@^3.0.65",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "ref_ai_sdk_google",
+      "label": "@ai-sdk/google",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L33"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_openai",
+      "label": "@ai-sdk/openai@^3.0.54",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "ref_ai_sdk_openai",
+      "label": "@ai-sdk/openai",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L34"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_aws_sdk_client_s3",
+      "label": "@aws-sdk/client-s3@^3.1039.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "ref_aws_sdk_client_s3",
+      "label": "@aws-sdk/client-s3",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_ai",
+      "label": "@chatbotx.io/ai@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "ref_chatbotx_io_ai",
+      "label": "@chatbotx.io/ai",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L36"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_analytics",
+      "label": "@chatbotx.io/analytics@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "ref_chatbotx_io_analytics",
+      "label": "@chatbotx.io/analytics",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_automated_response",
+      "label": "@chatbotx.io/automated-response@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "ref_chatbotx_io_automated_response",
+      "label": "@chatbotx.io/automated-response",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L38"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_business",
+      "label": "@chatbotx.io/business@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "ref_chatbotx_io_business",
+      "label": "@chatbotx.io/business",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L39"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_database",
+      "label": "@chatbotx.io/database@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "ref_chatbotx_io_database",
+      "label": "@chatbotx.io/database",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L40"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_encryption",
+      "label": "@chatbotx.io/encryption@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L41"
+    },
+    {
+      "id": "ref_chatbotx_io_encryption",
+      "label": "@chatbotx.io/encryption",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L41"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_event_bus",
+      "label": "@chatbotx.io/event-bus@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "ref_chatbotx_io_event_bus",
+      "label": "@chatbotx.io/event-bus",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L42"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_events",
+      "label": "@chatbotx.io/events@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L43"
+    },
+    {
+      "id": "ref_chatbotx_io_events",
+      "label": "@chatbotx.io/events",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L43"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_filesystem",
+      "label": "@chatbotx.io/filesystem@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L44"
+    },
+    {
+      "id": "ref_chatbotx_io_filesystem",
+      "label": "@chatbotx.io/filesystem",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L44"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_flow_config",
+      "label": "@chatbotx.io/flow-config@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L45"
+    },
+    {
+      "id": "ref_chatbotx_io_flow_config",
+      "label": "@chatbotx.io/flow-config",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L45"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_imports",
+      "label": "@chatbotx.io/imports@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L46"
+    },
+    {
+      "id": "ref_chatbotx_io_imports",
+      "label": "@chatbotx.io/imports",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L46"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_active_campaign",
+      "label": "@chatbotx.io/integration-active-campaign@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L47"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_active_campaign",
+      "label": "@chatbotx.io/integration-active-campaign",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L47"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_api",
+      "label": "@chatbotx.io/integration-api@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L48"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_api",
+      "label": "@chatbotx.io/integration-api",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L48"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_chatbotx",
+      "label": "@chatbotx.io/integration-chatbotx@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L49"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_chatbotx",
+      "label": "@chatbotx.io/integration-chatbotx",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L49"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_drip",
+      "label": "@chatbotx.io/integration-drip@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L50"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_drip",
+      "label": "@chatbotx.io/integration-drip",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L50"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_facebook_ads",
+      "label": "@chatbotx.io/integration-facebook-ads@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L51"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_facebook_ads",
+      "label": "@chatbotx.io/integration-facebook-ads",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L51"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_get_response",
+      "label": "@chatbotx.io/integration-get-response@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L52"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_get_response",
+      "label": "@chatbotx.io/integration-get-response",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L52"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_google_calendar",
+      "label": "@chatbotx.io/integration-google-calendar@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L53"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_google_calendar",
+      "label": "@chatbotx.io/integration-google-calendar",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L53"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_google_sheets",
+      "label": "@chatbotx.io/integration-google-sheets@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L54"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_google_sheets",
+      "label": "@chatbotx.io/integration-google-sheets",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L54"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_instagram",
+      "label": "@chatbotx.io/integration-instagram@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L55"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_instagram",
+      "label": "@chatbotx.io/integration-instagram",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L55"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_instagram_facebook",
+      "label": "@chatbotx.io/integration-instagram-facebook@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L56"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_instagram_facebook",
+      "label": "@chatbotx.io/integration-instagram-facebook",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L56"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_klaviyo",
+      "label": "@chatbotx.io/integration-klaviyo@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L57"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_klaviyo",
+      "label": "@chatbotx.io/integration-klaviyo",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L57"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_mailchimp",
+      "label": "@chatbotx.io/integration-mailchimp@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L58"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_mailchimp",
+      "label": "@chatbotx.io/integration-mailchimp",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L58"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_mailer_lite",
+      "label": "@chatbotx.io/integration-mailer-lite@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L59"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_mailer_lite",
+      "label": "@chatbotx.io/integration-mailer-lite",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L59"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_messenger",
+      "label": "@chatbotx.io/integration-messenger@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L60"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_messenger",
+      "label": "@chatbotx.io/integration-messenger",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L60"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_meta_catalog",
+      "label": "@chatbotx.io/integration-meta-catalog@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L61"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_meta_catalog",
+      "label": "@chatbotx.io/integration-meta-catalog",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L61"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_meta_conversions",
+      "label": "@chatbotx.io/integration-meta-conversions@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L62"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_meta_conversions",
+      "label": "@chatbotx.io/integration-meta-conversions",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L62"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_moosend",
+      "label": "@chatbotx.io/integration-moosend@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L63"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_moosend",
+      "label": "@chatbotx.io/integration-moosend",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L63"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_sendgrid",
+      "label": "@chatbotx.io/integration-sendgrid@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L64"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_sendgrid",
+      "label": "@chatbotx.io/integration-sendgrid",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L64"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_smtp",
+      "label": "@chatbotx.io/integration-smtp@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L65"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_smtp",
+      "label": "@chatbotx.io/integration-smtp",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L65"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_telegram",
+      "label": "@chatbotx.io/integration-telegram@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L66"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_telegram",
+      "label": "@chatbotx.io/integration-telegram",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L66"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_tiktok",
+      "label": "@chatbotx.io/integration-tiktok@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L67"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_tiktok",
+      "label": "@chatbotx.io/integration-tiktok",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L67"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_webchat",
+      "label": "@chatbotx.io/integration-webchat@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L68"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_webchat",
+      "label": "@chatbotx.io/integration-webchat",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L68"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_whatsapp",
+      "label": "@chatbotx.io/integration-whatsapp@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L69"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_whatsapp",
+      "label": "@chatbotx.io/integration-whatsapp",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L69"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_zalo",
+      "label": "@chatbotx.io/integration-zalo@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L70"
+    },
+    {
+      "id": "ref_chatbotx_io_integration_zalo",
+      "label": "@chatbotx.io/integration-zalo",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L70"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_logger",
+      "label": "@chatbotx.io/logger@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L71"
+    },
+    {
+      "id": "ref_chatbotx_io_logger",
+      "label": "@chatbotx.io/logger",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L71"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_mail",
+      "label": "@chatbotx.io/mail@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L72"
+    },
+    {
+      "id": "ref_chatbotx_io_mail",
+      "label": "@chatbotx.io/mail",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L72"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_partysocket_config",
+      "label": "@chatbotx.io/partysocket-config@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L73"
+    },
+    {
+      "id": "ref_chatbotx_io_partysocket_config",
+      "label": "@chatbotx.io/partysocket-config",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L73"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_redis",
+      "label": "@chatbotx.io/redis@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L74"
+    },
+    {
+      "id": "ref_chatbotx_io_redis",
+      "label": "@chatbotx.io/redis",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L74"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_scheduler",
+      "label": "@chatbotx.io/scheduler@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L75"
+    },
+    {
+      "id": "ref_chatbotx_io_scheduler",
+      "label": "@chatbotx.io/scheduler",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L75"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_sdk",
+      "label": "@chatbotx.io/sdk@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L76"
+    },
+    {
+      "id": "ref_chatbotx_io_sdk",
+      "label": "@chatbotx.io/sdk",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L76"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_sequence_scheduler",
+      "label": "@chatbotx.io/sequence-scheduler@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L77"
+    },
+    {
+      "id": "ref_chatbotx_io_sequence_scheduler",
+      "label": "@chatbotx.io/sequence-scheduler",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L77"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_utils",
+      "label": "@chatbotx.io/utils@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L78"
+    },
+    {
+      "id": "ref_chatbotx_io_utils",
+      "label": "@chatbotx.io/utils",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L78"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_variables",
+      "label": "@chatbotx.io/variables@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L79"
+    },
+    {
+      "id": "ref_chatbotx_io_variables",
+      "label": "@chatbotx.io/variables",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L79"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_worker_config",
+      "label": "@chatbotx.io/worker-config@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L80"
+    },
+    {
+      "id": "ref_chatbotx_io_worker_config",
+      "label": "@chatbotx.io/worker-config",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L80"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_faker_js_faker",
+      "label": "@faker-js/faker@^10.5.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L81"
+    },
+    {
+      "id": "ref_faker_js_faker",
+      "label": "@faker-js/faker",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L81"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_mozilla_readability",
+      "label": "@mozilla/readability@^0.6.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L82"
+    },
+    {
+      "id": "ref_mozilla_readability",
+      "label": "@mozilla/readability",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L82"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_platformatic_kafka",
+      "label": "@platformatic/kafka@^1.34.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L83"
+    },
+    {
+      "id": "ref_platformatic_kafka",
+      "label": "@platformatic/kafka",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L83"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_t3_oss_env_core",
+      "label": "@t3-oss/env-core@^0.13.11",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L84"
+    },
+    {
+      "id": "ref_t3_oss_env_core",
+      "label": "@t3-oss/env-core",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L84"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_ai",
+      "label": "ai@^6.0.170",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L85"
+    },
+    {
+      "id": "ref_ai",
+      "label": "ai",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L85"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_bullmq",
+      "label": "bullmq@^5.76.4",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L86"
+    },
+    {
+      "id": "ref_bullmq",
+      "label": "bullmq",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L86"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_date_fns",
+      "label": "date-fns@^4.1.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L87"
+    },
+    {
+      "id": "ref_date_fns",
+      "label": "date-fns",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L87"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_date_fns_tz",
+      "label": "date-fns-tz@^3.2.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L88"
+    },
+    {
+      "id": "ref_date_fns_tz",
+      "label": "date-fns-tz",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L88"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_dot_prop",
+      "label": "dot-prop@^10.1.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L89"
+    },
+    {
+      "id": "ref_dot_prop",
+      "label": "dot-prop",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L89"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_expo_server_sdk",
+      "label": "expo-server-sdk@^7.1.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L90"
+    },
+    {
+      "id": "ref_expo_server_sdk",
+      "label": "expo-server-sdk",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L90"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_html_to_text",
+      "label": "html-to-text@^9.0.5",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L91"
+    },
+    {
+      "id": "ref_html_to_text",
+      "label": "html-to-text",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L91"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_image_size",
+      "label": "image-size@^2.0.2",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L92"
+    },
+    {
+      "id": "ref_image_size",
+      "label": "image-size",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L92"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_ioredis",
+      "label": "ioredis@5.10.1",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L93"
+    },
+    {
+      "id": "ref_ioredis",
+      "label": "ioredis",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L93"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_jsonrepair",
+      "label": "jsonrepair@^3.14.1",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L94"
+    },
+    {
+      "id": "ref_jsonrepair",
+      "label": "jsonrepair",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L94"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_jszip",
+      "label": "jszip@^3.10.1",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L95"
+    },
+    {
+      "id": "ref_jszip",
+      "label": "jszip",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L95"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_ky",
+      "label": "ky@^2.0.2",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L96"
+    },
+    {
+      "id": "ref_ky",
+      "label": "ky",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L96"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_libphonenumber_js",
+      "label": "libphonenumber-js@^1.12.42",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L97"
+    },
+    {
+      "id": "ref_libphonenumber_js",
+      "label": "libphonenumber-js",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L97"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_linkedom",
+      "label": "linkedom@^0.18.12",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L98"
+    },
+    {
+      "id": "ref_linkedom",
+      "label": "linkedom",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L98"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_mailparser",
+      "label": "mailparser@^3.9.8",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L99"
+    },
+    {
+      "id": "ref_mailparser",
+      "label": "mailparser",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L99"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_mammoth",
+      "label": "mammoth@^1.12.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L100"
+    },
+    {
+      "id": "ref_mammoth",
+      "label": "mammoth",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L100"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_mime_types",
+      "label": "mime-types@^3.0.2",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L101"
+    },
+    {
+      "id": "ref_mime_types",
+      "label": "mime-types",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L101"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_p_limit",
+      "label": "p-limit@^7.3.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L102"
+    },
+    {
+      "id": "ref_p_limit",
+      "label": "p-limit",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L102"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_pdf_parse_new",
+      "label": "pdf-parse-new@2.0.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L103"
+    },
+    {
+      "id": "ref_pdf_parse_new",
+      "label": "pdf-parse-new",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L103"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_remeda",
+      "label": "remeda@^2.34.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L104"
+    },
+    {
+      "id": "ref_remeda",
+      "label": "remeda",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L104"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_remove_markdown",
+      "label": "remove-markdown@^0.6.3",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L105"
+    },
+    {
+      "id": "ref_remove_markdown",
+      "label": "remove-markdown",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L105"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_universal_error_normalizer",
+      "label": "universal-error-normalizer@^1.0.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L106"
+    },
+    {
+      "id": "ref_universal_error_normalizer",
+      "label": "universal-error-normalizer",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L106"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_xlsx",
+      "label": "xlsx@^0.18.5",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L107"
+    },
+    {
+      "id": "ref_xlsx",
+      "label": "xlsx",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L107"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_dependencies_zod",
+      "label": "zod@^4.3.6",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L108"
+    },
+    {
+      "id": "ref_zod",
+      "label": "zod",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L108"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies",
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L110"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L111"
+    },
+    {
+      "id": "ref_chatbotx_io_typescript_config",
+      "label": "@chatbotx.io/typescript-config",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L111"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_chatbotx_io_vitest_config",
+      "label": "@chatbotx.io/vitest-config@workspace:*",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L112"
+    },
+    {
+      "id": "ref_chatbotx_io_vitest_config",
+      "label": "@chatbotx.io/vitest-config",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L112"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_types_html_to_text",
+      "label": "@types/html-to-text@^9.0.4",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L113"
+    },
+    {
+      "id": "ref_types_html_to_text",
+      "label": "@types/html-to-text",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L113"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_types_mailparser",
+      "label": "@types/mailparser@^3.4.6",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L114"
+    },
+    {
+      "id": "ref_types_mailparser",
+      "label": "@types/mailparser",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L114"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_types_mime_types",
+      "label": "@types/mime-types@^3.0.1",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L115"
+    },
+    {
+      "id": "ref_types_mime_types",
+      "label": "@types/mime-types",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L115"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_types_node",
+      "label": "@types/node@24.x",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L116"
+    },
+    {
+      "id": "ref_types_node",
+      "label": "@types/node",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L116"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_concurrently",
+      "label": "concurrently@^10.0.3",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L117"
+    },
+    {
+      "id": "ref_concurrently",
+      "label": "concurrently",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L117"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_dotenv_cli",
+      "label": "dotenv-cli@^11.0.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L118"
+    },
+    {
+      "id": "ref_dotenv_cli",
+      "label": "dotenv-cli",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L118"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_pino_pretty",
+      "label": "pino-pretty@^13.1.3",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L119"
+    },
+    {
+      "id": "ref_pino_pretty",
+      "label": "pino-pretty",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L119"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_tsdown",
+      "label": "tsdown@0.22.3",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L120"
+    },
+    {
+      "id": "ref_tsdown",
+      "label": "tsdown",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L120"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_tsx",
+      "label": "tsx@4.23.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L121"
+    },
+    {
+      "id": "ref_tsx",
+      "label": "tsx",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L121"
+    },
+    {
+      "id": "$graphify-root$_apps_worker_package_devdependencies_vitest",
+      "label": "vitest@^4.1.0",
+      "file_type": "code",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L122"
+    },
+    {
+      "id": "ref_vitest",
+      "label": "vitest",
+      "file_type": "concept",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L122"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "$graphify-root$_apps_worker_package_name",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "$graphify-root$_apps_worker_package_version",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "$graphify-root$_apps_worker_package_type",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "$graphify-root$_apps_worker_package_scripts",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_build",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_check_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_dev",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_https",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_test",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_test_domains",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_test_watch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_schedule",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_ai_agent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_chat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_default",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_events",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_heavy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_integration",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_notification",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_sequence_consumer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_sequence_producer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_sequence_scheduler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_trigger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_worker_webhook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_scripts",
+      "target": "$graphify-root$_apps_worker_package_scripts_purge_workspace",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "$graphify-root$_apps_worker_package_keywords",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "$graphify-root$_apps_worker_package_license",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "$graphify-root$_apps_worker_package_dependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_anthropic",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_ai_sdk_anthropic",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L31",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_anthropic",
+      "target": "ref_ai_sdk_anthropic",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_deepseek",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_ai_sdk_deepseek",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L32",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_deepseek",
+      "target": "ref_ai_sdk_deepseek",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L32",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_google",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_ai_sdk_google",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_google",
+      "target": "ref_ai_sdk_google",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_openai",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_ai_sdk_openai",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L34",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_ai_sdk_openai",
+      "target": "ref_ai_sdk_openai",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_aws_sdk_client_s3",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_aws_sdk_client_s3",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L35",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_aws_sdk_client_s3",
+      "target": "ref_aws_sdk_client_s3",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_ai",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_ai",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L36",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_ai",
+      "target": "ref_chatbotx_io_ai",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_analytics",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_analytics",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L37",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_analytics",
+      "target": "ref_chatbotx_io_analytics",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L37",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_automated_response",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_automated_response",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L38",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_automated_response",
+      "target": "ref_chatbotx_io_automated_response",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_business",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_business",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L39",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_business",
+      "target": "ref_chatbotx_io_business",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_database",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_database",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L40",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_database",
+      "target": "ref_chatbotx_io_database",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_encryption",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_encryption",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L41",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_encryption",
+      "target": "ref_chatbotx_io_encryption",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L41",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_event_bus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_event_bus",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L42",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_event_bus",
+      "target": "ref_chatbotx_io_event_bus",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_events",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_events",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L43",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_events",
+      "target": "ref_chatbotx_io_events",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_filesystem",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_filesystem",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L44",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_filesystem",
+      "target": "ref_chatbotx_io_filesystem",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L44",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_flow_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_flow_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L45",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_flow_config",
+      "target": "ref_chatbotx_io_flow_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L45",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_imports",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_imports",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L46",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_imports",
+      "target": "ref_chatbotx_io_imports",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_active_campaign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_active_campaign",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L47",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_active_campaign",
+      "target": "ref_chatbotx_io_integration_active_campaign",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L47",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_api",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_api",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L48",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_api",
+      "target": "ref_chatbotx_io_integration_api",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_chatbotx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_chatbotx",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L49",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_chatbotx",
+      "target": "ref_chatbotx_io_integration_chatbotx",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_drip",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_drip",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L50",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_drip",
+      "target": "ref_chatbotx_io_integration_drip",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_facebook_ads",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_facebook_ads",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L51",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_facebook_ads",
+      "target": "ref_chatbotx_io_integration_facebook_ads",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_get_response",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_get_response",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L52",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_get_response",
+      "target": "ref_chatbotx_io_integration_get_response",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_google_calendar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_google_calendar",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L53",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_google_calendar",
+      "target": "ref_chatbotx_io_integration_google_calendar",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L53",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_google_sheets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_google_sheets",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L54",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_google_sheets",
+      "target": "ref_chatbotx_io_integration_google_sheets",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_instagram",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_instagram",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L55",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_instagram",
+      "target": "ref_chatbotx_io_integration_instagram",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_instagram_facebook",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_instagram_facebook",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L56",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_instagram_facebook",
+      "target": "ref_chatbotx_io_integration_instagram_facebook",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_klaviyo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_klaviyo",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L57",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_klaviyo",
+      "target": "ref_chatbotx_io_integration_klaviyo",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_mailchimp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_mailchimp",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L58",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_mailchimp",
+      "target": "ref_chatbotx_io_integration_mailchimp",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_mailer_lite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_mailer_lite",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L59",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_mailer_lite",
+      "target": "ref_chatbotx_io_integration_mailer_lite",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L59",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_messenger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_messenger",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L60",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_messenger",
+      "target": "ref_chatbotx_io_integration_messenger",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_meta_catalog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_meta_catalog",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L61",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_meta_catalog",
+      "target": "ref_chatbotx_io_integration_meta_catalog",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L61",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_meta_conversions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_meta_conversions",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L62",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_meta_conversions",
+      "target": "ref_chatbotx_io_integration_meta_conversions",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_moosend",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_moosend",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L63",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_moosend",
+      "target": "ref_chatbotx_io_integration_moosend",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_sendgrid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_sendgrid",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L64",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_sendgrid",
+      "target": "ref_chatbotx_io_integration_sendgrid",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_smtp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_smtp",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L65",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_smtp",
+      "target": "ref_chatbotx_io_integration_smtp",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L65",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_telegram",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_telegram",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L66",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_telegram",
+      "target": "ref_chatbotx_io_integration_telegram",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_tiktok",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_tiktok",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L67",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_tiktok",
+      "target": "ref_chatbotx_io_integration_tiktok",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L67",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_webchat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_webchat",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L68",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_webchat",
+      "target": "ref_chatbotx_io_integration_webchat",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_whatsapp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_whatsapp",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L69",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_whatsapp",
+      "target": "ref_chatbotx_io_integration_whatsapp",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_zalo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_integration_zalo",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L70",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_integration_zalo",
+      "target": "ref_chatbotx_io_integration_zalo",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_logger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_logger",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L71",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_logger",
+      "target": "ref_chatbotx_io_logger",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L71",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_mail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_mail",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L72",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_mail",
+      "target": "ref_chatbotx_io_mail",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_partysocket_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_partysocket_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L73",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_partysocket_config",
+      "target": "ref_chatbotx_io_partysocket_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L73",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_redis",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_redis",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L74",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_redis",
+      "target": "ref_chatbotx_io_redis",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L74",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_scheduler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_scheduler",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L75",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_scheduler",
+      "target": "ref_chatbotx_io_scheduler",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_sdk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_sdk",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L76",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_sdk",
+      "target": "ref_chatbotx_io_sdk",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_sequence_scheduler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_sequence_scheduler",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L77",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_sequence_scheduler",
+      "target": "ref_chatbotx_io_sequence_scheduler",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_utils",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_utils",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L78",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_utils",
+      "target": "ref_chatbotx_io_utils",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_variables",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_variables",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L79",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_variables",
+      "target": "ref_chatbotx_io_variables",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_worker_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_worker_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L80",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_chatbotx_io_worker_config",
+      "target": "ref_chatbotx_io_worker_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_faker_js_faker",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_faker_js_faker",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L81",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_faker_js_faker",
+      "target": "ref_faker_js_faker",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L81",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_mozilla_readability",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_mozilla_readability",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L82",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_mozilla_readability",
+      "target": "ref_mozilla_readability",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L82",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_platformatic_kafka",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_platformatic_kafka",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L83",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_platformatic_kafka",
+      "target": "ref_platformatic_kafka",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L83",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_t3_oss_env_core",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_t3_oss_env_core",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L84",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_t3_oss_env_core",
+      "target": "ref_t3_oss_env_core",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_ai",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_ai",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L85",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_ai",
+      "target": "ref_ai",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L85",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_bullmq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_bullmq",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L86",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_bullmq",
+      "target": "ref_bullmq",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_date_fns",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_date_fns",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L87",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_date_fns",
+      "target": "ref_date_fns",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L87",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_date_fns_tz",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_date_fns_tz",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L88",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_date_fns_tz",
+      "target": "ref_date_fns_tz",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_dot_prop",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_dot_prop",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L89",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_dot_prop",
+      "target": "ref_dot_prop",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_expo_server_sdk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_expo_server_sdk",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L90",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_expo_server_sdk",
+      "target": "ref_expo_server_sdk",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_html_to_text",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_html_to_text",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L91",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_html_to_text",
+      "target": "ref_html_to_text",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L91",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_image_size",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_image_size",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L92",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_image_size",
+      "target": "ref_image_size",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_ioredis",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_ioredis",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L93",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_ioredis",
+      "target": "ref_ioredis",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L93",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_jsonrepair",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_jsonrepair",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L94",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_jsonrepair",
+      "target": "ref_jsonrepair",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L94",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_jszip",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_jszip",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L95",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_jszip",
+      "target": "ref_jszip",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L95",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_ky",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_ky",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L96",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_ky",
+      "target": "ref_ky",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_libphonenumber_js",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_libphonenumber_js",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L97",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_libphonenumber_js",
+      "target": "ref_libphonenumber_js",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L97",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_linkedom",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_linkedom",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L98",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_linkedom",
+      "target": "ref_linkedom",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L98",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_mailparser",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_mailparser",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L99",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_mailparser",
+      "target": "ref_mailparser",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L99",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_mammoth",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_mammoth",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L100",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_mammoth",
+      "target": "ref_mammoth",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L100",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_mime_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_mime_types",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L101",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_mime_types",
+      "target": "ref_mime_types",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L101",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_p_limit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_p_limit",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L102",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_p_limit",
+      "target": "ref_p_limit",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_pdf_parse_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_pdf_parse_new",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L103",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_pdf_parse_new",
+      "target": "ref_pdf_parse_new",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L103",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_remeda",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_remeda",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L104",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_remeda",
+      "target": "ref_remeda",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_remove_markdown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_remove_markdown",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L105",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_remove_markdown",
+      "target": "ref_remove_markdown",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_universal_error_normalizer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_universal_error_normalizer",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L106",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_universal_error_normalizer",
+      "target": "ref_universal_error_normalizer",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L106",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_xlsx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_xlsx",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L107",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_xlsx",
+      "target": "ref_xlsx",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies",
+      "target": "$graphify-root$_apps_worker_package_dependencies_zod",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_zod",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L108",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_dependencies_zod",
+      "target": "ref_zod",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "$graphify-root$_apps_worker_package_devdependencies",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L110",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_chatbotx_io_typescript_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L111",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_chatbotx_io_typescript_config",
+      "target": "ref_chatbotx_io_typescript_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_chatbotx_io_vitest_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_chatbotx_io_vitest_config",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L112",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_chatbotx_io_vitest_config",
+      "target": "ref_chatbotx_io_vitest_config",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L112",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_types_html_to_text",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_types_html_to_text",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L113",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_types_html_to_text",
+      "target": "ref_types_html_to_text",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L113",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_types_mailparser",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_types_mailparser",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L114",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_types_mailparser",
+      "target": "ref_types_mailparser",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_types_mime_types",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_types_mime_types",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L115",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_types_mime_types",
+      "target": "ref_types_mime_types",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L115",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_types_node",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_types_node",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L116",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_types_node",
+      "target": "ref_types_node",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L116",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_concurrently",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_concurrently",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L117",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_concurrently",
+      "target": "ref_concurrently",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_dotenv_cli",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_dotenv_cli",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L118",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_dotenv_cli",
+      "target": "ref_dotenv_cli",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L118",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_pino_pretty",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_pino_pretty",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L119",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_pino_pretty",
+      "target": "ref_pino_pretty",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_tsdown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_tsdown",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L120",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_tsdown",
+      "target": "ref_tsdown",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L120",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_tsx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_tsx",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L121",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_tsx",
+      "target": "ref_tsx",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L121",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies",
+      "target": "$graphify-root$_apps_worker_package_devdependencies_vitest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L122",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_json",
+      "target": "ref_vitest",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L122",
+      "weight": 1.0,
+      "context": "import"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_package_devdependencies_vitest",
+      "target": "ref_vitest",
+      "relation": "declares",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/package.json",
+      "source_location": "L122",
+      "weight": 1.0
+    }
+  ]
+}

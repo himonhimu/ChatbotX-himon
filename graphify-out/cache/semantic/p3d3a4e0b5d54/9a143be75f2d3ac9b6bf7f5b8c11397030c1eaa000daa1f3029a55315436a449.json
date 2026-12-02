@@ -1,0 +1,239 @@
+{
+  "nodes": [
+    {
+      "id": "docs_tenancy",
+      "label": "White-label tenancy doc",
+      "file_type": "document",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_tenant_model",
+      "label": "Tenant table (root / reseller / sub-account)",
+      "file_type": "concept",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_withtenant",
+      "label": "withTenant / getTenantId / tenant-scoped adapter",
+      "file_type": "code",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_oauth_broker",
+      "label": "OAuth broker host and callback relay",
+      "file_type": "concept",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_per_tenant_social_oauth",
+      "label": "Per-tenant social OAuth auth instances",
+      "file_type": "concept",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_channel_visibility",
+      "label": "Channel-visibility policy (Tenant.hiddenChannels)",
+      "file_type": "concept",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_resolvevisiblechannels",
+      "label": "tenantService.resolveVisibleChannels",
+      "file_type": "code",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_quota_enforcement",
+      "label": "Single-source quota enforcement (UserQuota pool)",
+      "file_type": "concept",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_quotaenforcementservice",
+      "label": "QuotaEnforcementService two-level gate",
+      "file_type": "code",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_syncuserquota",
+      "label": "syncUserQuota scheduled reconcile",
+      "file_type": "code",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_expired_workspace_lifecycle",
+      "label": "Expired workspace lifecycle (purgeWorkspaces, unsubscribeExpiredTrials)",
+      "file_type": "concept",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_tenancy_provisionforowner",
+      "label": "tenantService.provisionForOwner (unwired)",
+      "file_type": "code",
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_tenancy",
+      "target": "docs_tenancy_tenant_model",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tenancy_withtenant",
+      "target": "docs_tenancy_tenant_model",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tenancy_per_tenant_social_oauth",
+      "target": "docs_tenancy_withtenant",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tenancy_per_tenant_social_oauth",
+      "target": "docs_tenancy_oauth_broker",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tenancy_channel_visibility",
+      "target": "docs_tenancy_resolvevisiblechannels",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tenancy_channel_visibility",
+      "target": "docs_tenancy_tenant_model",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tenancy_quotaenforcementservice",
+      "target": "docs_tenancy_quota_enforcement",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tenancy_syncuserquota",
+      "target": "docs_tenancy_quota_enforcement",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tenancy_expired_workspace_lifecycle",
+      "target": "docs_tenancy_quota_enforcement",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_tenancy_provisionforowner",
+      "target": "docs_tenancy_tenant_model",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/tenancy.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

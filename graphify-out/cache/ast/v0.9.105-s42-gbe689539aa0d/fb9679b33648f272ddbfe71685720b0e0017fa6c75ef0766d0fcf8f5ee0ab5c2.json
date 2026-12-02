@@ -1,0 +1,12 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260716155004_add_follow_up_smart_delay_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260716155004_add_follow_up_smart_delay/migration.sql",
+      "source_location": null
+    }
+  ],
+  "edges": []
+}

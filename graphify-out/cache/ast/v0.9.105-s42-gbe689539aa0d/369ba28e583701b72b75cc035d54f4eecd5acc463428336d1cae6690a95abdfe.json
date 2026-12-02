@@ -1,0 +1,187 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "invitation",
+      "label": "\"Invitation\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql"
+    },
+    {
+      "id": "organizationmember",
+      "label": "\"OrganizationMember\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql"
+    },
+    {
+      "id": "plan",
+      "label": "\"Plan\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain",
+      "label": "\"CustomDomain\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain_userid_key",
+      "label": "CustomDomain_userId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain_domain_key",
+      "label": "CustomDomain_domain_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L27"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain_status_idx",
+      "label": "CustomDomain_status_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L28"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_platformsetting",
+      "label": "\"PlatformSetting\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L31"
+    },
+    {
+      "id": "user",
+      "label": "\"User\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain_userid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain_userid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain_domain_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain_domain_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain_status_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain_status_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_platformsetting",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    },
+    {
+      "source": "workspace",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_customdomain",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L88",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260522000000_drop_organization_add_enterprise_tables_migration_platformsetting",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260522000000_drop_organization_add_enterprise_tables/migration.sql",
+      "source_location": "L92",
+      "weight": 1.0
+    }
+  ]
+}

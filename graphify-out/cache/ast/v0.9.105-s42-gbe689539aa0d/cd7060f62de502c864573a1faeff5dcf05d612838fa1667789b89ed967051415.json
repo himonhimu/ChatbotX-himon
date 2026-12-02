@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_src_sharding_migrations_20260812160104_add_message_send_error_sql",
+      "label": "20260812160104_add-message-send-error.sql",
+      "file_type": "code",
+      "source_file": "packages/database/src/sharding/migrations/20260812160104_add-message-send-error.sql",
+      "source_location": null
+    },
+    {
+      "id": "message",
+      "label": "\"Message\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/src/sharding/migrations/20260812160104_add-message-send-error.sql"
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260720033741_add_integration_user_info_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260720033741_add_integration_user_info/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "integrationinstagram",
+      "label": "\"IntegrationInstagram\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260720033741_add_integration_user_info/migration.sql"
+    },
+    {
+      "id": "integrationmessenger",
+      "label": "\"IntegrationMessenger\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260720033741_add_integration_user_info/migration.sql"
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260720144723_add_user_quota_bot_messages_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260720144723_add-user-quota-bot-messages/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "userquota",
+      "label": "\"UserQuota\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260720144723_add-user-quota-bot-messages/migration.sql"
+    }
+  ],
+  "edges": []
+}

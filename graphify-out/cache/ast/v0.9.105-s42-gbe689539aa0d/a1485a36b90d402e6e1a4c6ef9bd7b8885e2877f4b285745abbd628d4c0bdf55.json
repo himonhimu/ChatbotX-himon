@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260820171345_create_user_device_token/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_userdevicetoken",
+      "label": "\"UserDeviceToken\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260820171345_create_user_device_token/migration.sql",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_userdevicetoken_userid_idx",
+      "label": "UserDeviceToken_userId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260820171345_create_user_device_token/migration.sql",
+      "source_location": "L13"
+    },
+    {
+      "id": "user",
+      "label": "\"User\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260820171345_create_user_device_token/migration.sql"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260820171345_create_user_device_token/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_userdevicetoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820171345_create_user_device_token/migration.sql",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_userdevicetoken_userid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820171345_create_user_device_token/migration.sql",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_userdevicetoken_userid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_userdevicetoken",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820171345_create_user_device_token/migration.sql",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_userdevicetoken",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820171345_create_user_device_token/migration.sql",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260820171345_create_user_device_token_migration_userdevicetoken",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260820171345_create_user_device_token/migration.sql",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ]
+}

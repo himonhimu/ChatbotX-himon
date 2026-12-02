@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260710052200_add_userquota_channels_torn_down_at_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260710052200_add_userquota_channels_torn_down_at/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "userquota",
+      "label": "\"UserQuota\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260710052200_add_userquota_channels_torn_down_at/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260710052200_add_userquota_channels_torn_down_at_migration_userquota_channelstorndownat_idx",
+      "label": "UserQuota_channelsTornDownAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260710052200_add_userquota_channels_torn_down_at/migration.sql",
+      "source_location": "L2"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260710052200_add_userquota_channels_torn_down_at_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260710052200_add_userquota_channels_torn_down_at_migration_userquota_channelstorndownat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260710052200_add_userquota_channels_torn_down_at/migration.sql",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260710052200_add_userquota_channels_torn_down_at_migration_userquota_channelstorndownat_idx",
+      "target": "userquota",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260710052200_add_userquota_channels_torn_down_at/migration.sql",
+      "source_location": "L2",
+      "weight": 1.0
+    }
+  ]
+}

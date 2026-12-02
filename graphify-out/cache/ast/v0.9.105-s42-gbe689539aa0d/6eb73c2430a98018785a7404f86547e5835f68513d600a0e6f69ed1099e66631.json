@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260807093021_add_outbound_automated_response_folder_type_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260807093021_add-outbound-automated-response-folder-type/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "automatedresponse",
+      "label": "\"AutomatedResponse\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260807093021_add-outbound-automated-response-folder-type/migration.sql"
+    }
+  ],
+  "edges": []
+}

@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260521043032_add_from_address_column_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260521043032_add_from_address_column/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "contact",
+      "label": "\"Contact\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260521043032_add_from_address_column/migration.sql"
+    },
+    {
+      "id": "integrationsmtp",
+      "label": "\"IntegrationSmtp\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260521043032_add_from_address_column/migration.sql"
+    }
+  ],
+  "edges": []
+}

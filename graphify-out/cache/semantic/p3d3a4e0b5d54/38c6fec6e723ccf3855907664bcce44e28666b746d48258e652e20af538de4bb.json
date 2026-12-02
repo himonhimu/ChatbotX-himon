@@ -1,0 +1,165 @@
+{
+  "nodes": [
+    {
+      "id": "docs_ads_conversion_tracking",
+      "label": "Ads conversion tracking doc",
+      "file_type": "document",
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_ads_conversion_tracking_adsconversionevent",
+      "label": "AdsConversionEvent table",
+      "file_type": "concept",
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_ads_conversion_tracking_adsconversionrule",
+      "label": "AdsConversionRule rule engine",
+      "file_type": "concept",
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_ads_conversion_tracking_contactinbox_referral",
+      "label": "ContactInbox.referral attribution (ctwaClid/adId)",
+      "file_type": "concept",
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_ads_conversion_tracking_automatic_events",
+      "label": "Meta Automatic Events ingestion",
+      "file_type": "concept",
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_ads_conversion_tracking_sendconversionevent_job",
+      "label": "sendConversionEvent worker job (CAPI delivery)",
+      "file_type": "concept",
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_ads_conversion_tracking_sendmetacapievent",
+      "label": "sendMetaCapiEvent pipeline / MetaCapiEvent table",
+      "file_type": "concept",
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_ads_conversion_tracking_ads_dashboard",
+      "label": "Ads dashboard (mergeAdsAnalytics)",
+      "file_type": "concept",
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_ads_conversion_tracking",
+      "target": "docs_ads_conversion_tracking_adsconversionevent",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_ads_conversion_tracking_adsconversionrule",
+      "target": "docs_ads_conversion_tracking_adsconversionevent",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_ads_conversion_tracking_automatic_events",
+      "target": "docs_ads_conversion_tracking_adsconversionevent",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_ads_conversion_tracking_adsconversionrule",
+      "target": "docs_ads_conversion_tracking_contactinbox_referral",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_ads_conversion_tracking_adsconversionevent",
+      "target": "docs_ads_conversion_tracking_sendconversionevent_job",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_ads_conversion_tracking_sendmetacapievent",
+      "target": "docs_ads_conversion_tracking_adsconversionevent",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_ads_conversion_tracking_ads_dashboard",
+      "target": "docs_ads_conversion_tracking_adsconversionevent",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/ads-conversion-tracking.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

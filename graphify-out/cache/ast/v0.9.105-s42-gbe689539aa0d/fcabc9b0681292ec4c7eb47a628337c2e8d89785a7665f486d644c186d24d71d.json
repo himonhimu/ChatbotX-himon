@@ -1,0 +1,96 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_errorlog_workspaceid_createdat_idx",
+      "label": "ErrorLog_workspaceId_createdAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "errorlog",
+      "label": "\"ErrorLog\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260903024507_error_log_indexes/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_errorlog_createdat_idx",
+      "label": "ErrorLog_createdAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": "L2"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_errorlog_contactid_idx",
+      "label": "ErrorLog_contactId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": "L3"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_errorlog_workspaceid_createdat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_errorlog_workspaceid_createdat_idx",
+      "target": "errorlog",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_errorlog_createdat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_errorlog_createdat_idx",
+      "target": "errorlog",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_errorlog_contactid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260903024507_error_log_indexes_migration_errorlog_contactid_idx",
+      "target": "errorlog",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260903024507_error_log_indexes/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    }
+  ]
+}

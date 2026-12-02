@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260817073316_add_contact_inbox_source_user_identity_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260817073316_add_contact_inbox_source_user_identity/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "contactinbox",
+      "label": "\"ContactInbox\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260817073316_add_contact_inbox_source_user_identity/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260817073316_add_contact_inbox_source_user_identity_migration_contactinbox_inboxid_sourceuserid_key",
+      "label": "ContactInbox_inboxId_sourceUserId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260817073316_add_contact_inbox_source_user_identity/migration.sql",
+      "source_location": "L3"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260817073316_add_contact_inbox_source_user_identity_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260817073316_add_contact_inbox_source_user_identity_migration_contactinbox_inboxid_sourceuserid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260817073316_add_contact_inbox_source_user_identity/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260817073316_add_contact_inbox_source_user_identity_migration_contactinbox_inboxid_sourceuserid_key",
+      "target": "contactinbox",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260817073316_add_contact_inbox_source_user_identity/migration.sql",
+      "source_location": "L3",
+      "weight": 1.0
+    }
+  ]
+}

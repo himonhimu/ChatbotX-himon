@@ -1,0 +1,144 @@
+{
+  "nodes": [
+    {
+      "id": "docs_licensing",
+      "label": "Enterprise licensing doc",
+      "file_type": "document",
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_licensing_ed25519_jws",
+      "label": "Ed25519-signed JWS offline license",
+      "file_type": "concept",
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_licensing_hasenterprisefeatures",
+      "label": "hasEnterpriseFeatures (server seam)",
+      "file_type": "code",
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_licensing_license_public_keys",
+      "label": "LICENSE_PUBLIC_KEYS (kid rotation)",
+      "file_type": "code",
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_licensing_license_key_env",
+      "label": "LICENSE_KEY env var",
+      "file_type": "concept",
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_licensing_edition_ceiling",
+      "label": "Edition sets ceiling, license unlocks within it",
+      "file_type": "rationale",
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_licensing_enterprise_repo",
+      "label": "aha.chat-enterprise private repo (signer)",
+      "file_type": "concept",
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_licensing",
+      "target": "docs_licensing_ed25519_jws",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_licensing_hasenterprisefeatures",
+      "target": "docs_licensing_ed25519_jws",
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_licensing_ed25519_jws",
+      "target": "docs_licensing_license_public_keys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_licensing_license_key_env",
+      "target": "docs_licensing_ed25519_jws",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_licensing_edition_ceiling",
+      "target": "docs_licensing_hasenterprisefeatures",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_licensing_enterprise_repo",
+      "target": "docs_licensing_license_public_keys",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/licensing.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "github_assets_readme_chatbotx_hero_chatbotx_hero",
+      "label": "ChatbotX hero (YouTube thumbnail: ManyChat alternative)",
+      "file_type": "image",
+      "source_file": ".github/assets/readme/chatbotx-hero.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_chatbotx_hero_feature_modules",
+      "label": "Feature modules (Shopping, CRM, Mini Game, Booking, Viral, LiveChat)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/chatbotx-hero.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_chatbotx_hero_supported_channels",
+      "label": "Supported channels (WhatsApp, Facebook, Instagram, Messenger, Telegram, Zalo, TikTok, Webchat)",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/chatbotx-hero.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "github_assets_readme_chatbotx_hero_manychat_alternative",
+      "label": "Open-source ManyChat alternative: self-host, white-label, resell",
+      "file_type": "concept",
+      "source_file": ".github/assets/readme/chatbotx-hero.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "github_assets_readme_chatbotx_hero_chatbotx_hero",
+      "target": "github_assets_readme_chatbotx_hero_feature_modules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/chatbotx-hero.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_chatbotx_hero_chatbotx_hero",
+      "target": "github_assets_readme_chatbotx_hero_supported_channels",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/chatbotx-hero.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "github_assets_readme_chatbotx_hero_chatbotx_hero",
+      "target": "github_assets_readme_chatbotx_hero_manychat_alternative",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".github/assets/readme/chatbotx-hero.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

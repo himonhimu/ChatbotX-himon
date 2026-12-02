@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260912030301_drop_ai_assistant_ai_trigger_ids_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260912030301_drop_ai_assistant_ai_trigger_ids/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "aiassistant",
+      "label": "\"AIAssistant\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260912030301_drop_ai_assistant_ai_trigger_ids/migration.sql"
+    }
+  ],
+  "edges": []
+}

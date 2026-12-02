@@ -1,0 +1,184 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "label": "docker-entrypoint.sh",
+      "file_type": "code",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L1",
+      "metadata": { "language": "bash", "kind": "file" }
+    },
+    {
+      "id": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "label": "docker-entrypoint.sh script",
+      "file_type": "code",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L1",
+      "metadata": { "language": "bash", "kind": "bash_entrypoint" }
+    },
+    {
+      "id": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_migrate",
+      "label": "run_migrate()",
+      "file_type": "code",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L7",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    },
+    {
+      "id": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_seed",
+      "label": "run_seed()",
+      "file_type": "code",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L12",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    },
+    {
+      "id": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_start_server",
+      "label": "start_server()",
+      "file_type": "code",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L17",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_migrate",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_seed",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_start_server",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "target": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_migrate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L26",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "target": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_seed",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L27",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "target": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_start_server",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L29",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_start_server",
+      "target": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_migrate",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L19",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_start_server",
+      "target": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_seed",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L20",
+      "weight": 1.0,
+      "context": "call"
+    }
+  ],
+  "raw_calls": [
+    {
+      "language": "bash",
+      "callee": "set",
+      "caller_nid": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L2"
+    },
+    {
+      "language": "bash",
+      "callee": "exec",
+      "caller_nid": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L30"
+    },
+    {
+      "language": "bash",
+      "callee": "echo",
+      "caller_nid": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_migrate",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L8"
+    },
+    {
+      "language": "bash",
+      "callee": "node",
+      "caller_nid": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_migrate",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L9"
+    },
+    {
+      "language": "bash",
+      "callee": "echo",
+      "caller_nid": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_seed",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L13"
+    },
+    {
+      "language": "bash",
+      "callee": "node",
+      "caller_nid": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_run_seed",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L14"
+    },
+    {
+      "language": "bash",
+      "callee": "exec",
+      "caller_nid": "$graphify-root$_apps_builder_docker_rootfs_usr_local_bin_docker_entrypoint_start_server",
+      "source_file": "apps/builder/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L21"
+    }
+  ],
+  "bash_sources": []
+}

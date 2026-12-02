@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_apps_mcp_server_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "label": "docker-entrypoint.sh",
+      "file_type": "code",
+      "source_file": "apps/mcp-server/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L1",
+      "metadata": { "language": "bash", "kind": "file" }
+    },
+    {
+      "id": "$graphify-root$_apps_mcp_server_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "label": "docker-entrypoint.sh script",
+      "file_type": "code",
+      "source_file": "apps/mcp-server/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L1",
+      "metadata": { "language": "bash", "kind": "bash_entrypoint" }
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_apps_mcp_server_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_mcp_server_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/mcp-server/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "language": "bash",
+      "callee": "node",
+      "caller_nid": "$graphify-root$_apps_mcp_server_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "source_file": "apps/mcp-server/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L4"
+    }
+  ],
+  "bash_sources": []
+}

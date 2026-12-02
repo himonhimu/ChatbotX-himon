@@ -1,0 +1,477 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "label": "docker-entrypoint.sh",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L1",
+      "metadata": { "language": "bash", "kind": "file" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "label": "docker-entrypoint.sh script",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L1",
+      "metadata": { "language": "bash", "kind": "bash_entrypoint" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_node_options",
+      "label": "NODE_OPTIONS",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L10",
+      "metadata": { "language": "bash", "kind": "code" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_map_worker_name",
+      "label": "map_worker_name()",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L16",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_discover_workers",
+      "label": "discover_workers()",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L33",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_all_worker_names",
+      "label": "all_worker_names()",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L46",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_print_usage",
+      "label": "print_usage()",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L50",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_resolve_worker_script",
+      "label": "resolve_worker_script()",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L56",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_require_script",
+      "label": "require_script()",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L62",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "label": "run_all_workers()",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L69",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    },
+    {
+      "id": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_handle_shutdown",
+      "label": "handle_shutdown()",
+      "file_type": "code",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L77",
+      "metadata": { "language": "bash", "kind": "bash_function" }
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_node_options",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_map_worker_name",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_discover_workers",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_all_worker_names",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L46",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_print_usage",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_resolve_worker_script",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_require_script",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L69",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_handle_shutdown",
+      "relation": "defines",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L77",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_discover_workers",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L44",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_print_usage",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L125",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L131",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_resolve_worker_script",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L135",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_require_script",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L139",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_print_usage",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_all_worker_names",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L51",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_resolve_worker_script",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L89",
+      "weight": 1.0,
+      "context": "call"
+    },
+    {
+      "source": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "target": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_require_script",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L90",
+      "weight": 1.0,
+      "context": "call"
+    }
+  ],
+  "raw_calls": [
+    {
+      "language": "bash",
+      "callee": "set",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L3"
+    },
+    {
+      "language": "bash",
+      "callee": "exit",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L126"
+    },
+    {
+      "language": "bash",
+      "callee": "exec",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_sh__entry",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L140"
+    },
+    {
+      "language": "bash",
+      "callee": "echo",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_map_worker_name",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L20"
+    },
+    {
+      "language": "bash",
+      "callee": "return",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_map_worker_name",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L21"
+    },
+    {
+      "language": "bash",
+      "callee": "continue",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_discover_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L35"
+    },
+    {
+      "language": "bash",
+      "callee": "printf",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_discover_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L40"
+    },
+    {
+      "language": "bash",
+      "callee": "sort",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_discover_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L41"
+    },
+    {
+      "language": "bash",
+      "callee": "printf",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_all_worker_names",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L47"
+    },
+    {
+      "language": "bash",
+      "callee": "cut",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_all_worker_names",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L47"
+    },
+    {
+      "language": "bash",
+      "callee": "tr",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_print_usage",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L51"
+    },
+    {
+      "language": "bash",
+      "callee": "sed",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_print_usage",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L51"
+    },
+    {
+      "language": "bash",
+      "callee": "echo",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_print_usage",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L52"
+    },
+    {
+      "language": "bash",
+      "callee": "printf",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_resolve_worker_script",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L57"
+    },
+    {
+      "language": "bash",
+      "callee": "grep",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_resolve_worker_script",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L57"
+    },
+    {
+      "language": "bash",
+      "callee": "head",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_resolve_worker_script",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L57"
+    },
+    {
+      "language": "bash",
+      "callee": "return",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_resolve_worker_script",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L58"
+    },
+    {
+      "language": "bash",
+      "callee": "echo",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_require_script",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L64"
+    },
+    {
+      "language": "bash",
+      "callee": "exit",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_require_script",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L65"
+    },
+    {
+      "language": "bash",
+      "callee": "echo",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L71"
+    },
+    {
+      "language": "bash",
+      "callee": "exit",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L72"
+    },
+    {
+      "language": "bash",
+      "callee": "trap",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L85"
+    },
+    {
+      "language": "bash",
+      "callee": "true",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L100"
+    },
+    {
+      "language": "bash",
+      "callee": "kill",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L102"
+    },
+    {
+      "language": "bash",
+      "callee": "wait",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L104"
+    },
+    {
+      "language": "bash",
+      "callee": "sleep",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_run_all_workers",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L118"
+    },
+    {
+      "language": "bash",
+      "callee": "kill",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_handle_shutdown",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L79"
+    },
+    {
+      "language": "bash",
+      "callee": "true",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_handle_shutdown",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L79"
+    },
+    {
+      "language": "bash",
+      "callee": "wait",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_handle_shutdown",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L81"
+    },
+    {
+      "language": "bash",
+      "callee": "exit",
+      "caller_nid": "$graphify-root$_apps_worker_docker_rootfs_usr_local_bin_docker_entrypoint_handle_shutdown",
+      "source_file": "apps/worker/docker/rootfs/usr/local/bin/docker-entrypoint.sh",
+      "source_location": "L82"
+    }
+  ],
+  "bash_sources": []
+}

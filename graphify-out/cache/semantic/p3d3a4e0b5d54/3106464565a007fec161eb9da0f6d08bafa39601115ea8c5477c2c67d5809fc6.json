@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_rules_git",
+      "label": "Git Conventions",
+      "file_type": "document",
+      "source_file": ".agents/rules/git.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_rules_git_conventional_commits",
+      "label": "Conventional commit format (lefthook enforced)",
+      "file_type": "concept",
+      "source_file": ".agents/rules/git.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_rules_git_staging_rules",
+      "label": "Staging rules (no git add -A, no secrets, no --no-verify)",
+      "file_type": "concept",
+      "source_file": ".agents/rules/git.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_rules_git_working_branch",
+      "label": "Never commit directly to main",
+      "file_type": "concept",
+      "source_file": ".agents/rules/git.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_rules_git",
+      "target": "_agents_rules_git_conventional_commits",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/git.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_rules_git",
+      "target": "_agents_rules_git_staging_rules",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/git.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_rules_git",
+      "target": "_agents_rules_git_working_branch",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/rules/git.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

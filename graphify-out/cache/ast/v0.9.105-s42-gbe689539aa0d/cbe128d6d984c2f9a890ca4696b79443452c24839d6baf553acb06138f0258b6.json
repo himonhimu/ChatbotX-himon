@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260410052043_alter_save_replies_table_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260410052043_alter_save_replies_table/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "savedreply",
+      "label": "\"SavedReply\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260410052043_alter_save_replies_table/migration.sql"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260410052043_alter_save_replies_table/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "savedreply",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260410052043_alter_save_replies_table/migration.sql",
+      "source_location": "L5",
+      "weight": 1.0
+    }
+  ]
+}

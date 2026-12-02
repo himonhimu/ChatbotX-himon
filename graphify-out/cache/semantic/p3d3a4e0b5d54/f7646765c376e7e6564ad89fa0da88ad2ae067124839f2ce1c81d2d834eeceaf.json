@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    {
+      "id": "integrations_instagram_facebook_readme_integration",
+      "label": "instagramFacebook integration",
+      "file_type": "document",
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "integrations_instagram_facebook_readme_oauth_flow",
+      "label": "Instagram Facebook OAuth flow",
+      "file_type": "concept",
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "integrations_instagram_facebook_readme_webhook_handling",
+      "label": "Webhook handling (HMAC-SHA256, DM and comment events)",
+      "file_type": "concept",
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "integrations_instagram_facebook_readme_comment_actions",
+      "label": "Comment actions (reply, delete, hide, like, private reply)",
+      "file_type": "concept",
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "integrations_instagram_facebook_readme_maptochannelerror",
+      "label": "mapToChannelError / isRevokedTokenError",
+      "file_type": "code",
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "integrations_instagram_facebook_readme_echo_filter",
+      "label": "SENT_FROM_CHATBOTX echo filtering",
+      "file_type": "rationale",
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "integrations_instagram_facebook_readme_page_vs_ig_node",
+      "label": "Page node vs IG node messaging edges",
+      "file_type": "rationale",
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "integrations_instagram_facebook_readme_api_version_inconsistency",
+      "label": "auth.version vs auth.metadata.version inconsistency",
+      "file_type": "rationale",
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "integrations_instagram_integration",
+      "label": "integrations/instagram (Instagram Login package)",
+      "file_type": "concept",
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "integrations_instagram_facebook_readme_integration",
+      "target": "integrations_instagram_facebook_readme_oauth_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "integrations_instagram_facebook_readme_integration",
+      "target": "integrations_instagram_facebook_readme_webhook_handling",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "integrations_instagram_facebook_readme_integration",
+      "target": "integrations_instagram_facebook_readme_comment_actions",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "integrations_instagram_facebook_readme_integration",
+      "target": "integrations_instagram_facebook_readme_maptochannelerror",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "integrations_instagram_facebook_readme_echo_filter",
+      "target": "integrations_instagram_facebook_readme_webhook_handling",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "integrations_instagram_facebook_readme_page_vs_ig_node",
+      "target": "integrations_instagram_facebook_readme_comment_actions",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "integrations_instagram_facebook_readme_api_version_inconsistency",
+      "target": "integrations_instagram_facebook_readme_integration",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "integrations_instagram_facebook_readme_integration",
+      "target": "integrations_instagram_integration",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "integrations/instagram-facebook/README.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

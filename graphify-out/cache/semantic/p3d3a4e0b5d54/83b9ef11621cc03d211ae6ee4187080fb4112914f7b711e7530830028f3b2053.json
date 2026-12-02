@@ -1,0 +1,101 @@
+{
+  "nodes": [
+    {
+      "id": "_agents_skills_reliability_concurrency_skill",
+      "label": "Reliability & Concurrency skill",
+      "file_type": "document",
+      "source_file": ".agents/skills/reliability-concurrency/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_reliability_concurrency_skill_advisory_lock",
+      "label": "Advisory lock for DDL / migration runners",
+      "file_type": "concept",
+      "source_file": ".agents/skills/reliability-concurrency/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_reliability_concurrency_skill_replace_write",
+      "label": "Atomic and race-safe replace-writes",
+      "file_type": "concept",
+      "source_file": ".agents/skills/reliability-concurrency/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "_agents_skills_reliability_concurrency_skill_idempotent_consumers",
+      "label": "Idempotent job consumers (guarded status transition)",
+      "file_type": "concept",
+      "source_file": ".agents/skills/reliability-concurrency/SKILL.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "_agents_skills_reliability_concurrency_skill",
+      "target": "_agents_skills_reliability_concurrency_skill_advisory_lock",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/reliability-concurrency/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_reliability_concurrency_skill",
+      "target": "_agents_skills_reliability_concurrency_skill_replace_write",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/reliability-concurrency/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_reliability_concurrency_skill",
+      "target": "_agents_skills_reliability_concurrency_skill_idempotent_consumers",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/reliability-concurrency/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_reliability_concurrency_skill",
+      "target": "_agents_rules_git",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".agents/skills/reliability-concurrency/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "_agents_skills_reliability_concurrency_skill_idempotent_consumers",
+      "target": "_agents_skills_worker_development_skill_job_id_no_colon",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": ".agents/skills/reliability-concurrency/SKILL.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

@@ -1,0 +1,366 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "label": "\"MessagingAdOperation\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "label": "\"MessagingAdsConnection\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L40"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_workspaceid_idx",
+      "label": "MessagingAdOperation_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L54"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_integrationwhatsappid_idx",
+      "label": "MessagingAdOperation_integrationWhatsappId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L56"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_integrationmessengerid_idx",
+      "label": "MessagingAdOperation_integrationMessengerId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L58"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_integrationinstagramid_idx",
+      "label": "MessagingAdOperation_integrationInstagramId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L60"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_workspaceid_idx",
+      "label": "MessagingAdsConnection_workspaceId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L62"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_integrationwhatsappid_key",
+      "label": "MessagingAdsConnection_integrationWhatsappId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L64"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_integrationmessengerid_key",
+      "label": "MessagingAdsConnection_integrationMessengerId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L66"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_integrationinstagramid_key",
+      "label": "MessagingAdsConnection_integrationInstagramId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L68"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql"
+    },
+    {
+      "id": "integrationwhatsapp",
+      "label": "\"IntegrationWhatsapp\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql"
+    },
+    {
+      "id": "integrationmessenger",
+      "label": "\"IntegrationMessenger\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql"
+    },
+    {
+      "id": "integrationinstagram",
+      "label": "\"IntegrationInstagram\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql"
+    },
+    {
+      "id": "user",
+      "label": "\"User\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_integrationwhatsappid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_integrationwhatsappid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L56",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_integrationmessengerid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_integrationmessengerid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_integrationinstagramid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation_integrationinstagramid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_workspaceid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_workspaceid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L62",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_integrationwhatsappid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_integrationwhatsappid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_integrationmessengerid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_integrationmessengerid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_integrationinstagramid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection_integrationinstagramid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L68",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "target": "integrationwhatsapp",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L78",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "target": "integrationmessenger",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L84",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "target": "integrationinstagram",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadoperation",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L96",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "target": "integrationwhatsapp",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L108",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "target": "integrationmessenger",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L114",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260826144212_add_messaging_ads_tables_migration_messagingadsconnection",
+      "target": "integrationinstagram",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260826144212_add_messaging_ads_tables/migration.sql",
+      "source_location": "L120",
+      "weight": 1.0
+    }
+  ]
+}

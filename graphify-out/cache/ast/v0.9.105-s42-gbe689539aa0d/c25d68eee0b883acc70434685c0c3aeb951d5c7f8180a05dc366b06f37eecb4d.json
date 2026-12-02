@@ -1,0 +1,180 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadsautomation",
+      "label": "\"FacebookLeadAdsAutomation\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead",
+      "label": "\"FacebookLeadAdsLead\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L16"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadsautomation_workspaceid_pageid_formid_key",
+      "label": "FacebookLeadAdsAutomation_workspaceId_pageId_formId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L25"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead_automationid_leadgenid_key",
+      "label": "FacebookLeadAdsLead_automationId_leadgenId_key",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L26"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead_leadgenid_idx",
+      "label": "FacebookLeadAdsLead_leadgenId_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L27"
+    },
+    {
+      "id": "workspace",
+      "label": "\"Workspace\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql"
+    },
+    {
+      "id": "flow",
+      "label": "\"Flow\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql"
+    },
+    {
+      "id": "contact",
+      "label": "\"Contact\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadsautomation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadsautomation_workspaceid_pageid_formid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadsautomation_workspaceid_pageid_formid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadsautomation",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead_automationid_leadgenid_key",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead_automationid_leadgenid_key",
+      "target": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead_leadgenid_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead_leadgenid_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadsautomation",
+      "target": "workspace",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadsautomation",
+      "target": "flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead",
+      "target": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadsautomation",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L30",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260723152631_facebook_lead_ads_automation_migration_facebookleadadslead",
+      "target": "contact",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260723152631_facebook_lead_ads_automation/migration.sql",
+      "source_location": "L31",
+      "weight": 1.0
+    }
+  ]
+}

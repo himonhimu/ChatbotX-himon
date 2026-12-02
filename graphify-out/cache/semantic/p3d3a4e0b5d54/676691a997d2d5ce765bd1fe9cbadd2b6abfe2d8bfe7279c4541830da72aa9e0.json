@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "packages_scheduler_readme_scheduler",
+      "label": "@chatbotx.io/scheduler",
+      "file_type": "document",
+      "source_file": "packages/scheduler/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_scheduler_readme_schedulerclient",
+      "label": "SchedulerClient",
+      "file_type": "code",
+      "source_file": "packages/scheduler/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_scheduler_readme_dragonflyclient",
+      "label": "DragonflyClient (legacy)",
+      "file_type": "code",
+      "source_file": "packages/scheduler/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "packages_scheduler_readme_sequenceconnections",
+      "label": "sequenceConnections (@chatbotx.io/redis)",
+      "file_type": "code",
+      "source_file": "packages/scheduler/README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "packages_scheduler_readme_scheduler",
+      "target": "packages_scheduler_readme_schedulerclient",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/scheduler/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_scheduler_readme_dragonflyclient",
+      "target": "packages_scheduler_readme_schedulerclient",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/scheduler/README.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "packages_scheduler_readme_dragonflyclient",
+      "target": "packages_scheduler_readme_sequenceconnections",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "packages/scheduler/README.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "scheduler_stack",
+      "label": "Sequence scheduler stack (client, legacy client, Dragonfly)",
+      "nodes": [
+        "packages_scheduler_readme_schedulerclient",
+        "packages_scheduler_readme_dragonflyclient",
+        "packages_scheduler_docker_readme_dragonfly"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "packages/scheduler/README.md"
+    }
+  ]
+}

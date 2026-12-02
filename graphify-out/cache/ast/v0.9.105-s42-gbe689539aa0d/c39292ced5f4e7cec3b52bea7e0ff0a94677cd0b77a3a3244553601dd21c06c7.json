@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "coexistsyncrun",
+      "label": "\"CoexistSyncRun\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle/migration.sql"
+    },
+    {
+      "id": "whatsappcoexiststaging",
+      "label": "\"WhatsappCoexistStaging\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle/migration.sql"
+    },
+    {
+      "id": "whatsappsignupsession",
+      "label": "\"WhatsappSignupSession\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle_migration_whatsappcoexiststaging_parsefailedat_idx",
+      "label": "WhatsappCoexistStaging_parseFailedAt_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle/migration.sql",
+      "source_location": "L6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle_migration_whatsappcoexiststaging_parsefailedat_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle/migration.sql",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle_migration_whatsappcoexiststaging_parsefailedat_idx",
+      "target": "whatsappcoexiststaging",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260907175657_add_whatsapp_multi_select_connect_and_coexist_lifecycle/migration.sql",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "docs_flows",
+      "label": "Flow versions doc",
+      "file_type": "document",
+      "source_file": "docs/flows.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_flows_flowmodel",
+      "label": "flowModel / flowVersionModel tables",
+      "file_type": "concept",
+      "source_file": "docs/flows.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_flows_version_lifecycle",
+      "label": "Flow draft/publish/restore/revert lifecycle",
+      "file_type": "concept",
+      "source_file": "docs/flows.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_flows_flowversionservice",
+      "label": "flowVersionService (restore, revertDraftToPublished)",
+      "file_type": "code",
+      "source_file": "docs/flows.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "docs_flows",
+      "target": "docs_flows_flowmodel",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/flows.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_flows_flowversionservice",
+      "target": "docs_flows_version_lifecycle",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/flows.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "docs_flows_version_lifecycle",
+      "target": "docs_flows_flowmodel",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/flows.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

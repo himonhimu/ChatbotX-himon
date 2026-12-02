@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "coexistsyncrun",
+      "label": "\"CoexistSyncRun\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_coexistsyncrun_integration_init_uq",
+      "label": "CoexistSyncRun_integration_init_uq",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L7"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_coexistsyncrun_contact_scan_active_uq",
+      "label": "CoexistSyncRun_contact_scan_active_uq",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L8"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_coexistsyncrun_contact_scan_due_idx",
+      "label": "CoexistSyncRun_contact_scan_due_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L9"
+    },
+    {
+      "id": "user",
+      "label": "\"User\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_coexistsyncrun_integration_init_uq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_coexistsyncrun_integration_init_uq",
+      "target": "coexistsyncrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_coexistsyncrun_contact_scan_active_uq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_coexistsyncrun_contact_scan_active_uq",
+      "target": "coexistsyncrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_coexistsyncrun_contact_scan_due_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260909084134_add_contact_scan_run_type_migration_coexistsyncrun_contact_scan_due_idx",
+      "target": "coexistsyncrun",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "coexistsyncrun",
+      "target": "user",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260909084134_add-contact-scan-run-type/migration.sql",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ]
+}

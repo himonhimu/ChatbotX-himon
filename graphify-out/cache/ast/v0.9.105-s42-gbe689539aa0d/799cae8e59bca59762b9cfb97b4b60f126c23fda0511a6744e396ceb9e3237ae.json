@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_sql",
+      "label": "migration.sql",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260629093316_add_tenant_help_item/migration.sql",
+      "source_location": null
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_tenanthelpitem",
+      "label": "\"TenantHelpItem\"",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260629093316_add_tenant_help_item/migration.sql",
+      "source_location": "L1"
+    },
+    {
+      "id": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_tenanthelpitem_tenantid_position_idx",
+      "label": "TenantHelpItem_tenantId_position_idx",
+      "file_type": "code",
+      "source_file": "packages/database/drizzle/20260629093316_add_tenant_help_item/migration.sql",
+      "source_location": "L12"
+    },
+    {
+      "id": "tenant",
+      "label": "\"Tenant\"",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "origin_file": "$graphify-root$/packages/database/drizzle/20260629093316_add_tenant_help_item/migration.sql"
+    }
+  ],
+  "edges": [
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_tenanthelpitem",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260629093316_add_tenant_help_item/migration.sql",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_sql",
+      "target": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_tenanthelpitem_tenantid_position_idx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260629093316_add_tenant_help_item/migration.sql",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_tenanthelpitem_tenantid_position_idx",
+      "target": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_tenanthelpitem",
+      "relation": "indexes",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260629093316_add_tenant_help_item/migration.sql",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "$graphify-root$_packages_database_drizzle_20260629093316_add_tenant_help_item_migration_tenanthelpitem",
+      "target": "tenant",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "packages/database/drizzle/20260629093316_add_tenant_help_item/migration.sql",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ]
+}
