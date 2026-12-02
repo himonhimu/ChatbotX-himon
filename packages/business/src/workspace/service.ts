@@ -41,7 +41,8 @@ const stableKey = (where: WorkspaceWhere) =>
   JSON.stringify(Object.fromEntries(Object.entries(where).sort()))
 
 const PURGE_WORKSPACE_TEARDOWN_CONCURRENCY = 5
-const COMMUNITY_MAX_WORKSPACES = 1
+/** Workspaces one owner may hold on the Community edition. */
+export const COMMUNITY_MAX_WORKSPACES = 10
 const WORKSPACE_LIMIT_LOCK_TIMEOUT_SECONDS = 30
 
 class WorkspaceService extends BaseService {
@@ -480,7 +481,7 @@ class WorkspaceService extends BaseService {
     tx?: DatabaseClient
   }): Promise<WorkspaceModel> {
     if (isCommunity()) {
-      // Community edition allows exactly one workspace per owner. Serialize
+      // Community edition caps workspaces per owner (COMMUNITY_MAX_WORKSPACES). Serialize
       // the count-then-insert so concurrent create requests cannot both pass.
       const ownerId = props.data.ownerId ?? props.createdBy
       return await distributedLock.runExclusive({

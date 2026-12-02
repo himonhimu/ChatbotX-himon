@@ -1,4 +1,7 @@
-import { isWorkspaceScheduledForDeletion } from "@chatbotx.io/business"
+import {
+  COMMUNITY_MAX_WORKSPACES,
+  isWorkspaceScheduledForDeletion,
+} from "@chatbotx.io/business"
 import {
   Avatar,
   AvatarFallback,
@@ -198,11 +201,13 @@ const WorkspacesList = async ({
     feature: t("fields.workspace.label"),
   })
   const hasWorkspaces = workspaces.length > 0
-  // Community allows one workspace, created by connecting the first channel
-  // at `/channels/create`. Hide the extra-workspace card after that, but
-  // still show it on an empty home so a new account is not a dead end.
-  const showCreateCard = !(isCommunity() && hasWorkspaces)
   const ownerIds = new Set(ownerWorkspaceIds)
+  // Community caps owned workspaces at COMMUNITY_MAX_WORKSPACES; each is
+  // created by connecting a channel at `/channels/create`. Hide the create
+  // card once the cap is reached (the service enforces the same cap).
+  const showCreateCard = !(
+    isCommunity() && ownerIds.size >= COMMUNITY_MAX_WORKSPACES
+  )
   const superAdminIds = new Set(superAdminWorkspaceIds)
   const ownerLabel = t("home.owner")
 
