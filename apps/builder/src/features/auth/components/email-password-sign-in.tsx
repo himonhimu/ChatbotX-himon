@@ -56,7 +56,11 @@ export const EmailPasswordSignIn = () => {
         ),
       )
     } else {
-      toast.error(error.message)
+      toast.error(
+        error.code === "ACCOUNT_INACTIVE"
+          ? t("auth.accountInactive")
+          : error.message,
+      )
     }
   }
   return (

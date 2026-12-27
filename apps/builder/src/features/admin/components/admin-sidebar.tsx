@@ -8,6 +8,7 @@ import {
 } from "@chatbotx.io/ui/components/ui/sidebar"
 import {
   Building2Icon,
+  ChartColumnIcon,
   CircleHelpIcon,
   DatabaseBackupIcon,
   Grid2x2PlusIcon,
@@ -15,6 +16,8 @@ import {
   MailIcon,
   PaletteIcon,
   RadioTowerIcon,
+  Settings2Icon,
+  UsersIcon,
 } from "lucide-react"
 import Link from "next/link"
 import { useTranslations } from "next-intl"
@@ -55,9 +58,24 @@ export function AdminSidebar({
       icon: Building2Icon,
     },
     {
+      title: t("adminUsers.title"),
+      url: "/admin/users",
+      icon: UsersIcon,
+    },
+    {
       title: t("channels.title"),
       url: "/admin/platform-channels",
       icon: RadioTowerIcon,
+    },
+    {
+      title: t("agentReports.title"),
+      url: "/admin/reports",
+      icon: ChartColumnIcon,
+    },
+    {
+      title: t("siteSettings.title"),
+      url: "/admin/site-settings",
+      icon: Settings2Icon,
     },
     {
       title: t("backup.title"),

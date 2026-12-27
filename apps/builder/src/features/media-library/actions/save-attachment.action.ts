@@ -7,6 +7,7 @@ import { zodBigintAsString } from "@chatbotx.io/utils"
 import z from "zod"
 import { workspaceIdrequestParams } from "@/features/common/schema"
 import { workspaceActionClient } from "@/lib/safe-action"
+import { requireMediaLibraryAccess } from "../lib/access"
 import { savedAttachmentName } from "../lib/saved-name"
 
 const SAVABLE_FILE_TYPES = ["image", "audio", "video"]
@@ -27,6 +28,7 @@ export const saveAttachmentToMediaLibraryAction = workspaceActionClient
   .bindArgsSchemas(workspaceIdrequestParams)
   .inputSchema(saveAttachmentRequest)
   .action(async ({ bindArgsParsedInputs: [workspaceId], parsedInput }) => {
+    await requireMediaLibraryAccess(workspaceId, "add")
     const repository = await createMessageRepository()
     const message = await repository.findById({
       id: parsedInput.messageId,

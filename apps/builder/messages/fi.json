@@ -1674,7 +1674,14 @@
       "onlyAssignedContacts": "Vain määritetyt yhteystiedot",
       "emailAndPhone": "Sähköposti ja puhelin",
       "broadcast": "Joukkolähetys",
-      "ecommerce": "Verkkokauppa"
+      "ecommerce": "Verkkokauppa",
+      "mediaLibraryAdd": "Mediakirjasto: lisää tiedostoja",
+      "mediaLibraryUpdate": "Mediakirjasto: nimeä uudelleen ja siirrä",
+      "mediaLibraryDelete": "Mediakirjasto: poista",
+      "syncHistory": "Synkronoi Messenger-historia",
+      "teamUserCreate": "Luo käyttäjiä",
+      "teamUserUpdate": "Muokkaa käyttäjiä",
+      "createWorkspace": "Luo työtiloja"
     },
     "member": {
       "label": "Jäsen"
@@ -3543,6 +3550,9 @@
     "resetPasswordTitle": "Palauta salasanasi",
     "resetPasswordDescription": "Kirjoita uusi salasanasi alle.",
     "signUpTitle": "Rekisteröidy palveluun {name}",
+    "changePassword": "Vaihda salasana",
+    "changePasswordVoluntaryDescription": "Anna nykyinen salasanasi ja valitse sitten uusi.",
+    "accountInactive": "Tämä tili ei ole aktiivinen. Pyydä ylläpitäjää aktivoimaan se.",
     "changePasswordTitle": "Vaihda salasanasi",
     "changePasswordDescription": "Aseta uusi salasana ennen jatkamista.",
     "passwordChangeSuccess": "Salasana vaihdettu"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "Bottikentät"
+  },
+  "agentReports": {
+    "title": "Raportit",
+    "description": "Tilaukset ja aktiivisuus käyttäjittäin chatissa lähetetyistä viesteistä luettuna.",
+    "tabs": {
+      "orders": "Tilaukset",
+      "activity": "Aktiivisuus"
+    },
+    "filters": {
+      "from": "Alkaen",
+      "to": "Asti",
+      "today": "Tänään",
+      "previous": "Edellinen",
+      "next": "Seuraava",
+      "user": "Käyttäjä",
+      "allUsers": "Kaikki käyttäjät",
+      "alert": "Hälytä, jos vastausta ei ole",
+      "minutes": "min",
+      "apply": "Käytä"
+    },
+    "externalUser": "Facebook-saapuneet (ChatbotXin ulkopuolella)",
+    "externalHint": "Facebookista tai Meta Business Suitesta lähetetyt vastaukset eivät liity ChatbotX-käyttäjään, joten ne ryhmitellään yhdelle riville. Jotta jokainen henkilö näkyy nimellä, hänen on vastattava ChatbotXin saapuneista omilla tunnuksillaan.",
+    "truncated": "Tällä aikavälillä on liikaa viestejä luettavaksi kokonaan. Valitse lyhyempi aikaväli saadaksesi tarkat luvut.",
+    "invalidRange": "Valitse kelvollinen aikaväli, enintään {days} päivää.",
+    "duration": {
+      "hoursMinutes": "{hours} h {minutes} min",
+      "minutes": "{minutes} min"
+    },
+    "activity": {
+      "idleHint": "Työaika, tauot, lähetetyt viestit ja hitaat vastaukset käyttäjittäin. Vähintään {minutes} minuutin toimettomuus lasketaan tauoksi.",
+      "workTime": "Työaika yhteensä",
+      "usersActive": "{count, plural, one {# aktiivinen käyttäjä} other {# aktiivista käyttäjää}}",
+      "messagesSent": "Lähetetyt viestit",
+      "perHour": "{value} työtunnissa",
+      "noReply": "Ei vastausta ≥ {minutes} min",
+      "noReplyHint": "{count, plural, one {# kerta, kun asiakas odotti} other {# kertaa, kun asiakas odotti}}, tauot pois lukien",
+      "breakTime": "Taukoaika yhteensä",
+      "breakHint": "{count, plural, one {# tauko} other {# taukoa}}, keskim. {average}",
+      "workingNow": "Töissä nyt",
+      "workingNowHint": "Aktiivinen viimeisen 2 minuutin aikana",
+      "daily": "Päivittäinen aktiivisuus",
+      "empty": "Tänä aikana ei lähetetty viestejä.",
+      "live": "LIVE",
+      "now": "nyt",
+      "legend": {
+        "working": "Töissä",
+        "waiting": "Ei vastausta, asiakas odottaa",
+        "break": "Tauko"
+      },
+      "columns": {
+        "user": "Käyttäjä",
+        "date": "Päivä",
+        "firstIn": "Ensimmäinen sisäänkirjautuminen",
+        "lastOut": "Viimeinen uloskirjautuminen",
+        "worked": "Työskennelty",
+        "sent": "Lähetetty",
+        "noReply": "Ei vastausta",
+        "breakTime": "Taukoaika",
+        "breaks": "Tauot",
+        "timeline": "Aikajana"
+      }
+    },
+    "orders": {
+      "howDetected": "Tilaus lasketaan, kun käyttäjä lähettää tilausvahvistuksen chatissa: viesti, jossa on asiakkaan puhelinnumero ja hinta, tai viesti, joka alkaa sanalla \"Order\" tai sisältää \"মোট=\" / \"Total=\". Sama vahvistus, joka lähetetään kahdesti samassa chatissa samana päivänä, lasketaan vain kerran.",
+      "total": "Tilaukset",
+      "amount": "Tilausten summa",
+      "average": "Keskimääräinen tilaus",
+      "perDay": "{value} päivässä",
+      "byUser": "Tilaukset käyttäjittäin",
+      "byDay": "Tilaukset päivittäin",
+      "recent": "Uusimmat tilaukset",
+      "recentHint": "Chatista löydetyt tilausvahvistukset, uusin ensin. Avaa chat tarkistaaksesi yhden.",
+      "empty": "Tältä ajalta ei löytynyt tilauksia.",
+      "openChat": "Avaa chat",
+      "columns": {
+        "user": "Käyttäjä",
+        "orders": "Tilaukset",
+        "amount": "Summa",
+        "average": "Keskiarvo",
+        "share": "Osuus",
+        "date": "Päivä",
+        "time": "Aika",
+        "message": "Vahvistusviesti"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "Sivuston asetukset",
+    "description": "Muuta sivuston nimeä, selaimen otsikkoa, kuvausta ja kuvia. Jätä kenttä tyhjäksi, jos haluat käyttää oletusta.",
+    "sections": {
+      "text": "Nimi ja teksti",
+      "images": "Kuvat"
+    },
+    "name": "Sivuston nimi",
+    "nameHint": "Näkyy sähköposteissa ja kaikkialla, missä tuotteen nimi esiintyy.",
+    "pageTitle": "Selaimen otsikko",
+    "pageTitleHint": "Näkyy selaimen välilehdellä. Käyttää sivuston nimeä, jos kenttä on tyhjä.",
+    "pageDescription": "Kuvaus",
+    "pageDescriptionHint": "Hakukoneet ja linkkien esikatselut näyttävät sen.",
+    "logo": "Logo",
+    "logoHint": "Näkyy sivupalkissa vaaleilla taustoilla.",
+    "logoDark": "Tumman tilan logo",
+    "logoDarkHint": "Näkyy tummilla taustoilla. Käyttää yllä olevaa logoa, jos kenttä on tyhjä.",
+    "favicon": "Favicon",
+    "faviconHint": "Selaimen välilehden pieni kuvake. Neliönmuotoinen PNG toimii parhaiten.",
+    "loginLogo": "Kirjautumissivun logo",
+    "loginLogoHint": "Näkyy kirjautumissivuilla. Käyttää logoa, jos kenttä on tyhjä.",
+    "upload": "Lataa kuva",
+    "remove": "Poista",
+    "usingDefault": "Käytössä oletus",
+    "saved": "Sivuston asetukset tallennettu",
+    "saveFailed": "Sivuston asetusten tallennus epäonnistui. Yritä uudelleen."
+  },
+  "adminUsers": {
+    "title": "Käyttäjät",
+    "description": "Kaikki tämän palvelimen kirjautumistunnukset. Aseta uusi salasana kenelle tahansa, joka ei pääse kirjautumaan.",
+    "search": "Hae nimellä tai sähköpostilla",
+    "workspaces": "Työtilat",
+    "created": "Luotu",
+    "setPassword": "Aseta salasana",
+    "setPasswordHint": "{name} kirjataan ulos kaikkialta, ja hänen on kirjauduttava uudella salasanalla.",
+    "passwordHint": "Vähintään 8 merkkiä. Lähetä uusi salasana käyttäjälle itse.",
+    "empty": "Käyttäjiä ei löytynyt."
+  },
+  "teamUsers": {
+    "title": "Tiimin käyttäjät",
+    "description": "Luo kirjautumistunnus jokaiselle tiimisi jäsenelle. Valitset sähköpostin, salasanan ja sen, mitä käyttäjä saa tehdä.",
+    "create": "Luo käyttäjä",
+    "edit": "Muokkaa käyttäjää",
+    "name": "Nimi",
+    "email": "Sähköposti",
+    "password": "Salasana",
+    "newPassword": "Uusi salasana",
+    "passwordHint": "Vähintään 8 merkkiä. Käyttäjä kirjautuu sisään tällä sähköpostilla ja salasanalla.",
+    "newPasswordHint": "Jätä tyhjäksi, jos haluat säilyttää nykyisen salasanan. Uuden salasanan asettaminen kirjaa käyttäjän ulos.",
+    "passwordLockedHint": "Tämä henkilö käyttää myös toista työtilaa, joten vain työtilan omistaja voi asettaa hänen nimensä ja salasanansa.",
+    "generate": "Luo",
+    "showPassword": "Näytä salasana",
+    "hidePassword": "Piilota salasana",
+    "copyLogin": "Kopioi kirjautumistiedot",
+    "loginCopied": "Kirjautumistiedot kopioitu",
+    "loginDetails": "Kirjaudu: {url}\nSähköposti: {email}\nSalasana: {password}",
+    "createdTitle": "Käyttäjä luotu",
+    "createdHint": "Lähetä nämä kirjautumistiedot henkilölle {name}. Salasanaa ei näytetä uudelleen.",
+    "updated": "Käyttäjä päivitetty",
+    "active": "Aktiivinen",
+    "inactive": "Ei aktiivinen",
+    "activated": "Käyttäjä aktivoitu",
+    "deactivated": "Käyttäjä poistettu käytöstä ja kirjattu ulos",
+    "owner": "Omistaja",
+    "you": "Sinä",
+    "fullAccess": "Täydet oikeudet",
+    "limitReached": "Olet saavuttanut tämän työtilan tiimijäsenten enimmäismäärän.",
+    "createWorkspaceNotAllowed": "Tililläsi ei ole oikeutta luoda työtilaa.",
+    "columns": {
+      "user": "Käyttäjä",
+      "permissions": "Oikeudet",
+      "status": "Tila"
+    },
+    "errors": {
+      "emailInUse": "Tämä sähköposti kuuluu jo toiselle tilille. Käytä toista sähköpostia.",
+      "passwordNotManaged": "Tämä henkilö käyttää myös toista työtilaa, joten vain työtilan omistaja voi asettaa hänen salasanansa.",
+      "ownerLocked": "Työtilan omistajaa ei voi muuttaa täällä.",
+      "selfLocked": "Et voi muuttaa omaa tiliäsi täällä.",
+      "notAllowed": "Sinulla ei ole oikeutta tähän.",
+      "limitReached": "Olet saavuttanut tämän työtilan tiimijäsenten enimmäismäärän.",
+      "failed": "Jokin meni pieleen. Yritä uudelleen."
+    }
   },
   "backup": {
     "title": "Varmuuskopiointi ja palautus",

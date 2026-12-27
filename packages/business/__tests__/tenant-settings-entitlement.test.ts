@@ -13,6 +13,7 @@ const mocks = vi.hoisted(() => ({
   findByTenantId: vi.fn(),
   findTenantById: vi.fn(),
   findWorkspaceById: vi.fn(),
+  getSiteBranding: vi.fn(),
   hasEnterpriseFeatures: vi.fn(),
   listByTenant: vi.fn(),
 }))
@@ -44,7 +45,14 @@ vi.mock("../src/workspace/service", () => ({
   workspaceService: { findById: mocks.findWorkspaceById },
 }))
 
-const { resolveTenantSettings } = await import("../src/platform/settings")
+// Site branding is read from storage; nothing is saved in these tests.
+vi.mock("../src/site-branding/service", () => ({
+  siteBrandingService: { get: mocks.getSiteBranding },
+}))
+
+const { applySiteBranding, resolveTenantSettings } = await import(
+  "../src/platform/settings"
+)
 
 const brandedTenant = {
   id: "tenant-1",
@@ -69,6 +77,15 @@ beforeEach(() => {
   mocks.env.NEXT_PUBLIC_STORAGE_URL = undefined
   mocks.env.FORCE_PUBLIC_HTTPS = false
   mocks.listByTenant.mockResolvedValue([])
+  mocks.getSiteBranding.mockResolvedValue({
+    name: null,
+    title: null,
+    description: null,
+    logoPath: null,
+    logoDarkPath: null,
+    faviconPath: null,
+    loginLogoPath: null,
+  })
   mocks.findWorkspaceById.mockResolvedValue({
     id: "workspace-1",
     tenantId: "tenant-1",
@@ -122,5 +139,62 @@ describe("resolveTenantSettings — enterprise entitlement gating", () => {
       body: "<b>welcome</b>",
     })
     expect(settings.accountCredentialsEmailTemplate).toEqual({ body: "creds" })
+  })
+})
+
+describe("applySiteBranding", () => {
+  const defaults = {
+    name: "ChatbotX",
+    storageUrl: "https://app.example.com/storage/",
+    logoLightUrl: "default-light",
+    logoDarkUrl: "default-dark",
+    faviconUrl: "default-icon",
+    title: null,
+    description: null,
+    loginLogoUrl: null,
+  } as never
+  const empty = {
+    name: null,
+    title: null,
+    description: null,
+    logoPath: null,
+    logoDarkPath: null,
+    faviconPath: null,
+    loginLogoPath: null,
+  }
+
+  test("changes nothing when nothing was saved", () => {
+    expect(applySiteBranding(defaults, empty)).toEqual(defaults)
+  })
+
+  test("applies name, text and images, resolving paths against storage", () => {
+    const result = applySiteBranding(defaults, {
+      ...empty,
+      name: "My Shop",
+      title: "My Shop Inbox",
+      description: "Support desk",
+      faviconPath: "public/platform/1/branding/icon",
+      loginLogoPath: "public/platform/1/branding/login",
+    })
+    expect(result.name).toBe("My Shop")
+    expect(result.title).toBe("My Shop Inbox")
+    expect(result.description).toBe("Support desk")
+    expect(result.faviconUrl).toBe(
+      "https://app.example.com/storage/public/platform/1/branding/icon",
+    )
+    expect(result.loginLogoUrl).toBe(
+      "https://app.example.com/storage/public/platform/1/branding/login",
+    )
+  })
+
+  test("uses a single uploaded logo for both light and dark backgrounds", () => {
+    const result = applySiteBranding(defaults, {
+      ...empty,
+      logoPath: "public/platform/1/branding/logo",
+    })
+    const url =
+      "https://app.example.com/storage/public/platform/1/branding/logo"
+    expect(result.logoDarkUrl).toBe(url)
+    expect(result.logoLightUrl).toBe(url)
   })
 })

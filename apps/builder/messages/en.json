@@ -1820,7 +1820,14 @@
       "onlyAssignedContacts": "Only Assigned Contacts",
       "emailAndPhone": "Email and Phone",
       "broadcast": "Broadcast",
-      "ecommerce": "Ecommerce"
+      "ecommerce": "Ecommerce",
+      "mediaLibraryAdd": "Media Library: add files",
+      "mediaLibraryUpdate": "Media Library: rename and move",
+      "mediaLibraryDelete": "Media Library: delete",
+      "syncHistory": "Sync Messenger history",
+      "teamUserCreate": "Create users",
+      "teamUserUpdate": "Edit users",
+      "createWorkspace": "Create workspaces"
     },
     "member": {
       "label": "Member"
@@ -3730,6 +3737,9 @@
     "resetPasswordTitle": "Reset your password",
     "resetPasswordDescription": "Enter your new password below.",
     "signUpTitle": "Sign up to {name}",
+    "changePassword": "Change password",
+    "changePasswordVoluntaryDescription": "Enter your current password, then choose a new one.",
+    "accountInactive": "This account is inactive. Ask your admin to activate it.",
     "changePasswordTitle": "Change your password",
     "changePasswordDescription": "Set a new password before continuing.",
     "passwordChangeSuccess": "Password changed"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "Bot Fields"
+  },
+  "agentReports": {
+    "title": "Reports",
+    "description": "Orders and activity per user, read from the messages sent in chat.",
+    "tabs": {
+      "orders": "Orders",
+      "activity": "Activity"
+    },
+    "filters": {
+      "from": "From",
+      "to": "To",
+      "today": "Today",
+      "previous": "Previous",
+      "next": "Next",
+      "user": "User",
+      "allUsers": "All users",
+      "alert": "Alert when no reply for",
+      "minutes": "min",
+      "apply": "Apply"
+    },
+    "externalUser": "Facebook inbox (outside ChatbotX)",
+    "externalHint": "Replies sent from Facebook or Meta Business Suite are not tied to a ChatbotX user, so they are grouped as one line. To see each person by name, they must reply from the ChatbotX inbox with their own login.",
+    "truncated": "This range has too many messages to read in full. Pick a shorter range for exact numbers.",
+    "invalidRange": "Pick a valid date range of up to {days} days.",
+    "duration": {
+      "hoursMinutes": "{hours}h {minutes}m",
+      "minutes": "{minutes}m"
+    },
+    "activity": {
+      "idleHint": "Work time, breaks, messages sent and slow replies per user. Idle {minutes} minutes or more counts as a break.",
+      "workTime": "Total work time",
+      "usersActive": "{count, plural, one {# user active} other {# users active}}",
+      "messagesSent": "Messages sent",
+      "perHour": "{value} per working hour",
+      "noReply": "No reply ≥ {minutes} min",
+      "noReplyHint": "{count, plural, one {# time a customer waited} other {# times a customer waited}}, breaks excluded",
+      "breakTime": "Total break time",
+      "breakHint": "{count, plural, one {# break} other {# breaks}}, avg {average}",
+      "workingNow": "Working now",
+      "workingNowHint": "Active in the last 2 minutes",
+      "daily": "Daily activity",
+      "empty": "No messages were sent in this period.",
+      "live": "LIVE",
+      "now": "now",
+      "legend": {
+        "working": "Working",
+        "waiting": "No reply, customer waiting",
+        "break": "Break"
+      },
+      "columns": {
+        "user": "User",
+        "date": "Date",
+        "firstIn": "First in",
+        "lastOut": "Last out",
+        "worked": "Worked",
+        "sent": "Sent",
+        "noReply": "No reply",
+        "breakTime": "Break time",
+        "breaks": "Breaks",
+        "timeline": "Timeline"
+      }
+    },
+    "orders": {
+      "howDetected": "An order is counted when a user sends the order confirmation in chat: a message with the customer's phone number and the price, or one that starts with \"Order\" or contains \"মোট=\" / \"Total=\". The same confirmation sent twice in one chat on one day counts once.",
+      "total": "Orders",
+      "amount": "Order amount",
+      "average": "Average order",
+      "perDay": "{value} per day",
+      "byUser": "Orders by user",
+      "byDay": "Orders by day",
+      "recent": "Latest orders",
+      "recentHint": "The order confirmations found in chat, newest first. Open the chat to check one.",
+      "empty": "No orders were found in this period.",
+      "openChat": "Open chat",
+      "columns": {
+        "user": "User",
+        "orders": "Orders",
+        "amount": "Amount",
+        "average": "Average",
+        "share": "Share",
+        "date": "Date",
+        "time": "Time",
+        "message": "Confirmation message"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "Site settings",
+    "description": "Change this site's name, browser title, description and images. Leave a field empty to keep the default.",
+    "sections": {
+      "text": "Name and text",
+      "images": "Images"
+    },
+    "name": "Site name",
+    "nameHint": "Shown in emails and wherever the product name appears.",
+    "pageTitle": "Browser title",
+    "pageTitleHint": "Shown in the browser tab. Uses the site name when empty.",
+    "pageDescription": "Description",
+    "pageDescriptionHint": "Shown by search engines and in link previews.",
+    "logo": "Logo",
+    "logoHint": "Shown in the sidebar on light backgrounds.",
+    "logoDark": "Logo for dark mode",
+    "logoDarkHint": "Shown on dark backgrounds. Uses the logo above when empty.",
+    "favicon": "Favicon",
+    "faviconHint": "The small icon in the browser tab. A square PNG works best.",
+    "loginLogo": "Login page logo",
+    "loginLogoHint": "Shown on the sign-in pages. Uses the logo when empty.",
+    "upload": "Upload image",
+    "remove": "Remove",
+    "usingDefault": "Using the default",
+    "saved": "Site settings saved",
+    "saveFailed": "Could not save the site settings. Please try again."
+  },
+  "adminUsers": {
+    "title": "Users",
+    "description": "Every login on this server. Set a new password for anyone who cannot sign in.",
+    "search": "Search by name or email",
+    "workspaces": "Workspaces",
+    "created": "Created",
+    "setPassword": "Set password",
+    "setPasswordHint": "{name} will be signed out everywhere and must sign in with the new password.",
+    "passwordHint": "At least 8 characters. Send the new password to the user yourself.",
+    "empty": "No users found."
+  },
+  "teamUsers": {
+    "title": "Team users",
+    "description": "Create a login for each person on your team. You choose their email, password and what they are allowed to do.",
+    "create": "Create user",
+    "edit": "Edit user",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "newPassword": "New password",
+    "passwordHint": "At least 8 characters. The user signs in with this email and password.",
+    "newPasswordHint": "Leave empty to keep the current password. Setting a new one signs the user out.",
+    "passwordLockedHint": "This person also uses another workspace, so only the workspace owner can set their name and password.",
+    "generate": "Generate",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "copyLogin": "Copy login details",
+    "loginCopied": "Login details copied",
+    "loginDetails": "Sign in: {url}\nEmail: {email}\nPassword: {password}",
+    "createdTitle": "User created",
+    "createdHint": "Send these login details to {name}. The password is not shown again.",
+    "updated": "User updated",
+    "active": "Active",
+    "inactive": "Inactive",
+    "activated": "User activated",
+    "deactivated": "User deactivated and signed out",
+    "owner": "Owner",
+    "you": "You",
+    "fullAccess": "Full access",
+    "limitReached": "You have reached the team member limit for this workspace.",
+    "createWorkspaceNotAllowed": "Your account is not allowed to create a workspace.",
+    "columns": {
+      "user": "User",
+      "permissions": "Permissions",
+      "status": "Status"
+    },
+    "errors": {
+      "emailInUse": "This email already belongs to another account. Use a different email.",
+      "passwordNotManaged": "This person also uses another workspace, so only the workspace owner can set their password.",
+      "ownerLocked": "The workspace owner cannot be changed here.",
+      "selfLocked": "You cannot change your own account here.",
+      "notAllowed": "You do not have permission to do this.",
+      "limitReached": "You have reached the team member limit for this workspace.",
+      "failed": "Something went wrong. Please try again."
+    }
   },
   "backup": {
     "title": "Backup & restore",

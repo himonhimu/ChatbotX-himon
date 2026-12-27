@@ -103,7 +103,11 @@ export type MediaLibraryDialogProps = Omit<
   // Renders the library straight into the page (no modal, no Cancel/Select
   // footer buttons) for the standalone Media Library screen.
   inline?: boolean
+  // Which write actions to offer. Display only — the server checks again.
+  access?: { add: boolean; update: boolean; delete: boolean }
 }
+
+const FULL_ACCESS = { add: true, update: true, delete: true }
 
 function FileTypeIcon({ mimeType }: { mimeType: string }) {
   if (mimeType.startsWith("video/")) {
@@ -265,6 +269,7 @@ export function MediaLibraryDialog({
   open: openProp,
   onOpenChange,
   inline = false,
+  access = FULL_ACCESS,
   ...props
 }: MediaLibraryDialogProps) {
   // An inline library is always on screen, so it behaves as permanently open.
@@ -683,87 +688,94 @@ export function MediaLibraryDialog({
                           {folder.fileCount}
                         </span>
 
-                        <DropdownMenu>
-                          <DropdownMenuTrigger
-                            nativeButton={false}
-                            render={
-                              // biome-ignore lint/a11y/useKeyWithClickEvents: nativeButton={false} lets base-ui attach keyboard handling
-                              // biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer folder-row <button>
-                              <div
-                                className={cn(
-                                  buttonVariants({
-                                    variant: "ghost",
-                                    size: "icon",
-                                  }),
-                                  "size-auto shrink-0 rounded p-0.5 opacity-0 group-hover:opacity-100",
-                                )}
-                                onClick={(e) => e.stopPropagation()}
-                                role="button"
-                                tabIndex={0}
-                              >
-                                <MoreVerticalIcon className="size-3.5" />
-                              </div>
-                            }
-                          />
-                          <DropdownMenuContent align="end">
-                            <DropdownMenuItem
-                              onClick={() => {
-                                setRenamingFolderId(folder.id)
-                                setRenameFolderName(folder.name)
-                              }}
-                            >
-                              {tActions("rename")}
-                            </DropdownMenuItem>
-                            <DropdownMenuItem
-                              className="text-destructive"
-                              onClick={() => setDeleteFolderId(folder.id)}
-                            >
-                              {t("deleteFolder")}
-                            </DropdownMenuItem>
-                          </DropdownMenuContent>
-                        </DropdownMenu>
+                        {(access.update || access.delete) && (
+                          <DropdownMenu>
+                            <DropdownMenuTrigger
+                              nativeButton={false}
+                              render={
+                                // biome-ignore lint/a11y/useKeyWithClickEvents: nativeButton={false} lets base-ui attach keyboard handling
+                                // biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer folder-row <button>
+                                <div
+                                  className={cn(
+                                    buttonVariants({
+                                      variant: "ghost",
+                                      size: "icon",
+                                    }),
+                                    "size-auto shrink-0 rounded p-0.5 opacity-0 group-hover:opacity-100",
+                                  )}
+                                  onClick={(e) => e.stopPropagation()}
+                                  role="button"
+                                  tabIndex={0}
+                                >
+                                  <MoreVerticalIcon className="size-3.5" />
+                                </div>
+                              }
+                            />
+                            <DropdownMenuContent align="end">
+                              {access.update && (
+                                <DropdownMenuItem
+                                  onClick={() => {
+                                    setRenamingFolderId(folder.id)
+                                    setRenameFolderName(folder.name)
+                                  }}
+                                >
+                                  {tActions("rename")}
+                                </DropdownMenuItem>
+                              )}
+                              {access.delete && (
+                                <DropdownMenuItem
+                                  className="text-destructive"
+                                  onClick={() => setDeleteFolderId(folder.id)}
+                                >
+                                  {t("deleteFolder")}
+                                </DropdownMenuItem>
+                              )}
+                            </DropdownMenuContent>
+                          </DropdownMenu>
+                        )}
                       </Button>
                     ),
                   )}
 
                   {/* New folder input */}
-                  {newFolderMode ? (
-                    <div className="flex items-center gap-1 px-1">
-                      <Input
-                        autoFocus
-                        className="h-8 flex-1 text-sm"
-                        onBlur={() => {
-                          if (newFolderName.trim()) {
-                            handleCreateFolder()
-                          } else {
-                            setNewFolderMode(false)
-                          }
-                        }}
-                        onChange={(e) => setNewFolderName(e.target.value)}
-                        onKeyDown={(e) => {
-                          if (e.key === "Enter") {
-                            handleCreateFolder()
-                          }
-                          if (e.key === "Escape") {
-                            setNewFolderMode(false)
-                            setNewFolderName("")
-                          }
-                        }}
-                        placeholder={t("folderNamePlaceholder")}
-                        value={newFolderName}
-                      />
-                    </div>
-                  ) : (
-                    <Button
-                      className="justify-start gap-2 border border-primary border-dashed text-primary hover:bg-primary/5 hover:text-primary"
-                      onClick={() => setNewFolderMode(true)}
-                      type="button"
-                      variant="ghost"
-                    >
-                      <PlusIcon className="size-4" />
-                      {t("newFolder")}
-                    </Button>
-                  )}
+                  {access.add &&
+                    (newFolderMode ? (
+                      <div className="flex items-center gap-1 px-1">
+                        <Input
+                          autoFocus
+                          className="h-8 flex-1 text-sm"
+                          onBlur={() => {
+                            if (newFolderName.trim()) {
+                              handleCreateFolder()
+                            } else {
+                              setNewFolderMode(false)
+                            }
+                          }}
+                          onChange={(e) => setNewFolderName(e.target.value)}
+                          onKeyDown={(e) => {
+                            if (e.key === "Enter") {
+                              handleCreateFolder()
+                            }
+                            if (e.key === "Escape") {
+                              setNewFolderMode(false)
+                              setNewFolderName("")
+                            }
+                          }}
+                          placeholder={t("folderNamePlaceholder")}
+                          value={newFolderName}
+                        />
+                      </div>
+                    ) : (
+                      <Button
+                        className="justify-start gap-2 border border-primary border-dashed text-primary hover:bg-primary/5 hover:text-primary"
+                        onClick={() => setNewFolderMode(true)}
+                        type="button"
+                        variant="ghost"
+                      >
+                        <PlusIcon className="size-4" />
+                        {t("newFolder")}
+                      </Button>
+                    ))}
                 </div>
               </ScrollArea>
             </div>
@@ -811,35 +823,39 @@ export function MediaLibraryDialog({
                     {bulkSelectMode ? tActions("cancel") : t("bulkSelect")}
                   </Button>
 
-                  <DropdownMenu>
-                    <DropdownMenuTrigger
-                      render={
-                        <Button type="button" variant="default">
-                          {tActions("move")}
-                        </Button>
-                      }
-                    />
-                    <DropdownMenuContent align="end">
-                      {folders
-                        .filter((folder) => folder.id !== activeFolderId)
-                        .map((folder) => (
-                          <DropdownMenuItem
-                            key={folder.id}
-                            onClick={() => handleMoveSelected(folder.id)}
-                          >
-                            {folder.name}
-                          </DropdownMenuItem>
-                        ))}
-                    </DropdownMenuContent>
-                  </DropdownMenu>
+                  {access.update && (
+                    <DropdownMenu>
+                      <DropdownMenuTrigger
+                        render={
+                          <Button type="button" variant="default">
+                            {tActions("move")}
+                          </Button>
+                        }
+                      />
+                      <DropdownMenuContent align="end">
+                        {folders
+                          .filter((folder) => folder.id !== activeFolderId)
+                          .map((folder) => (
+                            <DropdownMenuItem
+                              key={folder.id}
+                              onClick={() => handleMoveSelected(folder.id)}
+                            >
+                              {folder.name}
+                            </DropdownMenuItem>
+                          ))}
+                      </DropdownMenuContent>
+                    </DropdownMenu>
+                  )}
 
-                  <Button
-                    onClick={() => setBulkDeleteConfirmOpen(true)}
-                    type="button"
-                    variant="destructive"
-                  >
-                    {tActions("delete")}
-                  </Button>
+                  {access.delete && (
+                    <Button
+                      onClick={() => setBulkDeleteConfirmOpen(true)}
+                      type="button"
+                      variant="destructive"
+                    >
+                      {tActions("delete")}
+                    </Button>
+                  )}
                 </div>
               )}
             </div>
@@ -920,6 +936,7 @@ export function MediaLibraryDialog({
                                 size: "icon",
                               }),
                               "size-auto rounded bg-background/80 p-1 shadow-sm",
+                              !access.update && "hidden",
                             )}
                             onClick={(e) => {
                               e.stopPropagation()
@@ -941,6 +958,7 @@ export function MediaLibraryDialog({
                                 size: "icon",
                               }),
                               "size-auto rounded bg-background/80 p-1 shadow-sm",
+                              !access.delete && "hidden",
                             )}
                             onClick={(e) => {
                               e.stopPropagation()
@@ -973,32 +991,36 @@ export function MediaLibraryDialog({
         {/* Footer */}
         <LibraryFooter inline={inline}>
           <div className="flex w-full items-center justify-between">
-            <DirectUploadButton
-              accept="image/png,image/jpeg,image/gif,video/mp4,audio/*,application/*"
-              label={t("upload")}
-              maxSize={52_428_800} // 50MB
-              multiple
-              onUploadError={(error, file) => {
-                toast.error(t("uploadFailed", { name: file.name }), {
-                  description: error.message,
-                })
-              }}
-              onUploadSuccess={async (filePath, file, publicUrl) => {
-                const mimeType = getMimeTypeFromFile(file)
-                const result = await executeCreateFile({
-                  folderId: activeFolderId,
-                  name: file.name,
-                  path: filePath,
-                  mimeType,
-                  size: file.size,
-                })
-                if (result?.data) {
-                  onFileCreated?.({ ...result.data, url: publicUrl })
-                }
-              }}
-              uploadPath={`${uploadPath ?? `public/space/${workspaceId}/media-library`}${activeFolderId ? `/${activeFolderId}` : ""}`}
-              workspaceId={workspaceId}
-            />
+            {access.add ? (
+              <DirectUploadButton
+                accept="image/png,image/jpeg,image/gif,video/mp4,audio/*,application/*"
+                label={t("upload")}
+                maxSize={52_428_800} // 50MB
+                multiple
+                onUploadError={(error, file) => {
+                  toast.error(t("uploadFailed", { name: file.name }), {
+                    description: error.message,
+                  })
+                }}
+                onUploadSuccess={async (filePath, file, publicUrl) => {
+                  const mimeType = getMimeTypeFromFile(file)
+                  const result = await executeCreateFile({
+                    folderId: activeFolderId,
+                    name: file.name,
+                    path: filePath,
+                    mimeType,
+                    size: file.size,
+                  })
+                  if (result?.data) {
+                    onFileCreated?.({ ...result.data, url: publicUrl })
+                  }
+                }}
+                uploadPath={`${uploadPath ?? `public/space/${workspaceId}/media-library`}${activeFolderId ? `/${activeFolderId}` : ""}`}
+                workspaceId={workspaceId}
+              />
+            ) : (
+              <span />
+            )}
             {!inline && (
               <div className="flex items-center gap-2">
                 <Button

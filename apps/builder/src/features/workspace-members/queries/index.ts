@@ -1,6 +1,7 @@
 "use server"
 
 import { workspaceMemberService } from "@chatbotx.io/business"
+import { isMemberInactive } from "@chatbotx.io/database/partials"
 import type {
   GetWorkspaceMemberRequest,
   GetWorkspaceMemberResponse,
@@ -25,9 +26,10 @@ export async function getWorkspaceMember(
 }
 
 export const getAllWorkspaceMembers = async (userId: string) => {
-  const workspaceMembers = await workspaceMemberService.listByUserIdUncached({
-    userId,
-  })
+  // A deactivated membership is treated as no membership everywhere.
+  const workspaceMembers = (
+    await workspaceMemberService.listByUserIdUncached({ userId })
+  ).filter((member) => !isMemberInactive(member.permissions))
 
   const workspaces = workspaceMembers.map((member) => member.workspace)
 

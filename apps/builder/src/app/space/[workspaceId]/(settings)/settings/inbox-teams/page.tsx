@@ -1,13 +1,10 @@
 import { getIdFromParams } from "@chatbotx.io/utils"
 import { notFound } from "next/navigation"
-import { Suspense } from "react"
-import { ListInboxTeams } from "@/enterprise/features/inbox-teams/list-inbox-teams"
-import { listInboxTeams } from "@/enterprise/features/inbox-teams/queries"
-import { listWorkspaceMembers } from "@/features/workspace-members/queries"
-import { getWorkspaceMembersSearchParamsCache } from "@/features/workspace-members/schema/query"
+import { TeamUsersScreen } from "@/features/team-users/components/team-users-screen"
 import { assertCurrentUserCanAccessChatbot } from "@/lib/auth/utils"
 
-export default async function InboxTeamsPage(props: {
+// The settings layout already limits this to Super Admins.
+export default async function TeamUsersPage(props: {
   params: Promise<{ workspaceId: string }>
 }) {
   const workspaceId = getIdFromParams(await props.params, "workspaceId")
@@ -16,18 +13,5 @@ export default async function InboxTeamsPage(props: {
   }
 
   await assertCurrentUserCanAccessChatbot(workspaceId)
-
-  const promises = Promise.all([
-    listInboxTeams({ workspaceId }),
-    listWorkspaceMembers({
-      workspaceId,
-      ...getWorkspaceMembersSearchParamsCache.parse({}),
-    }),
-  ])
-
-  return (
-    <Suspense>
-      <ListInboxTeams promises={promises} workspaceId={workspaceId} />
-    </Suspense>
-  )
+  return <TeamUsersScreen workspaceId={workspaceId} />
 }

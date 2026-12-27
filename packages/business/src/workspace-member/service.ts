@@ -5,7 +5,10 @@ import {
   eq,
   relationsFilterToSQL,
 } from "@chatbotx.io/database/client"
-import { workspaceMemberRoles } from "@chatbotx.io/database/partials"
+import {
+  isMemberInactive,
+  workspaceMemberRoles,
+} from "@chatbotx.io/database/partials"
 import { workspaceMemberModel } from "@chatbotx.io/database/schema"
 import type {
   UserModel,
@@ -193,7 +196,7 @@ export class WorkspaceMemberService extends BaseService {
   }): Promise<boolean> {
     const { tx = db, workspaceId, userId } = props
     const [row] = await tx
-      .select({ userId: workspaceMemberModel.userId })
+      .select({ permissions: workspaceMemberModel.permissions })
       .from(workspaceMemberModel)
       .where(
         and(
@@ -202,7 +205,8 @@ export class WorkspaceMemberService extends BaseService {
         ),
       )
       .limit(1)
-    return !!row
+    // A deactivated member is not a member for any gate.
+    return !!row && !isMemberInactive(row.permissions)
   }
 
   async listUserIdsByWorkspaceId(props: {

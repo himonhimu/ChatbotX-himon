@@ -31,6 +31,8 @@ import { ChatRealtime } from "./chat-realtime"
 import { useChatStore } from "./store/chat-store-provider"
 
 type ChatLayoutProps = {
+  // False hides the "Sync history" button and the banner's Resume button.
+  canSyncHistory?: boolean
   canViewEmailAndPhone?: boolean
   workspaceId: string
   layout?: [number, number, number]
@@ -39,6 +41,7 @@ type ChatLayoutProps = {
 export const ChatLayout = (props: ChatLayoutProps) => {
   const t = useTranslations()
   const {
+    canSyncHistory = true,
     canViewEmailAndPhone = true,
     workspaceId,
     layout = [25, 50, 25],
@@ -112,8 +115,13 @@ export const ChatLayout = (props: ChatLayoutProps) => {
       )}
       {isMobile !== undefined && (
         <div className="flex min-h-0 flex-1 flex-col">
-          <InboxSyncHistoryDialog workspaceId={workspaceId} />
-          <InboxCoexistSyncBanner workspaceId={workspaceId} />
+          {canSyncHistory && (
+            <InboxSyncHistoryDialog workspaceId={workspaceId} />
+          )}
+          <InboxCoexistSyncBanner
+            canResume={canSyncHistory}
+            workspaceId={workspaceId}
+          />
           {isMobile === true && (
             // Fills the height `FullBleed` derives from the shell rather than
             // naming a viewport unit of its own — see the desktop group below.

@@ -62,6 +62,12 @@ vi.mock("@/lib/auth/auth", () => ({
 }))
 
 // ---- mock: logger (prevent pino init) ------------------------------------
+// The sync-permission gate has its own coverage; these tests are about what
+// the handler does once the caller is allowed through.
+vi.mock("@/features/coexist/lib/access", () => ({
+  requireSyncHistoryAccess: vi.fn(async () => undefined),
+}))
+
 vi.mock("@chatbotx.io/logger", () => ({
   getChildLogger: () => ({
     error: vi.fn(),

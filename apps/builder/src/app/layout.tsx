@@ -27,11 +27,11 @@ export const viewport: Viewport = {
 }
 
 export async function generateMetadata(): Promise<Metadata> {
-  const { name, faviconUrl } = await getTenantSettings()
+  const { name, title, description, faviconUrl } = await getTenantSettings()
 
   return {
-    title: name,
-    description: name,
+    title: title ?? name,
+    description: description ?? name,
     icons: [
       {
         rel: "icon",

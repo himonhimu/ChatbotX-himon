@@ -5,6 +5,7 @@ import { zodBigintAsString } from "@chatbotx.io/utils"
 import { z } from "zod"
 import { workspaceIdrequestParams } from "@/features/common/schema"
 import { workspaceActionClient } from "@/lib/safe-action"
+import { requireMediaLibraryAccess } from "../lib/access"
 
 const renameFileInput = z.object({
   fileId: zodBigintAsString(),
@@ -16,6 +17,7 @@ export const renameMediaLibraryFileAction = workspaceActionClient
   .inputSchema(renameFileInput)
   .action(async ({ bindArgsParsedInputs, parsedInput }) => {
     const [workspaceId] = bindArgsParsedInputs
+    await requireMediaLibraryAccess(workspaceId, "update")
     const file = await mediaLibraryService.renameFile({
       workspaceId,
       fileId: parsedInput.fileId,

@@ -14,6 +14,10 @@ import z from "zod"
 import { workspaceAuthorizedMidddleware } from "@/middlewares/auth"
 import { authorizedAPI } from "@/orpc"
 import {
+  requireSyncHistoryAccess,
+  resolveSyncHistoryAccess,
+} from "../lib/access"
+import {
   getConversationFacebookLinkRequest,
   getConversationFacebookLinkResponse,
   getConversationHistoryLoadRequest,
@@ -79,6 +83,11 @@ export const coexistAuthenticatedAPI = {
     .output(listMessengerSyncTargetsResponse)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
     .handler(async ({ input }) => {
+      // Nothing to pick from without the permission: the inbox hides its
+      // "Sync history" button when this list is empty.
+      if (!(await resolveSyncHistoryAccess(input.workspaceId))) {
+        return { pages: [] }
+      }
       const integrations = await messengerIntegrationService.findByWorkspaceId(
         input.workspaceId,
       )
@@ -229,6 +238,7 @@ export const coexistAuthenticatedAPI = {
     .output(resumeInboxCoexistProgressResponse)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
     .handler(async ({ input }) => {
+      await requireSyncHistoryAccess(input.workspaceId)
       const result = await coexistService.resumeStaleInboxRun({
         workspaceId: input.workspaceId,
         runId: input.runId,

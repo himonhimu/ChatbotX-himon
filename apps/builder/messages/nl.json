@@ -1487,7 +1487,14 @@
       "onlyAssignedContacts": "Alleen toegewezen contacten",
       "emailAndPhone": "E-mail en telefoon",
       "broadcast": "Broadcast",
-      "ecommerce": "E-commerce"
+      "ecommerce": "E-commerce",
+      "mediaLibraryAdd": "Mediabibliotheek: bestanden toevoegen",
+      "mediaLibraryUpdate": "Mediabibliotheek: hernoemen en verplaatsen",
+      "mediaLibraryDelete": "Mediabibliotheek: verwijderen",
+      "syncHistory": "Messenger-geschiedenis synchroniseren",
+      "teamUserCreate": "Gebruikers aanmaken",
+      "teamUserUpdate": "Gebruikers bewerken",
+      "createWorkspace": "Werkruimtes aanmaken"
     },
     "member": {
       "label": "Lid"
@@ -3543,6 +3550,9 @@
     "resetPasswordTitle": "Je wachtwoord opnieuw instellen",
     "resetPasswordDescription": "Voer hieronder je nieuwe wachtwoord in.",
     "signUpTitle": "Registreren bij {name}",
+    "changePassword": "Wachtwoord wijzigen",
+    "changePasswordVoluntaryDescription": "Voer je huidige wachtwoord in en kies daarna een nieuw wachtwoord.",
+    "accountInactive": "Dit account is inactief. Vraag je beheerder om het te activeren.",
     "changePasswordTitle": "Je wachtwoord wijzigen",
     "changePasswordDescription": "Stel een nieuw wachtwoord in voordat je verdergaat.",
     "passwordChangeSuccess": "Wachtwoord gewijzigd"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "Botvelden"
+  },
+  "agentReports": {
+    "title": "Rapporten",
+    "description": "Bestellingen en activiteit per gebruiker, afgeleid uit de berichten die in de chat zijn verzonden.",
+    "tabs": {
+      "orders": "Bestellingen",
+      "activity": "Activiteit"
+    },
+    "filters": {
+      "from": "Van",
+      "to": "Tot",
+      "today": "Vandaag",
+      "previous": "Vorige",
+      "next": "Volgende",
+      "user": "Gebruiker",
+      "allUsers": "Alle gebruikers",
+      "alert": "Waarschuwen bij geen antwoord na",
+      "minutes": "min",
+      "apply": "Toepassen"
+    },
+    "externalUser": "Facebook-inbox (buiten ChatbotX)",
+    "externalHint": "Antwoorden die vanuit Facebook of Meta Business Suite worden verstuurd, zijn niet gekoppeld aan een ChatbotX-gebruiker en worden daarom op één regel gegroepeerd. Om iedereen op naam te zien, moeten ze antwoorden vanuit de ChatbotX-inbox met hun eigen login.",
+    "truncated": "Dit bereik bevat te veel berichten om volledig te lezen. Kies een korter bereik voor exacte cijfers.",
+    "invalidRange": "Kies een geldig datumbereik van maximaal {days} dagen.",
+    "duration": {
+      "hoursMinutes": "{hours}u {minutes}m",
+      "minutes": "{minutes}m"
+    },
+    "activity": {
+      "idleHint": "Werktijd, pauzes, verzonden berichten en trage antwoorden per gebruiker. {minutes} minuten of langer inactief telt als pauze.",
+      "workTime": "Totale werktijd",
+      "usersActive": "{count, plural, one {# gebruiker actief} other {# gebruikers actief}}",
+      "messagesSent": "Verzonden berichten",
+      "perHour": "{value} per werkuur",
+      "noReply": "Geen antwoord ≥ {minutes} min",
+      "noReplyHint": "{count, plural, one {# keer dat een klant wachtte} other {# keer dat een klant wachtte}}, pauzes uitgezonderd",
+      "breakTime": "Totale pauzetijd",
+      "breakHint": "{count, plural, one {# pauze} other {# pauzes}}, gem. {average}",
+      "workingNow": "Nu aan het werk",
+      "workingNowHint": "Actief in de afgelopen 2 minuten",
+      "daily": "Dagelijkse activiteit",
+      "empty": "In deze periode zijn geen berichten verzonden.",
+      "live": "LIVE",
+      "now": "nu",
+      "legend": {
+        "working": "Aan het werk",
+        "waiting": "Geen antwoord, klant wacht",
+        "break": "Pauze"
+      },
+      "columns": {
+        "user": "Gebruiker",
+        "date": "Datum",
+        "firstIn": "Eerste login",
+        "lastOut": "Laatste logout",
+        "worked": "Gewerkt",
+        "sent": "Verzonden",
+        "noReply": "Geen antwoord",
+        "breakTime": "Pauzetijd",
+        "breaks": "Pauzes",
+        "timeline": "Tijdlijn"
+      }
+    },
+    "orders": {
+      "howDetected": "Een bestelling telt mee wanneer een gebruiker de bestelbevestiging in de chat verstuurt: een bericht met het telefoonnummer van de klant en de prijs, of een bericht dat begint met \"Order\" of \"মোট=\" / \"Total=\" bevat. Dezelfde bevestiging die op één dag twee keer in dezelfde chat wordt verstuurd, telt één keer.",
+      "total": "Bestellingen",
+      "amount": "Bestelbedrag",
+      "average": "Gemiddelde bestelling",
+      "perDay": "{value} per dag",
+      "byUser": "Bestellingen per gebruiker",
+      "byDay": "Bestellingen per dag",
+      "recent": "Laatste bestellingen",
+      "recentHint": "De bestelbevestigingen die in de chat zijn gevonden, nieuwste eerst. Open de chat om er een te controleren.",
+      "empty": "In deze periode zijn geen bestellingen gevonden.",
+      "openChat": "Chat openen",
+      "columns": {
+        "user": "Gebruiker",
+        "orders": "Bestellingen",
+        "amount": "Bedrag",
+        "average": "Gemiddelde",
+        "share": "Aandeel",
+        "date": "Datum",
+        "time": "Tijd",
+        "message": "Bevestigingsbericht"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "Site-instellingen",
+    "description": "Wijzig de naam, browsertitel, beschrijving en afbeeldingen van deze site. Laat een veld leeg om de standaardwaarde te behouden.",
+    "sections": {
+      "text": "Naam en tekst",
+      "images": "Afbeeldingen"
+    },
+    "name": "Sitenaam",
+    "nameHint": "Wordt getoond in e-mails en overal waar de productnaam verschijnt.",
+    "pageTitle": "Browsertitel",
+    "pageTitleHint": "Wordt getoond op het browsertabblad. Gebruikt de sitenaam als het veld leeg is.",
+    "pageDescription": "Beschrijving",
+    "pageDescriptionHint": "Wordt getoond door zoekmachines en in linkvoorbeelden.",
+    "logo": "Logo",
+    "logoHint": "Wordt getoond in de zijbalk op lichte achtergronden.",
+    "logoDark": "Logo voor donkere modus",
+    "logoDarkHint": "Wordt getoond op donkere achtergronden. Gebruikt het logo hierboven als het veld leeg is.",
+    "favicon": "Favicon",
+    "faviconHint": "Het kleine pictogram op het browsertabblad. Een vierkante PNG werkt het best.",
+    "loginLogo": "Logo van inlogpagina",
+    "loginLogoHint": "Wordt getoond op de inlogpagina's. Gebruikt het logo als het veld leeg is.",
+    "upload": "Afbeelding uploaden",
+    "remove": "Verwijderen",
+    "usingDefault": "Standaard in gebruik",
+    "saved": "Site-instellingen opgeslagen",
+    "saveFailed": "De site-instellingen konden niet worden opgeslagen. Probeer het opnieuw."
+  },
+  "adminUsers": {
+    "title": "Gebruikers",
+    "description": "Alle logins op deze server. Stel een nieuw wachtwoord in voor iedereen die niet kan inloggen.",
+    "search": "Zoek op naam of e-mail",
+    "workspaces": "Werkruimtes",
+    "created": "Aangemaakt",
+    "setPassword": "Wachtwoord instellen",
+    "setPasswordHint": "{name} wordt overal uitgelogd en moet inloggen met het nieuwe wachtwoord.",
+    "passwordHint": "Minimaal 8 tekens. Stuur het nieuwe wachtwoord zelf naar de gebruiker.",
+    "empty": "Geen gebruikers gevonden."
+  },
+  "teamUsers": {
+    "title": "Teamgebruikers",
+    "description": "Maak een login aan voor elk teamlid. Jij bepaalt het e-mailadres, het wachtwoord en wat diegene mag doen.",
+    "create": "Gebruiker aanmaken",
+    "edit": "Gebruiker bewerken",
+    "name": "Naam",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "newPassword": "Nieuw wachtwoord",
+    "passwordHint": "Minimaal 8 tekens. De gebruiker logt in met dit e-mailadres en wachtwoord.",
+    "newPasswordHint": "Laat leeg om het huidige wachtwoord te behouden. Bij een nieuw wachtwoord wordt de gebruiker uitgelogd.",
+    "passwordLockedHint": "Deze persoon gebruikt ook een andere werkruimte, dus alleen de eigenaar van de werkruimte kan de naam en het wachtwoord instellen.",
+    "generate": "Genereren",
+    "showPassword": "Wachtwoord tonen",
+    "hidePassword": "Wachtwoord verbergen",
+    "copyLogin": "Inloggegevens kopiëren",
+    "loginCopied": "Inloggegevens gekopieerd",
+    "loginDetails": "Inloggen: {url}\nE-mail: {email}\nWachtwoord: {password}",
+    "createdTitle": "Gebruiker aangemaakt",
+    "createdHint": "Stuur deze inloggegevens naar {name}. Het wachtwoord wordt niet opnieuw getoond.",
+    "updated": "Gebruiker bijgewerkt",
+    "active": "Actief",
+    "inactive": "Inactief",
+    "activated": "Gebruiker geactiveerd",
+    "deactivated": "Gebruiker gedeactiveerd en uitgelogd",
+    "owner": "Eigenaar",
+    "you": "Jij",
+    "fullAccess": "Volledige toegang",
+    "limitReached": "Je hebt de limiet voor teamleden van deze workspace bereikt.",
+    "createWorkspaceNotAllowed": "Je account mag geen werkruimte aanmaken.",
+    "columns": {
+      "user": "Gebruiker",
+      "permissions": "Rechten",
+      "status": "Status"
+    },
+    "errors": {
+      "emailInUse": "Dit e-mailadres hoort al bij een ander account. Gebruik een ander e-mailadres.",
+      "passwordNotManaged": "Deze persoon gebruikt ook een andere werkruimte, dus alleen de eigenaar van de werkruimte kan het wachtwoord instellen.",
+      "ownerLocked": "De eigenaar van de workspace kan hier niet worden gewijzigd.",
+      "selfLocked": "Je kunt je eigen account hier niet wijzigen.",
+      "notAllowed": "Je hebt hier geen toestemming voor.",
+      "limitReached": "Je hebt de limiet voor teamleden van deze workspace bereikt.",
+      "failed": "Er is iets misgegaan. Probeer het opnieuw."
+    }
   },
   "backup": {
     "title": "Back-up en herstel",

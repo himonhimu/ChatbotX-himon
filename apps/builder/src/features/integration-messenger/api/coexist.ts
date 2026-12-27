@@ -3,6 +3,7 @@ import {
   setCoexistRequestSchema,
   setCoexistResponseSchema,
 } from "@/features/channel-connect/schema/coexist"
+import { requireSyncHistoryAccess } from "@/features/coexist/lib/access"
 import { workspaceAuthorizedMidddleware } from "@/middlewares/auth"
 import { authorizedAPI } from "@/orpc"
 
@@ -25,6 +26,7 @@ export const integrationMessengerCoexistAPIs = {
         aiReadsSyncedHistory,
         syncScope,
       } = input
+      await requireSyncHistoryAccess(workspaceId)
       return await (enabled
         ? coexistService.enable({
             workspaceId,

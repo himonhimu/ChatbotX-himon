@@ -15,23 +15,29 @@ export type AuthHeaderProps = {
 export const AuthHeader = ({ title }: AuthHeaderProps) => {
   const currentTheme = useCurrentTheme()
   const [mounted, setMounted] = useState(false)
-  const { name, logoLightUrl, logoDarkUrl } = useTenantSettings()
+  const { name, logoLightUrl, logoDarkUrl, loginLogoUrl } = useTenantSettings()
 
   useEffect(() => {
     setMounted(true)
   }, [])
 
-  const logoUrl = currentTheme === "dark" ? logoLightUrl : logoDarkUrl
+  // The sign-in pages can carry their own logo (admin → Site settings).
+  const themedLogoUrl = currentTheme === "dark" ? logoLightUrl : logoDarkUrl
+  const logoUrl = loginLogoUrl ?? themedLogoUrl
 
   return (
     <>
       <div className="flex items-center justify-center gap-4">
         {mounted ? (
+          // `unoptimized`: the logo may be an uploaded SVG, which the image
+          // optimizer refuses; the default logos are SVG too.
           <Image
             alt={name}
+            className="h-20 w-auto max-w-full object-contain"
             height={80}
             priority={true}
             src={logoUrl}
+            unoptimized
             width={271}
           />
         ) : (

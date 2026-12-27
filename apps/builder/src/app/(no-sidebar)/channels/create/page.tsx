@@ -1,4 +1,8 @@
-import { platformCredentialService, tenantService } from "@chatbotx.io/business"
+import {
+  platformCredentialService,
+  tenantService,
+  workspaceService,
+} from "@chatbotx.io/business"
 import type { ChannelType } from "@chatbotx.io/database/partials"
 import { getIdFromParams } from "@chatbotx.io/utils"
 import { notFound, redirect } from "next/navigation"
@@ -46,6 +50,15 @@ export default async function CreateChannelPage(props: CreateChannelPageProps) {
   const userId = await getCurrentUserId()
   if (!userId) {
     return notFound()
+  }
+
+  // Without a workspace this page creates one for the first channel, so a
+  // person who may not create workspaces has no business here. The service
+  // refuses the creation as well; this just avoids showing a dead end.
+  if (
+    !(workspaceId || (await workspaceService.canUserCreateWorkspace(userId)))
+  ) {
+    return redirect("/")
   }
 
   const platformOwnerId = await resolvePlatformOwnerId({ userId, workspaceId })

@@ -1,0 +1,157 @@
+import {
+  and,
+  asc,
+  type DatabaseClient,
+  db,
+  eq,
+  gte,
+  inArray,
+  isNull,
+  lt,
+  or,
+  sql,
+} from "../../client"
+import { messageModel, userModel } from "../../schema"
+
+export type AgentReportWindow = {
+  from: Date
+  to: Date
+  workspaceId?: string
+  // Hard cap so one oversized range cannot pull the whole Message table.
+  limit: number
+}
+
+export type AgentReportMessageRow = {
+  createdAt: Date
+  senderId: string | null
+  conversationId: string
+}
+
+export type AgentReportIncomingRow = {
+  createdAt: Date
+  conversationId: string
+}
+
+export type AgentReportSlipRow = AgentReportMessageRow & {
+  id: string
+  workspaceId: string
+  text: string
+}
+
+// Cheap SQL pre-filter for messages that may be an order confirmation. The
+// exact decision (and the amount) is made in `@chatbotx.io/business`
+// (`agent-report/order-amount.ts`) — keep the two in step: every pattern that
+// module accepts must be matched by at least one line here.
+// Built on demand, not at import time, so merely loading the repositories
+// barrel never needs the query builder.
+const orderSlipCandidate = () =>
+  or(
+    sql`${messageModel.text} ILIKE '%মোট%=%'`,
+    sql`${messageModel.text} ILIKE '%total%=%'`,
+    sql`${messageModel.text} ILIKE '%অডার%=%'`,
+    sql`${messageModel.text} ILIKE '%order%-%'`,
+    // A Bangladeshi mobile number: the customer's phone on the slip.
+    sql`${messageModel.text} ~ '[0০][1১][0-9০-৯]{9}'`,
+    sql`${messageModel.text} ~* '^[[:space:]]*(order|অডার|অর্ডার)'`,
+  )
+
+function agentMessageWhere(window: AgentReportWindow) {
+  return and(
+    gte(messageModel.createdAt, window.from),
+    lt(messageModel.createdAt, window.to),
+    eq(messageModel.messageType, "outgoing"),
+    // Bot, API and system sends are not a person's work.
+    eq(messageModel.senderType, "user"),
+    eq(messageModel.type, "message"),
+    isNull(messageModel.deletedAt),
+    window.workspaceId
+      ? eq(messageModel.workspaceId, window.workspaceId)
+      : undefined,
+  )
+}
+
+/**
+ * Raw reads behind the admin agent reports (orders per user, activity).
+ * Reads the primary `Message` table only — message shards are not consulted.
+ */
+export const agentReportRepository = {
+  async listAgentMessages(
+    window: AgentReportWindow,
+    tx: DatabaseClient = db,
+  ): Promise<AgentReportMessageRow[]> {
+    return await tx
+      .select({
+        createdAt: messageModel.createdAt,
+        senderId: messageModel.senderId,
+        conversationId: messageModel.conversationId,
+      })
+      .from(messageModel)
+      .where(agentMessageWhere(window))
+      .orderBy(asc(messageModel.createdAt))
+      .limit(window.limit)
+  },
+
+  async listIncomingMessages(
+    window: AgentReportWindow,
+    tx: DatabaseClient = db,
+  ): Promise<AgentReportIncomingRow[]> {
+    return await tx
+      .select({
+        createdAt: messageModel.createdAt,
+        conversationId: messageModel.conversationId,
+      })
+      .from(messageModel)
+      .where(
+        and(
+          gte(messageModel.createdAt, window.from),
+          lt(messageModel.createdAt, window.to),
+          eq(messageModel.messageType, "incoming"),
+          eq(messageModel.type, "message"),
+          isNull(messageModel.deletedAt),
+          window.workspaceId
+            ? eq(messageModel.workspaceId, window.workspaceId)
+            : undefined,
+        ),
+      )
+      .orderBy(asc(messageModel.createdAt))
+      .limit(window.limit)
+  },
+
+  async listOrderSlipCandidates(
+    window: AgentReportWindow,
+    tx: DatabaseClient = db,
+  ): Promise<AgentReportSlipRow[]> {
+    const rows = await tx
+      .select({
+        id: messageModel.id,
+        createdAt: messageModel.createdAt,
+        senderId: messageModel.senderId,
+        conversationId: messageModel.conversationId,
+        workspaceId: messageModel.workspaceId,
+        text: messageModel.text,
+      })
+      .from(messageModel)
+      .where(and(agentMessageWhere(window), orderSlipCandidate()))
+      .orderBy(asc(messageModel.createdAt))
+      .limit(window.limit)
+
+    return rows.map((row) => ({ ...row, text: row.text ?? "" }))
+  },
+
+  async listUserNames(
+    ids: string[],
+    tx: DatabaseClient = db,
+  ): Promise<{ id: string; name: string | null; email: string | null }[]> {
+    if (ids.length === 0) {
+      return []
+    }
+    return await tx
+      .select({
+        id: userModel.id,
+        name: userModel.name,
+        email: userModel.email,
+      })
+      .from(userModel)
+      .where(inArray(userModel.id, ids))
+  },
+}

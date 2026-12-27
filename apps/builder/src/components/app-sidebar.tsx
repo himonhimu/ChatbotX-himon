@@ -1,6 +1,9 @@
 "use client"
 
-import type { WorkspaceMemberPermissions } from "@chatbotx.io/database/partials"
+import {
+  canManageTeamUsers,
+  type WorkspaceMemberPermissions,
+} from "@chatbotx.io/database/partials"
 import {
   Sidebar,
   SidebarContent,
@@ -18,6 +21,7 @@ import {
   MessageCircleMoreIcon,
   RadioIcon,
   SlidersHorizontalIcon,
+  UserCogIcon,
   UsersIcon,
   WebhookIcon,
   WorkflowIcon,
@@ -162,20 +166,36 @@ export function AppSidebar({
     ] satisfies SidebarNavItem[],
   }
 
-  const navMain = data.navMain
-    .filter((item) =>
+  // Super Admins reach Team users through Settings. Someone who was only
+  // given "Create users" / "Edit users" has no Settings, so they get the
+  // standalone page instead.
+  const teamUsersItems =
+    !hasWorkspacePermission(permissions, "superAdmin") &&
+    (canManageTeamUsers(permissions, "create") ||
+      canManageTeamUsers(permissions, "update"))
+      ? [
+          {
+            title: t("teamUsers.title"),
+            url: `/space/${workspaceId}/team-users`,
+            icon: UserCogIcon,
+          },
+        ]
+      : []
+
+  const navMain = [
+    ...data.navMain.filter((item) =>
       // Items gated on the `contacts` flag (Contacts, Inbox) use the shared
       // contacts-access rule, which also admits assigned-only members.
       item.permission === PERMISSION_NAV.contacts
         ? hasContactsAccess(permissions)
         : hasWorkspacePermission(permissions, item.permission),
-    )
-    .map((item) => ({
-      ...item,
-      disabled:
-        scheduledForDeletion &&
-        !item.url.endsWith(SETTINGS_GENERAL_URL_SEGMENT),
-    }))
+    ),
+    ...teamUsersItems,
+  ].map((item) => ({
+    ...item,
+    disabled:
+      scheduledForDeletion && !item.url.endsWith(SETTINGS_GENERAL_URL_SEGMENT),
+  }))
 
   return (
     <Sidebar collapsible="icon" {...props}>

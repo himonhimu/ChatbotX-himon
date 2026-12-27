@@ -1674,7 +1674,14 @@
       "onlyAssignedContacts": "割り当てられた連絡先のみ",
       "emailAndPhone": "メールと電話番号",
       "broadcast": "一斉配信",
-      "ecommerce": "Eコマース"
+      "ecommerce": "Eコマース",
+      "mediaLibraryAdd": "メディアライブラリ：ファイルの追加",
+      "mediaLibraryUpdate": "メディアライブラリ：名前の変更と移動",
+      "mediaLibraryDelete": "メディアライブラリ：削除",
+      "syncHistory": "Messenger履歴の同期",
+      "teamUserCreate": "ユーザーの作成",
+      "teamUserUpdate": "ユーザーの編集",
+      "createWorkspace": "ワークスペースの作成"
     },
     "member": {
       "label": "メンバー"
@@ -3522,6 +3529,9 @@
     "resetPasswordTitle": "パスワードをリセット",
     "resetPasswordDescription": "新しいパスワードを以下に入力してください。",
     "signUpTitle": "{name}に新規登録",
+    "changePassword": "パスワードを変更",
+    "changePasswordVoluntaryDescription": "現在のパスワードを入力し、新しいパスワードを設定してください。",
+    "accountInactive": "このアカウントは無効です。管理者に有効化を依頼してください。",
     "changePasswordTitle": "パスワードを変更",
     "changePasswordDescription": "続行する前に新しいパスワードを設定してください。",
     "passwordChangeSuccess": "パスワードを変更しました"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "ボットフィールド"
+  },
+  "agentReports": {
+    "title": "レポート",
+    "description": "チャットで送信されたメッセージから集計した、ユーザー別の注文数とアクティビティです。",
+    "tabs": {
+      "orders": "注文",
+      "activity": "アクティビティ"
+    },
+    "filters": {
+      "from": "開始",
+      "to": "終了",
+      "today": "今日",
+      "previous": "前へ",
+      "next": "次へ",
+      "user": "ユーザー",
+      "allUsers": "すべてのユーザー",
+      "alert": "返信がない場合に通知：",
+      "minutes": "分",
+      "apply": "適用"
+    },
+    "externalUser": "Facebook受信トレイ（ChatbotX外）",
+    "externalHint": "FacebookまたはMeta Business Suiteから送信された返信はChatbotXのユーザーに紐付かないため、1行にまとめて表示されます。個人名で確認するには、各自のログインでChatbotXの受信トレイから返信する必要があります。",
+    "truncated": "この期間はメッセージ数が多すぎて全件を読み込めません。正確な数値を見るには、より短い期間を選択してください。",
+    "invalidRange": "最大{days}日間の有効な日付範囲を選択してください。",
+    "duration": {
+      "hoursMinutes": "{hours}時間{minutes}分",
+      "minutes": "{minutes}分"
+    },
+    "activity": {
+      "idleHint": "ユーザー別の勤務時間、休憩、送信メッセージ数、返信の遅れです。{minutes}分以上の無操作は休憩として扱われます。",
+      "workTime": "合計勤務時間",
+      "usersActive": "{count, plural, one {#人がアクティブ} other {#人がアクティブ}}",
+      "messagesSent": "送信メッセージ数",
+      "perHour": "1勤務時間あたり{value}",
+      "noReply": "{minutes}分以上返信なし",
+      "noReplyHint": "{count, plural, one {お客様を待たせた回数：#回} other {お客様を待たせた回数：#回}}（休憩を除く）",
+      "breakTime": "合計休憩時間",
+      "breakHint": "{count, plural, one {休憩#回} other {休憩#回}}、平均{average}",
+      "workingNow": "現在稼働中",
+      "workingNowHint": "直近2分以内にアクティブ",
+      "daily": "日別アクティビティ",
+      "empty": "この期間に送信されたメッセージはありません。",
+      "live": "LIVE",
+      "now": "現在",
+      "legend": {
+        "working": "稼働中",
+        "waiting": "返信なし・お客様が待機中",
+        "break": "休憩"
+      },
+      "columns": {
+        "user": "ユーザー",
+        "date": "日付",
+        "firstIn": "最初のログイン",
+        "lastOut": "最後のログアウト",
+        "worked": "勤務時間",
+        "sent": "送信数",
+        "noReply": "返信なし",
+        "breakTime": "休憩時間",
+        "breaks": "休憩回数",
+        "timeline": "タイムライン"
+      }
+    },
+    "orders": {
+      "howDetected": "ユーザーがチャットで注文確認を送信すると注文として集計されます。対象は、お客様の電話番号と金額を含むメッセージ、または\"Order\"で始まる、もしくは\"মোট=\" / \"Total=\"を含むメッセージです。同じ日に同じチャットで同じ確認を2回送信しても1件として数えます。",
+      "total": "注文",
+      "amount": "注文金額",
+      "average": "平均注文額",
+      "perDay": "1日あたり{value}",
+      "byUser": "ユーザー別の注文",
+      "byDay": "日別の注文",
+      "recent": "最新の注文",
+      "recentHint": "チャットで見つかった注文確認を新しい順に表示します。チャットを開いて確認できます。",
+      "empty": "この期間に注文は見つかりませんでした。",
+      "openChat": "チャットを開く",
+      "columns": {
+        "user": "ユーザー",
+        "orders": "注文数",
+        "amount": "金額",
+        "average": "平均",
+        "share": "割合",
+        "date": "日付",
+        "time": "時刻",
+        "message": "確認メッセージ"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "サイト設定",
+    "description": "このサイトの名前、ブラウザのタイトル、説明、画像を変更します。空欄にするとデフォルトが使われます。",
+    "sections": {
+      "text": "名前とテキスト",
+      "images": "画像"
+    },
+    "name": "サイト名",
+    "nameHint": "メールや、製品名が表示されるすべての場所に表示されます。",
+    "pageTitle": "ブラウザのタイトル",
+    "pageTitleHint": "ブラウザのタブに表示されます。空欄の場合はサイト名が使われます。",
+    "pageDescription": "説明",
+    "pageDescriptionHint": "検索エンジンやリンクのプレビューに表示されます。",
+    "logo": "ロゴ",
+    "logoHint": "明るい背景のサイドバーに表示されます。",
+    "logoDark": "ダークモード用ロゴ",
+    "logoDarkHint": "暗い背景に表示されます。空欄の場合は上のロゴが使われます。",
+    "favicon": "ファビコン",
+    "faviconHint": "ブラウザのタブに表示される小さなアイコンです。正方形のPNGが最適です。",
+    "loginLogo": "ログインページのロゴ",
+    "loginLogoHint": "サインインページに表示されます。空欄の場合はロゴが使われます。",
+    "upload": "画像をアップロード",
+    "remove": "削除",
+    "usingDefault": "デフォルトを使用中",
+    "saved": "サイト設定を保存しました",
+    "saveFailed": "サイト設定を保存できませんでした。もう一度お試しください。"
+  },
+  "adminUsers": {
+    "title": "ユーザー",
+    "description": "このサーバーのすべてのログインです。サインインできないユーザーに新しいパスワードを設定できます。",
+    "search": "名前またはメールで検索",
+    "workspaces": "ワークスペース",
+    "created": "作成日",
+    "setPassword": "パスワードを設定",
+    "setPasswordHint": "{name}さんはすべての端末からサインアウトされ、新しいパスワードでサインインする必要があります。",
+    "passwordHint": "8文字以上。新しいパスワードはご自身でユーザーに伝えてください。",
+    "empty": "ユーザーが見つかりません。"
+  },
+  "teamUsers": {
+    "title": "チームユーザー",
+    "description": "チームのメンバーごとにログインを作成します。メールアドレス、パスワード、許可する操作を設定できます。",
+    "create": "ユーザーを作成",
+    "edit": "ユーザーを編集",
+    "name": "名前",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "newPassword": "新しいパスワード",
+    "passwordHint": "8文字以上。ユーザーはこのメールアドレスとパスワードでログインします。",
+    "newPasswordHint": "現在のパスワードを維持する場合は空欄のままにしてください。新しいパスワードを設定すると、ユーザーはログアウトされます。",
+    "passwordLockedHint": "このユーザーは別のワークスペースも利用しているため、名前とパスワードを設定できるのはワークスペースのオーナーのみです。",
+    "generate": "生成",
+    "showPassword": "パスワードを表示",
+    "hidePassword": "パスワードを非表示",
+    "copyLogin": "ログイン情報をコピー",
+    "loginCopied": "ログイン情報をコピーしました",
+    "loginDetails": "ログイン: {url}\nメールアドレス: {email}\nパスワード: {password}",
+    "createdTitle": "ユーザーを作成しました",
+    "createdHint": "このログイン情報を{name}さんに送ってください。パスワードは再表示されません。",
+    "updated": "ユーザーを更新しました",
+    "active": "有効",
+    "inactive": "無効",
+    "activated": "ユーザーを有効にしました",
+    "deactivated": "ユーザーを無効にしてサインアウトさせました",
+    "owner": "オーナー",
+    "you": "あなた",
+    "fullAccess": "フルアクセス",
+    "limitReached": "このワークスペースのチームメンバー数の上限に達しました。",
+    "createWorkspaceNotAllowed": "このアカウントではワークスペースを作成できません。",
+    "columns": {
+      "user": "ユーザー",
+      "permissions": "権限",
+      "status": "ステータス"
+    },
+    "errors": {
+      "emailInUse": "このメールアドレスは既に別のアカウントで使用されています。別のメールアドレスを使用してください。",
+      "passwordNotManaged": "このユーザーは別のワークスペースも利用しているため、パスワードを設定できるのはワークスペースのオーナーのみです。",
+      "ownerLocked": "ワークスペースのオーナーはここでは変更できません。",
+      "selfLocked": "ここでは自分のアカウントを変更できません。",
+      "notAllowed": "この操作を行う権限がありません。",
+      "limitReached": "このワークスペースのチームメンバー数の上限に達しました。",
+      "failed": "問題が発生しました。もう一度お試しください。"
+    }
   },
   "backup": {
     "title": "バックアップと復元",

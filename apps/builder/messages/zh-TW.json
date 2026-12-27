@@ -976,7 +976,14 @@
       "onlyAssignedContacts": "僅分配聯絡人",
       "emailAndPhone": "電子郵件和電話",
       "broadcast": "廣播",
-      "ecommerce": "電子商務"
+      "ecommerce": "電子商務",
+      "mediaLibraryAdd": "媒體庫：新增檔案",
+      "mediaLibraryUpdate": "媒體庫：重新命名與移動",
+      "syncHistory": "同步 Messenger 歷史記錄",
+      "teamUserCreate": "建立使用者",
+      "teamUserUpdate": "編輯使用者",
+      "createWorkspace": "建立工作區",
+      "mediaLibraryDelete": "媒體庫：刪除"
     },
     "member": {
       "label": "會員"
@@ -3576,6 +3583,9 @@
     "resetPasswordTitle": "重設您的密碼",
     "resetPasswordDescription": "在下方輸入您的新密碼。",
     "signUpTitle": "註冊 {name}",
+    "changePassword": "變更密碼",
+    "changePasswordVoluntaryDescription": "請輸入目前的密碼，然後設定新密碼。",
+    "accountInactive": "此帳號已停用，請聯絡管理員啟用。",
     "changePasswordTitle": "更改密碼",
     "changePasswordDescription": "在繼續之前設定新密碼。",
     "passwordChangeSuccess": "密碼已更改"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "機器人欄位"
+  },
+  "agentReports": {
+    "title": "報表",
+    "description": "依使用者統計的訂單與活動，資料來自聊天中傳送的訊息。",
+    "tabs": {
+      "orders": "訂單",
+      "activity": "活動"
+    },
+    "filters": {
+      "from": "開始",
+      "to": "結束",
+      "today": "今天",
+      "previous": "上一頁",
+      "next": "下一頁",
+      "user": "使用者",
+      "allUsers": "所有使用者",
+      "alert": "超過以下時間未回覆時提醒",
+      "minutes": "分鐘",
+      "apply": "套用"
+    },
+    "externalUser": "Facebook 收件匣（ChatbotX 之外）",
+    "externalHint": "從 Facebook 或 Meta Business Suite 傳送的回覆不會關聯到 ChatbotX 使用者，因此合併為一列顯示。若要依姓名查看每個人，他們必須使用自己的帳號從 ChatbotX 收件匣回覆。",
+    "truncated": "此範圍內的訊息過多，無法全部讀取。請選擇較短的範圍以取得準確數據。",
+    "invalidRange": "請選擇有效的日期範圍，最長 {days} 天。",
+    "duration": {
+      "hoursMinutes": "{hours}小時{minutes}分",
+      "minutes": "{minutes}分"
+    },
+    "activity": {
+      "idleHint": "依使用者統計的工作時間、休息、已傳送訊息與回覆緩慢情況。閒置 {minutes} 分鐘以上會計為休息。",
+      "workTime": "總工作時間",
+      "usersActive": "{count, plural, one {# 位使用者在線} other {# 位使用者在線}}",
+      "messagesSent": "已傳送訊息",
+      "perHour": "每工作小時 {value}",
+      "noReply": "未回覆 ≥ {minutes} 分鐘",
+      "noReplyHint": "{count, plural, one {客戶等待 # 次} other {客戶等待 # 次}}，不含休息時間",
+      "breakTime": "總休息時間",
+      "breakHint": "{count, plural, one {# 次休息} other {# 次休息}}，平均 {average}",
+      "workingNow": "工作中",
+      "workingNowHint": "最近 2 分鐘內活躍",
+      "daily": "每日活動",
+      "empty": "此期間沒有傳送任何訊息。",
+      "live": "即時",
+      "now": "現在",
+      "legend": {
+        "working": "工作中",
+        "waiting": "未回覆，客戶等待中",
+        "break": "休息"
+      },
+      "columns": {
+        "user": "使用者",
+        "date": "日期",
+        "firstIn": "首次上線",
+        "lastOut": "最後下線",
+        "worked": "工作時間",
+        "sent": "已傳送",
+        "noReply": "未回覆",
+        "breakTime": "休息時間",
+        "breaks": "休息次數",
+        "timeline": "時間軸"
+      }
+    },
+    "orders": {
+      "howDetected": "當使用者在聊天中傳送訂單確認時計為一筆訂單：包含客戶電話號碼與價格的訊息，或以 \"Order\" 開頭、或包含 \"মোট=\" / \"Total=\" 的訊息。同一天在同一個聊天中重複傳送的相同確認只計一次。",
+      "total": "訂單",
+      "amount": "訂單金額",
+      "average": "平均訂單金額",
+      "perDay": "每天 {value}",
+      "byUser": "依使用者統計訂單",
+      "byDay": "依日期統計訂單",
+      "recent": "最新訂單",
+      "recentHint": "在聊天中找到的訂單確認，由新到舊排列。開啟聊天即可核對。",
+      "empty": "此期間找不到訂單。",
+      "openChat": "開啟聊天",
+      "columns": {
+        "user": "使用者",
+        "orders": "訂單",
+        "amount": "金額",
+        "average": "平均",
+        "share": "占比",
+        "date": "日期",
+        "time": "時間",
+        "message": "確認訊息"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "網站設定",
+    "description": "變更此網站的名稱、瀏覽器標題、說明和圖片。留空則使用預設值。",
+    "sections": {
+      "text": "名稱與文字",
+      "images": "圖片"
+    },
+    "name": "網站名稱",
+    "nameHint": "顯示在電子郵件中，以及所有出現產品名稱的地方。",
+    "pageTitle": "瀏覽器標題",
+    "pageTitleHint": "顯示在瀏覽器分頁中。留空時使用網站名稱。",
+    "pageDescription": "說明",
+    "pageDescriptionHint": "顯示在搜尋引擎和連結預覽中。",
+    "logo": "Logo",
+    "logoHint": "在淺色背景下顯示於側邊欄。",
+    "logoDark": "深色模式 Logo",
+    "logoDarkHint": "在深色背景下顯示。留空時使用上方的 Logo。",
+    "favicon": "網站圖示 (Favicon)",
+    "faviconHint": "瀏覽器分頁中的小圖示。建議使用正方形 PNG。",
+    "loginLogo": "登入頁 Logo",
+    "loginLogoHint": "顯示在登入頁面。留空時使用 Logo。",
+    "upload": "上傳圖片",
+    "remove": "移除",
+    "usingDefault": "正在使用預設值",
+    "saved": "網站設定已儲存",
+    "saveFailed": "無法儲存網站設定，請再試一次。"
+  },
+  "adminUsers": {
+    "title": "使用者",
+    "description": "此伺服器上的所有登入帳號。可為無法登入的任何人設定新密碼。",
+    "search": "依姓名或電子郵件搜尋",
+    "workspaces": "工作區",
+    "created": "建立時間",
+    "setPassword": "設定密碼",
+    "setPasswordHint": "{name} 將在所有裝置上登出，並須使用新密碼登入。",
+    "passwordHint": "至少 8 個字元。請自行將新密碼傳送給該使用者。",
+    "empty": "找不到使用者。"
+  },
+  "teamUsers": {
+    "title": "團隊使用者",
+    "description": "為團隊中的每位成員建立登入帳號。由你設定電子郵件、密碼與權限。",
+    "create": "建立使用者",
+    "edit": "編輯使用者",
+    "name": "姓名",
+    "email": "電子郵件",
+    "password": "密碼",
+    "newPassword": "新密碼",
+    "passwordHint": "至少 8 個字元。使用者以此電子郵件和密碼登入。",
+    "newPasswordHint": "留空則保留目前的密碼。設定新密碼會使該使用者登出。",
+    "passwordLockedHint": "此人也使用其他工作區，因此只有工作區擁有者可以設定其姓名和密碼。",
+    "generate": "產生",
+    "showPassword": "顯示密碼",
+    "hidePassword": "隱藏密碼",
+    "copyLogin": "複製登入資訊",
+    "loginCopied": "已複製登入資訊",
+    "loginDetails": "登入網址：{url}\n電子郵件：{email}\n密碼：{password}",
+    "createdTitle": "已建立使用者",
+    "createdHint": "請將這些登入資訊傳送給 {name}。密碼不會再次顯示。",
+    "updated": "已更新使用者",
+    "active": "啟用中",
+    "inactive": "已停用",
+    "activated": "使用者已啟用",
+    "deactivated": "使用者已停用並登出",
+    "owner": "擁有者",
+    "you": "你",
+    "fullAccess": "完整存取",
+    "limitReached": "你已達到此工作區的團隊成員數量上限。",
+    "createWorkspaceNotAllowed": "您的帳號無權建立工作區。",
+    "columns": {
+      "user": "使用者",
+      "permissions": "權限",
+      "status": "狀態"
+    },
+    "errors": {
+      "emailInUse": "此電子郵件已被其他帳號使用。請使用其他電子郵件。",
+      "passwordNotManaged": "此人也使用其他工作區，因此只有工作區擁有者可以設定其密碼。",
+      "ownerLocked": "無法在這裡修改工作區擁有者。",
+      "selfLocked": "您無法在此變更自己的帳號。",
+      "notAllowed": "您無權執行此操作。",
+      "limitReached": "你已達到此工作區的團隊成員數量上限。",
+      "failed": "發生錯誤，請再試一次。"
+    }
   },
   "backup": {
     "title": "備份與還原",

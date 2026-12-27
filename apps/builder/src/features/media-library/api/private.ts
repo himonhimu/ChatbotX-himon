@@ -4,6 +4,7 @@ import {
 } from "@chatbotx.io/business"
 import { workspaceAuthorizedMidddleware } from "@/middlewares/auth"
 import { authorizedAPI } from "@/orpc"
+import { requireMediaLibraryAccess } from "../lib/access"
 import {
   createFileRequest,
   createFolderRequest,
@@ -46,7 +47,10 @@ export const mediaLibraryAuthenticatedAPI = {
     .input(createFolderRequest)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
     .output(createFolderResponse)
-    .handler(async ({ input }) => mediaLibraryService.createFolder(input)),
+    .handler(async ({ input }) => {
+      await requireMediaLibraryAccess(input.workspaceId, "add")
+      return await mediaLibraryService.createFolder(input)
+    }),
 
   renameMediaLibraryFolder: authorizedAPI
     .route({
@@ -57,7 +61,10 @@ export const mediaLibraryAuthenticatedAPI = {
     })
     .input(renameFolderRequest)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
-    .handler(async ({ input }) => mediaLibraryService.renameFolder(input)),
+    .handler(async ({ input }) => {
+      await requireMediaLibraryAccess(input.workspaceId, "update")
+      return await mediaLibraryService.renameFolder(input)
+    }),
 
   deleteMediaLibraryFolder: authorizedAPI
     .route({
@@ -68,7 +75,10 @@ export const mediaLibraryAuthenticatedAPI = {
     })
     .input(deleteFolderRequest)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
-    .handler(async ({ input }) => mediaLibraryService.deleteFolder(input)),
+    .handler(async ({ input }) => {
+      await requireMediaLibraryAccess(input.workspaceId, "delete")
+      return await mediaLibraryService.deleteFolder(input)
+    }),
 
   listMediaLibraryFiles: authorizedAPI
     .route({
@@ -92,7 +102,10 @@ export const mediaLibraryAuthenticatedAPI = {
     .input(createFileRequest)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
     .output(mediaLibraryFileResource)
-    .handler(async ({ input }) => mediaLibraryService.createFile(input)),
+    .handler(async ({ input }) => {
+      await requireMediaLibraryAccess(input.workspaceId, "add")
+      return await mediaLibraryService.createFile(input)
+    }),
 
   deleteMediaLibraryFile: authorizedAPI
     .route({
@@ -103,7 +116,10 @@ export const mediaLibraryAuthenticatedAPI = {
     })
     .input(deleteFileRequest)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
-    .handler(async ({ input }) => mediaLibraryService.deleteFile(input)),
+    .handler(async ({ input }) => {
+      await requireMediaLibraryAccess(input.workspaceId, "delete")
+      return await mediaLibraryService.deleteFile(input)
+    }),
 
   toggleMediaLibraryFavourite: authorizedAPI
     .route({

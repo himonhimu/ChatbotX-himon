@@ -1775,7 +1775,14 @@
       "onlyAssignedContacts": "Chỉ liên hệ được gán",
       "emailAndPhone": "Email và Số điện thoại",
       "broadcast": "Phát sóng",
-      "ecommerce": "Thương mại điện tử"
+      "ecommerce": "Thương mại điện tử",
+      "mediaLibraryAdd": "Thư viện phương tiện: thêm tệp",
+      "mediaLibraryUpdate": "Thư viện phương tiện: đổi tên và di chuyển",
+      "syncHistory": "Đồng bộ lịch sử Messenger",
+      "teamUserCreate": "Tạo người dùng",
+      "teamUserUpdate": "Sửa người dùng",
+      "createWorkspace": "Tạo không gian làm việc",
+      "mediaLibraryDelete": "Thư viện phương tiện: xóa"
     },
     "member": {
       "label": "Thành viên"
@@ -3543,6 +3550,9 @@
     "resetPasswordTitle": "Đặt lại mật khẩu",
     "resetPasswordDescription": "Nhập mật khẩu mới của bạn bên dưới.",
     "signUpTitle": "Đăng ký vào {name}",
+    "changePassword": "Đổi mật khẩu",
+    "changePasswordVoluntaryDescription": "Nhập mật khẩu hiện tại, sau đó chọn mật khẩu mới.",
+    "accountInactive": "Tài khoản này đang ngừng hoạt động. Hãy nhờ quản trị viên kích hoạt.",
     "changePasswordTitle": "Đổi mật khẩu",
     "changePasswordDescription": "Đặt mật khẩu mới trước khi tiếp tục.",
     "passwordChangeSuccess": "Đã đổi mật khẩu"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "Trường bot"
+  },
+  "agentReports": {
+    "title": "Báo cáo",
+    "description": "Đơn hàng và hoạt động theo từng người dùng, đọc từ các tin nhắn đã gửi trong chat.",
+    "tabs": {
+      "orders": "Đơn hàng",
+      "activity": "Hoạt động"
+    },
+    "filters": {
+      "from": "Từ",
+      "to": "Đến",
+      "today": "Hôm nay",
+      "previous": "Trước",
+      "next": "Sau",
+      "user": "Người dùng",
+      "allUsers": "Tất cả người dùng",
+      "alert": "Cảnh báo khi không trả lời trong",
+      "minutes": "phút",
+      "apply": "Áp dụng"
+    },
+    "externalUser": "Hộp thư Facebook (ngoài ChatbotX)",
+    "externalHint": "Các phản hồi gửi từ Facebook hoặc Meta Business Suite không gắn với người dùng ChatbotX nên được gộp thành một dòng. Để xem từng người theo tên, họ cần trả lời từ hộp thư ChatbotX bằng tài khoản riêng.",
+    "truncated": "Khoảng thời gian này có quá nhiều tin nhắn để đọc đầy đủ. Hãy chọn khoảng ngắn hơn để có số liệu chính xác.",
+    "invalidRange": "Chọn khoảng ngày hợp lệ tối đa {days} ngày.",
+    "duration": {
+      "hoursMinutes": "{hours}g {minutes}p",
+      "minutes": "{minutes}p"
+    },
+    "activity": {
+      "idleHint": "Thời gian làm việc, nghỉ giải lao, tin nhắn đã gửi và phản hồi chậm theo từng người dùng. Không hoạt động từ {minutes} phút trở lên được tính là nghỉ.",
+      "workTime": "Tổng thời gian làm việc",
+      "usersActive": "{count, plural, one {# người dùng đang hoạt động} other {# người dùng đang hoạt động}}",
+      "messagesSent": "Tin nhắn đã gửi",
+      "perHour": "{value} mỗi giờ làm việc",
+      "noReply": "Chưa trả lời ≥ {minutes} phút",
+      "noReplyHint": "{count, plural, one {# lần khách phải chờ} other {# lần khách phải chờ}}, không tính giờ nghỉ",
+      "breakTime": "Tổng thời gian nghỉ",
+      "breakHint": "{count, plural, one {# lần nghỉ} other {# lần nghỉ}}, trung bình {average}",
+      "workingNow": "Đang làm việc",
+      "workingNowHint": "Hoạt động trong 2 phút qua",
+      "daily": "Hoạt động hằng ngày",
+      "empty": "Không có tin nhắn nào được gửi trong khoảng thời gian này.",
+      "live": "TRỰC TIẾP",
+      "now": "bây giờ",
+      "legend": {
+        "working": "Đang làm việc",
+        "waiting": "Chưa trả lời, khách đang chờ",
+        "break": "Nghỉ"
+      },
+      "columns": {
+        "user": "Người dùng",
+        "date": "Ngày",
+        "firstIn": "Vào đầu tiên",
+        "lastOut": "Ra cuối cùng",
+        "worked": "Đã làm việc",
+        "sent": "Đã gửi",
+        "noReply": "Chưa trả lời",
+        "breakTime": "Thời gian nghỉ",
+        "breaks": "Lần nghỉ",
+        "timeline": "Dòng thời gian"
+      }
+    },
+    "orders": {
+      "howDetected": "Một đơn hàng được tính khi người dùng gửi xác nhận đơn trong chat: tin nhắn có số điện thoại của khách và giá tiền, hoặc tin nhắn bắt đầu bằng \"Order\" hay chứa \"মোট=\" / \"Total=\". Cùng một xác nhận gửi hai lần trong một chat trong cùng một ngày chỉ được tính một lần.",
+      "total": "Đơn hàng",
+      "amount": "Giá trị đơn hàng",
+      "average": "Đơn trung bình",
+      "perDay": "{value} mỗi ngày",
+      "byUser": "Đơn hàng theo người dùng",
+      "byDay": "Đơn hàng theo ngày",
+      "recent": "Đơn hàng mới nhất",
+      "recentHint": "Các xác nhận đơn tìm thấy trong chat, mới nhất trước. Mở chat để kiểm tra.",
+      "empty": "Không tìm thấy đơn hàng nào trong khoảng thời gian này.",
+      "openChat": "Mở chat",
+      "columns": {
+        "user": "Người dùng",
+        "orders": "Đơn hàng",
+        "amount": "Số tiền",
+        "average": "Trung bình",
+        "share": "Tỷ lệ",
+        "date": "Ngày",
+        "time": "Giờ",
+        "message": "Tin nhắn xác nhận"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "Cài đặt trang web",
+    "description": "Thay đổi tên, tiêu đề trình duyệt, mô tả và hình ảnh của trang web này. Để trống một trường để dùng giá trị mặc định.",
+    "sections": {
+      "text": "Tên và văn bản",
+      "images": "Hình ảnh"
+    },
+    "name": "Tên trang web",
+    "nameHint": "Hiển thị trong email và mọi nơi xuất hiện tên sản phẩm.",
+    "pageTitle": "Tiêu đề trình duyệt",
+    "pageTitleHint": "Hiển thị trên tab trình duyệt. Dùng tên trang web nếu để trống.",
+    "pageDescription": "Mô tả",
+    "pageDescriptionHint": "Hiển thị trên công cụ tìm kiếm và trong bản xem trước liên kết.",
+    "logo": "Logo",
+    "logoHint": "Hiển thị ở thanh bên trên nền sáng.",
+    "logoDark": "Logo cho chế độ tối",
+    "logoDarkHint": "Hiển thị trên nền tối. Dùng logo ở trên nếu để trống.",
+    "favicon": "Favicon",
+    "faviconHint": "Biểu tượng nhỏ trên tab trình duyệt. Nên dùng PNG hình vuông.",
+    "loginLogo": "Logo trang đăng nhập",
+    "loginLogoHint": "Hiển thị trên các trang đăng nhập. Dùng logo nếu để trống.",
+    "upload": "Tải ảnh lên",
+    "remove": "Xóa",
+    "usingDefault": "Đang dùng mặc định",
+    "saved": "Đã lưu cài đặt trang web",
+    "saveFailed": "Không thể lưu cài đặt trang web. Vui lòng thử lại."
+  },
+  "adminUsers": {
+    "title": "Người dùng",
+    "description": "Tất cả tài khoản đăng nhập trên máy chủ này. Đặt mật khẩu mới cho bất kỳ ai không đăng nhập được.",
+    "search": "Tìm theo tên hoặc email",
+    "workspaces": "Không gian làm việc",
+    "created": "Ngày tạo",
+    "setPassword": "Đặt mật khẩu",
+    "setPasswordHint": "{name} sẽ bị đăng xuất ở mọi nơi và phải đăng nhập bằng mật khẩu mới.",
+    "passwordHint": "Ít nhất 8 ký tự. Hãy tự gửi mật khẩu mới cho người dùng.",
+    "empty": "Không tìm thấy người dùng."
+  },
+  "teamUsers": {
+    "title": "Người dùng nhóm",
+    "description": "Tạo tài khoản đăng nhập cho từng thành viên trong nhóm. Bạn chọn email, mật khẩu và quyền của họ.",
+    "create": "Tạo người dùng",
+    "edit": "Sửa người dùng",
+    "name": "Tên",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "newPassword": "Mật khẩu mới",
+    "passwordHint": "Ít nhất 8 ký tự. Người dùng đăng nhập bằng email và mật khẩu này.",
+    "newPasswordHint": "Để trống để giữ mật khẩu hiện tại. Đặt mật khẩu mới sẽ đăng xuất người dùng.",
+    "passwordLockedHint": "Người này cũng dùng một không gian làm việc khác, nên chỉ chủ sở hữu không gian làm việc mới có thể đặt tên và mật khẩu của họ.",
+    "generate": "Tạo tự động",
+    "showPassword": "Hiện mật khẩu",
+    "hidePassword": "Ẩn mật khẩu",
+    "copyLogin": "Sao chép thông tin đăng nhập",
+    "loginCopied": "Đã sao chép thông tin đăng nhập",
+    "loginDetails": "Đăng nhập: {url}\nEmail: {email}\nMật khẩu: {password}",
+    "createdTitle": "Đã tạo người dùng",
+    "createdHint": "Hãy gửi thông tin đăng nhập này cho {name}. Mật khẩu sẽ không hiển thị lại.",
+    "updated": "Đã cập nhật người dùng",
+    "active": "Đang hoạt động",
+    "inactive": "Ngừng hoạt động",
+    "activated": "Đã kích hoạt người dùng",
+    "deactivated": "Đã vô hiệu hóa và đăng xuất người dùng",
+    "owner": "Chủ sở hữu",
+    "you": "Bạn",
+    "fullAccess": "Toàn quyền",
+    "limitReached": "Bạn đã đạt giới hạn thành viên nhóm của không gian làm việc này.",
+    "createWorkspaceNotAllowed": "Tài khoản của bạn không được phép tạo không gian làm việc.",
+    "columns": {
+      "user": "Người dùng",
+      "permissions": "Quyền",
+      "status": "Trạng thái"
+    },
+    "errors": {
+      "emailInUse": "Email này đã thuộc về tài khoản khác. Hãy dùng email khác.",
+      "passwordNotManaged": "Người này cũng dùng một không gian làm việc khác, nên chỉ chủ sở hữu không gian làm việc mới có thể đặt mật khẩu của họ.",
+      "ownerLocked": "Không thể thay đổi chủ sở hữu không gian làm việc ở đây.",
+      "selfLocked": "Bạn không thể thay đổi tài khoản của chính mình tại đây.",
+      "notAllowed": "Bạn không có quyền thực hiện việc này.",
+      "limitReached": "Bạn đã đạt giới hạn thành viên nhóm của không gian làm việc này.",
+      "failed": "Đã xảy ra lỗi. Vui lòng thử lại."
+    }
   },
   "backup": {
     "title": "Sao lưu và khôi phục",

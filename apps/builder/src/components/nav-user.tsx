@@ -26,6 +26,7 @@ import { useTranslations } from "next-intl"
 import { useState } from "react"
 import { UpgradePlanDialog } from "@/enterprise/features/billing/upgrade-plan-dialog"
 import { isCloud } from "@/env"
+import { ChangePasswordLink } from "@/features/auth/change-password-link"
 import { SignOut } from "@/features/auth/sign-out"
 import { EditProfileDialog } from "@/features/workspaces/components/edit-profile-dialog"
 import { RefreshAllChannelTokensButton } from "@/features/workspaces/components/refresh-all-channel-tokens-button"
@@ -202,6 +203,7 @@ export function NavUser({
               </>
             )}
             <DropdownMenuItem render={<RefreshAllChannelTokensButton />} />
+            <DropdownMenuItem render={<ChangePasswordLink />} />
             <DropdownMenuItem render={<SignOut />} />
           </DropdownMenuContent>
         </DropdownMenu>

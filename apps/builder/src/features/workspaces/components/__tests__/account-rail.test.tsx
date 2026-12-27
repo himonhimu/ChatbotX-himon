@@ -47,6 +47,10 @@ vi.mock("@/features/auth/sign-out", () => ({
   SignOut: () => <button type="button">Sign out</button>,
 }))
 
+vi.mock("@/features/auth/change-password-link", () => ({
+  ChangePasswordLink: () => null,
+}))
+
 vi.mock("../edit-profile-dialog", () => ({
   EditProfileDialog: () => null,
 }))

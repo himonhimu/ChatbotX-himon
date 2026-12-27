@@ -33,10 +33,13 @@ const channelKeyByChannel = {
 } as const satisfies Record<CoexistChannel, string>
 
 type InboxCoexistSyncBannerProps = {
+  // False for members without the sync permission: progress only.
+  canResume?: boolean
   workspaceId: string
 }
 
 export const InboxCoexistSyncBanner = ({
+  canResume = true,
   workspaceId,
 }: InboxCoexistSyncBannerProps) => {
   const { data } = useQuery(
@@ -61,6 +64,7 @@ export const InboxCoexistSyncBanner = ({
     >
       {runs.map((run) => (
         <InboxCoexistSyncRunRow
+          canResume={canResume}
           key={run.id}
           run={run}
           workspaceId={workspaceId}
@@ -71,9 +75,11 @@ export const InboxCoexistSyncBanner = ({
 }
 
 const InboxCoexistSyncRunRow = ({
+  canResume,
   run,
   workspaceId,
 }: {
+  canResume: boolean
   run: InboxCoexistRunResource
   workspaceId: string
 }) => {
@@ -166,19 +172,21 @@ const InboxCoexistSyncRunRow = ({
                 <CopyIcon aria-hidden="true" className="size-3.5" />
                 {t("copyDetails")}
               </Button>
-              <Button
-                aria-label={t("resume")}
-                disabled={resumeMutation.isPending}
-                onClick={handleResume}
-                size="sm"
-                type="button"
-                variant="outline"
-              >
-                {resumeMutation.isPending ? (
-                  <Loader2Icon aria-hidden="true" className="animate-spin" />
-                ) : null}
-                {t("resume")}
-              </Button>
+              {canResume && (
+                <Button
+                  aria-label={t("resume")}
+                  disabled={resumeMutation.isPending}
+                  onClick={handleResume}
+                  size="sm"
+                  type="button"
+                  variant="outline"
+                >
+                  {resumeMutation.isPending ? (
+                    <Loader2Icon aria-hidden="true" className="animate-spin" />
+                  ) : null}
+                  {t("resume")}
+                </Button>
+              )}
             </div>
           </div>
         ) : null}

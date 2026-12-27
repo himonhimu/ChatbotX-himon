@@ -1811,7 +1811,14 @@
       "onlyAssignedContacts": "Solo Assigned Contactos",
       "emailAndPhone": "Email y Phone",
       "broadcast": "Difusión",
-      "ecommerce": "Comercio electrónico"
+      "ecommerce": "Comercio electrónico",
+      "mediaLibraryAdd": "Biblioteca multimedia: añadir archivos",
+      "mediaLibraryUpdate": "Biblioteca multimedia: renombrar y mover",
+      "mediaLibraryDelete": "Biblioteca multimedia: eliminar",
+      "syncHistory": "Sincronizar historial de Messenger",
+      "teamUserCreate": "Crear usuarios",
+      "teamUserUpdate": "Editar usuarios",
+      "createWorkspace": "Crear espacios de trabajo"
     },
     "member": {
       "label": "Miembro"
@@ -3543,6 +3550,9 @@
     "resetPasswordTitle": "ReEstablecer tu password",
     "resetPasswordDescription": "Introduce tu nuevo password below.",
     "signUpTitle": "Sign up un {name}",
+    "changePassword": "Cambiar contraseña",
+    "changePasswordVoluntaryDescription": "Introduce tu contraseña actual y luego elige una nueva.",
+    "accountInactive": "Esta cuenta está inactiva. Pide a tu administrador que la active.",
     "changePasswordTitle": "Change tu password",
     "changePasswordDescription": "Establecer un nuevo password antes continuing.",
     "passwordChangeSuccess": "Contraseña cambiada"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "Campos del bot"
+  },
+  "agentReports": {
+    "title": "Informes",
+    "description": "Pedidos y actividad por usuario, obtenidos de los mensajes enviados en el chat.",
+    "tabs": {
+      "orders": "Pedidos",
+      "activity": "Actividad"
+    },
+    "filters": {
+      "from": "Desde",
+      "to": "Hasta",
+      "today": "Hoy",
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "user": "Usuario",
+      "allUsers": "Todos los usuarios",
+      "alert": "Alertar si no hay respuesta en",
+      "minutes": "min",
+      "apply": "Aplicar"
+    },
+    "externalUser": "Bandeja de Facebook (fuera de ChatbotX)",
+    "externalHint": "Las respuestas enviadas desde Facebook o Meta Business Suite no están vinculadas a un usuario de ChatbotX, por eso se agrupan en una sola línea. Para ver a cada persona por su nombre, debe responder desde la bandeja de ChatbotX con su propio inicio de sesión.",
+    "truncated": "Este rango tiene demasiados mensajes para leerlos completos. Elige un rango más corto para obtener cifras exactas.",
+    "invalidRange": "Elige un rango de fechas válido de hasta {days} días.",
+    "duration": {
+      "hoursMinutes": "{hours} h {minutes} min",
+      "minutes": "{minutes} min"
+    },
+    "activity": {
+      "idleHint": "Tiempo de trabajo, descansos, mensajes enviados y respuestas lentas por usuario. Una inactividad de {minutes} minutos o más cuenta como descanso.",
+      "workTime": "Tiempo de trabajo total",
+      "usersActive": "{count, plural, one {# usuario activo} other {# usuarios activos}}",
+      "messagesSent": "Mensajes enviados",
+      "perHour": "{value} por hora trabajada",
+      "noReply": "Sin respuesta ≥ {minutes} min",
+      "noReplyHint": "{count, plural, one {# vez que un cliente esperó} other {# veces que un cliente esperó}}, sin contar descansos",
+      "breakTime": "Tiempo de descanso total",
+      "breakHint": "{count, plural, one {# descanso} other {# descansos}}, prom. {average}",
+      "workingNow": "Trabajando ahora",
+      "workingNowHint": "Activo en los últimos 2 minutos",
+      "daily": "Actividad diaria",
+      "empty": "No se enviaron mensajes en este periodo.",
+      "live": "EN VIVO",
+      "now": "ahora",
+      "legend": {
+        "working": "Trabajando",
+        "waiting": "Sin respuesta, cliente esperando",
+        "break": "Descanso"
+      },
+      "columns": {
+        "user": "Usuario",
+        "date": "Fecha",
+        "firstIn": "Primera entrada",
+        "lastOut": "Última salida",
+        "worked": "Trabajado",
+        "sent": "Enviados",
+        "noReply": "Sin respuesta",
+        "breakTime": "Tiempo de descanso",
+        "breaks": "Descansos",
+        "timeline": "Cronología"
+      }
+    },
+    "orders": {
+      "howDetected": "Un pedido se cuenta cuando un usuario envía la confirmación del pedido en el chat: un mensaje con el teléfono del cliente y el precio, o uno que empieza con \"Order\" o contiene \"মোট=\" / \"Total=\". La misma confirmación enviada dos veces en un chat el mismo día cuenta una sola vez.",
+      "total": "Pedidos",
+      "amount": "Importe de pedidos",
+      "average": "Pedido promedio",
+      "perDay": "{value} por día",
+      "byUser": "Pedidos por usuario",
+      "byDay": "Pedidos por día",
+      "recent": "Últimos pedidos",
+      "recentHint": "Las confirmaciones de pedido encontradas en el chat, las más recientes primero. Abre el chat para comprobar una.",
+      "empty": "No se encontraron pedidos en este periodo.",
+      "openChat": "Abrir chat",
+      "columns": {
+        "user": "Usuario",
+        "orders": "Pedidos",
+        "amount": "Importe",
+        "average": "Promedio",
+        "share": "Porcentaje",
+        "date": "Fecha",
+        "time": "Hora",
+        "message": "Mensaje de confirmación"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "Ajustes del sitio",
+    "description": "Cambia el nombre, el título del navegador, la descripción y las imágenes de este sitio. Deja un campo vacío para mantener el valor predeterminado.",
+    "sections": {
+      "text": "Nombre y texto",
+      "images": "Imágenes"
+    },
+    "name": "Nombre del sitio",
+    "nameHint": "Se muestra en los correos electrónicos y donde aparezca el nombre del producto.",
+    "pageTitle": "Título del navegador",
+    "pageTitleHint": "Se muestra en la pestaña del navegador. Usa el nombre del sitio si está vacío.",
+    "pageDescription": "Descripción",
+    "pageDescriptionHint": "La muestran los buscadores y las vistas previas de enlaces.",
+    "logo": "Logotipo",
+    "logoHint": "Se muestra en la barra lateral sobre fondos claros.",
+    "logoDark": "Logotipo para modo oscuro",
+    "logoDarkHint": "Se muestra sobre fondos oscuros. Usa el logotipo anterior si está vacío.",
+    "favicon": "Favicon",
+    "faviconHint": "El icono pequeño de la pestaña del navegador. Un PNG cuadrado funciona mejor.",
+    "loginLogo": "Logotipo de la página de inicio de sesión",
+    "loginLogoHint": "Se muestra en las páginas de inicio de sesión. Usa el logotipo si está vacío.",
+    "upload": "Subir imagen",
+    "remove": "Quitar",
+    "usingDefault": "Usando el valor predeterminado",
+    "saved": "Ajustes del sitio guardados",
+    "saveFailed": "No se pudieron guardar los ajustes del sitio. Inténtalo de nuevo."
+  },
+  "adminUsers": {
+    "title": "Usuarios",
+    "description": "Todos los inicios de sesión de este servidor. Establece una nueva contraseña para quien no pueda iniciar sesión.",
+    "search": "Buscar por nombre o correo",
+    "workspaces": "Espacios de trabajo",
+    "created": "Creado",
+    "setPassword": "Establecer contraseña",
+    "setPasswordHint": "Se cerrará la sesión de {name} en todas partes y deberá iniciar sesión con la nueva contraseña.",
+    "passwordHint": "Al menos 8 caracteres. Envía tú mismo la nueva contraseña al usuario.",
+    "empty": "No se encontraron usuarios."
+  },
+  "teamUsers": {
+    "title": "Usuarios del equipo",
+    "description": "Crea un acceso para cada persona de tu equipo. Tú eliges su correo, contraseña y lo que puede hacer.",
+    "create": "Crear usuario",
+    "edit": "Editar usuario",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "newPassword": "Nueva contraseña",
+    "passwordHint": "Mínimo 8 caracteres. El usuario inicia sesión con este correo y contraseña.",
+    "newPasswordHint": "Déjalo vacío para mantener la contraseña actual. Si estableces una nueva, se cerrará la sesión del usuario.",
+    "passwordLockedHint": "Esta persona también usa otro espacio de trabajo, por lo que solo el propietario del espacio de trabajo puede establecer su nombre y contraseña.",
+    "generate": "Generar",
+    "showPassword": "Mostrar contraseña",
+    "hidePassword": "Ocultar contraseña",
+    "copyLogin": "Copiar datos de acceso",
+    "loginCopied": "Datos de acceso copiados",
+    "loginDetails": "Iniciar sesión: {url}\nCorreo: {email}\nContraseña: {password}",
+    "createdTitle": "Usuario creado",
+    "createdHint": "Envía estos datos de acceso a {name}. La contraseña no se volverá a mostrar.",
+    "updated": "Usuario actualizado",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "activated": "Usuario activado",
+    "deactivated": "Usuario desactivado y sesión cerrada",
+    "owner": "Propietario",
+    "you": "Tú",
+    "fullAccess": "Acceso total",
+    "limitReached": "Has alcanzado el límite de miembros del equipo de este espacio de trabajo.",
+    "createWorkspaceNotAllowed": "Tu cuenta no tiene permiso para crear un espacio de trabajo.",
+    "columns": {
+      "user": "Usuario",
+      "permissions": "Permisos",
+      "status": "Estado"
+    },
+    "errors": {
+      "emailInUse": "Este correo ya pertenece a otra cuenta. Usa un correo diferente.",
+      "passwordNotManaged": "Esta persona también usa otro espacio de trabajo, por lo que solo el propietario del espacio de trabajo puede establecer su contraseña.",
+      "ownerLocked": "El propietario del espacio de trabajo no se puede modificar aquí.",
+      "selfLocked": "No puedes cambiar tu propia cuenta aquí.",
+      "notAllowed": "No tienes permiso para hacer esto.",
+      "limitReached": "Has alcanzado el límite de miembros del equipo de este espacio de trabajo.",
+      "failed": "Algo salió mal. Inténtalo de nuevo."
+    }
   },
   "backup": {
     "title": "Copia de seguridad y restauración",

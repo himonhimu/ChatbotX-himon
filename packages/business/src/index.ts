@@ -1,6 +1,7 @@
 export * from "./ads-analytics"
 export * from "./ads-conversion"
 export * from "./ads-retarget"
+export * from "./agent-report"
 export * from "./ai-agent"
 export * from "./ai-file"
 export * from "./ai-function"
@@ -101,6 +102,7 @@ export { parseLiveCount } from "./quota-shared/live-counter-store"
 export * from "./referral"
 export * from "./reflink"
 export * from "./saved-reply"
+export * from "./site-branding"
 // Not barrel-exported: `sequenceService.upsertStep`/`deleteStep` reach
 // sequence-scheduler's `createDispatch`, which hashes with Node's `crypto`.
 // This barrel is traced into the builder's Edge Runtime bundle, where a Node
@@ -110,6 +112,7 @@ export * from "./saved-reply"
 export * from "./smart-delay"
 export * from "./spreadsheet"
 export * from "./tag"
+export * from "./team-user"
 export * from "./template"
 export * from "./trigger"
 export * from "./types"

@@ -3,6 +3,7 @@ import {
   setCoexistRequestSchema,
   setCoexistResponseSchema,
 } from "@/features/channel-connect/schema/coexist"
+import { requireSyncHistoryAccess } from "@/features/coexist/lib/access"
 import { workspaceAuthorizedMidddleware } from "@/middlewares/auth"
 import { authorizedAPI } from "@/orpc"
 
@@ -17,8 +18,9 @@ export const integrationInstagramCoexistAPIs = {
     .input(setCoexistRequestSchema)
     .output(setCoexistResponseSchema)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
-    .handler(async ({ input }) =>
-      input.enabled
+    .handler(async ({ input }) => {
+      await requireSyncHistoryAccess(input.workspaceId)
+      return await (input.enabled
         ? coexistService.enable({
             workspaceId: input.workspaceId,
             integrationId: input.integrationId,
@@ -29,6 +31,6 @@ export const integrationInstagramCoexistAPIs = {
             workspaceId: input.workspaceId,
             integrationId: input.integrationId,
             channel: "instagram",
-          }),
-    ),
+          }))
+    }),
 }

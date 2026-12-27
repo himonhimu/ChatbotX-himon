@@ -7,6 +7,7 @@ import {
   setCoexistRequestSchema,
   setCoexistResponseSchema,
 } from "@/features/channel-connect/schema/coexist"
+import { requireSyncHistoryAccess } from "@/features/coexist/lib/access"
 import { workspaceAuthorizedMidddleware } from "@/middlewares/auth"
 import { authorizedAPI } from "@/orpc"
 
@@ -42,13 +43,14 @@ export const integrationWhatsappCoexistAPIs = {
     .input(setCoexistRequestSchema)
     .output(setCoexistResponseSchema)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
-    .handler(async ({ input }) =>
-      integrationWhatsappService.setCoexist({
+    .handler(async ({ input }) => {
+      await requireSyncHistoryAccess(input.workspaceId)
+      return await integrationWhatsappService.setCoexist({
         workspaceId: input.workspaceId,
         integrationId: input.integrationId,
         enabled: input.enabled,
         aiReadsSyncedHistory: input.aiReadsSyncedHistory,
         triggerSync,
-      }),
-    ),
+      })
+    }),
 }

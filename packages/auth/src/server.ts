@@ -320,6 +320,12 @@ export type AuthConfig = {
    */
   onUserCreated?: (user: AuthCreatedUser) => Promise<void> | void
   /**
+   * Asked right before a session is created, on every kind of sign-in. Return
+   * true to refuse it (e.g. a deactivated team user). Unlike the other hooks
+   * this one is NOT best-effort: if it throws, the sign-in fails.
+   */
+  isSignInBlocked?: (userId: string) => Promise<boolean>
+  /**
    * Origin to pin social `redirectURI`s to, in place of the broker. The
    * builder passes the reseller's active custom domain for a tenant-owned
    * credential; omit to keep the broker (inherited/platform credentials,
@@ -393,13 +399,35 @@ function buildSocialProviders(
  * default behavior. Both hooks are best-effort: a throwing hook never blocks
  * sign-up/sign-in, and on failure the original data is persisted unmodified.
  */
+/** Error code a refused sign-in carries; the sign-in form translates it. */
+const ACCOUNT_INACTIVE_CODE = "ACCOUNT_INACTIVE"
+
 function buildDatabaseHooks({
   onUserCreated,
   upgradeOAuthAccount,
-}: Pick<AuthConfig, "onUserCreated" | "upgradeOAuthAccount">) {
-  if (!(onUserCreated || upgradeOAuthAccount)) {
+  isSignInBlocked,
+}: Pick<
+  AuthConfig,
+  "onUserCreated" | "upgradeOAuthAccount" | "isSignInBlocked"
+>) {
+  if (!(onUserCreated || upgradeOAuthAccount || isSignInBlocked)) {
     return
   }
+
+  const sessionHooks = isSignInBlocked
+    ? {
+        create: {
+          before: async (session: Record<string, unknown>) => {
+            if (await isSignInBlocked(String(session.userId))) {
+              throw new APIError("FORBIDDEN", {
+                code: ACCOUNT_INACTIVE_CODE,
+                message: "This account is inactive. Ask your admin.",
+              })
+            }
+          },
+        },
+      }
+    : undefined
 
   const userHooks = onUserCreated
     ? {
@@ -447,6 +475,7 @@ function buildDatabaseHooks({
     : undefined
 
   return {
+    ...(sessionHooks && { session: sessionHooks }),
     ...(userHooks && { user: userHooks }),
     ...(upgradeAccountBeforeHook && {
       account: {
@@ -468,6 +497,7 @@ export function createAuth(config: AuthConfig) {
     databaseHooks: buildDatabaseHooks({
       onUserCreated: config.onUserCreated,
       upgradeOAuthAccount: config.upgradeOAuthAccount,
+      isSignInBlocked: config.isSignInBlocked,
     }),
     database: createTenantScopedAdapter(
       drizzleAdapter(db, {

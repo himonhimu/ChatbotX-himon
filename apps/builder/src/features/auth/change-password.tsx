@@ -21,7 +21,7 @@ import {
   changePasswordRequest,
 } from "./schema/action"
 
-export const ChangePassword = () => {
+export const ChangePassword = ({ forced = true }: { forced?: boolean }) => {
   const t = useTranslations()
   const router = useRouter()
   const form = useForm<ChangePasswordRequest>({
@@ -61,7 +61,9 @@ export const ChangePassword = () => {
               onSubmit={form.handleSubmit(onSubmitChangePasswordForm)}
             >
               <p className="text-muted-foreground text-sm">
-                {t("auth.changePasswordDescription")}
+                {forced
+                  ? t("auth.changePasswordDescription")
+                  : t("auth.changePasswordVoluntaryDescription")}
               </p>
 
               <InputField
@@ -95,8 +97,19 @@ export const ChangePassword = () => {
                 {form.formState.isSubmitting && (
                   <Loader2Icon className="animate-spin" />
                 )}
-                {t("actions.continue")}
+                {forced ? t("actions.continue") : t("actions.save")}
               </Button>
+
+              {!forced && (
+                <Button
+                  className="w-full"
+                  onClick={() => router.back()}
+                  type="button"
+                  variant="ghost"
+                >
+                  {t("actions.cancel")}
+                </Button>
+              )}
             </form>
           </Form>
         </CardContent>

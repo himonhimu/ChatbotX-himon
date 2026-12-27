@@ -17,6 +17,7 @@ import type { QuotaMetric } from "@/components/usage-bars"
 import { UsageBars } from "@/components/usage-bars"
 import { UpgradePlanButton } from "@/enterprise/features/billing/upgrade-plan-dialog"
 import { isCloud } from "@/env"
+import { ChangePasswordLink } from "@/features/auth/change-password-link"
 import { SignOut } from "@/features/auth/sign-out"
 import { getTenantSettings } from "@/features/tenant/utils"
 import { getUserAvatarUrl } from "@/lib/auth/avatar"
@@ -198,6 +199,7 @@ export const AccountRail = async ({
 
       <div className="flex flex-col gap-2 border-t p-6 pt-4">
         <RefreshAllChannelTokensButton />
+        <ChangePasswordLink />
         <SignOut />
       </div>
     </aside>

@@ -23,6 +23,8 @@ const db = {
   query: {
     userModel: { findFirst: findFirstUser },
     workspaceModel: { findFirst: findFirstWorkspace },
+    // No memberships: the creator is free to create a workspace.
+    workspaceMemberModel: { findMany: vi.fn(async () => []) },
   },
 }
 vi.mock("@chatbotx.io/database/client", () => ({
@@ -43,6 +45,9 @@ vi.mock("@chatbotx.io/database/repositories", () => ({}))
 
 const tenantService = { findByOwner: vi.fn(async () => undefined as unknown) }
 vi.mock("../src/enterprise/tenant/service", () => ({ tenantService }))
+// The creator is an ordinary user here; the platform-admin shortcut reads env
+// keys this file does not provide.
+vi.mock("../src/user/utils", () => ({ isSuperAdmin: () => false }))
 vi.mock("@chatbotx.io/database/partials", async (importOriginal) => {
   const actual =
     await importOriginal<typeof import("@chatbotx.io/database/partials")>()

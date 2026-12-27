@@ -1811,7 +1811,14 @@
       "onlyAssignedContacts": "Yalnızca Atanmış Kişiler",
       "emailAndPhone": "E-posta ve Telefon",
       "broadcast": "Toplu Gönderim",
-      "ecommerce": "E-ticaret"
+      "ecommerce": "E-ticaret",
+      "mediaLibraryAdd": "Medya Kitaplığı: dosya ekle",
+      "mediaLibraryUpdate": "Medya Kitaplığı: yeniden adlandır ve taşı",
+      "syncHistory": "Messenger geçmişini eşitleme",
+      "teamUserCreate": "Kullanıcı oluşturma",
+      "teamUserUpdate": "Kullanıcı düzenleme",
+      "createWorkspace": "Çalışma alanı oluşturma",
+      "mediaLibraryDelete": "Medya Kitaplığı: sil"
     },
     "member": {
       "label": "Üye"
@@ -3543,6 +3550,9 @@
     "resetPasswordTitle": "Şifrenizi sıfırlayın",
     "resetPasswordDescription": "Yeni şifrenizi aşağıya girin.",
     "signUpTitle": "{name} adresine kaydolun",
+    "changePassword": "Parolayı değiştir",
+    "changePasswordVoluntaryDescription": "Mevcut parolanızı girin, ardından yeni bir parola seçin.",
+    "accountInactive": "Bu hesap devre dışı. Yöneticinizden etkinleştirmesini isteyin.",
     "changePasswordTitle": "Şifrenizi değiştirin",
     "changePasswordDescription": "Devam etmeden önce yeni bir şifre belirleyin.",
     "passwordChangeSuccess": "Şifre değiştirildi"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "Bot Alanları"
+  },
+  "agentReports": {
+    "title": "Raporlar",
+    "description": "Sohbette gönderilen mesajlardan okunan, kullanıcı başına sipariş ve etkinlik.",
+    "tabs": {
+      "orders": "Siparişler",
+      "activity": "Etkinlik"
+    },
+    "filters": {
+      "from": "Başlangıç",
+      "to": "Bitiş",
+      "today": "Bugün",
+      "previous": "Önceki",
+      "next": "Sonraki",
+      "user": "Kullanıcı",
+      "allUsers": "Tüm kullanıcılar",
+      "alert": "Yanıt verilmezse uyar:",
+      "minutes": "dk",
+      "apply": "Uygula"
+    },
+    "externalUser": "Facebook gelen kutusu (ChatbotX dışı)",
+    "externalHint": "Facebook veya Meta Business Suite üzerinden gönderilen yanıtlar bir ChatbotX kullanıcısıyla eşleşmez, bu yüzden tek satırda gruplanır. Herkesi adıyla görmek için kişilerin kendi hesaplarıyla ChatbotX gelen kutusundan yanıt vermesi gerekir.",
+    "truncated": "Bu aralıkta mesaj sayısı tamamını okumak için çok fazla. Kesin sayılar için daha kısa bir aralık seçin.",
+    "invalidRange": "En fazla {days} günlük geçerli bir tarih aralığı seçin.",
+    "duration": {
+      "hoursMinutes": "{hours}sa {minutes}dk",
+      "minutes": "{minutes}dk"
+    },
+    "activity": {
+      "idleHint": "Kullanıcı başına çalışma süresi, molalar, gönderilen mesajlar ve yavaş yanıtlar. {minutes} dakika veya daha uzun süren hareketsizlik mola sayılır.",
+      "workTime": "Toplam çalışma süresi",
+      "usersActive": "{count, plural, one {# kullanıcı aktif} other {# kullanıcı aktif}}",
+      "messagesSent": "Gönderilen mesajlar",
+      "perHour": "Çalışma saati başına {value}",
+      "noReply": "Yanıtsız ≥ {minutes} dk",
+      "noReplyHint": "{count, plural, one {Bir müşterinin beklediği # kez} other {Bir müşterinin beklediği # kez}}, molalar hariç",
+      "breakTime": "Toplam mola süresi",
+      "breakHint": "{count, plural, one {# mola} other {# mola}}, ort. {average}",
+      "workingNow": "Şu an çalışıyor",
+      "workingNowHint": "Son 2 dakikada aktif",
+      "daily": "Günlük etkinlik",
+      "empty": "Bu dönemde hiç mesaj gönderilmedi.",
+      "live": "CANLI",
+      "now": "şimdi",
+      "legend": {
+        "working": "Çalışıyor",
+        "waiting": "Yanıt yok, müşteri bekliyor",
+        "break": "Mola"
+      },
+      "columns": {
+        "user": "Kullanıcı",
+        "date": "Tarih",
+        "firstIn": "İlk giriş",
+        "lastOut": "Son çıkış",
+        "worked": "Çalışılan",
+        "sent": "Gönderilen",
+        "noReply": "Yanıtsız",
+        "breakTime": "Mola süresi",
+        "breaks": "Molalar",
+        "timeline": "Zaman çizelgesi"
+      }
+    },
+    "orders": {
+      "howDetected": "Bir kullanıcı sohbette sipariş onayını gönderdiğinde sipariş sayılır: müşterinin telefon numarasını ve fiyatı içeren bir mesaj ya da \"Order\" ile başlayan veya \"মোট=\" / \"Total=\" içeren bir mesaj. Aynı onay aynı gün aynı sohbette iki kez gönderilirse bir kez sayılır.",
+      "total": "Siparişler",
+      "amount": "Sipariş tutarı",
+      "average": "Ortalama sipariş",
+      "perDay": "Günlük {value}",
+      "byUser": "Kullanıcıya göre siparişler",
+      "byDay": "Güne göre siparişler",
+      "recent": "Son siparişler",
+      "recentHint": "Sohbette bulunan sipariş onayları, en yeniden eskiye. Birini kontrol etmek için sohbeti açın.",
+      "empty": "Bu dönemde sipariş bulunamadı.",
+      "openChat": "Sohbeti aç",
+      "columns": {
+        "user": "Kullanıcı",
+        "orders": "Siparişler",
+        "amount": "Tutar",
+        "average": "Ortalama",
+        "share": "Pay",
+        "date": "Tarih",
+        "time": "Saat",
+        "message": "Onay mesajı"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "Site ayarları",
+    "description": "Bu sitenin adını, tarayıcı başlığını, açıklamasını ve görsellerini değiştirin. Varsayılanı korumak için alanı boş bırakın.",
+    "sections": {
+      "text": "Ad ve metin",
+      "images": "Görseller"
+    },
+    "name": "Site adı",
+    "nameHint": "E-postalarda ve ürün adının göründüğü her yerde gösterilir.",
+    "pageTitle": "Tarayıcı başlığı",
+    "pageTitleHint": "Tarayıcı sekmesinde gösterilir. Boşsa site adı kullanılır.",
+    "pageDescription": "Açıklama",
+    "pageDescriptionHint": "Arama motorları ve bağlantı önizlemelerinde gösterilir.",
+    "logo": "Logo",
+    "logoHint": "Açık renkli arka planlarda kenar çubuğunda gösterilir.",
+    "logoDark": "Koyu mod logosu",
+    "logoDarkHint": "Koyu arka planlarda gösterilir. Boşsa yukarıdaki logo kullanılır.",
+    "favicon": "Favicon",
+    "faviconHint": "Tarayıcı sekmesindeki küçük simge. Kare bir PNG en iyi sonucu verir.",
+    "loginLogo": "Giriş sayfası logosu",
+    "loginLogoHint": "Giriş sayfalarında gösterilir. Boşsa logo kullanılır.",
+    "upload": "Görsel yükle",
+    "remove": "Kaldır",
+    "usingDefault": "Varsayılan kullanılıyor",
+    "saved": "Site ayarları kaydedildi",
+    "saveFailed": "Site ayarları kaydedilemedi. Lütfen tekrar deneyin."
+  },
+  "adminUsers": {
+    "title": "Kullanıcılar",
+    "description": "Bu sunucudaki tüm oturum açma hesapları. Giriş yapamayan herkes için yeni bir parola belirleyin.",
+    "search": "Ada veya e-postaya göre ara",
+    "workspaces": "Çalışma alanları",
+    "created": "Oluşturulma",
+    "setPassword": "Parola belirle",
+    "setPasswordHint": "{name} her yerde oturumdan çıkarılacak ve yeni parolayla giriş yapması gerekecek.",
+    "passwordHint": "En az 8 karakter. Yeni parolayı kullanıcıya kendiniz gönderin.",
+    "empty": "Kullanıcı bulunamadı."
+  },
+  "teamUsers": {
+    "title": "Ekip kullanıcıları",
+    "description": "Ekibinizdeki her kişi için bir giriş hesabı oluşturun. E-postayı, şifreyi ve yapabilecekleri işlemleri siz belirlersiniz.",
+    "create": "Kullanıcı oluştur",
+    "edit": "Kullanıcıyı düzenle",
+    "name": "Ad",
+    "email": "E-posta",
+    "password": "Şifre",
+    "newPassword": "Yeni şifre",
+    "passwordHint": "En az 8 karakter. Kullanıcı bu e-posta ve şifreyle giriş yapar.",
+    "newPasswordHint": "Mevcut şifreyi korumak için boş bırakın. Yeni şifre belirlemek kullanıcının oturumunu kapatır.",
+    "passwordLockedHint": "Bu kişi başka bir çalışma alanını da kullanıyor, bu yüzden adını ve parolasını yalnızca çalışma alanının sahibi belirleyebilir.",
+    "generate": "Oluştur",
+    "showPassword": "Şifreyi göster",
+    "hidePassword": "Şifreyi gizle",
+    "copyLogin": "Giriş bilgilerini kopyala",
+    "loginCopied": "Giriş bilgileri kopyalandı",
+    "loginDetails": "Giriş: {url}\nE-posta: {email}\nŞifre: {password}",
+    "createdTitle": "Kullanıcı oluşturuldu",
+    "createdHint": "Bu giriş bilgilerini {name} kişisine gönderin. Şifre bir daha gösterilmez.",
+    "updated": "Kullanıcı güncellendi",
+    "active": "Etkin",
+    "inactive": "Devre dışı",
+    "activated": "Kullanıcı etkinleştirildi",
+    "deactivated": "Kullanıcı devre dışı bırakıldı ve oturumu kapatıldı",
+    "owner": "Sahip",
+    "you": "Siz",
+    "fullAccess": "Tam erişim",
+    "limitReached": "Bu çalışma alanı için ekip üyesi sınırına ulaştınız.",
+    "createWorkspaceNotAllowed": "Hesabınızın çalışma alanı oluşturma izni yok.",
+    "columns": {
+      "user": "Kullanıcı",
+      "permissions": "İzinler",
+      "status": "Durum"
+    },
+    "errors": {
+      "emailInUse": "Bu e-posta zaten başka bir hesaba ait. Farklı bir e-posta kullanın.",
+      "passwordNotManaged": "Bu kişi başka bir çalışma alanını da kullanıyor, bu yüzden parolasını yalnızca çalışma alanının sahibi belirleyebilir.",
+      "ownerLocked": "Çalışma alanı sahibi burada değiştirilemez.",
+      "selfLocked": "Kendi hesabınızı buradan değiştiremezsiniz.",
+      "notAllowed": "Bunu yapma izniniz yok.",
+      "limitReached": "Bu çalışma alanı için ekip üyesi sınırına ulaştınız.",
+      "failed": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+    }
   },
   "backup": {
     "title": "Yedekleme ve geri yükleme",

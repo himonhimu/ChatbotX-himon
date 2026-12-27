@@ -32,6 +32,14 @@ vi.mock("@chatbotx.io/business", () => ({
   },
 }))
 
+// The permission gate reads the signed-in member from the request; here it is
+// replaced by a spy so each test can decide whether the member is allowed.
+const requireMediaLibraryAccess = vi.fn()
+vi.mock("@/features/media-library/lib/access", () => ({
+  requireMediaLibraryAccess: (...args: unknown[]) =>
+    requireMediaLibraryAccess(...args),
+}))
+
 const { createMediaLibraryFolderAction } = await import(
   "../src/features/media-library/actions/create-folder.action"
 )
@@ -223,5 +231,67 @@ describe("recordMediaLibraryFileAccessAction", () => {
       workspaceId: WS,
       fileId: "file-1",
     })
+  })
+})
+
+describe("media library write permissions", () => {
+  type Handler = (input: {
+    bindArgsParsedInputs: [string]
+    parsedInput: unknown
+  }) => Promise<unknown>
+
+  const writes: [string, unknown, unknown, keyof typeof mediaLibraryService][] =
+    [
+      ["add", createMediaLibraryFolderAction, { name: "x" }, "createFolder"],
+      [
+        "add",
+        createMediaLibraryFileAction,
+        { name: "a.png", path: "p", mimeType: "image/png", size: 1 },
+        "createFile",
+      ],
+      [
+        "update",
+        renameMediaLibraryFolderAction,
+        { folderId: "1", name: "x" },
+        "renameFolder",
+      ],
+      [
+        "update",
+        moveMediaLibraryFilesAction,
+        { fileIds: ["1"], folderId: null },
+        "moveFiles",
+      ],
+      ["delete", deleteMediaLibraryFolderAction, "1", "deleteFolder"],
+      ["delete", deleteMediaLibraryFileAction, "1", "deleteFile"],
+    ]
+
+  test.each(
+    writes,
+  )("asks for the %s permission before writing", async (action, handler, parsedInput) => {
+    await (handler as Handler)({ bindArgsParsedInputs: [WS], parsedInput })
+    expect(requireMediaLibraryAccess).toHaveBeenCalledWith(WS, action)
+  })
+
+  test.each(
+    writes,
+  )("does nothing when the %s permission is refused", async (_action, handler, parsedInput, method) => {
+    requireMediaLibraryAccess.mockRejectedValueOnce(new Error("forbidden"))
+
+    await expect(
+      (handler as Handler)({ bindArgsParsedInputs: [WS], parsedInput }),
+    ).rejects.toThrow("forbidden")
+    expect(mediaLibraryService[method]).not.toHaveBeenCalled()
+  })
+
+  test("browsing actions need no write permission", async () => {
+    await (toggleMediaLibraryFavouriteAction as unknown as Handler)({
+      bindArgsParsedInputs: [WS],
+      parsedInput: "1",
+    })
+    await (recordMediaLibraryFileAccessAction as unknown as Handler)({
+      bindArgsParsedInputs: [WS],
+      parsedInput: "1",
+    })
+    expect(requireMediaLibraryAccess).not.toHaveBeenCalled()
   })
 })

@@ -9,9 +9,7 @@ export default async function ChangePasswordPage() {
     redirect("/auth/sign-in")
   }
 
-  if (!session.user.mustChangePassword) {
-    redirect("/")
-  }
-
-  return <ChangePassword />
+  // Forced after a provisioned temporary password; otherwise anyone signed in
+  // may come here to change their own password.
+  return <ChangePassword forced={Boolean(session.user.mustChangePassword)} />
 }

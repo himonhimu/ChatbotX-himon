@@ -1659,6 +1659,9 @@
     "resetPasswordTitle": "איפוס הסיסמה",
     "resetPasswordDescription": "הזינו את הסיסמה החדשה למטה.",
     "signUpTitle": "הרשמה אל {name}",
+    "changePassword": "שינוי סיסמה",
+    "changePasswordVoluntaryDescription": "הזינו את הסיסמה הנוכחית ואז בחרו סיסמה חדשה.",
+    "accountInactive": "חשבון זה אינו פעיל. בקשו מהמנהל להפעיל אותו.",
     "changePasswordTitle": "שינוי הסיסמה",
     "changePasswordDescription": "הגדירו סיסמה חדשה לפני שתמשיכו.",
     "passwordChangeSuccess": "הסיסמה שונתה"
@@ -4424,7 +4427,14 @@
       "onlyAssignedContacts": "אנשי קשר שהוקצו בלבד",
       "emailAndPhone": "דוא\"ל וטלפון",
       "broadcast": "שידור",
-      "ecommerce": "מסחר אלקטרוני"
+      "ecommerce": "מסחר אלקטרוני",
+      "mediaLibraryAdd": "ספריית מדיה: הוספת קבצים",
+      "mediaLibraryUpdate": "ספריית מדיה: שינוי שם והעברה",
+      "mediaLibraryDelete": "ספריית מדיה: מחיקה",
+      "syncHistory": "סנכרון היסטוריית Messenger",
+      "teamUserCreate": "יצירת משתמשים",
+      "teamUserUpdate": "עריכת משתמשים",
+      "createWorkspace": "יצירת סביבות עבודה"
     },
     "member": {
       "label": "חבר"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "שדות בוט"
+  },
+  "agentReports": {
+    "title": "דוחות",
+    "description": "הזמנות ופעילות לפי משתמש, על סמך ההודעות שנשלחו בצ׳אט.",
+    "tabs": {
+      "orders": "הזמנות",
+      "activity": "פעילות"
+    },
+    "filters": {
+      "from": "מתאריך",
+      "to": "עד תאריך",
+      "today": "היום",
+      "previous": "הקודם",
+      "next": "הבא",
+      "user": "משתמש",
+      "allUsers": "כל המשתמשים",
+      "alert": "התראה כשאין מענה במשך",
+      "minutes": "דק׳",
+      "apply": "החל"
+    },
+    "externalUser": "תיבת הדואר הנכנס של Facebook (מחוץ ל-ChatbotX)",
+    "externalHint": "תגובות שנשלחות מ-Facebook או מ-Meta Business Suite אינן משויכות למשתמש ChatbotX, ולכן הן מקובצות בשורה אחת. כדי לראות כל אדם בשמו, עליו להשיב מתיבת הדואר של ChatbotX עם הכניסה האישית שלו.",
+    "truncated": "בטווח הזה יש יותר מדי הודעות לקריאה מלאה. בחרו טווח קצר יותר לקבלת מספרים מדויקים.",
+    "invalidRange": "בחרו טווח תאריכים תקין של עד {days} ימים.",
+    "duration": {
+      "hoursMinutes": "{hours} ש׳ {minutes} ד׳",
+      "minutes": "{minutes} ד׳"
+    },
+    "activity": {
+      "idleHint": "זמן עבודה, הפסקות, הודעות שנשלחו ותגובות איטיות לפי משתמש. חוסר פעילות של {minutes} דקות או יותר נחשב להפסקה.",
+      "workTime": "סך זמן העבודה",
+      "usersActive": "{count, plural, one {# משתמש פעיל} other {# משתמשים פעילים}}",
+      "messagesSent": "הודעות שנשלחו",
+      "perHour": "{value} לשעת עבודה",
+      "noReply": "ללא מענה ≥ {minutes} דק׳",
+      "noReplyHint": "{count, plural, one {# פעם שלקוח המתין} other {# פעמים שלקוח המתין}}, ללא הפסקות",
+      "breakTime": "סך זמן ההפסקות",
+      "breakHint": "{count, plural, one {# הפסקה} other {# הפסקות}}, ממוצע {average}",
+      "workingNow": "עובדים כעת",
+      "workingNowHint": "פעילים ב-2 הדקות האחרונות",
+      "daily": "פעילות יומית",
+      "empty": "לא נשלחו הודעות בתקופה זו.",
+      "live": "חי",
+      "now": "עכשיו",
+      "legend": {
+        "working": "עובד",
+        "waiting": "ללא מענה, הלקוח ממתין",
+        "break": "הפסקה"
+      },
+      "columns": {
+        "user": "משתמש",
+        "date": "תאריך",
+        "firstIn": "כניסה ראשונה",
+        "lastOut": "יציאה אחרונה",
+        "worked": "זמן עבודה",
+        "sent": "נשלחו",
+        "noReply": "ללא מענה",
+        "breakTime": "זמן הפסקה",
+        "breaks": "הפסקות",
+        "timeline": "ציר זמן"
+      }
+    },
+    "orders": {
+      "howDetected": "הזמנה נספרת כשמשתמש שולח אישור הזמנה בצ׳אט: הודעה עם מספר הטלפון של הלקוח והמחיר, או הודעה שמתחילה ב-\"Order\" או מכילה \"মোট=\" / \"Total=\". אותו אישור שנשלח פעמיים באותו צ׳אט באותו יום נספר פעם אחת.",
+      "total": "הזמנות",
+      "amount": "סכום ההזמנות",
+      "average": "הזמנה ממוצעת",
+      "perDay": "{value} ליום",
+      "byUser": "הזמנות לפי משתמש",
+      "byDay": "הזמנות לפי יום",
+      "recent": "הזמנות אחרונות",
+      "recentHint": "אישורי ההזמנה שנמצאו בצ׳אט, מהחדש לישן. פתחו את הצ׳אט כדי לבדוק אחד מהם.",
+      "empty": "לא נמצאו הזמנות בתקופה זו.",
+      "openChat": "פתיחת הצ׳אט",
+      "columns": {
+        "user": "משתמש",
+        "orders": "הזמנות",
+        "amount": "סכום",
+        "average": "ממוצע",
+        "share": "נתח",
+        "date": "תאריך",
+        "time": "שעה",
+        "message": "הודעת אישור"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "הגדרות האתר",
+    "description": "שנו את שם האתר, כותרת הדפדפן, התיאור והתמונות. השאירו שדה ריק כדי להשתמש בברירת המחדל.",
+    "sections": {
+      "text": "שם וטקסט",
+      "images": "תמונות"
+    },
+    "name": "שם האתר",
+    "nameHint": "מוצג באימיילים ובכל מקום שבו מופיע שם המוצר.",
+    "pageTitle": "כותרת הדפדפן",
+    "pageTitleHint": "מוצגת בלשונית הדפדפן. אם השדה ריק, ישמש שם האתר.",
+    "pageDescription": "תיאור",
+    "pageDescriptionHint": "מוצג במנועי חיפוש ובתצוגות מקדימות של קישורים.",
+    "logo": "לוגו",
+    "logoHint": "מוצג בסרגל הצד על רקע בהיר.",
+    "logoDark": "לוגו למצב כהה",
+    "logoDarkHint": "מוצג על רקע כהה. אם השדה ריק, ישמש הלוגו שלמעלה.",
+    "favicon": "Favicon",
+    "faviconHint": "הסמל הקטן בלשונית הדפדפן. קובץ PNG מרובע עובד הכי טוב.",
+    "loginLogo": "לוגו דף ההתחברות",
+    "loginLogoHint": "מוצג בדפי ההתחברות. אם השדה ריק, ישמש הלוגו.",
+    "upload": "העלאת תמונה",
+    "remove": "הסרה",
+    "usingDefault": "משתמש בברירת המחדל",
+    "saved": "הגדרות האתר נשמרו",
+    "saveFailed": "לא ניתן לשמור את הגדרות האתר. נסו שוב."
+  },
+  "adminUsers": {
+    "title": "משתמשים",
+    "description": "כל חשבונות הכניסה בשרת זה. הגדירו סיסמה חדשה לכל מי שאינו מצליח להתחבר.",
+    "search": "חיפוש לפי שם או אימייל",
+    "workspaces": "סביבות עבודה",
+    "created": "נוצר",
+    "setPassword": "הגדרת סיסמה",
+    "setPasswordHint": "{name} ינותק מכל המכשירים ויצטרך להתחבר עם הסיסמה החדשה.",
+    "passwordHint": "לפחות 8 תווים. שלחו את הסיסמה החדשה למשתמש בעצמכם.",
+    "empty": "לא נמצאו משתמשים."
+  },
+  "teamUsers": {
+    "title": "משתמשי צוות",
+    "description": "צרו כניסה לכל אחד מחברי הצוות. אתם בוחרים את האימייל, הסיסמה והפעולות שמותר להם לבצע.",
+    "create": "יצירת משתמש",
+    "edit": "עריכת משתמש",
+    "name": "שם",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "newPassword": "סיסמה חדשה",
+    "passwordHint": "לפחות 8 תווים. המשתמש מתחבר עם האימייל והסיסמה האלה.",
+    "newPasswordHint": "השאירו ריק כדי לשמור את הסיסמה הנוכחית. הגדרת סיסמה חדשה תנתק את המשתמש.",
+    "passwordLockedHint": "אדם זה משתמש גם בסביבת עבודה אחרת, ולכן רק בעל סביבת העבודה יכול להגדיר את שמו וסיסמתו.",
+    "generate": "יצירה",
+    "showPassword": "הצגת סיסמה",
+    "hidePassword": "הסתרת סיסמה",
+    "copyLogin": "העתקת פרטי כניסה",
+    "loginCopied": "פרטי הכניסה הועתקו",
+    "loginDetails": "כניסה: {url}\nאימייל: {email}\nסיסמה: {password}",
+    "createdTitle": "המשתמש נוצר",
+    "createdHint": "שלחו את פרטי הכניסה האלה אל {name}. הסיסמה לא תוצג שוב.",
+    "updated": "המשתמש עודכן",
+    "active": "פעיל",
+    "inactive": "לא פעיל",
+    "activated": "המשתמש הופעל",
+    "deactivated": "המשתמש הושבת ונותק",
+    "owner": "בעלים",
+    "you": "את/ה",
+    "fullAccess": "גישה מלאה",
+    "limitReached": "הגעתם למגבלת חברי הצוות במרחב העבודה הזה.",
+    "createWorkspaceNotAllowed": "לחשבון שלך אין הרשאה ליצור סביבת עבודה.",
+    "columns": {
+      "user": "משתמש",
+      "permissions": "הרשאות",
+      "status": "סטטוס"
+    },
+    "errors": {
+      "emailInUse": "האימייל הזה כבר שייך לחשבון אחר. השתמשו באימייל אחר.",
+      "passwordNotManaged": "אדם זה משתמש גם בסביבת עבודה אחרת, ולכן רק בעל סביבת העבודה יכול להגדיר את סיסמתו.",
+      "ownerLocked": "לא ניתן לשנות כאן את הבעלים של מרחב העבודה.",
+      "selfLocked": "לא ניתן לשנות את החשבון שלך מכאן.",
+      "notAllowed": "אין לך הרשאה לבצע פעולה זו.",
+      "limitReached": "הגעתם למגבלת חברי הצוות במרחב העבודה הזה.",
+      "failed": "משהו השתבש. נסו שוב."
+    }
   },
   "backup": {
     "title": "גיבוי ושחזור",

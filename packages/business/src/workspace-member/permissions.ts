@@ -16,4 +16,11 @@ export const FULL_WORKSPACE_MEMBER_PERMISSIONS: WorkspaceMemberPermissions =
     emailAndPhone: true,
     broadcast: true,
     ecommerce: true,
+    mediaLibraryAdd: true,
+    mediaLibraryUpdate: true,
+    mediaLibraryDelete: true,
+    createWorkspace: true,
+    syncHistory: true,
+    teamUserCreate: true,
+    teamUserUpdate: true,
   })

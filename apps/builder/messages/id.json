@@ -1674,7 +1674,14 @@
       "onlyAssignedContacts": "Hanya Kontak yang Ditugaskan",
       "emailAndPhone": "Email dan Telepon",
       "broadcast": "Broadcast",
-      "ecommerce": "E-commerce"
+      "ecommerce": "E-commerce",
+      "mediaLibraryAdd": "Pustaka Media: tambah file",
+      "mediaLibraryUpdate": "Pustaka Media: ganti nama dan pindahkan",
+      "mediaLibraryDelete": "Pustaka Media: hapus",
+      "syncHistory": "Sinkronkan riwayat Messenger",
+      "teamUserCreate": "Membuat pengguna",
+      "teamUserUpdate": "Mengedit pengguna",
+      "createWorkspace": "Membuat ruang kerja"
     },
     "member": {
       "label": "Anggota"
@@ -3543,6 +3550,9 @@
     "resetPasswordTitle": "Atur ulang kata sandi Anda",
     "resetPasswordDescription": "Masukkan kata sandi baru Anda di bawah.",
     "signUpTitle": "Daftar ke {name}",
+    "changePassword": "Ubah kata sandi",
+    "changePasswordVoluntaryDescription": "Masukkan kata sandi Anda saat ini, lalu pilih yang baru.",
+    "accountInactive": "Akun ini nonaktif. Minta admin Anda untuk mengaktifkannya.",
     "changePasswordTitle": "Ubah kata sandi Anda",
     "changePasswordDescription": "Tetapkan kata sandi baru sebelum melanjutkan.",
     "passwordChangeSuccess": "Kata sandi diubah"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "Kolom Bot"
+  },
+  "agentReports": {
+    "title": "Laporan",
+    "description": "Pesanan dan aktivitas per pengguna, dibaca dari pesan yang dikirim di chat.",
+    "tabs": {
+      "orders": "Pesanan",
+      "activity": "Aktivitas"
+    },
+    "filters": {
+      "from": "Dari",
+      "to": "Sampai",
+      "today": "Hari ini",
+      "previous": "Sebelumnya",
+      "next": "Berikutnya",
+      "user": "Pengguna",
+      "allUsers": "Semua pengguna",
+      "alert": "Beri peringatan jika tidak ada balasan selama",
+      "minutes": "mnt",
+      "apply": "Terapkan"
+    },
+    "externalUser": "Kotak masuk Facebook (di luar ChatbotX)",
+    "externalHint": "Balasan yang dikirim dari Facebook atau Meta Business Suite tidak terkait dengan pengguna ChatbotX, sehingga dikelompokkan dalam satu baris. Untuk melihat setiap orang dengan namanya, mereka harus membalas dari kotak masuk ChatbotX dengan login masing-masing.",
+    "truncated": "Rentang ini memiliki terlalu banyak pesan untuk dibaca seluruhnya. Pilih rentang yang lebih pendek untuk angka yang akurat.",
+    "invalidRange": "Pilih rentang tanggal yang valid hingga {days} hari.",
+    "duration": {
+      "hoursMinutes": "{hours}j {minutes}m",
+      "minutes": "{minutes}m"
+    },
+    "activity": {
+      "idleHint": "Waktu kerja, istirahat, pesan terkirim, dan balasan lambat per pengguna. Tidak aktif selama {minutes} menit atau lebih dihitung sebagai istirahat.",
+      "workTime": "Total waktu kerja",
+      "usersActive": "{count, plural, one {# pengguna aktif} other {# pengguna aktif}}",
+      "messagesSent": "Pesan terkirim",
+      "perHour": "{value} per jam kerja",
+      "noReply": "Tanpa balasan ≥ {minutes} mnt",
+      "noReplyHint": "{count, plural, one {# kali pelanggan menunggu} other {# kali pelanggan menunggu}}, tidak termasuk istirahat",
+      "breakTime": "Total waktu istirahat",
+      "breakHint": "{count, plural, one {# istirahat} other {# istirahat}}, rata-rata {average}",
+      "workingNow": "Sedang bekerja",
+      "workingNowHint": "Aktif dalam 2 menit terakhir",
+      "daily": "Aktivitas harian",
+      "empty": "Tidak ada pesan yang dikirim pada periode ini.",
+      "live": "LIVE",
+      "now": "sekarang",
+      "legend": {
+        "working": "Bekerja",
+        "waiting": "Tanpa balasan, pelanggan menunggu",
+        "break": "Istirahat"
+      },
+      "columns": {
+        "user": "Pengguna",
+        "date": "Tanggal",
+        "firstIn": "Masuk pertama",
+        "lastOut": "Keluar terakhir",
+        "worked": "Bekerja",
+        "sent": "Terkirim",
+        "noReply": "Tanpa balasan",
+        "breakTime": "Waktu istirahat",
+        "breaks": "Istirahat",
+        "timeline": "Linimasa"
+      }
+    },
+    "orders": {
+      "howDetected": "Pesanan dihitung saat pengguna mengirim konfirmasi pesanan di chat: pesan berisi nomor telepon pelanggan dan harga, atau pesan yang diawali \"Order\" atau berisi \"মোট=\" / \"Total=\". Konfirmasi yang sama yang dikirim dua kali dalam satu chat pada hari yang sama dihitung sekali.",
+      "total": "Pesanan",
+      "amount": "Jumlah pesanan",
+      "average": "Rata-rata pesanan",
+      "perDay": "{value} per hari",
+      "byUser": "Pesanan per pengguna",
+      "byDay": "Pesanan per hari",
+      "recent": "Pesanan terbaru",
+      "recentHint": "Konfirmasi pesanan yang ditemukan di chat, terbaru lebih dulu. Buka chat untuk memeriksanya.",
+      "empty": "Tidak ada pesanan yang ditemukan pada periode ini.",
+      "openChat": "Buka chat",
+      "columns": {
+        "user": "Pengguna",
+        "orders": "Pesanan",
+        "amount": "Jumlah",
+        "average": "Rata-rata",
+        "share": "Porsi",
+        "date": "Tanggal",
+        "time": "Waktu",
+        "message": "Pesan konfirmasi"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "Pengaturan situs",
+    "description": "Ubah nama, judul browser, deskripsi, dan gambar situs ini. Kosongkan kolom untuk memakai nilai bawaan.",
+    "sections": {
+      "text": "Nama dan teks",
+      "images": "Gambar"
+    },
+    "name": "Nama situs",
+    "nameHint": "Ditampilkan di email dan di mana pun nama produk muncul.",
+    "pageTitle": "Judul browser",
+    "pageTitleHint": "Ditampilkan di tab browser. Memakai nama situs jika kosong.",
+    "pageDescription": "Deskripsi",
+    "pageDescriptionHint": "Ditampilkan oleh mesin pencari dan di pratinjau tautan.",
+    "logo": "Logo",
+    "logoHint": "Ditampilkan di sidebar pada latar terang.",
+    "logoDark": "Logo untuk mode gelap",
+    "logoDarkHint": "Ditampilkan pada latar gelap. Memakai logo di atas jika kosong.",
+    "favicon": "Favicon",
+    "faviconHint": "Ikon kecil di tab browser. PNG persegi paling cocok.",
+    "loginLogo": "Logo halaman login",
+    "loginLogoHint": "Ditampilkan di halaman masuk. Memakai logo jika kosong.",
+    "upload": "Unggah gambar",
+    "remove": "Hapus",
+    "usingDefault": "Memakai nilai bawaan",
+    "saved": "Pengaturan situs disimpan",
+    "saveFailed": "Tidak dapat menyimpan pengaturan situs. Silakan coba lagi."
+  },
+  "adminUsers": {
+    "title": "Pengguna",
+    "description": "Semua login di server ini. Atur kata sandi baru untuk siapa pun yang tidak bisa masuk.",
+    "search": "Cari berdasarkan nama atau email",
+    "workspaces": "Ruang kerja",
+    "created": "Dibuat",
+    "setPassword": "Atur kata sandi",
+    "setPasswordHint": "{name} akan dikeluarkan dari semua perangkat dan harus masuk dengan kata sandi baru.",
+    "passwordHint": "Minimal 8 karakter. Kirim sendiri kata sandi baru kepada pengguna.",
+    "empty": "Tidak ada pengguna ditemukan."
+  },
+  "teamUsers": {
+    "title": "Pengguna tim",
+    "description": "Buat akun login untuk setiap anggota tim Anda. Anda menentukan email, kata sandi, dan apa yang boleh mereka lakukan.",
+    "create": "Buat pengguna",
+    "edit": "Edit pengguna",
+    "name": "Nama",
+    "email": "Email",
+    "password": "Kata sandi",
+    "newPassword": "Kata sandi baru",
+    "passwordHint": "Minimal 8 karakter. Pengguna masuk dengan email dan kata sandi ini.",
+    "newPasswordHint": "Kosongkan untuk mempertahankan kata sandi saat ini. Mengatur kata sandi baru akan mengeluarkan pengguna.",
+    "passwordLockedHint": "Orang ini juga menggunakan ruang kerja lain, jadi hanya pemilik ruang kerja yang dapat mengatur nama dan kata sandinya.",
+    "generate": "Buat otomatis",
+    "showPassword": "Tampilkan kata sandi",
+    "hidePassword": "Sembunyikan kata sandi",
+    "copyLogin": "Salin detail login",
+    "loginCopied": "Detail login disalin",
+    "loginDetails": "Masuk: {url}\nEmail: {email}\nKata sandi: {password}",
+    "createdTitle": "Pengguna dibuat",
+    "createdHint": "Kirim detail login ini ke {name}. Kata sandi tidak akan ditampilkan lagi.",
+    "updated": "Pengguna diperbarui",
+    "active": "Aktif",
+    "inactive": "Nonaktif",
+    "activated": "Pengguna diaktifkan",
+    "deactivated": "Pengguna dinonaktifkan dan dikeluarkan",
+    "owner": "Pemilik",
+    "you": "Anda",
+    "fullAccess": "Akses penuh",
+    "limitReached": "Anda telah mencapai batas anggota tim untuk workspace ini.",
+    "createWorkspaceNotAllowed": "Akun Anda tidak diizinkan membuat ruang kerja.",
+    "columns": {
+      "user": "Pengguna",
+      "permissions": "Izin",
+      "status": "Status"
+    },
+    "errors": {
+      "emailInUse": "Email ini sudah dipakai akun lain. Gunakan email yang berbeda.",
+      "passwordNotManaged": "Orang ini juga menggunakan ruang kerja lain, jadi hanya pemilik ruang kerja yang dapat mengatur kata sandinya.",
+      "ownerLocked": "Pemilik workspace tidak dapat diubah di sini.",
+      "selfLocked": "Anda tidak dapat mengubah akun Anda sendiri di sini.",
+      "notAllowed": "Anda tidak memiliki izin untuk melakukan ini.",
+      "limitReached": "Anda telah mencapai batas anggota tim untuk workspace ini.",
+      "failed": "Terjadi kesalahan. Silakan coba lagi."
+    }
   },
   "backup": {
     "title": "Cadangan & pemulihan",

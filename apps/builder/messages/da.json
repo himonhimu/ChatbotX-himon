@@ -1674,7 +1674,14 @@
       "onlyAssignedContacts": "Kun Tildelt Kontakter",
       "emailAndPhone": "E-mail og Telefon",
       "broadcast": "Broadcast",
-      "ecommerce": "Ecommerce"
+      "ecommerce": "Ecommerce",
+      "mediaLibraryAdd": "Mediebibliotek: tilføj filer",
+      "mediaLibraryUpdate": "Mediebibliotek: omdøb og flyt",
+      "mediaLibraryDelete": "Mediebibliotek: slet",
+      "syncHistory": "Synkroniser Messenger-historik",
+      "teamUserCreate": "Opret brugere",
+      "teamUserUpdate": "Rediger brugere",
+      "createWorkspace": "Opret arbejdsområder"
     },
     "member": {
       "label": "Member"
@@ -3543,6 +3550,9 @@
     "resetPasswordTitle": "Nulstil din adgangskode",
     "resetPasswordDescription": "Indtast din ny adgangskode below.",
     "signUpTitle": "Log up til {name}",
+    "changePassword": "Skift adgangskode",
+    "changePasswordVoluntaryDescription": "Indtast din nuværende adgangskode, og vælg derefter en ny.",
+    "accountInactive": "Denne konto er inaktiv. Bed din administrator om at aktivere den.",
     "changePasswordTitle": "Change din adgangskode",
     "changePasswordDescription": "Set a ny adgangskode før continuing.",
     "passwordChangeSuccess": "Adgangskode changed"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "Bot Felter"
+  },
+  "agentReports": {
+    "title": "Rapporter",
+    "description": "Ordrer og aktivitet pr. bruger, aflæst fra de beskeder, der er sendt i chatten.",
+    "tabs": {
+      "orders": "Ordrer",
+      "activity": "Aktivitet"
+    },
+    "filters": {
+      "from": "Fra",
+      "to": "Til",
+      "today": "I dag",
+      "previous": "Forrige",
+      "next": "Næste",
+      "user": "Bruger",
+      "allUsers": "Alle brugere",
+      "alert": "Advar, når der ikke er svaret i",
+      "minutes": "min",
+      "apply": "Anvend"
+    },
+    "externalUser": "Facebook-indbakke (uden for ChatbotX)",
+    "externalHint": "Svar sendt fra Facebook eller Meta Business Suite er ikke knyttet til en ChatbotX-bruger og samles derfor på én linje. For at se hver person med navn skal de svare fra ChatbotX-indbakken med deres eget login.",
+    "truncated": "Perioden har for mange beskeder til at blive læst helt. Vælg en kortere periode for nøjagtige tal.",
+    "invalidRange": "Vælg en gyldig periode på op til {days} dage.",
+    "duration": {
+      "hoursMinutes": "{hours}t {minutes}m",
+      "minutes": "{minutes}m"
+    },
+    "activity": {
+      "idleHint": "Arbejdstid, pauser, sendte beskeder og langsomme svar pr. bruger. Inaktivitet på {minutes} minutter eller mere tæller som en pause.",
+      "workTime": "Samlet arbejdstid",
+      "usersActive": "{count, plural, one {# aktiv bruger} other {# aktive brugere}}",
+      "messagesSent": "Sendte beskeder",
+      "perHour": "{value} pr. arbejdstime",
+      "noReply": "Intet svar ≥ {minutes} min",
+      "noReplyHint": "{count, plural, one {# gang ventede en kunde} other {# gange ventede en kunde}}, pauser ikke medregnet",
+      "breakTime": "Samlet pausetid",
+      "breakHint": "{count, plural, one {# pause} other {# pauser}}, gns. {average}",
+      "workingNow": "Arbejder nu",
+      "workingNowHint": "Aktiv inden for de seneste 2 minutter",
+      "daily": "Daglig aktivitet",
+      "empty": "Der blev ikke sendt nogen beskeder i denne periode.",
+      "live": "LIVE",
+      "now": "nu",
+      "legend": {
+        "working": "Arbejder",
+        "waiting": "Intet svar, kunden venter",
+        "break": "Pause"
+      },
+      "columns": {
+        "user": "Bruger",
+        "date": "Dato",
+        "firstIn": "Første login",
+        "lastOut": "Sidste logud",
+        "worked": "Arbejdet",
+        "sent": "Sendt",
+        "noReply": "Intet svar",
+        "breakTime": "Pausetid",
+        "breaks": "Pauser",
+        "timeline": "Tidslinje"
+      }
+    },
+    "orders": {
+      "howDetected": "En ordre tælles, når en bruger sender ordrebekræftelsen i chatten: en besked med kundens telefonnummer og prisen, eller en, der starter med \"Order\" eller indeholder \"মোট=\" / \"Total=\". Samme bekræftelse sendt to gange i samme chat på samme dag tælles kun én gang.",
+      "total": "Ordrer",
+      "amount": "Ordrebeløb",
+      "average": "Gennemsnitlig ordre",
+      "perDay": "{value} pr. dag",
+      "byUser": "Ordrer pr. bruger",
+      "byDay": "Ordrer pr. dag",
+      "recent": "Seneste ordrer",
+      "recentHint": "De ordrebekræftelser, der er fundet i chatten, nyeste først. Åbn chatten for at kontrollere en.",
+      "empty": "Der blev ikke fundet nogen ordrer i denne periode.",
+      "openChat": "Åbn chat",
+      "columns": {
+        "user": "Bruger",
+        "orders": "Ordrer",
+        "amount": "Beløb",
+        "average": "Gennemsnit",
+        "share": "Andel",
+        "date": "Dato",
+        "time": "Tid",
+        "message": "Bekræftelsesbesked"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "Webstedsindstillinger",
+    "description": "Skift webstedets navn, browsertitel, beskrivelse og billeder. Lad et felt stå tomt for at beholde standarden.",
+    "sections": {
+      "text": "Navn og tekst",
+      "images": "Billeder"
+    },
+    "name": "Webstedets navn",
+    "nameHint": "Vises i e-mails og overalt, hvor produktnavnet optræder.",
+    "pageTitle": "Browsertitel",
+    "pageTitleHint": "Vises på browserfanen. Bruger webstedets navn, hvis feltet er tomt.",
+    "pageDescription": "Beskrivelse",
+    "pageDescriptionHint": "Vises af søgemaskiner og i linkforhåndsvisninger.",
+    "logo": "Logo",
+    "logoHint": "Vises i sidebjælken på lyse baggrunde.",
+    "logoDark": "Logo til mørk tilstand",
+    "logoDarkHint": "Vises på mørke baggrunde. Bruger logoet ovenfor, hvis feltet er tomt.",
+    "favicon": "Favicon",
+    "faviconHint": "Det lille ikon på browserfanen. Et kvadratisk PNG fungerer bedst.",
+    "loginLogo": "Logo på loginsiden",
+    "loginLogoHint": "Vises på loginsiderne. Bruger logoet, hvis feltet er tomt.",
+    "upload": "Upload billede",
+    "remove": "Fjern",
+    "usingDefault": "Bruger standarden",
+    "saved": "Webstedsindstillinger gemt",
+    "saveFailed": "Webstedsindstillingerne kunne ikke gemmes. Prøv igen."
+  },
+  "adminUsers": {
+    "title": "Brugere",
+    "description": "Alle logins på denne server. Angiv en ny adgangskode til alle, der ikke kan logge ind.",
+    "search": "Søg efter navn eller e-mail",
+    "workspaces": "Arbejdsområder",
+    "created": "Oprettet",
+    "setPassword": "Angiv adgangskode",
+    "setPasswordHint": "{name} bliver logget ud overalt og skal logge ind med den nye adgangskode.",
+    "passwordHint": "Mindst 8 tegn. Send selv den nye adgangskode til brugeren.",
+    "empty": "Ingen brugere fundet."
+  },
+  "teamUsers": {
+    "title": "Teambrugere",
+    "description": "Opret et login til hver person på dit team. Du vælger e-mail, adgangskode og hvad personen må.",
+    "create": "Opret bruger",
+    "edit": "Rediger bruger",
+    "name": "Navn",
+    "email": "E-mail",
+    "password": "Adgangskode",
+    "newPassword": "Ny adgangskode",
+    "passwordHint": "Mindst 8 tegn. Brugeren logger ind med denne e-mail og adgangskode.",
+    "newPasswordHint": "Lad feltet stå tomt for at beholde den nuværende adgangskode. Hvis du angiver en ny, bliver brugeren logget ud.",
+    "passwordLockedHint": "Denne person bruger også et andet arbejdsområde, så kun arbejdsområdets ejer kan angive navn og adgangskode.",
+    "generate": "Generer",
+    "showPassword": "Vis adgangskode",
+    "hidePassword": "Skjul adgangskode",
+    "copyLogin": "Kopiér loginoplysninger",
+    "loginCopied": "Loginoplysninger kopieret",
+    "loginDetails": "Log ind: {url}\nE-mail: {email}\nAdgangskode: {password}",
+    "createdTitle": "Bruger oprettet",
+    "createdHint": "Send disse loginoplysninger til {name}. Adgangskoden vises ikke igen.",
+    "updated": "Bruger opdateret",
+    "active": "Aktiv",
+    "inactive": "Inaktiv",
+    "activated": "Bruger aktiveret",
+    "deactivated": "Bruger deaktiveret og logget ud",
+    "owner": "Ejer",
+    "you": "Dig",
+    "fullAccess": "Fuld adgang",
+    "limitReached": "Du har nået grænsen for teammedlemmer i dette workspace.",
+    "createWorkspaceNotAllowed": "Din konto har ikke tilladelse til at oprette et arbejdsområde.",
+    "columns": {
+      "user": "Bruger",
+      "permissions": "Tilladelser",
+      "status": "Status"
+    },
+    "errors": {
+      "emailInUse": "Denne e-mail tilhører allerede en anden konto. Brug en anden e-mail.",
+      "passwordNotManaged": "Denne person bruger også et andet arbejdsområde, så kun arbejdsområdets ejer kan angive adgangskoden.",
+      "ownerLocked": "Workspace-ejeren kan ikke ændres her.",
+      "selfLocked": "Du kan ikke ændre din egen konto her.",
+      "notAllowed": "Du har ikke tilladelse til dette.",
+      "limitReached": "Du har nået grænsen for teammedlemmer i dette workspace.",
+      "failed": "Noget gik galt. Prøv igen."
+    }
   },
   "backup": {
     "title": "Backup og gendannelse",

@@ -9,6 +9,10 @@ import { customDomainService } from "../enterprise/custom-domain/service"
 import { tenantService } from "../enterprise/tenant/service"
 import { tenantHelpItemService } from "../enterprise/tenant-help-item/service"
 import { integrationContextEnv } from "../integration-context/keys"
+import {
+  type SiteBranding,
+  siteBrandingService,
+} from "../site-branding/service"
 import { hasEnterpriseFeatures } from "../user/entitlements"
 import { workspaceService } from "../workspace/service"
 import { deriveUrls } from "./derive-urls"
@@ -25,6 +29,11 @@ export type TenantSettings = {
   logoLightUrl: string
   logoDarkUrl: string
   faviconUrl: string
+  // Set from the admin's Site settings; `null` falls back to `name` (title,
+  // description) or to the regular logos (sign-in logo).
+  title: string | null
+  description: string | null
+  loginLogoUrl: string | null
   theme: string | null
   customJS: string | null
   customCSS: string | null
@@ -52,6 +61,9 @@ const buildDefaults = (helpItems: TenantHelpItemModel[]): TenantSettings => {
     logoLightUrl: `${derived.appUrl}/brand/logo_white.svg`,
     logoDarkUrl: `${derived.appUrl}/brand/logo_black.svg`,
     faviconUrl: `${derived.appUrl}/brand/icon_black.svg`,
+    title: null,
+    description: null,
+    loginLogoUrl: null,
     theme: null,
     customJS: null,
     customCSS: null,
@@ -65,9 +77,41 @@ const buildDefaults = (helpItems: TenantHelpItemModel[]): TenantSettings => {
   }
 }
 
+/**
+ * Lays the admin's own Site settings (name, title, description, images) over
+ * the built-in defaults. These are this server's defaults, so a licensed
+ * tenant's branding still applies on top of them.
+ */
+export const applySiteBranding = (
+  defaults: TenantSettings,
+  branding: SiteBranding,
+): TenantSettings => {
+  const toUrl = (path: string | null) =>
+    path ? new URL(path, defaults.storageUrl).toString() : null
+  const onLightUrl = toUrl(branding.logoPath)
+  const onDarkUrl = toUrl(branding.logoDarkPath)
+
+  return {
+    ...defaults,
+    name: branding.name ?? defaults.name,
+    title: branding.title,
+    description: branding.description,
+    // Naming trap: `logoDarkUrl` is the dark-coloured logo, shown on LIGHT
+    // backgrounds, and `logoLightUrl` the light one, shown on dark
+    // backgrounds. When only one image was uploaded it serves both.
+    logoDarkUrl: onLightUrl ?? onDarkUrl ?? defaults.logoDarkUrl,
+    logoLightUrl: onDarkUrl ?? onLightUrl ?? defaults.logoLightUrl,
+    faviconUrl: toUrl(branding.faviconPath) ?? defaults.faviconUrl,
+    loginLogoUrl: toUrl(branding.loginLogoPath),
+  }
+}
+
 const getDefaultSettings = async (): Promise<TenantSettings> => {
-  const helpItems = await tenantHelpItemService.listByTenant(ROOT_TENANT_ID)
-  return buildDefaults(helpItems)
+  const [helpItems, branding] = await Promise.all([
+    tenantHelpItemService.listByTenant(ROOT_TENANT_ID),
+    siteBrandingService.get(),
+  ])
+  return applySiteBranding(buildDefaults(helpItems), branding)
 }
 
 /**

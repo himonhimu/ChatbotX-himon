@@ -3,7 +3,7 @@
 import { userService } from "@chatbotx.io/business"
 import { ChatbotXException } from "@chatbotx.io/business/errors"
 import { APIError } from "better-auth"
-import { headers } from "next/headers"
+import { cookies, headers } from "next/headers"
 import { auth } from "@/lib/auth/auth"
 import { getCurrentUserId } from "@/lib/auth/utils"
 import { actionClient } from "@/lib/safe-action"
@@ -62,8 +62,15 @@ export const forceChangePasswordAction = actionClient
     // user back to /auth/change-password in a loop. A `disableCookieCache` read
     // forces a fresh DB read and rewrites the `session_data` cookie, which
     // `nextCookies` relays to the browser.
+    //
+    // The read must carry the ROTATED cookie, which `nextCookies` has already
+    // written to the cookie store. The incoming request still holds the token
+    // `revokeOtherSessions` just deleted: reading with that finds no session
+    // and makes better-auth clear the cookie, signing the person out.
+    const refreshedHeaders = new Headers(requestHeaders)
+    refreshedHeaders.set("cookie", (await cookies()).toString())
     await auth.api.getSession({
-      headers: requestHeaders,
+      headers: refreshedHeaders,
       query: { disableCookieCache: true },
     })
 

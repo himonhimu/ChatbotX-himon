@@ -1,4 +1,7 @@
-import type { WorkspaceMemberPermissions } from "@chatbotx.io/database/partials"
+import {
+  isMemberInactive,
+  type WorkspaceMemberPermissions,
+} from "@chatbotx.io/database/partials"
 import type {
   UserModel,
   WorkspaceMemberModel,
@@ -68,7 +71,9 @@ export function resolveWorkspaceMembership<
   const { realMember, workspace, user } = props
 
   if (realMember) {
-    return realMember
+    // A deactivated member has no access, and must not fall through to a
+    // support session either: the row exists, it is just switched off.
+    return isMemberInactive(realMember.permissions) ? undefined : realMember
   }
 
   if (isSuperAdmin(user) && isSupportAccessEnabled(workspace)) {

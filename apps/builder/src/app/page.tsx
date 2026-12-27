@@ -5,14 +5,18 @@ import {
   quotaEnforcementService,
   userQuotaService,
 } from "@chatbotx.io/business"
+import { canCreateWorkspace } from "@chatbotx.io/database/partials"
 import { ROOT_TENANT_ID } from "@chatbotx.io/database/schema"
-import { notFound } from "next/navigation"
+import { notFound, redirect } from "next/navigation"
 import { ExpiredBanner } from "@/components/expired-banner"
 import { WorkspaceDeletionPendingToast } from "@/components/workspace-deletion-pending-toast"
 import { isCloud } from "@/env"
 import { AccountRail } from "@/features/workspaces/components/account-rail"
 import WorkspacesList from "@/features/workspaces/components/workspaces-list"
-import { hasWorkspacePermission } from "@/lib/auth/permission-routes"
+import {
+  hasContactsAccess,
+  hasWorkspacePermission,
+} from "@/lib/auth/permission-routes"
 import { enforcePasswordCurrent } from "@/lib/auth/require-password-current"
 import { getCurrentUserAndAllLinkedWorkspaces } from "@/lib/auth/utils"
 import { getDomainFromHeader } from "@/lib/domain"
@@ -33,6 +37,18 @@ export default async function MainPage() {
   // Reseller-provisioned accounts must set their own password before anything
   // else. Enforced in every protected layout/page, not just here.
   enforcePasswordCurrent(user)
+
+  // Someone who may not create workspaces and belongs to exactly one has
+  // nothing to choose here: take them straight to work. With several
+  // workspaces they still need this page to pick one.
+  const canCreate =
+    isSuperAdmin(user) || canCreateWorkspace(allWorkspaceMembers)
+  const [onlyMember] = allWorkspaceMembers
+  if (!canCreate && allWorkspaceMembers.length === 1 && onlyMember) {
+    const base = `/space/${onlyMember.workspace.id}`
+    // Without inbox access the workspace root picks their first allowed page.
+    redirect(hasContactsAccess(onlyMember.permissions) ? `${base}/inbox` : base)
+  }
 
   // Plan + usage limits only apply to the hosted cloud edition. Self-hosted
   // community/enterprise installs use every feature freely — no quota gating.
@@ -88,6 +104,7 @@ export default async function MainPage() {
 
         <WorkspacesList
           blocked={cloud && blocked}
+          canCreate={canCreate}
           isAtLimit={atLimit?.workspaces ?? false}
           ownerWorkspaceIds={ownerWorkspaceIds}
           reason={blockReason}

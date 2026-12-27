@@ -7,7 +7,10 @@ import {
   inArray,
   sql,
 } from "@chatbotx.io/database/client"
-import { workspaceMemberRoles } from "@chatbotx.io/database/partials"
+import {
+  canCreateWorkspace,
+  workspaceMemberRoles,
+} from "@chatbotx.io/database/partials"
 import {
   ROOT_TENANT_ID,
   workspaceMemberModel,
@@ -19,10 +22,15 @@ import { formatInTimeZone } from "date-fns-tz"
 import { dispatchAuditRecord } from "../audit/dispatcher"
 import { BaseService } from "../base.service"
 import { tenantService } from "../enterprise/tenant/service"
-import { notFoundException, workspaceLimitReachedException } from "../errors"
+import {
+  ChatbotXException,
+  notFoundException,
+  workspaceLimitReachedException,
+} from "../errors"
 import { isCommunity } from "../keys"
 import { logger } from "../logger"
 import { quotaEnforcementService } from "../quota-enforcement/service"
+import { isSuperAdmin } from "../user/utils"
 import { userQuotaService } from "../user-quota/service"
 import {
   type WorkspaceTeardownIntegrations,
@@ -480,6 +488,16 @@ class WorkspaceService extends BaseService {
     createdBy: string
     tx?: DatabaseClient
   }): Promise<WorkspaceModel> {
+    // Every creation path (channel connect, API, Telegram, webchat, WhatsApp)
+    // ends here, so this is the one place the permission cannot be skipped.
+    if (!(await this.canUserCreateWorkspace(props.createdBy))) {
+      throw new ChatbotXException(
+        "This account is not allowed to create a workspace",
+        "workspaceCreationNotAllowed",
+        403,
+      )
+    }
+
     if (isCommunity()) {
       // Community edition caps workspaces per owner (COMMUNITY_MAX_WORKSPACES). Serialize
       // the count-then-insert so concurrent create requests cannot both pass.
@@ -502,6 +520,27 @@ class WorkspaceService extends BaseService {
     }
 
     return await this.insertWorkspace(props)
+  }
+
+  /**
+   * Whether `userId` may create a workspace: the platform admin always may;
+   * everyone else follows `canCreateWorkspace` over their memberships.
+   */
+  async canUserCreateWorkspace(userId: string): Promise<boolean> {
+    const [user, memberships] = await Promise.all([
+      db.query.userModel.findFirst({
+        where: { id: userId },
+        columns: { email: true },
+      }),
+      db.query.workspaceMemberModel.findMany({
+        where: { userId },
+        columns: { role: true, permissions: true },
+      }),
+    ])
+    if (user && isSuperAdmin(user)) {
+      return true
+    }
+    return canCreateWorkspace(memberships)
   }
 
   private async insertWorkspace(props: {

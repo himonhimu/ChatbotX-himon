@@ -36,6 +36,8 @@ type WorkspacesListProps = {
   reason?: "status" | "mac" | null
   ownerWorkspaceIds?: string[]
   superAdminWorkspaceIds?: string[]
+  /** False for a team user who is not allowed to create workspaces. */
+  canCreate?: boolean
 }
 
 const CARD_STYLES =
@@ -195,6 +197,7 @@ const WorkspacesList = async ({
   reason,
   ownerWorkspaceIds = [],
   superAdminWorkspaceIds = [],
+  canCreate = true,
 }: WorkspacesListProps) => {
   const t = await getTranslations()
   const createLabel = t("actions.createFeature", {
@@ -205,9 +208,8 @@ const WorkspacesList = async ({
   // Community caps owned workspaces at COMMUNITY_MAX_WORKSPACES; each is
   // created by connecting a channel at `/channels/create`. Hide the create
   // card once the cap is reached (the service enforces the same cap).
-  const showCreateCard = !(
-    isCommunity() && ownerIds.size >= COMMUNITY_MAX_WORKSPACES
-  )
+  const showCreateCard =
+    canCreate && !(isCommunity() && ownerIds.size >= COMMUNITY_MAX_WORKSPACES)
   const superAdminIds = new Set(superAdminWorkspaceIds)
   const ownerLabel = t("home.owner")
 

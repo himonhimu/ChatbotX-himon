@@ -39,7 +39,7 @@ export function SettingsTab({
         value: "admins",
       },
       {
-        label: t("inboxTeams.title"),
+        label: t("teamUsers.title"),
         value: "inbox-teams",
       },
       ...(showBackup

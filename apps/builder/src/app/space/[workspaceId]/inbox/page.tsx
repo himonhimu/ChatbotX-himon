@@ -1,3 +1,4 @@
+import { canSyncHistory } from "@chatbotx.io/database/partials"
 import { getIdFromParams } from "@chatbotx.io/utils"
 import { cookies } from "next/headers"
 import { notFound } from "next/navigation"
@@ -49,6 +50,9 @@ export default async function InboxPage({ params }: InboxPageProps) {
                 <SequenceStoreProvider workspaceId={workspaceId}>
                   <FlowStoreProvider workspaceId={workspaceId}>
                     <ChatLayout
+                      canSyncHistory={canSyncHistory(
+                        userAndWorkspace.targetWorkspaceMember.permissions,
+                      )}
                       canViewEmailAndPhone={canViewEmailAndPhone}
                       layout={savedLayout}
                       workspaceId={workspaceId}

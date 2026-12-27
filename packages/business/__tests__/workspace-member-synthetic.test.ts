@@ -37,6 +37,13 @@ describe("buildSupportMembership", () => {
       emailAndPhone: true,
       broadcast: true,
       ecommerce: true,
+      mediaLibraryAdd: true,
+      mediaLibraryUpdate: true,
+      mediaLibraryDelete: true,
+      syncHistory: true,
+      teamUserCreate: true,
+      teamUserUpdate: true,
+      createWorkspace: true,
     })
   })
 
@@ -69,6 +76,25 @@ describe("resolveWorkspaceMembership", () => {
 
     expect(result).toBe(realMember)
     expect(mocks.isSuperAdmin).not.toHaveBeenCalled()
+  })
+
+  test("treats a deactivated member as having no access, even for a super admin with support access", () => {
+    mocks.isSuperAdmin.mockReturnValue(true)
+
+    const result = resolveWorkspaceMembership({
+      realMember: {
+        userId: "user-1",
+        role: "agent" as const,
+        permissions: { contacts: true, inactive: true } as never,
+      },
+      workspace: {
+        id: "workspace-1",
+        supportAccessUntil: new Date(Date.now() + 60_000),
+      },
+      user,
+    })
+
+    expect(result).toBeUndefined()
   })
 
   test("returns undefined when no real member and caller is not super admin", () => {

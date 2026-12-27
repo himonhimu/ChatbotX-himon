@@ -17,6 +17,7 @@ export const CREATE_CHANNEL_ERROR_MESSAGE_KEYS = {
   workspaceLimitReached: "channels.connectMany.reason.workspaceLimit",
   trialExpired: "channels.connectMany.sessionError.trialExpired",
   macLimitReached: "channels.connectMany.sessionError.macLimitReached",
+  workspaceCreationNotAllowed: "teamUsers.createWorkspaceNotAllowed",
 } as const satisfies Record<string, MessageKey>
 
 export type CreateChannelErrorCode =

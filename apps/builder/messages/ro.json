@@ -2458,7 +2458,14 @@
       "onlyAssignedContacts": "Numai contactele atribuite",
       "emailAndPhone": "E-mail și telefon",
       "broadcast": "Difuzare",
-      "ecommerce": "Comerț electronic"
+      "ecommerce": "Comerț electronic",
+      "mediaLibraryAdd": "Bibliotecă media: adaugă fișiere",
+      "mediaLibraryUpdate": "Bibliotecă media: redenumește și mută",
+      "mediaLibraryDelete": "Bibliotecă media: șterge",
+      "syncHistory": "Sincronizează istoricul Messenger",
+      "teamUserCreate": "Creează utilizatori",
+      "teamUserUpdate": "Editează utilizatori",
+      "createWorkspace": "Creează spații de lucru"
     },
     "member": {
       "label": "Membru"
@@ -3543,6 +3550,9 @@
     "resetPasswordTitle": "Resetează-ți parola",
     "resetPasswordDescription": "Introdu noua ta parolă mai jos.",
     "signUpTitle": "Înregistrează-te la {name}",
+    "changePassword": "Schimbă parola",
+    "changePasswordVoluntaryDescription": "Introdu parola actuală, apoi alege una nouă.",
+    "accountInactive": "Acest cont este inactiv. Cere administratorului să îl activeze.",
     "changePasswordTitle": "Schimbă-ți parola",
     "changePasswordDescription": "Setează o parolă nouă înainte de a continua.",
     "passwordChangeSuccess": "Parolă schimbată"
@@ -6154,6 +6164,174 @@
   },
   "accountFields": {
     "title": "Câmpurile botului"
+  },
+  "agentReports": {
+    "title": "Rapoarte",
+    "description": "Comenzi și activitate pe utilizator, citite din mesajele trimise în chat.",
+    "tabs": {
+      "orders": "Comenzi",
+      "activity": "Activitate"
+    },
+    "filters": {
+      "from": "De la",
+      "to": "Până la",
+      "today": "Astăzi",
+      "previous": "Anterior",
+      "next": "Următor",
+      "user": "Utilizator",
+      "allUsers": "Toți utilizatorii",
+      "alert": "Alertă când nu există răspuns timp de",
+      "minutes": "min",
+      "apply": "Aplică"
+    },
+    "externalUser": "Inbox Facebook (în afara ChatbotX)",
+    "externalHint": "Răspunsurile trimise din Facebook sau Meta Business Suite nu sunt asociate unui utilizator ChatbotX, așa că sunt grupate pe un singur rând. Pentru a vedea fiecare persoană după nume, aceasta trebuie să răspundă din inbox-ul ChatbotX cu propriul cont.",
+    "truncated": "Acest interval are prea multe mesaje pentru a fi citite integral. Alege un interval mai scurt pentru cifre exacte.",
+    "invalidRange": "Alege un interval de date valid de maximum {days} zile.",
+    "duration": {
+      "hoursMinutes": "{hours}h {minutes}m",
+      "minutes": "{minutes}m"
+    },
+    "activity": {
+      "idleHint": "Timp de lucru, pauze, mesaje trimise și răspunsuri lente pe utilizator. O inactivitate de {minutes} minute sau mai mult se numără ca pauză.",
+      "workTime": "Timp total de lucru",
+      "usersActive": "{count, plural, one {# utilizator activ} other {# utilizatori activi}}",
+      "messagesSent": "Mesaje trimise",
+      "perHour": "{value} pe oră lucrată",
+      "noReply": "Fără răspuns ≥ {minutes} min",
+      "noReplyHint": "{count, plural, one {# dată când un client a așteptat} other {# ori când un client a așteptat}}, fără pauze",
+      "breakTime": "Timp total de pauză",
+      "breakHint": "{count, plural, one {# pauză} other {# pauze}}, medie {average}",
+      "workingNow": "Lucrează acum",
+      "workingNowHint": "Activ în ultimele 2 minute",
+      "daily": "Activitate zilnică",
+      "empty": "Nu a fost trimis niciun mesaj în această perioadă.",
+      "live": "LIVE",
+      "now": "acum",
+      "legend": {
+        "working": "Lucrează",
+        "waiting": "Fără răspuns, clientul așteaptă",
+        "break": "Pauză"
+      },
+      "columns": {
+        "user": "Utilizator",
+        "date": "Data",
+        "firstIn": "Prima autentificare",
+        "lastOut": "Ultima deconectare",
+        "worked": "Lucrat",
+        "sent": "Trimise",
+        "noReply": "Fără răspuns",
+        "breakTime": "Timp de pauză",
+        "breaks": "Pauze",
+        "timeline": "Cronologie"
+      }
+    },
+    "orders": {
+      "howDetected": "O comandă este numărată când un utilizator trimite confirmarea comenzii în chat: un mesaj cu numărul de telefon al clientului și prețul sau unul care începe cu \"Order\" ori conține \"মোট=\" / \"Total=\". Aceeași confirmare trimisă de două ori în același chat în aceeași zi se numără o singură dată.",
+      "total": "Comenzi",
+      "amount": "Valoarea comenzilor",
+      "average": "Comandă medie",
+      "perDay": "{value} pe zi",
+      "byUser": "Comenzi pe utilizator",
+      "byDay": "Comenzi pe zi",
+      "recent": "Ultimele comenzi",
+      "recentHint": "Confirmările de comandă găsite în chat, cele mai noi primele. Deschide chatul pentru a verifica una.",
+      "empty": "Nu au fost găsite comenzi în această perioadă.",
+      "openChat": "Deschide chatul",
+      "columns": {
+        "user": "Utilizator",
+        "orders": "Comenzi",
+        "amount": "Sumă",
+        "average": "Medie",
+        "share": "Pondere",
+        "date": "Data",
+        "time": "Ora",
+        "message": "Mesaj de confirmare"
+      }
+    }
+  },
+  "siteSettings": {
+    "title": "Setările site-ului",
+    "description": "Modifică numele, titlul din browser, descrierea și imaginile acestui site. Lasă un câmp gol pentru a păstra valoarea implicită.",
+    "sections": {
+      "text": "Nume și text",
+      "images": "Imagini"
+    },
+    "name": "Numele site-ului",
+    "nameHint": "Se afișează în e-mailuri și oriunde apare numele produsului.",
+    "pageTitle": "Titlul din browser",
+    "pageTitleHint": "Se afișează în fila browserului. Folosește numele site-ului dacă este gol.",
+    "pageDescription": "Descriere",
+    "pageDescriptionHint": "Afișată de motoarele de căutare și în previzualizările linkurilor.",
+    "logo": "Logo",
+    "logoHint": "Se afișează în bara laterală pe fundaluri deschise.",
+    "logoDark": "Logo pentru modul întunecat",
+    "logoDarkHint": "Se afișează pe fundaluri întunecate. Folosește logoul de mai sus dacă este gol.",
+    "favicon": "Favicon",
+    "faviconHint": "Pictograma mică din fila browserului. Un PNG pătrat funcționează cel mai bine.",
+    "loginLogo": "Logoul paginii de autentificare",
+    "loginLogoHint": "Se afișează pe paginile de autentificare. Folosește logoul dacă este gol.",
+    "upload": "Încarcă imaginea",
+    "remove": "Elimină",
+    "usingDefault": "Se folosește valoarea implicită",
+    "saved": "Setările site-ului au fost salvate",
+    "saveFailed": "Setările site-ului nu au putut fi salvate. Încearcă din nou."
+  },
+  "adminUsers": {
+    "title": "Utilizatori",
+    "description": "Toate conturile de autentificare de pe acest server. Setează o parolă nouă pentru oricine nu se poate autentifica.",
+    "search": "Caută după nume sau e-mail",
+    "workspaces": "Spații de lucru",
+    "created": "Creat",
+    "setPassword": "Setează parola",
+    "setPasswordHint": "{name} va fi deconectat peste tot și va trebui să se autentifice cu noua parolă.",
+    "passwordHint": "Cel puțin 8 caractere. Trimite chiar tu noua parolă utilizatorului.",
+    "empty": "Nu s-au găsit utilizatori."
+  },
+  "teamUsers": {
+    "title": "Utilizatorii echipei",
+    "description": "Creează un cont de autentificare pentru fiecare persoană din echipă. Tu alegi e-mailul, parola și ce are voie să facă.",
+    "create": "Creează utilizator",
+    "edit": "Editează utilizatorul",
+    "name": "Nume",
+    "email": "E-mail",
+    "password": "Parolă",
+    "newPassword": "Parolă nouă",
+    "passwordHint": "Cel puțin 8 caractere. Utilizatorul se autentifică cu acest e-mail și această parolă.",
+    "newPasswordHint": "Lasă gol pentru a păstra parola actuală. Setarea unei parole noi deconectează utilizatorul.",
+    "passwordLockedHint": "Această persoană folosește și alt spațiu de lucru, așa că doar proprietarul spațiului de lucru îi poate seta numele și parola.",
+    "generate": "Generează",
+    "showPassword": "Arată parola",
+    "hidePassword": "Ascunde parola",
+    "copyLogin": "Copiază datele de autentificare",
+    "loginCopied": "Datele de autentificare au fost copiate",
+    "loginDetails": "Autentificare: {url}\nE-mail: {email}\nParolă: {password}",
+    "createdTitle": "Utilizator creat",
+    "createdHint": "Trimite aceste date de autentificare lui {name}. Parola nu va mai fi afișată.",
+    "updated": "Utilizator actualizat",
+    "active": "Activ",
+    "inactive": "Inactiv",
+    "activated": "Utilizator activat",
+    "deactivated": "Utilizator dezactivat și deconectat",
+    "owner": "Proprietar",
+    "you": "Tu",
+    "fullAccess": "Acces complet",
+    "limitReached": "Ai atins limita de membri ai echipei pentru acest spațiu de lucru.",
+    "createWorkspaceNotAllowed": "Contul tău nu are permisiunea de a crea un spațiu de lucru.",
+    "columns": {
+      "user": "Utilizator",
+      "permissions": "Permisiuni",
+      "status": "Stare"
+    },
+    "errors": {
+      "emailInUse": "Acest e-mail aparține deja altui cont. Folosește un alt e-mail.",
+      "passwordNotManaged": "Această persoană folosește și alt spațiu de lucru, așa că doar proprietarul spațiului de lucru îi poate seta parola.",
+      "ownerLocked": "Proprietarul spațiului de lucru nu poate fi modificat aici.",
+      "selfLocked": "Nu îți poți modifica propriul cont de aici.",
+      "notAllowed": "Nu ai permisiunea de a face asta.",
+      "limitReached": "Ai atins limita de membri ai echipei pentru acest spațiu de lucru.",
+      "failed": "Ceva nu a funcționat. Încearcă din nou."
+    }
   },
   "backup": {
     "title": "Backup și restaurare",

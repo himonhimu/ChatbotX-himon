@@ -28,6 +28,8 @@ vi.mock("@chatbotx.io/database/client", () => ({
     query: {
       userModel: { findFirst: vi.fn(async () => undefined) },
       workspaceModel: { findFirst: mocks.workspaceFindFirst },
+      // No memberships: the creator is free to create a workspace.
+      workspaceMemberModel: { findMany: vi.fn(async () => []) },
     },
     insert: mocks.workspaceInsert,
     delete: mocks.workspaceDelete,

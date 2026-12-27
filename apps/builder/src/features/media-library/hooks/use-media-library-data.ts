@@ -2,10 +2,18 @@
 
 import { useCallback, useRef, useState, useTransition } from "react"
 import { client } from "@/lib/orpc/orpc"
+import { getMediaLibraryAccessAction } from "../actions/get-access.action"
 import type { MediaLibraryDialogProps } from "../components/media-library-dialog"
 import type { ListFilesResponse, ListFoldersResponse } from "../schema"
 
 type MediaSection = "recent" | "favourite" | { folderId: string }
+type MediaLibraryAccess = NonNullable<MediaLibraryDialogProps["access"]>
+
+const NO_ACCESS: MediaLibraryAccess = {
+  add: false,
+  update: false,
+  delete: false,
+}
 
 type MediaLibraryData = {
   isPending: boolean
@@ -33,6 +41,7 @@ type MediaLibraryData = {
     | "onSectionChange"
     | "searchQuery"
     | "workspaceId"
+    | "access"
   >
 }
 
@@ -45,6 +54,9 @@ export function useMediaLibraryData(workspaceId: string): MediaLibraryData {
   const [files, setFiles] = useState<ListFilesResponse["data"]>([])
   const [searchQuery, setSearchQuery] = useState("")
   const [hasMoreFiles, setHasMoreFiles] = useState(false)
+  // Until the answer arrives nothing that writes is offered.
+  const [access, setAccess] = useState<MediaLibraryAccess>(NO_ACCESS)
+  const accessLoadedRef = useRef(false)
   const sectionRef = useRef<MediaSection>("recent")
   const pageRef = useRef(1)
   const loadMoreInFlightRef = useRef(false)
@@ -76,6 +88,15 @@ export function useMediaLibraryData(workspaceId: string): MediaLibraryData {
       sectionRef.current = section
       pageRef.current = 1
       const effectiveSearch = search ?? searchQuery
+      if (!accessLoadedRef.current) {
+        accessLoadedRef.current = true
+        getMediaLibraryAccessAction
+          .bind(null, workspaceId)()
+          .then((result) => setAccess(result?.data ?? NO_ACCESS))
+          .catch(() => {
+            accessLoadedRef.current = false
+          })
+      }
       startTransition(async () => {
         const [foldersData, filesData] = await Promise.all([
           client.mediaLibraryAPI.listMediaLibraryFolders({ workspaceId }),
@@ -124,6 +145,7 @@ export function useMediaLibraryData(workspaceId: string): MediaLibraryData {
     loadSection,
     resetSearch,
     libraryProps: {
+      access,
       files,
       folders,
       hasMoreFiles,
