@@ -957,7 +957,8 @@
     },
     "inbox": {
       "label": "Inbox",
-      "placeholder": "Selecteer een inbox"
+      "placeholder": "Selecteer een inbox",
+      "all": "Alle inboxen"
     },
     "inboxTeam": {
       "label": "Inboxteam"
@@ -1967,6 +1968,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Leadfase",
+      "updateFailed": "De leadfase kon niet worden bijgewerkt. Probeer het opnieuw.",
+      "stages": {
+        "intake": "Intake",
+        "qualified": "Gekwalificeerd",
+        "converted": "Geconverteerd",
+        "lost": "Verloren",
+        "notQualified": "Niet gekwalificeerd"
+      },
+      "descriptions": {
+        "intake": "Nieuwe leads of mensen die onlangs contact met je hebben opgenomen.",
+        "qualified": "Leads met veel interesse in je producten of diensten.",
+        "converted": "Leads die een overeenkomst of aankoop bij je bedrijf hebben gedaan.",
+        "lost": "Leads die nu geen interesse hebben, maar later mogelijk opnieuw te benaderen zijn.",
+        "notQualified": "Leads die niet bij je bedrijf passen."
+      }
     }
   },
   "condition": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Toevoegen aan favorieten",
     "removeFromFavourites": "Verwijderen uit favorieten",
     "deleteFile": "Bestand verwijderen",
+    "renameFile": "Bestand hernoemen",
+    "fileName": "Bestandsnaam",
+    "renameFileFailed": "Het bestand kon niet worden hernoemd. Probeer het opnieuw.",
+    "play": "Afspelen",
+    "pause": "Pauzeren",
+    "playFailed": "Dit bestand kon niet worden afgespeeld.",
     "selectOnlyOneFile": "Je kunt maar 1 bestand selecteren",
     "confirmDeleteFiles": "{count, plural, =1 {1 bestand verwijderen?} other {# bestanden verwijderen?}}",
     "confirmDeleteFilesDescription": "Deze bestanden worden permanent van de server verwijderd. Deze actie kan niet ongedaan worden gemaakt.",
     "filesCount": "{count, plural, =0 {Geen bestanden} =1 {1 bestand} other {# bestanden}}",
     "openMediaLibrary": "Mediabibliotheek openen",
-    "uploadFailed": "Uploaden van {name} mislukt"
+    "uploadFailed": "Uploaden van {name} mislukt",
+    "saveToLibrary": "Opslaan in mediabibliotheek",
+    "savedToLibrary": "Opgeslagen in mediabibliotheek",
+    "saveToLibraryFailed": "Dit bestand kon niet worden opgeslagen. Probeer het opnieuw."
   },
   "adsCampaign": {
     "title": "Advertenties",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Botvelden"
+  },
+  "backup": {
+    "title": "Back-up en herstel",
+    "description": "Maak een back-up van de database en chatbestanden van deze server, of herstel ze vanuit een back-up. Back-ups worden op de server bewaard in {directory}. Download een kopie om die ergens anders te bewaren.",
+    "database": {
+      "title": "Database",
+      "description": "Werkruimtes, contacten, gesprekken, berichten, instellingen en logins."
+    },
+    "files": {
+      "title": "Bestanden",
+      "description": "Afbeeldingen, audio, video en documenten uit chats, plus geüploade media."
+    },
+    "create": "Back-up maken",
+    "upload": "Back-up uploaden",
+    "empty": "Nog geen back-ups.",
+    "running": {
+      "create": "Back-up wordt gemaakt…",
+      "restore": "Bezig met herstellen…"
+    },
+    "progress": "{done} van {total}",
+    "uploading": "Uploaden… {percent}%",
+    "created": "Back-up gemaakt.",
+    "restored": "Herstel voltooid.",
+    "deleted": "Back-up verwijderd.",
+    "uploaded": "Back-up geüpload.",
+    "restoreConfirmTitle": "Herstellen vanuit deze back-up?",
+    "deleteConfirmTitle": "Deze back-up verwijderen?",
+    "restoreDatabaseWarning": "Hiermee wordt alles in de database vervangen door de inhoud van {name}. Alles wat na die back-up is toegevoegd gaat verloren, en je wordt mogelijk uitgelogd. Dit kan niet ongedaan worden gemaakt.",
+    "restoreFilesWarning": "Hiermee worden alle bestanden uit {name} teruggezet in de opslag en worden bestanden met hetzelfde pad overschreven. Bestanden die niet in de back-up staan, blijven behouden.",
+    "deleteConfirm": "{name} wordt van de server verwijderd. Dit kan niet ongedaan worden gemaakt.",
+    "errors": {
+      "invalidFormat": "Dit bestand is geen geldige back-up.",
+      "schemaMismatch": "Deze back-up is gemaakt met een andere versie van de app en kan hier niet worden hersteld.",
+      "truncated": "Het back-upbestand is onvolledig of beschadigd. Er is niets gewijzigd.",
+      "unknownTable": "Deze back-up bevat gegevens die deze versie van de app niet herkent. Er is niets gewijzigd.",
+      "offsetMismatch": "De upload is onderbroken. Upload het bestand opnieuw.",
+      "tooLarge": "De upload is geweigerd omdat een deel te groot was.",
+      "wrongFileType": "Kies een bestand dat eindigt op {extension}.",
+      "unknown": "Er is iets misgegaan. Probeer het opnieuw."
+    }
   }
 }

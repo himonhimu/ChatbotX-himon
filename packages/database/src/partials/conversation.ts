@@ -37,8 +37,32 @@ export const inboxDisconnectReasons = z.enum([
 ])
 export type InboxDisconnectReason = z.infer<typeof inboxDisconnectReasons>
 
+// Sales pipeline position of a conversation, mirroring the lead stages of
+// Meta's Leads Centre. Stored in `Conversation.additionalAttributes.leadStage`
+// (no dedicated column); a conversation with no stored value is in `intake`.
+export const leadStages = [
+  "intake",
+  "qualified",
+  "converted",
+  "lost",
+  "notQualified",
+] as const
+export type LeadStage = (typeof leadStages)[number]
+export const DEFAULT_LEAD_STAGE: LeadStage = "intake"
+
+export function resolveLeadStage(attributes: unknown): LeadStage {
+  const stored =
+    attributes && typeof attributes === "object"
+      ? (attributes as { leadStage?: unknown }).leadStage
+      : undefined
+  return leadStages.includes(stored as LeadStage)
+    ? (stored as LeadStage)
+    : DEFAULT_LEAD_STAGE
+}
+
 export type ConversationAttributes = {
   phoneNumber?: string
+  leadStage?: LeadStage
   challenge?: {
     type: "step"
     data: {

@@ -13,6 +13,9 @@ export const listConversationsRequest = z.object({
   botCategory: conversationBotCategories.optional(),
   assignedId: z.string().nullable().optional(),
   channel: z.union([channelTypes]).optional(),
+  // One connected inbox (e.g. a single Facebook Page). `all` is the list
+  // filter's "no restriction" sentinel.
+  inboxId: z.union([z.literal("all"), zodBigintAsString()]).optional(),
   status: z.array(conversationStatuses).optional(),
   keyword: z.string().optional(),
   botEnabled: z.boolean().nullish(),

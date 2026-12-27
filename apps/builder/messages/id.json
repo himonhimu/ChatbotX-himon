@@ -1144,7 +1144,8 @@
     },
     "inbox": {
       "label": "Inbox",
-      "placeholder": "Pilih inbox"
+      "placeholder": "Pilih inbox",
+      "all": "Semua kotak masuk"
     },
     "inboxTeam": {
       "label": "Tim Inbox"
@@ -2154,6 +2155,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Tahap prospek",
+      "updateFailed": "Tidak dapat memperbarui tahap prospek. Silakan coba lagi.",
+      "stages": {
+        "intake": "Masuk",
+        "qualified": "Berkualifikasi",
+        "converted": "Terkonversi",
+        "lost": "Hilang",
+        "notQualified": "Tidak berkualifikasi"
+      },
+      "descriptions": {
+        "intake": "Prospek baru atau orang yang baru saja menghubungi Anda.",
+        "qualified": "Prospek yang sangat tertarik dengan produk atau layanan Anda.",
+        "converted": "Prospek yang telah membuat kesepakatan atau transaksi dengan bisnis Anda.",
+        "lost": "Prospek yang belum tertarik sekarang tetapi mungkin layak dihubungi lagi nanti.",
+        "notQualified": "Prospek yang tidak cocok untuk bisnis Anda."
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Tambahkan ke favorit",
     "removeFromFavourites": "Hapus dari favorit",
     "deleteFile": "Hapus file",
+    "renameFile": "Ganti nama file",
+    "fileName": "Nama file",
+    "renameFileFailed": "Tidak dapat mengganti nama file. Silakan coba lagi.",
+    "play": "Putar",
+    "pause": "Jeda",
+    "playFailed": "Tidak dapat memutar file ini.",
     "selectOnlyOneFile": "Anda hanya dapat memilih 1 file",
     "confirmDeleteFiles": "{count, plural, =1 {Hapus 1 file?} other {Hapus # file?}}",
     "confirmDeleteFilesDescription": "File-file ini akan dihapus secara permanen dari server. Tindakan ini tidak dapat dibatalkan.",
     "filesCount": "{count, plural, =0 {Tidak ada file} =1 {1 file} other {# file}}",
     "openMediaLibrary": "Buka Pustaka Media",
-    "uploadFailed": "Gagal mengunggah {name}"
+    "uploadFailed": "Gagal mengunggah {name}",
+    "saveToLibrary": "Simpan ke Pustaka Media",
+    "savedToLibrary": "Tersimpan di Pustaka Media",
+    "saveToLibraryFailed": "Tidak dapat menyimpan file ini. Silakan coba lagi."
   },
   "adsCampaign": {
     "title": "Iklan",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Kolom Bot"
+  },
+  "backup": {
+    "title": "Cadangan & pemulihan",
+    "description": "Cadangkan database dan file obrolan server ini, atau pulihkan dari cadangan. Cadangan disimpan di server pada {directory}. Unduh salinannya untuk disimpan di tempat lain.",
+    "database": {
+      "title": "Database",
+      "description": "Workspace, kontak, percakapan, pesan, pengaturan, dan login."
+    },
+    "files": {
+      "title": "File",
+      "description": "Gambar, audio, video, dan dokumen dari obrolan, serta media yang diunggah."
+    },
+    "create": "Buat cadangan",
+    "upload": "Unggah cadangan",
+    "empty": "Belum ada cadangan.",
+    "running": {
+      "create": "Membuat cadangan…",
+      "restore": "Memulihkan…"
+    },
+    "progress": "{done} dari {total}",
+    "uploading": "Mengunggah… {percent}%",
+    "created": "Cadangan dibuat.",
+    "restored": "Pemulihan selesai.",
+    "deleted": "Cadangan dihapus.",
+    "uploaded": "Cadangan diunggah.",
+    "restoreConfirmTitle": "Pulihkan dari cadangan ini?",
+    "deleteConfirmTitle": "Hapus cadangan ini?",
+    "restoreDatabaseWarning": "Ini mengganti seluruh isi database dengan isi {name}. Semua yang ditambahkan setelah cadangan itu dibuat akan hilang, dan Anda mungkin keluar dari akun. Tindakan ini tidak dapat dibatalkan.",
+    "restoreFilesWarning": "Ini mengembalikan semua file dari {name} ke penyimpanan dan menimpa file dengan jalur yang sama. File yang tidak ada di cadangan tetap disimpan.",
+    "deleteConfirm": "{name} akan dihapus dari server. Tindakan ini tidak dapat dibatalkan.",
+    "errors": {
+      "invalidFormat": "File ini bukan cadangan yang valid.",
+      "schemaMismatch": "Cadangan ini dibuat pada versi aplikasi yang berbeda, sehingga tidak dapat dipulihkan di sini.",
+      "truncated": "File cadangan tidak lengkap atau rusak. Tidak ada yang diubah.",
+      "unknownTable": "Cadangan ini berisi data yang tidak dikenali versi aplikasi ini. Tidak ada yang diubah.",
+      "offsetMismatch": "Unggahan terputus. Silakan unggah file lagi.",
+      "tooLarge": "Unggahan ditolak karena salah satu bagian terlalu besar.",
+      "wrongFileType": "Pilih file yang berakhiran {extension}.",
+      "unknown": "Terjadi kesalahan. Silakan coba lagi."
+    }
   }
 }

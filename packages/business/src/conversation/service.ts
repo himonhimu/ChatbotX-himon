@@ -12,6 +12,7 @@ import {
   type ChannelType,
   type ConversationAttributes,
   dmConversationUsesSourceId,
+  type LeadStage,
 } from "@chatbotx.io/database/partials"
 import {
   createMessageRepository,
@@ -1077,6 +1078,36 @@ class ConversationService extends BaseService {
       triggerContext,
       tx,
     })
+  }
+
+  /**
+   * Stores the lead stage in `additionalAttributes.leadStage` with a
+   * key-level `jsonb_set`, so a concurrent write to another key (the flow
+   * `challenge`) is never clobbered.
+   */
+  async setLeadStage(props: {
+    workspaceId: string
+    id: string
+    leadStage: LeadStage
+    tx?: DatabaseClient
+  }): Promise<void> {
+    const { workspaceId, id, leadStage, tx = db } = props
+    const updated = await tx
+      .update(conversationModel)
+      .set({
+        additionalAttributes: sql`jsonb_set(COALESCE(${conversationModel.additionalAttributes}, '{}'::jsonb), '{leadStage}', ${JSON.stringify(leadStage)}::jsonb, true)`,
+      })
+      .where(
+        and(
+          eq(conversationModel.id, id),
+          eq(conversationModel.workspaceId, workspaceId),
+        ),
+      )
+      .returning({ id: conversationModel.id })
+    if (updated.length === 0) {
+      throw new Error("Conversation not found")
+    }
+    await this.invalidate({ workspaceId, ids: [id] })
   }
 
   async markUnread(props: {

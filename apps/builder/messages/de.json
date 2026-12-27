@@ -1144,7 +1144,8 @@
     },
     "inbox": {
       "label": "Posteingang",
-      "placeholder": "Posteingang auswählen"
+      "placeholder": "Posteingang auswählen",
+      "all": "Alle Postfächer"
     },
     "inboxTeam": {
       "label": "Posteingangsteam"
@@ -2154,6 +2155,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Lead-Phase",
+      "updateFailed": "Die Lead-Phase konnte nicht aktualisiert werden. Bitte versuche es erneut.",
+      "stages": {
+        "intake": "Eingang",
+        "qualified": "Qualifiziert",
+        "converted": "Konvertiert",
+        "lost": "Verloren",
+        "notQualified": "Nicht qualifiziert"
+      },
+      "descriptions": {
+        "intake": "Neue Leads oder Personen, die dich kürzlich kontaktiert haben.",
+        "qualified": "Leads mit starkem Interesse an deinen Produkten oder Dienstleistungen.",
+        "converted": "Leads, die eine Vereinbarung getroffen oder bei dir gekauft haben.",
+        "lost": "Leads, die derzeit kein Interesse haben, aber später erneut angesprochen werden könnten.",
+        "notQualified": "Leads, die nicht zu deinem Unternehmen passen."
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Zu Favoriten hinzufügen",
     "removeFromFavourites": "Aus Favoriten entfernen",
     "deleteFile": "Datei löschen",
+    "renameFile": "Datei umbenennen",
+    "fileName": "Dateiname",
+    "renameFileFailed": "Die Datei konnte nicht umbenannt werden. Bitte versuche es erneut.",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "playFailed": "Diese Datei konnte nicht abgespielt werden.",
     "selectOnlyOneFile": "Du kannst nur 1 Datei auswählen",
     "confirmDeleteFiles": "{count, plural, =1 {1 Datei löschen?} other {# Dateien löschen?}}",
     "confirmDeleteFilesDescription": "Diese Dateien werden dauerhaft vom Server gelöscht. Diese Aktion kann nicht rückgängig gemacht werden.",
     "filesCount": "{count, plural, =0 {Keine Dateien} =1 {1 Datei} other {# Dateien}}",
     "openMediaLibrary": "Medienbibliothek öffnen",
-    "uploadFailed": "Hochladen von {name} fehlgeschlagen"
+    "uploadFailed": "Hochladen von {name} fehlgeschlagen",
+    "saveToLibrary": "In Medienbibliothek speichern",
+    "savedToLibrary": "In der Medienbibliothek gespeichert",
+    "saveToLibraryFailed": "Die Datei konnte nicht gespeichert werden. Bitte versuche es erneut."
   },
   "adsCampaign": {
     "title": "Anzeigen",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Bot-Felder"
+  },
+  "backup": {
+    "title": "Sicherung & Wiederherstellung",
+    "description": "Sichere die Datenbank und die Chat-Dateien dieses Servers oder stelle sie aus einer Sicherung wieder her. Sicherungen liegen auf dem Server unter {directory}. Lade eine Kopie herunter, um sie woanders aufzubewahren.",
+    "database": {
+      "title": "Datenbank",
+      "description": "Workspaces, Kontakte, Unterhaltungen, Nachrichten, Einstellungen und Logins."
+    },
+    "files": {
+      "title": "Dateien",
+      "description": "Bilder, Audio, Video und Dokumente aus Chats sowie hochgeladene Medien."
+    },
+    "create": "Sicherung erstellen",
+    "upload": "Sicherung hochladen",
+    "empty": "Noch keine Sicherungen.",
+    "running": {
+      "create": "Sicherung wird erstellt…",
+      "restore": "Wird wiederhergestellt…"
+    },
+    "progress": "{done} von {total}",
+    "uploading": "Wird hochgeladen… {percent}%",
+    "created": "Sicherung erstellt.",
+    "restored": "Wiederherstellung abgeschlossen.",
+    "deleted": "Sicherung gelöscht.",
+    "uploaded": "Sicherung hochgeladen.",
+    "restoreConfirmTitle": "Aus dieser Sicherung wiederherstellen?",
+    "deleteConfirmTitle": "Diese Sicherung löschen?",
+    "restoreDatabaseWarning": "Dadurch wird der gesamte Inhalt der Datenbank durch {name} ersetzt. Alles, was nach dieser Sicherung hinzugekommen ist, geht verloren, und du wirst möglicherweise abgemeldet. Das kann nicht rückgängig gemacht werden.",
+    "restoreFilesWarning": "Dadurch werden alle Dateien aus {name} zurück in den Speicher gelegt und Dateien mit demselben Pfad überschrieben. Dateien, die nicht in der Sicherung sind, bleiben erhalten.",
+    "deleteConfirm": "{name} wird vom Server gelöscht. Das kann nicht rückgängig gemacht werden.",
+    "errors": {
+      "invalidFormat": "Diese Datei ist keine gültige Sicherung.",
+      "schemaMismatch": "Diese Sicherung stammt von einer anderen Version der App und kann hier nicht wiederhergestellt werden.",
+      "truncated": "Die Sicherungsdatei ist unvollständig oder beschädigt. Es wurde nichts geändert.",
+      "unknownTable": "Diese Sicherung enthält Daten, die diese Version der App nicht kennt. Es wurde nichts geändert.",
+      "offsetMismatch": "Der Upload wurde unterbrochen. Bitte lade die Datei erneut hoch.",
+      "tooLarge": "Der Upload wurde abgelehnt, weil ein Teil zu groß war.",
+      "wrongFileType": "Wähle eine Datei mit der Endung {extension}.",
+      "unknown": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+    }
   }
 }

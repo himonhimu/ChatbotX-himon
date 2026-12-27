@@ -15,6 +15,11 @@ vi.mock("next-intl", () => ({
 // Same rationale as message-item-avatar.test.tsx: MediaLibraryTrigger imports
 // "use server" query modules at module scope that drag in a live pg Pool
 // under vitest. Stubbing it keeps this test about attachment rendering.
+// The save button's server action imports server-only modules.
+vi.mock("@/features/media-library/components/save-attachment-button", () => ({
+  SaveAttachmentButton: () => null,
+}))
+
 vi.mock("@/features/media-library/components/media-library-trigger", () => ({
   MediaLibraryTrigger: () => null,
 }))

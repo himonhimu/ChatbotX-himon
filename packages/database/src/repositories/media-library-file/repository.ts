@@ -181,6 +181,21 @@ export const mediaLibraryFileRepository = {
       )
   },
 
+  async rename(
+    input: { id: string; workspaceId: string; name: string },
+    tx: DatabaseClient = db,
+  ): Promise<void> {
+    await tx
+      .update(mediaLibraryFileModel)
+      .set({ name: input.name })
+      .where(
+        and(
+          eq(mediaLibraryFileModel.id, input.id),
+          eq(mediaLibraryFileModel.workspaceId, input.workspaceId),
+        ),
+      )
+  },
+
   async setFavourite(
     input: { id: string; workspaceId: string; isFavourite: boolean },
     tx: DatabaseClient = db,

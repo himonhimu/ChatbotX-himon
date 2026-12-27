@@ -454,7 +454,8 @@
     },
     "inbox": {
       "label": "收件匣",
-      "placeholder": "選擇收件匣"
+      "placeholder": "選擇收件匣",
+      "all": "所有收件匣"
     },
     "inboxTeam": {
       "label": "收件匣團隊"
@@ -1456,6 +1457,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "潛在顧客階段",
+      "updateFailed": "無法更新潛在顧客階段，請再試一次。",
+      "stages": {
+        "intake": "新名單",
+        "qualified": "符合資格",
+        "converted": "已轉換",
+        "lost": "已流失",
+        "notQualified": "不符合資格"
+      },
+      "descriptions": {
+        "intake": "新的潛在顧客或最近聯絡過您的人。",
+        "qualified": "對您的產品或服務有濃厚興趣的潛在顧客。",
+        "converted": "已與您的商家達成協議或完成交易的潛在顧客。",
+        "lost": "目前不感興趣，但日後可能值得再次聯絡的潛在顧客。",
+        "notQualified": "不適合您商家的潛在顧客。"
+      }
     }
   },
   "messages": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "加入收藏",
     "removeFromFavourites": "取消收藏",
     "deleteFile": "刪除檔案",
+    "renameFile": "重新命名檔案",
+    "fileName": "檔案名稱",
+    "renameFileFailed": "無法重新命名檔案，請再試一次。",
+    "play": "播放",
+    "pause": "暫停",
+    "playFailed": "無法播放此檔案。",
     "selectOnlyOneFile": "只能選擇 1 個檔案",
     "confirmDeleteFiles": "{count, plural, =1 {刪除 1 個檔案？} other {刪除 # 個檔案？}}",
     "confirmDeleteFilesDescription": "這些檔案將從伺服器永久刪除。此操作無法復原。",
     "filesCount": "{count, plural, =0 {沒有檔案} =1 {1 個檔案} other {# 個檔案}}",
     "openMediaLibrary": "開啟媒體庫",
-    "uploadFailed": "{name} 上傳失敗"
+    "uploadFailed": "{name} 上傳失敗",
+    "saveToLibrary": "儲存到媒體庫",
+    "savedToLibrary": "已儲存到媒體庫",
+    "saveToLibraryFailed": "無法儲存此檔案，請再試一次。"
   },
   "adsCampaign": {
     "title": "廣告",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "機器人欄位"
+  },
+  "backup": {
+    "title": "備份與還原",
+    "description": "備份此伺服器的資料庫與聊天檔案，或從備份還原。備份會保存在伺服器的 {directory}。請下載一份副本存放到其他位置。",
+    "database": {
+      "title": "資料庫",
+      "description": "工作區、聯絡人、對話、訊息、設定與登入資訊。"
+    },
+    "files": {
+      "title": "檔案",
+      "description": "聊天中的圖片、音訊、影片與文件，以及上傳的媒體。"
+    },
+    "create": "建立備份",
+    "upload": "上傳備份",
+    "empty": "尚無備份。",
+    "running": {
+      "create": "正在建立備份…",
+      "restore": "正在還原…"
+    },
+    "progress": "{done} / {total}",
+    "uploading": "正在上傳… {percent}%",
+    "created": "備份已建立。",
+    "restored": "還原完成。",
+    "deleted": "備份已刪除。",
+    "uploaded": "備份已上傳。",
+    "restoreConfirmTitle": "要從此備份還原嗎？",
+    "deleteConfirmTitle": "要刪除此備份嗎？",
+    "restoreDatabaseWarning": "這會以 {name} 的內容取代資料庫中的所有內容。該備份之後新增的內容將會遺失，您可能會被登出。此操作無法復原。",
+    "restoreFilesWarning": "這會將 {name} 中的所有檔案放回儲存空間，並覆寫相同路徑的檔案。備份中沒有的檔案會保留。",
+    "deleteConfirm": "{name} 將從伺服器刪除。此操作無法復原。",
+    "errors": {
+      "invalidFormat": "此檔案不是有效的備份。",
+      "schemaMismatch": "此備份是在應用程式的其他版本上建立的，無法在此還原。",
+      "truncated": "備份檔案不完整或已損毀。未做任何變更。",
+      "unknownTable": "此備份包含目前應用程式版本無法辨識的資料。未做任何變更。",
+      "offsetMismatch": "上傳已中斷。請重新上傳檔案。",
+      "tooLarge": "上傳遭拒，因為其中一部分過大。",
+      "wrongFileType": "請選擇以 {extension} 結尾的檔案。",
+      "unknown": "發生問題，請再試一次。"
+    }
   }
 }

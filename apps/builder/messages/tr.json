@@ -1281,7 +1281,8 @@
     },
     "inbox": {
       "label": "Gelen Kutusu",
-      "placeholder": "Bir gelen kutusu seçin"
+      "placeholder": "Bir gelen kutusu seçin",
+      "all": "Tüm gelen kutuları"
     },
     "inboxTeam": {
       "label": "Gelen Kutusu Ekibi"
@@ -2291,6 +2292,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Potansiyel müşteri aşaması",
+      "updateFailed": "Potansiyel müşteri aşaması güncellenemedi. Lütfen tekrar deneyin.",
+      "stages": {
+        "intake": "Giriş",
+        "qualified": "Nitelikli",
+        "converted": "Dönüştü",
+        "lost": "Kaybedildi",
+        "notQualified": "Nitelikli değil"
+      },
+      "descriptions": {
+        "intake": "Yeni veya sizinle yakın zamanda iletişime geçen potansiyel müşteriler.",
+        "qualified": "Ürün veya hizmetlerinize güçlü ilgi duyan potansiyel müşteriler.",
+        "converted": "İşletmenizle anlaşma veya satın alma yapan potansiyel müşteriler.",
+        "lost": "Şu an ilgilenmeyen ancak ileride yeniden iletişime geçmeye değer olabilecek potansiyel müşteriler.",
+        "notQualified": "İşletmenize uygun olmayan potansiyel müşteriler."
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Favorilere ekle",
     "removeFromFavourites": "Favorilerden kaldır",
     "deleteFile": "Dosyayı sil",
+    "renameFile": "Dosyayı yeniden adlandır",
+    "fileName": "Dosya adı",
+    "renameFileFailed": "Dosya yeniden adlandırılamadı. Lütfen tekrar deneyin.",
+    "play": "Oynat",
+    "pause": "Duraklat",
+    "playFailed": "Bu dosya oynatılamadı.",
     "selectOnlyOneFile": "Yalnızca 1 dosya seçebilirsiniz",
     "confirmDeleteFiles": "{count, plural, =1 {1 dosya silinsin mi?} other {# dosya silinsin mi?}}",
     "confirmDeleteFilesDescription": "Bu dosyalar sunucudan kalıcı olarak silinecek. Bu işlem geri alınamaz.",
     "filesCount": "{count, plural, =0 {Dosya yok} =1 {1 dosya} other {# dosya}}",
     "openMediaLibrary": "Medya Kitaplığını Aç",
-    "uploadFailed": "{name} yüklenemedi"
+    "uploadFailed": "{name} yüklenemedi",
+    "saveToLibrary": "Medya kitaplığına kaydet",
+    "savedToLibrary": "Medya kitaplığına kaydedildi",
+    "saveToLibraryFailed": "Bu dosya kaydedilemedi. Lütfen tekrar deneyin."
   },
   "adsCampaign": {
     "title": "Reklamlar",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Bot Alanları"
+  },
+  "backup": {
+    "title": "Yedekleme ve geri yükleme",
+    "description": "Bu sunucunun veritabanını ve sohbet dosyalarını yedekleyin veya bir yedekten geri yükleyin. Yedekler sunucuda {directory} konumunda tutulur. Başka bir yerde saklamak için bir kopyasını indirin.",
+    "database": {
+      "title": "Veritabanı",
+      "description": "Çalışma alanları, kişiler, konuşmalar, mesajlar, ayarlar ve girişler."
+    },
+    "files": {
+      "title": "Dosyalar",
+      "description": "Sohbetlerdeki görseller, ses, video ve belgeler ile yüklenen medya."
+    },
+    "create": "Yedek oluştur",
+    "upload": "Yedek yükle",
+    "empty": "Henüz yedek yok.",
+    "running": {
+      "create": "Yedek oluşturuluyor…",
+      "restore": "Geri yükleniyor…"
+    },
+    "progress": "{done} / {total}",
+    "uploading": "Yükleniyor… %{percent}",
+    "created": "Yedek oluşturuldu.",
+    "restored": "Geri yükleme tamamlandı.",
+    "deleted": "Yedek silindi.",
+    "uploaded": "Yedek yüklendi.",
+    "restoreConfirmTitle": "Bu yedekten geri yüklensin mi?",
+    "deleteConfirmTitle": "Bu yedek silinsin mi?",
+    "restoreDatabaseWarning": "Bu işlem veritabanındaki her şeyi {name} içeriğiyle değiştirir. Bu yedekten sonra eklenen her şey kaybolur ve oturumunuz kapanabilir. Bu işlem geri alınamaz.",
+    "restoreFilesWarning": "Bu işlem {name} içindeki tüm dosyaları depolamaya geri koyar ve aynı yoldaki dosyaların üzerine yazar. Yedekte olmayan dosyalar korunur.",
+    "deleteConfirm": "{name} sunucudan silinecek. Bu işlem geri alınamaz.",
+    "errors": {
+      "invalidFormat": "Bu dosya geçerli bir yedek değil.",
+      "schemaMismatch": "Bu yedek uygulamanın farklı bir sürümünde alındığı için burada geri yüklenemez.",
+      "truncated": "Yedek dosyası eksik veya hasarlı. Hiçbir şey değiştirilmedi.",
+      "unknownTable": "Bu yedek, uygulamanın bu sürümünün tanımadığı veriler içeriyor. Hiçbir şey değiştirilmedi.",
+      "offsetMismatch": "Yükleme kesildi. Lütfen dosyayı yeniden yükleyin.",
+      "tooLarge": "Bir parça çok büyük olduğu için yükleme reddedildi.",
+      "wrongFileType": "{extension} ile biten bir dosya seçin.",
+      "unknown": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+    }
   }
 }

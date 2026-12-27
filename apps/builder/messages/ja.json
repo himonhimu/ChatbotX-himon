@@ -1144,7 +1144,8 @@
     },
     "inbox": {
       "label": "受信トレイ",
-      "placeholder": "受信トレイを選択"
+      "placeholder": "受信トレイを選択",
+      "all": "すべての受信箱"
     },
     "inboxTeam": {
       "label": "受信トレイチーム"
@@ -2154,6 +2155,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "リードステージ",
+      "updateFailed": "リードステージを更新できませんでした。もう一度お試しください。",
+      "stages": {
+        "intake": "受付",
+        "qualified": "見込みあり",
+        "converted": "成約",
+        "lost": "失注",
+        "notQualified": "対象外"
+      },
+      "descriptions": {
+        "intake": "新規のリード、または最近連絡があった人。",
+        "qualified": "商品やサービスに強い関心を持つリード。",
+        "converted": "ビジネスと契約または取引を行ったリード。",
+        "lost": "今は関心がないものの、今後再アプローチする価値があるリード。",
+        "notQualified": "ビジネスに合わないリード。"
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "お気に入りに追加",
     "removeFromFavourites": "お気に入りから削除",
     "deleteFile": "ファイルを削除",
+    "renameFile": "ファイル名を変更",
+    "fileName": "ファイル名",
+    "renameFileFailed": "ファイル名を変更できませんでした。もう一度お試しください。",
+    "play": "再生",
+    "pause": "一時停止",
+    "playFailed": "このファイルを再生できませんでした。",
     "selectOnlyOneFile": "選択できるファイルは1つだけです",
     "confirmDeleteFiles": "{count, plural, =1 {1件のファイルを削除しますか？} other {#件のファイルを削除しますか？}}",
     "confirmDeleteFilesDescription": "これらのファイルはサーバーから完全に削除されます。この操作は元に戻せません。",
     "filesCount": "{count, plural, =0 {ファイルなし} =1 {1件のファイル} other {#件のファイル}}",
     "openMediaLibrary": "メディアライブラリを開く",
-    "uploadFailed": "{name} のアップロードに失敗しました"
+    "uploadFailed": "{name} のアップロードに失敗しました",
+    "saveToLibrary": "メディアライブラリに保存",
+    "savedToLibrary": "メディアライブラリに保存しました",
+    "saveToLibraryFailed": "このファイルを保存できませんでした。もう一度お試しください。"
   },
   "adsCampaign": {
     "title": "広告",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "ボットフィールド"
+  },
+  "backup": {
+    "title": "バックアップと復元",
+    "description": "このサーバーのデータベースとチャットファイルをバックアップするか、バックアップから復元します。バックアップはサーバーの {directory} に保存されます。別の場所に保管するにはコピーをダウンロードしてください。",
+    "database": {
+      "title": "データベース",
+      "description": "ワークスペース、連絡先、会話、メッセージ、設定、ログイン情報。"
+    },
+    "files": {
+      "title": "ファイル",
+      "description": "チャットの画像、音声、動画、ドキュメントと、アップロードされたメディア。"
+    },
+    "create": "バックアップを作成",
+    "upload": "バックアップをアップロード",
+    "empty": "バックアップはまだありません。",
+    "running": {
+      "create": "バックアップを作成中…",
+      "restore": "復元中…"
+    },
+    "progress": "{done} / {total}",
+    "uploading": "アップロード中… {percent}%",
+    "created": "バックアップを作成しました。",
+    "restored": "復元が完了しました。",
+    "deleted": "バックアップを削除しました。",
+    "uploaded": "バックアップをアップロードしました。",
+    "restoreConfirmTitle": "このバックアップから復元しますか？",
+    "deleteConfirmTitle": "このバックアップを削除しますか？",
+    "restoreDatabaseWarning": "データベースの内容がすべて {name} の内容に置き換えられます。このバックアップ以降に追加されたものは失われ、サインアウトされる場合があります。この操作は元に戻せません。",
+    "restoreFilesWarning": "{name} のすべてのファイルをストレージに戻し、同じパスのファイルを上書きします。バックアップにないファイルは残ります。",
+    "deleteConfirm": "{name} をサーバーから削除します。この操作は元に戻せません。",
+    "errors": {
+      "invalidFormat": "このファイルは有効なバックアップではありません。",
+      "schemaMismatch": "このバックアップは別のバージョンのアプリで作成されたため、ここでは復元できません。",
+      "truncated": "バックアップファイルが不完全か破損しています。変更は行われていません。",
+      "unknownTable": "このバックアップには、このバージョンのアプリが認識できないデータが含まれています。変更は行われていません。",
+      "offsetMismatch": "アップロードが中断されました。もう一度ファイルをアップロードしてください。",
+      "tooLarge": "一部が大きすぎるため、アップロードが拒否されました。",
+      "wrongFileType": "{extension} で終わるファイルを選択してください。",
+      "unknown": "問題が発生しました。もう一度お試しください。"
+    }
   }
 }

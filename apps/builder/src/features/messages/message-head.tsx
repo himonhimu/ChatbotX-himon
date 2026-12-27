@@ -13,6 +13,7 @@ import { toast } from "sonner"
 import { useWorkspaceId } from "@/hooks/routing"
 import { useChatStore } from "../chat/store/chat-store-provider"
 import { enableBotAction } from "../conversations/actions/enable-bot.action"
+import { LeadStageSelect } from "../conversations/components/lead-stage-select"
 import { UpdateConversationAssignee } from "../conversations/components/update-conversation-assignee"
 import { ConversationAction } from "../conversations/conversation-action"
 import { isConversationActive } from "../conversations/utils/bot-state"
@@ -85,6 +86,10 @@ export default function MessageHead({
             onChange={setAssignee}
           />
         </div>
+        <LeadStageSelect
+          conversation={activeConversation}
+          workspaceId={workspaceId}
+        />
         {!isConversationActive(activeConversation) && (
           <Tooltip>
             <TooltipTrigger

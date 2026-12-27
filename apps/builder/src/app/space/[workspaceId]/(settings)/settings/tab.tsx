@@ -9,8 +9,11 @@ const GENERAL_TAB_VALUE = "general"
 
 export function SettingsTab({
   scheduledForDeletion = false,
+  showBackup = false,
 }: {
   scheduledForDeletion?: boolean
+  /** Backup & restore spans every tenant, so only the platform operator sees it. */
+  showBackup?: boolean
 }) {
   const t = useTranslations()
   const pathname = usePathname()
@@ -39,12 +42,20 @@ export function SettingsTab({
         label: t("inboxTeams.title"),
         value: "inbox-teams",
       },
+      ...(showBackup
+        ? [
+            {
+              label: t("backup.title"),
+              value: "backup",
+            },
+          ]
+        : []),
       // {
       //   label: t("billing.title"),
       //   value: "billing",
       // },
     ],
-    [t],
+    [t, showBackup],
   )
 
   const activeTab = useMemo(() => {

@@ -1144,7 +1144,8 @@
     },
     "inbox": {
       "label": "Boîte de réception",
-      "placeholder": "Sélectionnez une boîte de réception"
+      "placeholder": "Sélectionnez une boîte de réception",
+      "all": "Toutes les boîtes"
     },
     "inboxTeam": {
       "label": "Équipe de la boîte de réception"
@@ -2154,6 +2155,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Étape du prospect",
+      "updateFailed": "Impossible de mettre à jour l'étape du prospect. Veuillez réessayer.",
+      "stages": {
+        "intake": "Entrée",
+        "qualified": "Qualifié",
+        "converted": "Converti",
+        "lost": "Perdu",
+        "notQualified": "Non qualifié"
+      },
+      "descriptions": {
+        "intake": "Nouveaux prospects ou personnes qui vous ont contacté récemment.",
+        "qualified": "Prospects très intéressés par vos produits ou services.",
+        "converted": "Prospects ayant conclu un accord ou un achat avec votre entreprise.",
+        "lost": "Prospects pas intéressés pour l'instant, mais à relancer éventuellement plus tard.",
+        "notQualified": "Prospects qui ne correspondent pas à votre entreprise."
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Ajouter aux favoris",
     "removeFromFavourites": "Retirer des favoris",
     "deleteFile": "Supprimer le fichier",
+    "renameFile": "Renommer le fichier",
+    "fileName": "Nom du fichier",
+    "renameFileFailed": "Impossible de renommer le fichier. Veuillez réessayer.",
+    "play": "Lire",
+    "pause": "Pause",
+    "playFailed": "Impossible de lire ce fichier.",
     "selectOnlyOneFile": "Vous ne pouvez sélectionner qu'un seul fichier",
     "confirmDeleteFiles": "{count, plural, =1 {Supprimer 1 fichier ?} other {Supprimer # fichiers ?}}",
     "confirmDeleteFilesDescription": "Ces fichiers seront définitivement supprimés du serveur. Cette action est irréversible.",
     "filesCount": "{count, plural, =0 {Aucun fichier} =1 {1 fichier} other {# fichiers}}",
     "openMediaLibrary": "Ouvrir la bibliothèque multimédia",
-    "uploadFailed": "Échec du téléversement de {name}"
+    "uploadFailed": "Échec du téléversement de {name}",
+    "saveToLibrary": "Enregistrer dans la médiathèque",
+    "savedToLibrary": "Enregistré dans la médiathèque",
+    "saveToLibraryFailed": "Impossible d'enregistrer ce fichier. Veuillez réessayer."
   },
   "adsCampaign": {
     "title": "Publicités",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Champs du bot"
+  },
+  "backup": {
+    "title": "Sauvegarde et restauration",
+    "description": "Sauvegardez la base de données et les fichiers de discussion de ce serveur, ou restaurez-les à partir d'une sauvegarde. Les sauvegardes sont conservées sur le serveur dans {directory}. Téléchargez-en une copie pour la conserver ailleurs.",
+    "database": {
+      "title": "Base de données",
+      "description": "Espaces de travail, contacts, conversations, messages, paramètres et identifiants."
+    },
+    "files": {
+      "title": "Fichiers",
+      "description": "Images, audio, vidéos et documents des discussions, ainsi que les médias importés."
+    },
+    "create": "Créer une sauvegarde",
+    "upload": "Importer une sauvegarde",
+    "empty": "Aucune sauvegarde pour le moment.",
+    "running": {
+      "create": "Création de la sauvegarde…",
+      "restore": "Restauration…"
+    },
+    "progress": "{done} sur {total}",
+    "uploading": "Importation… {percent} %",
+    "created": "Sauvegarde créée.",
+    "restored": "Restauration terminée.",
+    "deleted": "Sauvegarde supprimée.",
+    "uploaded": "Sauvegarde importée.",
+    "restoreConfirmTitle": "Restaurer à partir de cette sauvegarde ?",
+    "deleteConfirmTitle": "Supprimer cette sauvegarde ?",
+    "restoreDatabaseWarning": "Tout le contenu de la base de données sera remplacé par celui de {name}. Tout ce qui a été ajouté après cette sauvegarde sera perdu et vous pourriez être déconnecté. Cette action est irréversible.",
+    "restoreFilesWarning": "Tous les fichiers de {name} seront remis dans le stockage, en écrasant ceux qui ont le même chemin. Les fichiers absents de la sauvegarde sont conservés.",
+    "deleteConfirm": "{name} sera supprimé du serveur. Cette action est irréversible.",
+    "errors": {
+      "invalidFormat": "Ce fichier n'est pas une sauvegarde valide.",
+      "schemaMismatch": "Cette sauvegarde a été créée avec une autre version de l'application et ne peut pas être restaurée ici.",
+      "truncated": "Le fichier de sauvegarde est incomplet ou endommagé. Rien n'a été modifié.",
+      "unknownTable": "Cette sauvegarde contient des données que cette version de l'application ne reconnaît pas. Rien n'a été modifié.",
+      "offsetMismatch": "L'importation a été interrompue. Veuillez importer le fichier à nouveau.",
+      "tooLarge": "L'importation a été refusée car un fragment était trop volumineux.",
+      "wrongFileType": "Choisissez un fichier se terminant par {extension}.",
+      "unknown": "Une erreur s'est produite. Veuillez réessayer."
+    }
   }
 }

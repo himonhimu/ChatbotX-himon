@@ -9,6 +9,7 @@ import {
 import {
   Building2Icon,
   CircleHelpIcon,
+  DatabaseBackupIcon,
   Grid2x2PlusIcon,
   ListTodoIcon,
   MailIcon,
@@ -57,6 +58,11 @@ export function AdminSidebar({
       title: t("channels.title"),
       url: "/admin/platform-channels",
       icon: RadioTowerIcon,
+    },
+    {
+      title: t("backup.title"),
+      url: "/admin/backup",
+      icon: DatabaseBackupIcon,
     },
     ...(showEnterpriseItems && !isCloud()
       ? [

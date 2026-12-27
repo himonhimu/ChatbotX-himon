@@ -446,7 +446,8 @@
     },
     "inbox": {
       "label": "Posta in arrivo",
-      "placeholder": "Seleziona una casella di posta"
+      "placeholder": "Seleziona una casella di posta",
+      "all": "Tutte le caselle"
     },
     "inboxTeam": {
       "label": "Team della posta in arrivo"
@@ -1456,6 +1457,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Fase del lead",
+      "updateFailed": "Impossibile aggiornare la fase del lead. Riprova.",
+      "stages": {
+        "intake": "Ingresso",
+        "qualified": "Qualificato",
+        "converted": "Convertito",
+        "lost": "Perso",
+        "notQualified": "Non qualificato"
+      },
+      "descriptions": {
+        "intake": "Nuovi lead o persone che ti hanno contattato di recente.",
+        "qualified": "Lead molto interessati ai tuoi prodotti o servizi.",
+        "converted": "Lead che hanno concluso un accordo o un acquisto con la tua azienda.",
+        "lost": "Lead non interessati ora, ma che potrebbe valere la pena ricontattare in futuro.",
+        "notQualified": "Lead non adatti alla tua azienda."
+      }
     }
   },
   "actions": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Aggiungi ai preferiti",
     "removeFromFavourites": "Rimuovi dai preferiti",
     "deleteFile": "Elimina file",
+    "renameFile": "Rinomina file",
+    "fileName": "Nome del file",
+    "renameFileFailed": "Impossibile rinominare il file. Riprova.",
+    "play": "Riproduci",
+    "pause": "Pausa",
+    "playFailed": "Impossibile riprodurre questo file.",
     "selectOnlyOneFile": "Puoi selezionare solo 1 file",
     "confirmDeleteFiles": "{count, plural, =1 {Eliminare 1 file?} other {Eliminare # file?}}",
     "confirmDeleteFilesDescription": "Questi file verranno eliminati permanentemente dal server. Questa azione non può essere annullata.",
     "filesCount": "{count, plural, =0 {Nessun file} =1 {1 file} other {# file}}",
     "openMediaLibrary": "Apri libreria multimediale",
-    "uploadFailed": "Caricamento di {name} non riuscito"
+    "uploadFailed": "Caricamento di {name} non riuscito",
+    "saveToLibrary": "Salva nella libreria multimediale",
+    "savedToLibrary": "Salvato nella libreria multimediale",
+    "saveToLibraryFailed": "Impossibile salvare questo file. Riprova."
   },
   "adsCampaign": {
     "title": "Inserzioni",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Campi del bot"
+  },
+  "backup": {
+    "title": "Backup e ripristino",
+    "description": "Esegui il backup del database e dei file delle chat di questo server, oppure ripristinali da un backup. I backup sono conservati sul server in {directory}. Scarica una copia per conservarla altrove.",
+    "database": {
+      "title": "Database",
+      "description": "Workspace, contatti, conversazioni, messaggi, impostazioni e accessi."
+    },
+    "files": {
+      "title": "File",
+      "description": "Immagini, audio, video e documenti delle chat, più i media caricati."
+    },
+    "create": "Crea backup",
+    "upload": "Carica backup",
+    "empty": "Ancora nessun backup.",
+    "running": {
+      "create": "Creazione del backup…",
+      "restore": "Ripristino…"
+    },
+    "progress": "{done} di {total}",
+    "uploading": "Caricamento… {percent}%",
+    "created": "Backup creato.",
+    "restored": "Ripristino completato.",
+    "deleted": "Backup eliminato.",
+    "uploaded": "Backup caricato.",
+    "restoreConfirmTitle": "Ripristinare da questo backup?",
+    "deleteConfirmTitle": "Eliminare questo backup?",
+    "restoreDatabaseWarning": "Tutto il contenuto del database verrà sostituito con quello di {name}. Tutto ciò che è stato aggiunto dopo quel backup andrà perso e potresti essere disconnesso. L'operazione non può essere annullata.",
+    "restoreFilesWarning": "Tutti i file di {name} verranno rimessi nell'archivio, sovrascrivendo quelli con lo stesso percorso. I file non presenti nel backup vengono mantenuti.",
+    "deleteConfirm": "{name} verrà eliminato dal server. L'operazione non può essere annullata.",
+    "errors": {
+      "invalidFormat": "Questo file non è un backup valido.",
+      "schemaMismatch": "Questo backup è stato creato con una versione diversa dell'app e non può essere ripristinato qui.",
+      "truncated": "Il file di backup è incompleto o danneggiato. Non è stato modificato nulla.",
+      "unknownTable": "Questo backup contiene dati che questa versione dell'app non riconosce. Non è stato modificato nulla.",
+      "offsetMismatch": "Il caricamento è stato interrotto. Carica di nuovo il file.",
+      "tooLarge": "Il caricamento è stato rifiutato perché una parte era troppo grande.",
+      "wrongFileType": "Scegli un file che termina con {extension}.",
+      "unknown": "Qualcosa è andato storto. Riprova."
+    }
   }
 }

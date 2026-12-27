@@ -1282,7 +1282,8 @@
     },
     "inbox": {
       "label": "Hộp thư",
-      "placeholder": "Chọn hộp thư"
+      "placeholder": "Chọn hộp thư",
+      "all": "Tất cả hộp thư"
     },
     "inboxTeam": {
       "label": "Nhóm hộp thư"
@@ -2291,6 +2292,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Giai đoạn khách hàng tiềm năng",
+      "updateFailed": "Không thể cập nhật giai đoạn khách hàng tiềm năng. Vui lòng thử lại.",
+      "stages": {
+        "intake": "Tiếp nhận",
+        "qualified": "Đủ điều kiện",
+        "converted": "Đã chuyển đổi",
+        "lost": "Đã mất",
+        "notQualified": "Không đủ điều kiện"
+      },
+      "descriptions": {
+        "intake": "Khách hàng tiềm năng mới hoặc người vừa liên hệ với bạn.",
+        "qualified": "Khách hàng tiềm năng rất quan tâm đến sản phẩm hoặc dịch vụ của bạn.",
+        "converted": "Khách hàng tiềm năng đã thỏa thuận hoặc giao dịch với doanh nghiệp của bạn.",
+        "lost": "Khách hàng hiện chưa quan tâm nhưng có thể đáng liên hệ lại sau này.",
+        "notQualified": "Khách hàng tiềm năng không phù hợp với doanh nghiệp của bạn."
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Thêm vào yêu thích",
     "removeFromFavourites": "Bỏ khỏi yêu thích",
     "deleteFile": "Xoá tệp",
+    "renameFile": "Đổi tên tệp",
+    "fileName": "Tên tệp",
+    "renameFileFailed": "Không thể đổi tên tệp. Vui lòng thử lại.",
+    "play": "Phát",
+    "pause": "Tạm dừng",
+    "playFailed": "Không thể phát tệp này.",
     "selectOnlyOneFile": "Chỉ được chọn tối đa 1 tệp",
     "confirmDeleteFiles": "{count, plural, =1 {Xoá 1 tệp?} other {Xoá # tệp?}}",
     "confirmDeleteFilesDescription": "Các tệp này sẽ bị xoá vĩnh viễn khỏi máy chủ. Hành động này không thể hoàn tác.",
     "filesCount": "{count, plural, =0 {Không có tệp} =1 {1 tệp} other {# tệp}}",
     "openMediaLibrary": "Mở Thư viện Media",
-    "uploadFailed": "Tải lên thất bại: {name}"
+    "uploadFailed": "Tải lên thất bại: {name}",
+    "saveToLibrary": "Lưu vào Thư viện phương tiện",
+    "savedToLibrary": "Đã lưu vào Thư viện phương tiện",
+    "saveToLibraryFailed": "Không thể lưu tệp này. Vui lòng thử lại."
   },
   "adsCampaign": {
     "title": "Quảng cáo",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Trường bot"
+  },
+  "backup": {
+    "title": "Sao lưu và khôi phục",
+    "description": "Sao lưu cơ sở dữ liệu và tệp trò chuyện của máy chủ này, hoặc khôi phục chúng từ một bản sao lưu. Các bản sao lưu được lưu trên máy chủ tại {directory}. Hãy tải một bản về để lưu ở nơi khác.",
+    "database": {
+      "title": "Cơ sở dữ liệu",
+      "description": "Không gian làm việc, liên hệ, cuộc trò chuyện, tin nhắn, cài đặt và thông tin đăng nhập."
+    },
+    "files": {
+      "title": "Tệp",
+      "description": "Hình ảnh, âm thanh, video và tài liệu trong các cuộc trò chuyện, cùng phương tiện đã tải lên."
+    },
+    "create": "Tạo bản sao lưu",
+    "upload": "Tải lên bản sao lưu",
+    "empty": "Chưa có bản sao lưu nào.",
+    "running": {
+      "create": "Đang tạo bản sao lưu…",
+      "restore": "Đang khôi phục…"
+    },
+    "progress": "{done} trên {total}",
+    "uploading": "Đang tải lên… {percent}%",
+    "created": "Đã tạo bản sao lưu.",
+    "restored": "Khôi phục hoàn tất.",
+    "deleted": "Đã xóa bản sao lưu.",
+    "uploaded": "Đã tải lên bản sao lưu.",
+    "restoreConfirmTitle": "Khôi phục từ bản sao lưu này?",
+    "deleteConfirmTitle": "Xóa bản sao lưu này?",
+    "restoreDatabaseWarning": "Thao tác này thay toàn bộ nội dung cơ sở dữ liệu bằng nội dung của {name}. Mọi thứ được thêm sau bản sao lưu đó sẽ bị mất và bạn có thể bị đăng xuất. Không thể hoàn tác.",
+    "restoreFilesWarning": "Thao tác này đưa mọi tệp trong {name} trở lại kho lưu trữ và ghi đè các tệp có cùng đường dẫn. Các tệp không có trong bản sao lưu được giữ nguyên.",
+    "deleteConfirm": "{name} sẽ bị xóa khỏi máy chủ. Không thể hoàn tác.",
+    "errors": {
+      "invalidFormat": "Tệp này không phải là bản sao lưu hợp lệ.",
+      "schemaMismatch": "Bản sao lưu này được tạo trên một phiên bản ứng dụng khác nên không thể khôi phục tại đây.",
+      "truncated": "Tệp sao lưu không đầy đủ hoặc bị hỏng. Không có gì thay đổi.",
+      "unknownTable": "Bản sao lưu này chứa dữ liệu mà phiên bản ứng dụng này không nhận ra. Không có gì thay đổi.",
+      "offsetMismatch": "Quá trình tải lên bị gián đoạn. Vui lòng tải tệp lên lại.",
+      "tooLarge": "Tải lên bị từ chối vì một phần quá lớn.",
+      "wrongFileType": "Hãy chọn tệp có đuôi {extension}.",
+      "unknown": "Đã xảy ra lỗi. Vui lòng thử lại."
+    }
   }
 }

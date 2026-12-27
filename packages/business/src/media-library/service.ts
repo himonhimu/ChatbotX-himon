@@ -8,7 +8,7 @@ import type {
   MediaLibraryFileModel,
   MediaLibraryFolderModel,
 } from "@chatbotx.io/database/types"
-import { uploader } from "@chatbotx.io/filesystem"
+import { uploader, uploadFileFromUrl } from "@chatbotx.io/filesystem"
 import { createId } from "@chatbotx.io/utils"
 import { BaseService } from "../base.service"
 import { ChatbotXException, notFoundException } from "../errors"
@@ -16,6 +16,10 @@ import { fileService } from "../file/service"
 import { logger } from "../logger"
 import { resolveTenantSettings } from "../platform/settings"
 import { getPublicFileUrl } from "../utils"
+import { resolveRenamedFileName } from "./file-name"
+
+const REMOTE_SOURCE_RE = /^https:\/\//i
+const MAX_SAVED_COPY_BYTES = 50 * 1024 * 1024
 
 type CreateFileInput = {
   workspaceId: string
@@ -168,6 +172,47 @@ class MediaLibraryService extends BaseService {
   }
 
   /**
+   * Saves a copy of a file that already exists (a chat attachment) into the
+   * Media Library. The library gets its own object under the workspace's
+   * media-library prefix, so deleting the library file can never remove the
+   * attachment a conversation still shows, and vice versa.
+   *
+   * `sourcePath` is either a storage key or, for attachments whose bytes were
+   * never downloaded, the channel's own https URL. It must come from a stored
+   * attachment row the caller has already scoped to this workspace — never
+   * from request input.
+   */
+  async saveCopy(input: {
+    workspaceId: string
+    sourcePath: string
+    mimeType: string
+    name: string
+    size: number
+  }): Promise<MediaLibraryFileWithUrl> {
+    const path = `public/space/${input.workspaceId}/media-library/${createId()}`
+    let size = input.size
+    if (REMOTE_SOURCE_RE.test(input.sourcePath)) {
+      const uploaded = await uploadFileFromUrl(
+        input.sourcePath,
+        path,
+        "public-read",
+        MAX_SAVED_COPY_BYTES,
+      )
+      size = uploaded.size || size
+    } else {
+      await uploader.copyObject(input.sourcePath, path)
+    }
+
+    return await this.createFile({
+      workspaceId: input.workspaceId,
+      name: input.name,
+      path,
+      mimeType: input.mimeType,
+      size,
+    })
+  }
+
+  /**
    * Mints a workspace-scoped storage key plus a presigned PUT URL (5 minutes)
    * for a Media Library upload. The key is derived here, never accepted from
    * the caller — `createFile` only validates the workspace prefix, so a
@@ -222,6 +267,30 @@ class MediaLibraryService extends BaseService {
     })
 
     return { ...file, url: getPublicFileUrl(file.path, storageUrl) }
+  }
+
+  /**
+   * Renames a file in the library (the stored object is untouched — only the
+   * display name changes). Returns the file with its new name.
+   */
+  async renameFile(input: {
+    workspaceId: string
+    fileId: string
+    name: string
+  }): Promise<MediaLibraryFileWithUrl> {
+    const file = await this.findFile(input)
+    const name = resolveRenamedFileName(file.name, input.name)
+    if (!name) {
+      throw new ChatbotXException("File name is required", "invalidName", 400)
+    }
+
+    await mediaLibraryFileRepository.rename({
+      id: input.fileId,
+      workspaceId: input.workspaceId,
+      name,
+    })
+
+    return { ...file, name }
   }
 
   async deleteFile(input: {

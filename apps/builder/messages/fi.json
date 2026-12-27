@@ -1144,7 +1144,8 @@
     },
     "inbox": {
       "label": "Saapuneet",
-      "placeholder": "Valitse saapuneet-kansio"
+      "placeholder": "Valitse saapuneet-kansio",
+      "all": "Kaikki postilaatikot"
     },
     "inboxTeam": {
       "label": "Saapuneet-kansion tiimi"
@@ -2154,6 +2155,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Liidin vaihe",
+      "updateFailed": "Liidin vaihetta ei voitu päivittää. Yritä uudelleen.",
+      "stages": {
+        "intake": "Vastaanotto",
+        "qualified": "Kvalifioitu",
+        "converted": "Konvertoitunut",
+        "lost": "Menetetty",
+        "notQualified": "Ei kvalifioitu"
+      },
+      "descriptions": {
+        "intake": "Uudet liidit tai sinuun äskettäin yhteyttä ottaneet.",
+        "qualified": "Liidit, jotka ovat erittäin kiinnostuneita tuotteistasi tai palveluistasi.",
+        "converted": "Liidit, jotka ovat tehneet sopimuksen tai ostoksen yrityksesi kanssa.",
+        "lost": "Liidit, jotka eivät ole nyt kiinnostuneita, mutta joihin kannattaa ehkä palata myöhemmin.",
+        "notQualified": "Liidit, jotka eivät sovi yrityksellesi."
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Lisää suosikkeihin",
     "removeFromFavourites": "Poista suosikeista",
     "deleteFile": "Poista tiedosto",
+    "renameFile": "Nimeä tiedosto uudelleen",
+    "fileName": "Tiedoston nimi",
+    "renameFileFailed": "Tiedoston nimeäminen epäonnistui. Yritä uudelleen.",
+    "play": "Toista",
+    "pause": "Tauko",
+    "playFailed": "Tiedostoa ei voitu toistaa.",
     "selectOnlyOneFile": "Voit valita vain 1 tiedoston",
     "confirmDeleteFiles": "{count, plural, =1 {Poistetaanko 1 tiedosto?} other {Poistetaanko # tiedostoa?}}",
     "confirmDeleteFilesDescription": "Nämä tiedostot poistetaan pysyvästi palvelimelta. Tätä toimintoa ei voi kumota.",
     "filesCount": "{count, plural, =0 {Ei tiedostoja} =1 {1 tiedosto} other {# tiedostoa}}",
     "openMediaLibrary": "Avaa mediakirjasto",
-    "uploadFailed": "Tiedoston {name} lataus epäonnistui"
+    "uploadFailed": "Tiedoston {name} lataus epäonnistui",
+    "saveToLibrary": "Tallenna mediakirjastoon",
+    "savedToLibrary": "Tallennettu mediakirjastoon",
+    "saveToLibraryFailed": "Tiedostoa ei voitu tallentaa. Yritä uudelleen."
   },
   "adsCampaign": {
     "title": "Mainokset",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Bottikentät"
+  },
+  "backup": {
+    "title": "Varmuuskopiointi ja palautus",
+    "description": "Varmuuskopioi tämän palvelimen tietokanta ja keskustelutiedostot tai palauta ne varmuuskopiosta. Varmuuskopiot säilytetään palvelimella kansiossa {directory}. Lataa kopio säilyttääksesi sen muualla.",
+    "database": {
+      "title": "Tietokanta",
+      "description": "Työtilat, yhteystiedot, keskustelut, viestit, asetukset ja kirjautumistiedot."
+    },
+    "files": {
+      "title": "Tiedostot",
+      "description": "Keskustelujen kuvat, äänet, videot ja asiakirjat sekä ladattu media."
+    },
+    "create": "Luo varmuuskopio",
+    "upload": "Lähetä varmuuskopio",
+    "empty": "Ei vielä varmuuskopioita.",
+    "running": {
+      "create": "Luodaan varmuuskopiota…",
+      "restore": "Palautetaan…"
+    },
+    "progress": "{done} / {total}",
+    "uploading": "Lähetetään… {percent}%",
+    "created": "Varmuuskopio luotu.",
+    "restored": "Palautus valmis.",
+    "deleted": "Varmuuskopio poistettu.",
+    "uploaded": "Varmuuskopio lähetetty.",
+    "restoreConfirmTitle": "Palautetaanko tästä varmuuskopiosta?",
+    "deleteConfirmTitle": "Poistetaanko tämä varmuuskopio?",
+    "restoreDatabaseWarning": "Tämä korvaa koko tietokannan sisällön tiedoston {name} sisällöllä. Kaikki varmuuskopion jälkeen lisätty menetetään, ja sinut voidaan kirjata ulos. Tätä ei voi kumota.",
+    "restoreFilesWarning": "Tämä palauttaa kaikki tiedoston {name} tiedostot tallennustilaan ja korvaa samassa polussa olevat tiedostot. Tiedostot, joita ei ole varmuuskopiossa, säilyvät.",
+    "deleteConfirm": "{name} poistetaan palvelimelta. Tätä ei voi kumota.",
+    "errors": {
+      "invalidFormat": "Tämä tiedosto ei ole kelvollinen varmuuskopio.",
+      "schemaMismatch": "Tämä varmuuskopio on tehty sovelluksen eri versiolla, joten sitä ei voi palauttaa tässä.",
+      "truncated": "Varmuuskopiotiedosto on puutteellinen tai vioittunut. Mitään ei muutettu.",
+      "unknownTable": "Varmuuskopiossa on tietoja, joita tämä sovellusversio ei tunnista. Mitään ei muutettu.",
+      "offsetMismatch": "Lähetys keskeytyi. Lähetä tiedosto uudelleen.",
+      "tooLarge": "Lähetys hylättiin, koska osa oli liian suuri.",
+      "wrongFileType": "Valitse tiedosto, jonka pääte on {extension}.",
+      "unknown": "Jokin meni vikaan. Yritä uudelleen."
+    }
   }
 }

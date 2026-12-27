@@ -1144,7 +1144,8 @@
     },
     "inbox": {
       "label": "Inbox",
-      "placeholder": "Vælg enn inbox"
+      "placeholder": "Vælg enn inbox",
+      "all": "Alle indbakker"
     },
     "inboxTeam": {
       "label": "Inbox Team"
@@ -2154,6 +2155,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Leadfase",
+      "updateFailed": "Leadfasen kunne ikke opdateres. Prøv igen.",
+      "stages": {
+        "intake": "Indtag",
+        "qualified": "Kvalificeret",
+        "converted": "Konverteret",
+        "lost": "Tabt",
+        "notQualified": "Ikke kvalificeret"
+      },
+      "descriptions": {
+        "intake": "Nye leads eller personer, der for nylig har kontaktet dig.",
+        "qualified": "Leads med stor interesse for dine produkter eller tjenester.",
+        "converted": "Leads, der har indgået en aftale eller købt hos din virksomhed.",
+        "lost": "Leads, der ikke er interesserede nu, men kan være værd at kontakte igen senere.",
+        "notQualified": "Leads, der ikke passer til din virksomhed."
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Føj til favoritter",
     "removeFromFavourites": "Fjern fra favoritter",
     "deleteFile": "Slet fil",
+    "renameFile": "Omdøb fil",
+    "fileName": "Filnavn",
+    "renameFileFailed": "Filen kunne ikke omdøbes. Prøv igen.",
+    "play": "Afspil",
+    "pause": "Pause",
+    "playFailed": "Filen kunne ikke afspilles.",
     "selectOnlyOneFile": "Du kan kun vælge 1 fil",
     "confirmDeleteFiles": "{count, plural, =1 {Slet 1 fil?} other {Slet # filer?}}",
     "confirmDeleteFilesDescription": "Disse filer slettes permanent fra serveren. Denne handling kan ikke fortrydes.",
     "filesCount": "{count, plural, =0 {Ingen filer} =1 {1 fil} other {# filer}}",
     "openMediaLibrary": "Åbn mediebibliotek",
-    "uploadFailed": "Kunne ikke uploade {name}"
+    "uploadFailed": "Kunne ikke uploade {name}",
+    "saveToLibrary": "Gem i mediebiblioteket",
+    "savedToLibrary": "Gemt i mediebiblioteket",
+    "saveToLibraryFailed": "Filen kunne ikke gemmes. Prøv igen."
   },
   "adsCampaign": {
     "title": "Annoncer",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Bot Felter"
+  },
+  "backup": {
+    "title": "Backup og gendannelse",
+    "description": "Tag backup af serverens database og chatfiler, eller gendan dem fra en backup. Backups gemmes på serveren i {directory}. Download en kopi for at opbevare den et andet sted.",
+    "database": {
+      "title": "Database",
+      "description": "Arbejdsområder, kontakter, samtaler, beskeder, indstillinger og logins."
+    },
+    "files": {
+      "title": "Filer",
+      "description": "Billeder, lyd, video og dokumenter fra chats samt uploadede medier."
+    },
+    "create": "Opret backup",
+    "upload": "Upload backup",
+    "empty": "Ingen backups endnu.",
+    "running": {
+      "create": "Opretter backup…",
+      "restore": "Gendanner…"
+    },
+    "progress": "{done} af {total}",
+    "uploading": "Uploader… {percent}%",
+    "created": "Backup oprettet.",
+    "restored": "Gendannelse fuldført.",
+    "deleted": "Backup slettet.",
+    "uploaded": "Backup uploadet.",
+    "restoreConfirmTitle": "Gendan fra denne backup?",
+    "deleteConfirmTitle": "Slet denne backup?",
+    "restoreDatabaseWarning": "Dette erstatter alt i databasen med indholdet af {name}. Alt, der er tilføjet efter backuppen, går tabt, og du kan blive logget ud. Dette kan ikke fortrydes.",
+    "restoreFilesWarning": "Dette lægger alle filer fra {name} tilbage i lageret og overskriver filer med samme sti. Filer, der ikke er i backuppen, bevares.",
+    "deleteConfirm": "{name} slettes fra serveren. Dette kan ikke fortrydes.",
+    "errors": {
+      "invalidFormat": "Denne fil er ikke en gyldig backup.",
+      "schemaMismatch": "Denne backup er lavet på en anden version af appen og kan ikke gendannes her.",
+      "truncated": "Backupfilen er ufuldstændig eller beskadiget. Intet blev ændret.",
+      "unknownTable": "Denne backup indeholder data, som denne version af appen ikke genkender. Intet blev ændret.",
+      "offsetMismatch": "Uploaden blev afbrudt. Upload filen igen.",
+      "tooLarge": "Uploaden blev afvist, fordi en del var for stor.",
+      "wrongFileType": "Vælg en fil, der ender på {extension}.",
+      "unknown": "Noget gik galt. Prøv igen."
+    }
   }
 }

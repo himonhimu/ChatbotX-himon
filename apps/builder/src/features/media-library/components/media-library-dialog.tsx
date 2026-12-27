@@ -28,6 +28,9 @@ import {
   HeartIcon,
   Loader,
   MoreVerticalIcon,
+  PauseIcon,
+  PencilIcon,
+  PlayIcon,
   PlusIcon,
   SearchIcon,
   TimerIcon,
@@ -40,6 +43,7 @@ import { useTranslations } from "next-intl"
 import { useAction } from "next-safe-action/hooks"
 import {
   type ComponentPropsWithoutRef,
+  type ReactNode,
   useCallback,
   useEffect,
   useRef,
@@ -52,6 +56,7 @@ import { deleteMediaLibraryFileAction } from "../actions/delete-file.action"
 import { deleteMediaLibraryFolderAction } from "../actions/delete-folder.action"
 import { moveMediaLibraryFilesAction } from "../actions/move-files.action"
 import { recordMediaLibraryFileAccessAction } from "../actions/record-access.action"
+import { renameMediaLibraryFileAction } from "../actions/rename-file.action"
 import { renameMediaLibraryFolderAction } from "../actions/rename-folder.action"
 import { toggleMediaLibraryFavouriteAction } from "../actions/toggle-favourite.action"
 import type { ListFilesResponse, ListFoldersResponse } from "../schema"
@@ -88,12 +93,16 @@ export type MediaLibraryDialogProps = Omit<
   onLoadMore?: () => void
   onFileCreated?: (file: MediaFile) => void
   onFileDeleted?: (fileId: string) => void
+  onFileRenamed?: (fileId: string, name: string) => void
   onFavouriteToggled?: (fileId: string, isFavourite: boolean) => void
   onFolderCreated?: (folder: MediaFolder) => void
   onFolderRenamed?: (folderId: string, name: string) => void
   onFolderDeleted?: (folderId: string) => void
   onFilesMoved?: (fileIds: string[], folderId: string | null) => void
   onOpenChange?: (open: boolean) => void
+  // Renders the library straight into the page (no modal, no Cancel/Select
+  // footer buttons) for the standalone Media Library screen.
+  inline?: boolean
 }
 
 function FileTypeIcon({ mimeType }: { mimeType: string }) {
@@ -106,13 +115,21 @@ function FileTypeIcon({ mimeType }: { mimeType: string }) {
   return <FileIcon className="size-10 text-muted-foreground" />
 }
 
+type FilePreviewProps = {
+  file: MediaFile
+  priority?: boolean
+  isPlaying?: boolean
+  onTogglePlay?: () => void
+  playLabel?: string
+}
+
 function FilePreview({
   file,
   priority = false,
-}: {
-  file: MediaFile
-  priority?: boolean
-}) {
+  isPlaying = false,
+  onTogglePlay,
+  playLabel,
+}: FilePreviewProps) {
   const isImage = file.mimeType.startsWith("image/")
 
   if (isImage) {
@@ -130,10 +147,95 @@ function FilePreview({
     )
   }
 
+  if (file.mimeType.startsWith("audio/") && onTogglePlay) {
+    const PlayStateIcon = isPlaying ? PauseIcon : PlayIcon
+    return (
+      <div className="flex h-[120px] w-full flex-col items-center justify-center gap-2 rounded-md bg-muted">
+        {/* biome-ignore lint/a11y/useKeyWithClickEvents: mouse-only secondary action, mirrors the codebase's existing pattern for nested actions inside a button */}
+        {/* biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer file-card <button> */}
+        <div
+          aria-label={playLabel}
+          className={cn(
+            "flex size-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-sm transition-transform hover:scale-105",
+            isPlaying && "ring-4 ring-primary/25",
+          )}
+          onClick={(e) => {
+            e.stopPropagation()
+            onTogglePlay()
+          }}
+          role="button"
+          tabIndex={0}
+          title={playLabel}
+        >
+          <PlayStateIcon className={cn("size-5", !isPlaying && "ms-0.5")} />
+        </div>
+        <Volume2Icon className="size-4 text-muted-foreground" />
+      </div>
+    )
+  }
+
   return (
     <div className="flex h-[120px] w-full items-center justify-center rounded-md bg-muted">
       <FileTypeIcon mimeType={file.mimeType} />
     </div>
+  )
+}
+
+type LibraryShellProps = {
+  inline: boolean
+  title: string
+  dialogProps: ComponentPropsWithoutRef<typeof Dialog>
+  children: ReactNode
+}
+
+// The library body is shared by the picker (a modal) and the standalone
+// Media Library screen (rendered in the page); only this frame differs.
+function LibraryShell({
+  inline,
+  title,
+  dialogProps,
+  children,
+}: LibraryShellProps) {
+  if (inline) {
+    return (
+      <section
+        aria-label={title}
+        className="flex min-h-0 flex-1 flex-col bg-background"
+      >
+        {children}
+      </section>
+    )
+  }
+
+  return (
+    <Dialog {...dialogProps}>
+      <DialogContent
+        className="flex h-[80vh] max-w-4xl flex-col gap-0 p-0 sm:max-w-4xl"
+        showCloseButton={false}
+      >
+        <DialogHeader className="sr-only">
+          <DialogTitle>{title}</DialogTitle>
+        </DialogHeader>
+        {children}
+      </DialogContent>
+    </Dialog>
+  )
+}
+
+function LibraryFooter({
+  inline,
+  children,
+}: {
+  inline: boolean
+  children: ReactNode
+}) {
+  if (inline) {
+    return <div className="border-t px-6 py-3">{children}</div>
+  }
+  return (
+    <DialogFooter className="mx-0 mb-0 border-t px-6 py-3">
+      {children}
+    </DialogFooter>
   )
 }
 
@@ -154,15 +256,19 @@ export function MediaLibraryDialog({
   onLoadMore,
   onFileCreated,
   onFileDeleted,
+  onFileRenamed,
   onFavouriteToggled,
   onFolderCreated,
   onFolderRenamed,
   onFolderDeleted,
   onFilesMoved,
-  open,
+  open: openProp,
   onOpenChange,
+  inline = false,
   ...props
 }: MediaLibraryDialogProps) {
+  // An inline library is always on screen, so it behaves as permanently open.
+  const open = inline || openProp
   const t = useTranslations("mediaLibrary")
   const tActions = useTranslations("actions")
   const fileGridScrollRootRef = useRef<HTMLDivElement>(null)
@@ -171,6 +277,10 @@ export function MediaLibraryDialog({
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false)
   const [newFolderMode, setNewFolderMode] = useState(false)
   const [newFolderName, setNewFolderName] = useState("")
+  const [renamingFile, setRenamingFile] = useState<MediaFile | null>(null)
+  const [renameFileName, setRenameFileName] = useState("")
+  const [playingFileId, setPlayingFileId] = useState<string | null>(null)
+  const audioRef = useRef<HTMLAudioElement | null>(null)
   const [renamingFolderId, setRenamingFolderId] = useState<string | null>(null)
   const [renameFolderName, setRenameFolderName] = useState("")
   const [deleteFolderId, setDeleteFolderId] = useState<string | null>(null)
@@ -249,6 +359,59 @@ export function MediaLibraryDialog({
       onError: () => toast.error(tActions("delete")),
     },
   )
+
+  const { execute: executeRenameFile, isPending: isRenamingFile } = useAction(
+    renameMediaLibraryFileAction.bind(null, workspaceId),
+    {
+      onSuccess: ({ data }) => {
+        if (data) {
+          onFileRenamed?.(data.id, data.name)
+        }
+        setRenamingFile(null)
+      },
+      onError: () => toast.error(t("renameFileFailed")),
+    },
+  )
+
+  const handleRenameFile = () => {
+    const name = renameFileName.trim()
+    if (!(renamingFile && name) || isRenamingFile) {
+      return
+    }
+    if (name === renamingFile.name) {
+      setRenamingFile(null)
+      return
+    }
+    executeRenameFile({ fileId: renamingFile.id, name })
+  }
+
+  const stopPlayback = useCallback(() => {
+    audioRef.current?.pause()
+    audioRef.current = null
+    setPlayingFileId(null)
+  }, [])
+
+  const handleTogglePlay = (file: MediaFile) => {
+    if (playingFileId === file.id) {
+      stopPlayback()
+      return
+    }
+    audioRef.current?.pause()
+    const audio = new Audio(file.url)
+    audio.addEventListener("ended", () => {
+      if (audioRef.current === audio) {
+        stopPlayback()
+      }
+    })
+    audioRef.current = audio
+    setPlayingFileId(file.id)
+    audio.play().catch(() => {
+      if (audioRef.current === audio) {
+        stopPlayback()
+        toast.error(t("playFailed"))
+      }
+    })
+  }
 
   const { execute: executeToggleFavourite } = useAction(
     toggleMediaLibraryFavouriteAction.bind(null, workspaceId),
@@ -378,8 +541,12 @@ export function MediaLibraryDialog({
     if (!open) {
       setSelectedFileIds(new Set())
       setBulkSelectMode(false)
+      stopPlayback()
     }
-  }, [open])
+  }, [open, stopPlayback])
+
+  // Never leave a voice clip playing after the library goes away.
+  useEffect(() => stopPlayback, [stopPlayback])
 
   useEffect(() => {
     if (!open) {
@@ -410,409 +577,429 @@ export function MediaLibraryDialog({
 
   return (
     <>
-      <Dialog onOpenChange={onOpenChange} open={open} {...props}>
-        <DialogContent
-          className="flex h-[80vh] max-w-4xl flex-col gap-0 p-0 sm:max-w-4xl"
-          showCloseButton={false}
-        >
-          <DialogHeader className="sr-only">
-            <DialogTitle>{t("title")}</DialogTitle>
-          </DialogHeader>
+      <LibraryShell
+        dialogProps={{ ...props, onOpenChange, open }}
+        inline={inline}
+        title={t("title")}
+      >
+        <div className="flex flex-1 overflow-hidden">
+          {/* Sidebar */}
+          {!sidebarCollapsed && (
+            <div className="flex w-[280px] flex-shrink-0 flex-col border-r bg-background">
+              <div className="flex flex-col gap-1 p-3">
+                {/* Recent */}
+                <Button
+                  className={cn(
+                    "justify-start gap-2 font-medium",
+                    activeSection === "recent"
+                      ? "bg-primary text-primary-foreground hover:bg-primary"
+                      : "hover:bg-accent",
+                  )}
+                  onClick={() => handleSectionChange("recent")}
+                  type="button"
+                  variant="ghost"
+                >
+                  <TimerIcon className="size-4" />
+                  {t("recent")}
+                </Button>
 
-          <div className="flex flex-1 overflow-hidden">
-            {/* Sidebar */}
-            {!sidebarCollapsed && (
-              <div className="flex w-[280px] flex-shrink-0 flex-col border-r bg-background">
-                <div className="flex flex-col gap-1 p-3">
-                  {/* Recent */}
-                  <Button
-                    className={cn(
-                      "justify-start gap-2 font-medium",
-                      activeSection === "recent"
-                        ? "bg-primary text-primary-foreground hover:bg-primary"
-                        : "hover:bg-accent",
-                    )}
-                    onClick={() => handleSectionChange("recent")}
-                    type="button"
-                    variant="ghost"
-                  >
-                    <TimerIcon className="size-4" />
-                    {t("recent")}
-                  </Button>
+                {/* Favourite */}
+                <Button
+                  className={cn(
+                    "justify-start gap-2 font-medium",
+                    activeSection === "favourite"
+                      ? "bg-primary text-primary-foreground hover:bg-primary"
+                      : "hover:bg-accent",
+                  )}
+                  onClick={() => handleSectionChange("favourite")}
+                  type="button"
+                  variant="ghost"
+                >
+                  <HeartIcon className="size-4" />
+                  {t("favourite")}
+                </Button>
+              </div>
 
-                  {/* Favourite */}
-                  <Button
-                    className={cn(
-                      "justify-start gap-2 font-medium",
-                      activeSection === "favourite"
-                        ? "bg-primary text-primary-foreground hover:bg-primary"
-                        : "hover:bg-accent",
-                    )}
-                    onClick={() => handleSectionChange("favourite")}
-                    type="button"
-                    variant="ghost"
-                  >
-                    <HeartIcon className="size-4" />
-                    {t("favourite")}
-                  </Button>
-                </div>
+              <div className="mx-3 border-t" />
 
-                <div className="mx-3 border-t" />
-
-                {/* Folders */}
-                <ScrollArea className="flex-1 p-3">
-                  <div className="flex flex-col gap-1">
-                    {folders.map((folder) =>
-                      renamingFolderId === folder.id ? (
-                        <div
-                          className="flex items-center gap-1 px-1"
-                          key={folder.id}
-                        >
-                          <Input
-                            autoFocus
-                            className="h-8 flex-1 text-sm"
-                            onBlur={() => {
-                              if (renameFolderName.trim()) {
-                                handleRenameFolder(folder.id)
-                              } else {
-                                setRenamingFolderId(null)
-                              }
-                            }}
-                            onChange={(e) =>
-                              setRenameFolderName(e.target.value)
-                            }
-                            onKeyDown={(e) => {
-                              if (e.key === "Enter") {
-                                handleRenameFolder(folder.id)
-                              }
-                              if (e.key === "Escape") {
-                                setRenamingFolderId(null)
-                              }
-                            }}
-                            value={renameFolderName}
-                          />
-                        </div>
-                      ) : (
-                        <Button
-                          className={cn(
-                            "group h-auto w-full justify-start gap-2 px-3 py-2 text-left font-medium hover:text-inherit",
-                            typeof activeSection === "object" &&
-                              activeSection.folderId === folder.id
-                              ? "bg-primary text-primary-foreground hover:bg-primary"
-                              : "hover:bg-accent",
-                          )}
-                          key={folder.id}
-                          onClick={() =>
-                            handleSectionChange({ folderId: folder.id })
-                          }
-                          type="button"
-                          variant="ghost"
-                        >
-                          <FolderIcon className="size-4 shrink-0" />
-                          <span className="flex-1 truncate">{folder.name}</span>
-                          <span
-                            className={cn(
-                              "rounded-full px-1.5 py-0.5 text-xs",
-                              typeof activeSection === "object" &&
-                                activeSection.folderId === folder.id
-                                ? "bg-primary-foreground/20 text-primary-foreground"
-                                : "bg-muted text-muted-foreground",
-                            )}
-                          >
-                            {folder.fileCount}
-                          </span>
-
-                          <DropdownMenu>
-                            <DropdownMenuTrigger
-                              nativeButton={false}
-                              render={
-                                // biome-ignore lint/a11y/useKeyWithClickEvents: nativeButton={false} lets base-ui attach keyboard handling
-                                // biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer folder-row <button>
-                                <div
-                                  className={cn(
-                                    buttonVariants({
-                                      variant: "ghost",
-                                      size: "icon",
-                                    }),
-                                    "size-auto shrink-0 rounded p-0.5 opacity-0 group-hover:opacity-100",
-                                  )}
-                                  onClick={(e) => e.stopPropagation()}
-                                  role="button"
-                                  tabIndex={0}
-                                >
-                                  <MoreVerticalIcon className="size-3.5" />
-                                </div>
-                              }
-                            />
-                            <DropdownMenuContent align="end">
-                              <DropdownMenuItem
-                                onClick={() => {
-                                  setRenamingFolderId(folder.id)
-                                  setRenameFolderName(folder.name)
-                                }}
-                              >
-                                {tActions("rename")}
-                              </DropdownMenuItem>
-                              <DropdownMenuItem
-                                className="text-destructive"
-                                onClick={() => setDeleteFolderId(folder.id)}
-                              >
-                                {t("deleteFolder")}
-                              </DropdownMenuItem>
-                            </DropdownMenuContent>
-                          </DropdownMenu>
-                        </Button>
-                      ),
-                    )}
-
-                    {/* New folder input */}
-                    {newFolderMode ? (
-                      <div className="flex items-center gap-1 px-1">
+              {/* Folders */}
+              <ScrollArea className="flex-1 p-3">
+                <div className="flex flex-col gap-1">
+                  {folders.map((folder) =>
+                    renamingFolderId === folder.id ? (
+                      <div
+                        className="flex items-center gap-1 px-1"
+                        key={folder.id}
+                      >
                         <Input
                           autoFocus
                           className="h-8 flex-1 text-sm"
                           onBlur={() => {
-                            if (newFolderName.trim()) {
-                              handleCreateFolder()
+                            if (renameFolderName.trim()) {
+                              handleRenameFolder(folder.id)
                             } else {
-                              setNewFolderMode(false)
+                              setRenamingFolderId(null)
                             }
                           }}
-                          onChange={(e) => setNewFolderName(e.target.value)}
+                          onChange={(e) => setRenameFolderName(e.target.value)}
                           onKeyDown={(e) => {
                             if (e.key === "Enter") {
-                              handleCreateFolder()
+                              handleRenameFolder(folder.id)
                             }
                             if (e.key === "Escape") {
-                              setNewFolderMode(false)
-                              setNewFolderName("")
+                              setRenamingFolderId(null)
                             }
                           }}
-                          placeholder={t("folderNamePlaceholder")}
-                          value={newFolderName}
+                          value={renameFolderName}
                         />
                       </div>
                     ) : (
                       <Button
-                        className="justify-start gap-2 border border-primary border-dashed text-primary hover:bg-primary/5 hover:text-primary"
-                        onClick={() => setNewFolderMode(true)}
+                        className={cn(
+                          "group h-auto w-full justify-start gap-2 px-3 py-2 text-left font-medium hover:text-inherit",
+                          typeof activeSection === "object" &&
+                            activeSection.folderId === folder.id
+                            ? "bg-primary text-primary-foreground hover:bg-primary"
+                            : "hover:bg-accent",
+                        )}
+                        key={folder.id}
+                        onClick={() =>
+                          handleSectionChange({ folderId: folder.id })
+                        }
                         type="button"
                         variant="ghost"
                       >
-                        <PlusIcon className="size-4" />
-                        {t("newFolder")}
-                      </Button>
-                    )}
-                  </div>
-                </ScrollArea>
-              </div>
-            )}
+                        <FolderIcon className="size-4 shrink-0" />
+                        <span className="flex-1 truncate">{folder.name}</span>
+                        <span
+                          className={cn(
+                            "rounded-full px-1.5 py-0.5 text-xs",
+                            typeof activeSection === "object" &&
+                              activeSection.folderId === folder.id
+                              ? "bg-primary-foreground/20 text-primary-foreground"
+                              : "bg-muted text-muted-foreground",
+                          )}
+                        >
+                          {folder.fileCount}
+                        </span>
 
-            {/* Collapse toggle */}
-            <div className="relative">
-              <Button
-                className="absolute top-1/2 left-0 z-10 size-6 -translate-x-1/2 -translate-y-1/2 rounded-full border bg-background shadow-sm"
-                onClick={() => setSidebarCollapsed((c) => !c)}
-                size="icon"
-                type="button"
-                variant="ghost"
-              >
-                <ChevronLeftIcon
-                  className={cn(
-                    "size-3 transition-transform",
-                    sidebarCollapsed && "rotate-180",
-                  )}
-                />
-              </Button>
-            </div>
-
-            {/* Main content */}
-            <div className="flex flex-1 flex-col overflow-hidden">
-              {/* Search */}
-              <div className="flex items-center gap-2 p-4 pb-2">
-                <div className="relative flex-1">
-                  <SearchIcon className="absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
-                  <Input
-                    className="rounded-full pl-9"
-                    onChange={(e) => onSearch?.(e.target.value)}
-                    placeholder={t("searchPlaceholder")}
-                    value={searchQuery}
-                  />
-                </div>
-
-                {selectedFileIds.size > 0 && (
-                  <div className="flex items-center gap-2">
-                    <Button
-                      onClick={handleToggleBulkSelect}
-                      type="button"
-                      variant="outline"
-                    >
-                      {bulkSelectMode ? tActions("cancel") : t("bulkSelect")}
-                    </Button>
-
-                    <DropdownMenu>
-                      <DropdownMenuTrigger
-                        render={
-                          <Button type="button" variant="default">
-                            {tActions("move")}
-                          </Button>
-                        }
-                      />
-                      <DropdownMenuContent align="end">
-                        {folders
-                          .filter((folder) => folder.id !== activeFolderId)
-                          .map((folder) => (
+                        <DropdownMenu>
+                          <DropdownMenuTrigger
+                            nativeButton={false}
+                            render={
+                              // biome-ignore lint/a11y/useKeyWithClickEvents: nativeButton={false} lets base-ui attach keyboard handling
+                              // biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer folder-row <button>
+                              <div
+                                className={cn(
+                                  buttonVariants({
+                                    variant: "ghost",
+                                    size: "icon",
+                                  }),
+                                  "size-auto shrink-0 rounded p-0.5 opacity-0 group-hover:opacity-100",
+                                )}
+                                onClick={(e) => e.stopPropagation()}
+                                role="button"
+                                tabIndex={0}
+                              >
+                                <MoreVerticalIcon className="size-3.5" />
+                              </div>
+                            }
+                          />
+                          <DropdownMenuContent align="end">
                             <DropdownMenuItem
-                              key={folder.id}
-                              onClick={() => handleMoveSelected(folder.id)}
+                              onClick={() => {
+                                setRenamingFolderId(folder.id)
+                                setRenameFolderName(folder.name)
+                              }}
                             >
-                              {folder.name}
+                              {tActions("rename")}
                             </DropdownMenuItem>
-                          ))}
-                      </DropdownMenuContent>
-                    </DropdownMenu>
+                            <DropdownMenuItem
+                              className="text-destructive"
+                              onClick={() => setDeleteFolderId(folder.id)}
+                            >
+                              {t("deleteFolder")}
+                            </DropdownMenuItem>
+                          </DropdownMenuContent>
+                        </DropdownMenu>
+                      </Button>
+                    ),
+                  )}
 
-                    <Button
-                      onClick={() => setBulkDeleteConfirmOpen(true)}
-                      type="button"
-                      variant="destructive"
-                    >
-                      {tActions("delete")}
-                    </Button>
-                  </div>
-                )}
-              </div>
-
-              {/* File grid */}
-              <div
-                className="flex-1 overflow-hidden"
-                ref={fileGridScrollRootRef}
-              >
-                <ScrollArea className="h-full p-4">
-                  {files.length === 0 ? (
-                    <div className="flex h-full items-center justify-center text-muted-foreground text-sm">
-                      {t("noFiles")}
+                  {/* New folder input */}
+                  {newFolderMode ? (
+                    <div className="flex items-center gap-1 px-1">
+                      <Input
+                        autoFocus
+                        className="h-8 flex-1 text-sm"
+                        onBlur={() => {
+                          if (newFolderName.trim()) {
+                            handleCreateFolder()
+                          } else {
+                            setNewFolderMode(false)
+                          }
+                        }}
+                        onChange={(e) => setNewFolderName(e.target.value)}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter") {
+                            handleCreateFolder()
+                          }
+                          if (e.key === "Escape") {
+                            setNewFolderMode(false)
+                            setNewFolderName("")
+                          }
+                        }}
+                        placeholder={t("folderNamePlaceholder")}
+                        value={newFolderName}
+                      />
                     </div>
                   ) : (
-                    <div className="grid grid-cols-3 gap-3">
-                      {files.map((file, index) => (
-                        <Button
-                          className={cn(
-                            "group relative h-auto w-full flex-col items-stretch justify-start gap-0 rounded-lg border-2 p-2 text-left hover:border-primary hover:bg-transparent dark:hover:bg-transparent",
-                            selectedFileIds.has(file.id)
-                              ? "border-primary bg-primary/5"
-                              : "border-transparent",
-                          )}
-                          key={file.id}
-                          onClick={() => handleSelectFile(file)}
-                          type="button"
-                          variant="ghost"
-                        >
-                          <FilePreview file={file} priority={index === 0} />
-                          <p className="mt-1 truncate text-muted-foreground text-xs">
-                            {file.name}
-                          </p>
-
-                          {/* File actions */}
-                          <div className="absolute top-1 right-1 hidden gap-1 group-hover:flex">
-                            {/* biome-ignore lint/a11y/useKeyWithClickEvents: mouse-only secondary action, mirrors the codebase's existing pattern for nested actions inside a button */}
-                            {/* biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer file-card <button> */}
-                            <div
-                              className={cn(
-                                buttonVariants({
-                                  variant: "ghost",
-                                  size: "icon",
-                                }),
-                                "size-auto rounded bg-background/80 p-1 shadow-sm",
-                              )}
-                              onClick={(e) => {
-                                e.stopPropagation()
-                                executeToggleFavourite(file.id)
-                                onFavouriteToggled?.(file.id, !file.isFavourite)
-                              }}
-                              role="button"
-                              tabIndex={0}
-                              title={
-                                file.isFavourite
-                                  ? t("removeFromFavourites")
-                                  : t("addToFavourites")
-                              }
-                            >
-                              <HeartIcon
-                                className={cn(
-                                  "size-3",
-                                  file.isFavourite &&
-                                    "fill-red-500 text-red-500",
-                                )}
-                              />
-                            </div>
-                            {/* biome-ignore lint/a11y/useKeyWithClickEvents: mouse-only secondary action, mirrors the codebase's existing pattern for nested actions inside a button */}
-                            {/* biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer file-card <button> */}
-                            <div
-                              className={cn(
-                                buttonVariants({
-                                  variant: "ghost",
-                                  size: "icon",
-                                }),
-                                "size-auto rounded bg-background/80 p-1 shadow-sm",
-                              )}
-                              onClick={(e) => {
-                                e.stopPropagation()
-                                setDeleteFileId(file.id)
-                              }}
-                              role="button"
-                              tabIndex={0}
-                              title={t("deleteFile")}
-                            >
-                              <Trash2Icon className="size-3 text-destructive" />
-                            </div>
-                          </div>
-                        </Button>
-                      ))}
-                    </div>
+                    <Button
+                      className="justify-start gap-2 border border-primary border-dashed text-primary hover:bg-primary/5 hover:text-primary"
+                      onClick={() => setNewFolderMode(true)}
+                      type="button"
+                      variant="ghost"
+                    >
+                      <PlusIcon className="size-4" />
+                      {t("newFolder")}
+                    </Button>
                   )}
-                  {isLoadingMoreFiles && (
-                    <div className="flex items-center justify-center py-4">
-                      <Loader
-                        aria-hidden="true"
-                        className="size-4 animate-spin text-muted-foreground"
-                      />
-                    </div>
-                  )}
-                </ScrollArea>
-              </div>
+                </div>
+              </ScrollArea>
             </div>
+          )}
+
+          {/* Collapse toggle */}
+          <div className="relative">
+            <Button
+              className="absolute top-1/2 left-0 z-10 size-6 -translate-x-1/2 -translate-y-1/2 rounded-full border bg-background shadow-sm"
+              onClick={() => setSidebarCollapsed((c) => !c)}
+              size="icon"
+              type="button"
+              variant="ghost"
+            >
+              <ChevronLeftIcon
+                className={cn(
+                  "size-3 transition-transform",
+                  sidebarCollapsed && "rotate-180",
+                )}
+              />
+            </Button>
           </div>
 
-          {/* Footer */}
-          <DialogFooter className="mx-0 mb-0 border-t px-6 py-3">
-            <div className="flex w-full items-center justify-between">
-              <DirectUploadButton
-                accept="image/png,image/jpeg,image/gif,video/mp4,audio/*,application/*"
-                label={t("upload")}
-                maxSize={52_428_800} // 50MB
-                multiple
-                onUploadError={(error, file) => {
-                  toast.error(t("uploadFailed", { name: file.name }), {
-                    description: error.message,
-                  })
-                }}
-                onUploadSuccess={async (filePath, file, publicUrl) => {
-                  const mimeType = getMimeTypeFromFile(file)
-                  const result = await executeCreateFile({
-                    folderId: activeFolderId,
-                    name: file.name,
-                    path: filePath,
-                    mimeType,
-                    size: file.size,
-                  })
-                  if (result?.data) {
-                    onFileCreated?.({ ...result.data, url: publicUrl })
-                  }
-                }}
-                uploadPath={`${uploadPath ?? `public/space/${workspaceId}/media-library`}${activeFolderId ? `/${activeFolderId}` : ""}`}
-                workspaceId={workspaceId}
-              />
+          {/* Main content */}
+          <div className="flex flex-1 flex-col overflow-hidden">
+            {/* Search */}
+            <div className="flex items-center gap-2 p-4 pb-2">
+              <div className="relative flex-1">
+                <SearchIcon className="absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
+                <Input
+                  className="rounded-full pl-9"
+                  onChange={(e) => onSearch?.(e.target.value)}
+                  placeholder={t("searchPlaceholder")}
+                  value={searchQuery}
+                />
+              </div>
+
+              {selectedFileIds.size > 0 && (
+                <div className="flex items-center gap-2">
+                  <Button
+                    onClick={handleToggleBulkSelect}
+                    type="button"
+                    variant="outline"
+                  >
+                    {bulkSelectMode ? tActions("cancel") : t("bulkSelect")}
+                  </Button>
+
+                  <DropdownMenu>
+                    <DropdownMenuTrigger
+                      render={
+                        <Button type="button" variant="default">
+                          {tActions("move")}
+                        </Button>
+                      }
+                    />
+                    <DropdownMenuContent align="end">
+                      {folders
+                        .filter((folder) => folder.id !== activeFolderId)
+                        .map((folder) => (
+                          <DropdownMenuItem
+                            key={folder.id}
+                            onClick={() => handleMoveSelected(folder.id)}
+                          >
+                            {folder.name}
+                          </DropdownMenuItem>
+                        ))}
+                    </DropdownMenuContent>
+                  </DropdownMenu>
+
+                  <Button
+                    onClick={() => setBulkDeleteConfirmOpen(true)}
+                    type="button"
+                    variant="destructive"
+                  >
+                    {tActions("delete")}
+                  </Button>
+                </div>
+              )}
+            </div>
+
+            {/* File grid */}
+            <div className="flex-1 overflow-hidden" ref={fileGridScrollRootRef}>
+              <ScrollArea className="h-full p-4">
+                {files.length === 0 ? (
+                  <div className="flex h-full items-center justify-center text-muted-foreground text-sm">
+                    {t("noFiles")}
+                  </div>
+                ) : (
+                  <div className="grid grid-cols-3 gap-3">
+                    {files.map((file, index) => (
+                      <Button
+                        className={cn(
+                          "group relative h-auto w-full flex-col items-stretch justify-start gap-0 rounded-lg border-2 p-2 text-left hover:border-primary hover:bg-transparent dark:hover:bg-transparent",
+                          selectedFileIds.has(file.id)
+                            ? "border-primary bg-primary/5"
+                            : "border-transparent",
+                        )}
+                        key={file.id}
+                        onClick={() => handleSelectFile(file)}
+                        type="button"
+                        variant="ghost"
+                      >
+                        <FilePreview
+                          file={file}
+                          isPlaying={playingFileId === file.id}
+                          onTogglePlay={() => handleTogglePlay(file)}
+                          playLabel={
+                            playingFileId === file.id ? t("pause") : t("play")
+                          }
+                          priority={index === 0}
+                        />
+                        <p className="mt-1 truncate text-muted-foreground text-xs">
+                          {file.name}
+                        </p>
+
+                        {/* File actions */}
+                        <div className="absolute top-1 right-1 hidden gap-1 group-hover:flex">
+                          {/* biome-ignore lint/a11y/useKeyWithClickEvents: mouse-only secondary action, mirrors the codebase's existing pattern for nested actions inside a button */}
+                          {/* biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer file-card <button> */}
+                          <div
+                            className={cn(
+                              buttonVariants({
+                                variant: "ghost",
+                                size: "icon",
+                              }),
+                              "size-auto rounded bg-background/80 p-1 shadow-sm",
+                            )}
+                            onClick={(e) => {
+                              e.stopPropagation()
+                              executeToggleFavourite(file.id)
+                              onFavouriteToggled?.(file.id, !file.isFavourite)
+                            }}
+                            role="button"
+                            tabIndex={0}
+                            title={
+                              file.isFavourite
+                                ? t("removeFromFavourites")
+                                : t("addToFavourites")
+                            }
+                          >
+                            <HeartIcon
+                              className={cn(
+                                "size-3",
+                                file.isFavourite && "fill-red-500 text-red-500",
+                              )}
+                            />
+                          </div>
+                          {/* biome-ignore lint/a11y/useKeyWithClickEvents: mouse-only secondary action, mirrors the codebase's existing pattern for nested actions inside a button */}
+                          {/* biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer file-card <button> */}
+                          <div
+                            className={cn(
+                              buttonVariants({
+                                variant: "ghost",
+                                size: "icon",
+                              }),
+                              "size-auto rounded bg-background/80 p-1 shadow-sm",
+                            )}
+                            onClick={(e) => {
+                              e.stopPropagation()
+                              setRenamingFile(file)
+                              setRenameFileName(file.name)
+                            }}
+                            role="button"
+                            tabIndex={0}
+                            title={t("renameFile")}
+                          >
+                            <PencilIcon className="size-3" />
+                          </div>
+                          {/* biome-ignore lint/a11y/useKeyWithClickEvents: mouse-only secondary action, mirrors the codebase's existing pattern for nested actions inside a button */}
+                          {/* biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer file-card <button> */}
+                          <div
+                            className={cn(
+                              buttonVariants({
+                                variant: "ghost",
+                                size: "icon",
+                              }),
+                              "size-auto rounded bg-background/80 p-1 shadow-sm",
+                            )}
+                            onClick={(e) => {
+                              e.stopPropagation()
+                              setDeleteFileId(file.id)
+                            }}
+                            role="button"
+                            tabIndex={0}
+                            title={t("deleteFile")}
+                          >
+                            <Trash2Icon className="size-3 text-destructive" />
+                          </div>
+                        </div>
+                      </Button>
+                    ))}
+                  </div>
+                )}
+                {isLoadingMoreFiles && (
+                  <div className="flex items-center justify-center py-4">
+                    <Loader
+                      aria-hidden="true"
+                      className="size-4 animate-spin text-muted-foreground"
+                    />
+                  </div>
+                )}
+              </ScrollArea>
+            </div>
+          </div>
+        </div>
+
+        {/* Footer */}
+        <LibraryFooter inline={inline}>
+          <div className="flex w-full items-center justify-between">
+            <DirectUploadButton
+              accept="image/png,image/jpeg,image/gif,video/mp4,audio/*,application/*"
+              label={t("upload")}
+              maxSize={52_428_800} // 50MB
+              multiple
+              onUploadError={(error, file) => {
+                toast.error(t("uploadFailed", { name: file.name }), {
+                  description: error.message,
+                })
+              }}
+              onUploadSuccess={async (filePath, file, publicUrl) => {
+                const mimeType = getMimeTypeFromFile(file)
+                const result = await executeCreateFile({
+                  folderId: activeFolderId,
+                  name: file.name,
+                  path: filePath,
+                  mimeType,
+                  size: file.size,
+                })
+                if (result?.data) {
+                  onFileCreated?.({ ...result.data, url: publicUrl })
+                }
+              }}
+              uploadPath={`${uploadPath ?? `public/space/${workspaceId}/media-library`}${activeFolderId ? `/${activeFolderId}` : ""}`}
+              workspaceId={workspaceId}
+            />
+            {!inline && (
               <div className="flex items-center gap-2">
                 <Button
                   onClick={() => onOpenChange?.(false)}
@@ -823,10 +1010,10 @@ export function MediaLibraryDialog({
                 </Button>
                 <Button onClick={handleSelect}>{t("select")}</Button>
               </div>
-            </div>
-          </DialogFooter>
-        </DialogContent>
-      </Dialog>
+            )}
+          </div>
+        </LibraryFooter>
+      </LibraryShell>
 
       {/* Delete folder confirm */}
       <Dialog
@@ -869,6 +1056,60 @@ export function MediaLibraryDialog({
                 />
               )}
               {tActions("delete")}
+            </Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
+
+      {/* Rename file */}
+      <Dialog
+        onOpenChange={(open) => !open && setRenamingFile(null)}
+        open={!!renamingFile}
+      >
+        <DialogContent className="max-w-md">
+          <DialogHeader>
+            <DialogTitle>{t("renameFile")}</DialogTitle>
+          </DialogHeader>
+
+          <Input
+            aria-label={t("fileName")}
+            autoFocus
+            maxLength={255}
+            onChange={(e) => setRenameFileName(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter") {
+                e.preventDefault()
+                handleRenameFile()
+              }
+            }}
+            placeholder={t("fileName")}
+            value={renameFileName}
+          />
+
+          <DialogFooter className="gap-2 sm:space-x-0">
+            <DialogClose
+              render={
+                <Button
+                  onClick={() => setRenamingFile(null)}
+                  size="sm"
+                  variant="ghost"
+                >
+                  {tActions("cancel")}
+                </Button>
+              }
+            />
+            <Button
+              disabled={isRenamingFile || !renameFileName.trim()}
+              onClick={handleRenameFile}
+              size="sm"
+            >
+              {isRenamingFile && (
+                <Loader
+                  aria-hidden="true"
+                  className="me-2 size-4 animate-spin"
+                />
+              )}
+              {tActions("save")}
             </Button>
           </DialogFooter>
         </DialogContent>

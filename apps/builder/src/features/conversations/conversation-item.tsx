@@ -2,6 +2,10 @@
 
 import type { ChannelType } from "@chatbotx.io/database/partials"
 import {
+  DEFAULT_LEAD_STAGE,
+  resolveLeadStage,
+} from "@chatbotx.io/database/partials"
+import {
   Avatar,
   AvatarFallback,
   AvatarImage,
@@ -30,6 +34,7 @@ import { useChatStore } from "../chat/store/chat-store-provider"
 import { useAvatarUrl } from "../contacts/utils"
 import { InboxIcon } from "../inboxes/components/inbox-icon"
 import { readConversationAction } from "./actions/read-conversation.action"
+import { LeadStageBadge } from "./components/lead-stage-select"
 import { resolveLastMessagePreview } from "./queries/resolve-last-message-preview"
 import type { ListConversationItemResource } from "./schema/resource"
 import { adBadgeLabelKey, selectAdBadge } from "./utils/ad-badge"
@@ -202,6 +207,7 @@ export default function ConversationItem({
   // realtime (a brand-new inbound message) can carry contactInboxes without
   // the joined inbox — read it defensively, since this runs on every render.
   const inboxLabels = selectInboxLabels(conversation.contactInboxes)
+  const leadStage = resolveLeadStage(conversation.additionalAttributes)
   const inboxNames = inboxLabels.map((label) => label.name).join(", ")
 
   const contactAvatar = useMemo(
@@ -324,6 +330,12 @@ export default function ConversationItem({
           </div>
           <div className="flex items-center justify-between gap-1 text-xs">
             <span className="flex min-w-0 items-center gap-1">
+              {leadStage !== DEFAULT_LEAD_STAGE && (
+                <LeadStageBadge
+                  className="px-1.5 py-0 text-[10px] leading-4"
+                  stage={leadStage}
+                />
+              )}
               {adBadge && (
                 <AdBadgePill
                   adTitle={adBadge.adTitle}

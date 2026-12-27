@@ -2089,7 +2089,8 @@
     },
     "inbox": {
       "label": "收件匣",
-      "placeholder": "选择收件匣"
+      "placeholder": "选择收件匣",
+      "all": "所有收件箱"
     },
     "inboxLink": {
       "label": "收件匣链接"
@@ -3051,6 +3052,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "潜在客户阶段",
+      "updateFailed": "无法更新潜在客户阶段，请重试。",
+      "stages": {
+        "intake": "新线索",
+        "qualified": "已确认意向",
+        "converted": "已转化",
+        "lost": "已流失",
+        "notQualified": "不符合条件"
+      },
+      "descriptions": {
+        "intake": "新的潜在客户或最近联系过您的人。",
+        "qualified": "对您的产品或服务有浓厚兴趣的潜在客户。",
+        "converted": "已与您的业务达成协议或完成交易的潜在客户。",
+        "lost": "目前不感兴趣，但日后可能值得再次联系的潜在客户。",
+        "notQualified": "不适合您业务的潜在客户。"
+      }
     }
   },
   "flowAnalytics": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "添加到收藏",
     "removeFromFavourites": "取消收藏",
     "deleteFile": "删除文件",
+    "renameFile": "重命名文件",
+    "fileName": "文件名",
+    "renameFileFailed": "无法重命名文件，请重试。",
+    "play": "播放",
+    "pause": "暂停",
+    "playFailed": "无法播放此文件。",
     "selectOnlyOneFile": "只能选择 1 个文件",
     "confirmDeleteFiles": "{count, plural, =1 {删除 1 个文件？} other {删除 # 个文件？}}",
     "confirmDeleteFilesDescription": "这些文件将从服务器永久删除。此操作无法撤销。",
     "filesCount": "{count, plural, =0 {没有文件} =1 {1 个文件} other {# 个文件}}",
     "openMediaLibrary": "打开媒体库",
-    "uploadFailed": "{name} 上传失败"
+    "uploadFailed": "{name} 上传失败",
+    "saveToLibrary": "保存到媒体库",
+    "savedToLibrary": "已保存到媒体库",
+    "saveToLibraryFailed": "无法保存此文件，请重试。"
   },
   "adsCampaign": {
     "title": "广告",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "机器人字段"
+  },
+  "backup": {
+    "title": "备份与恢复",
+    "description": "备份此服务器的数据库和聊天文件，或从备份中恢复。备份保存在服务器的 {directory} 中。请下载一份副本存放到其他位置。",
+    "database": {
+      "title": "数据库",
+      "description": "工作区、联系人、会话、消息、设置和登录信息。"
+    },
+    "files": {
+      "title": "文件",
+      "description": "聊天中的图片、音频、视频和文档，以及上传的媒体。"
+    },
+    "create": "创建备份",
+    "upload": "上传备份",
+    "empty": "暂无备份。",
+    "running": {
+      "create": "正在创建备份…",
+      "restore": "正在恢复…"
+    },
+    "progress": "{done} / {total}",
+    "uploading": "正在上传… {percent}%",
+    "created": "备份已创建。",
+    "restored": "恢复完成。",
+    "deleted": "备份已删除。",
+    "uploaded": "备份已上传。",
+    "restoreConfirmTitle": "要从此备份恢复吗？",
+    "deleteConfirmTitle": "要删除此备份吗？",
+    "restoreDatabaseWarning": "这会用 {name} 的内容替换数据库中的所有内容。该备份之后新增的内容将丢失，您可能会被退出登录。此操作无法撤销。",
+    "restoreFilesWarning": "这会将 {name} 中的所有文件放回存储，并覆盖相同路径的文件。备份中没有的文件会保留。",
+    "deleteConfirm": "{name} 将从服务器删除。此操作无法撤销。",
+    "errors": {
+      "invalidFormat": "此文件不是有效的备份。",
+      "schemaMismatch": "此备份是在应用的其他版本上创建的，无法在此恢复。",
+      "truncated": "备份文件不完整或已损坏。未做任何更改。",
+      "unknownTable": "此备份包含当前应用版本无法识别的数据。未做任何更改。",
+      "offsetMismatch": "上传被中断。请重新上传文件。",
+      "tooLarge": "上传被拒绝，因为其中一部分过大。",
+      "wrongFileType": "请选择以 {extension} 结尾的文件。",
+      "unknown": "出了点问题，请重试。"
+    }
   }
 }

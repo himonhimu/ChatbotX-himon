@@ -12,6 +12,7 @@ import {
   BrainIcon,
   ChartPieIcon,
   ChevronsRight,
+  ImagesIcon,
   LightbulbIcon,
   type LucideIcon,
   MessageCircleMoreIcon,
@@ -139,6 +140,12 @@ export function AppSidebar({
         url: `/space/${workspaceId}/webhooks`,
         icon: WebhookIcon,
         permission: "superAdmin",
+      },
+      {
+        title: t("mediaLibrary.title"),
+        url: `/space/${workspaceId}/media-library`,
+        icon: ImagesIcon,
+        permission: PERMISSION_NAV.contacts,
       },
       {
         title: t("tools.title"),

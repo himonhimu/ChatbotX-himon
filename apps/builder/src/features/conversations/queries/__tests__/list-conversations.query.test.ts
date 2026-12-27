@@ -111,6 +111,39 @@ describe("buildConversationWhere channel filter", () => {
     expect(where.contactInboxes).toEqual({ channel: "messenger" })
   })
 
+  test("does not restrict by inbox when the inbox filter is the all sentinel", () => {
+    const where = buildConversationWhere(
+      "1",
+      { ...baseInput, channel: "omnichannel", inboxId: "all" },
+      null,
+    )
+
+    expect(where.contactInboxes).toBeUndefined()
+  })
+
+  test("restricts to one inbox when an inbox is selected", () => {
+    const where = buildConversationWhere(
+      "1",
+      { ...baseInput, channel: "omnichannel", inboxId: "42" },
+      null,
+    )
+
+    expect(where.contactInboxes).toEqual({ inboxId: "42" })
+  })
+
+  test("keeps the channel restriction alongside the selected inbox", () => {
+    const where = buildConversationWhere(
+      "1",
+      { ...baseInput, channel: "messenger", inboxId: "42" },
+      null,
+    )
+
+    expect(where.contactInboxes).toEqual({
+      channel: "messenger",
+      inboxId: "42",
+    })
+  })
+
   test("composes keyword and contact filter OR branches without overwriting either", () => {
     vi.mocked(applyContactFilter).mockReturnValueOnce({
       OR: [{ email: { ilike: "%ada%" } }],

@@ -15,6 +15,11 @@ vi.mock("next-intl", () => ({
 // `@chatbotx.io/business` barrel and a live pg Pool — which throws on
 // `env.DATABASE_URL` under the browser-conditions preset. Stubbing the
 // trigger cuts that chain and keeps this test about avatar gating.
+// The save button's server action imports server-only modules.
+vi.mock("@/features/media-library/components/save-attachment-button", () => ({
+  SaveAttachmentButton: () => null,
+}))
+
 vi.mock("@/features/media-library/components/media-library-trigger", () => ({
   MediaLibraryTrigger: () => null,
 }))

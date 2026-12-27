@@ -1144,7 +1144,8 @@
     },
     "inbox": {
       "label": "Caixa de entrada",
-      "placeholder": "Selecione uma caixa de entrada"
+      "placeholder": "Selecione uma caixa de entrada",
+      "all": "Todas as caixas"
     },
     "inboxTeam": {
       "label": "Equipe da caixa de entrada"
@@ -2154,6 +2155,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Etapa do lead",
+      "updateFailed": "Não foi possível atualizar a etapa do lead. Tente novamente.",
+      "stages": {
+        "intake": "Entrada",
+        "qualified": "Qualificado",
+        "converted": "Convertido",
+        "lost": "Perdido",
+        "notQualified": "Não qualificado"
+      },
+      "descriptions": {
+        "intake": "Leads novos ou pessoas que entraram em contato recentemente.",
+        "qualified": "Leads com forte interesse nos seus produtos ou serviços.",
+        "converted": "Leads que fecharam um acordo ou uma compra com a sua empresa.",
+        "lost": "Leads sem interesse agora, mas que talvez valha a pena retomar no futuro.",
+        "notQualified": "Leads que não combinam com a sua empresa."
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Adicionar aos favoritos",
     "removeFromFavourites": "Remover dos favoritos",
     "deleteFile": "Excluir arquivo",
+    "renameFile": "Renomear arquivo",
+    "fileName": "Nome do arquivo",
+    "renameFileFailed": "Não foi possível renomear o arquivo. Tente novamente.",
+    "play": "Reproduzir",
+    "pause": "Pausar",
+    "playFailed": "Não foi possível reproduzir este arquivo.",
     "selectOnlyOneFile": "Você só pode selecionar 1 arquivo",
     "confirmDeleteFiles": "{count, plural, =1 {Excluir 1 arquivo?} other {Excluir # arquivos?}}",
     "confirmDeleteFilesDescription": "Esses arquivos serão excluídos permanentemente do servidor. Esta ação não pode ser desfeita.",
     "filesCount": "{count, plural, =0 {Nenhum arquivo} =1 {1 arquivo} other {# arquivos}}",
     "openMediaLibrary": "Abrir biblioteca de mídia",
-    "uploadFailed": "Falha ao enviar {name}"
+    "uploadFailed": "Falha ao enviar {name}",
+    "saveToLibrary": "Salvar na biblioteca de mídia",
+    "savedToLibrary": "Salvo na biblioteca de mídia",
+    "saveToLibraryFailed": "Não foi possível salvar este arquivo. Tente novamente."
   },
   "adsCampaign": {
     "title": "Anúncios",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Campos do bot"
+  },
+  "backup": {
+    "title": "Backup e restauração",
+    "description": "Faça backup do banco de dados e dos arquivos de chat deste servidor, ou restaure-os a partir de um backup. Os backups ficam no servidor em {directory}. Baixe uma cópia para guardá-la em outro lugar.",
+    "database": {
+      "title": "Banco de dados",
+      "description": "Workspaces, contatos, conversas, mensagens, configurações e logins."
+    },
+    "files": {
+      "title": "Arquivos",
+      "description": "Imagens, áudio, vídeo e documentos dos chats, além das mídias enviadas."
+    },
+    "create": "Criar backup",
+    "upload": "Enviar backup",
+    "empty": "Nenhum backup ainda.",
+    "running": {
+      "create": "Criando backup…",
+      "restore": "Restaurando…"
+    },
+    "progress": "{done} de {total}",
+    "uploading": "Enviando… {percent}%",
+    "created": "Backup criado.",
+    "restored": "Restauração concluída.",
+    "deleted": "Backup excluído.",
+    "uploaded": "Backup enviado.",
+    "restoreConfirmTitle": "Restaurar a partir deste backup?",
+    "deleteConfirmTitle": "Excluir este backup?",
+    "restoreDatabaseWarning": "Isso substitui todo o conteúdo do banco de dados pelo de {name}. Tudo o que foi adicionado depois desse backup será perdido, e você pode ser desconectado. Não é possível desfazer.",
+    "restoreFilesWarning": "Isso coloca todos os arquivos de {name} de volta no armazenamento, substituindo os que têm o mesmo caminho. Os arquivos que não estão no backup são mantidos.",
+    "deleteConfirm": "{name} será excluído do servidor. Não é possível desfazer.",
+    "errors": {
+      "invalidFormat": "Este arquivo não é um backup válido.",
+      "schemaMismatch": "Este backup foi feito em outra versão do aplicativo e não pode ser restaurado aqui.",
+      "truncated": "O arquivo de backup está incompleto ou danificado. Nada foi alterado.",
+      "unknownTable": "Este backup contém dados que esta versão do aplicativo não reconhece. Nada foi alterado.",
+      "offsetMismatch": "O envio foi interrompido. Envie o arquivo novamente.",
+      "tooLarge": "O envio foi rejeitado porque uma parte era grande demais.",
+      "wrongFileType": "Escolha um arquivo terminado em {extension}.",
+      "unknown": "Algo deu errado. Tente novamente."
+    }
   }
 }

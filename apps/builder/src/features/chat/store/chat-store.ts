@@ -22,6 +22,8 @@ export type ConversationFilters = {
   botCategory?: ConversationBotCategory
   assignedId?: string
   channel?: ChannelType
+  /** A connected inbox id, or `all` for no restriction. */
+  inboxId?: string
   status?: ConversationStatus[]
   keyword?: string
   tags?: ("noAdminReply" | "unread" | "followUp" | "archived" | "blocked")[]
@@ -631,6 +633,18 @@ export const createChatStore = () => {
             workspaceId: message.workspaceId,
             id: message.conversationId,
           })
+        // Keep a single-inbox view clean: a conversation from another inbox
+        // (another Page) must not pop into the filtered list.
+        const { inboxId } = get().filters
+        if (
+          inboxId &&
+          inboxId !== "all" &&
+          !newConversation.data.contactInboxes.some(
+            (contactInbox) => contactInbox.inboxId === inboxId,
+          )
+        ) {
+          return
+        }
         newConversation.data.messages = [message]
         prependConversation(newConversation.data)
       }

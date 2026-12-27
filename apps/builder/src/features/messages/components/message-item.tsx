@@ -39,9 +39,10 @@ import {
 import Image from "next/image"
 import Link from "next/link"
 import { useTranslations } from "next-intl"
-import { useState } from "react"
+import { type ReactNode, useState } from "react"
 import type { AttachmentResource } from "@/features/attachments/schema/resource"
 import { useAttachmentUrl } from "@/features/attachments/utils"
+import { SaveAttachmentButton } from "@/features/media-library/components/save-attachment-button"
 import type { MessageReaction } from "../lib/reactions"
 import type { MessageResourceWithRelations } from "../schema/resource"
 import { MessageActions, MessageActionsEditor } from "./message-actions"
@@ -377,17 +378,55 @@ const RenderAttachments = (props: {
           data-slot="attachment-image-grid"
         >
           {imageAttachments.map((attachment) => (
-            <RenderImageGridItem attachment={attachment} key={attachment.id} />
+            <SavableAttachment attachment={attachment} key={attachment.id}>
+              <RenderImageGridItem attachment={attachment} />
+            </SavableAttachment>
           ))}
         </div>
       ) : (
         imageAttachments.map((attachment) => (
-          <RenderAttachmentItem attachment={attachment} key={attachment.id} />
+          <SavableAttachment attachment={attachment} key={attachment.id}>
+            <RenderAttachmentItem attachment={attachment} />
+          </SavableAttachment>
         ))
       )}
       {otherAttachments.map((attachment) => (
-        <RenderAttachmentItem attachment={attachment} key={attachment.id} />
+        <SavableAttachment attachment={attachment} key={attachment.id}>
+          <RenderAttachmentItem attachment={attachment} />
+        </SavableAttachment>
       ))}
+    </div>
+  )
+}
+
+/**
+ * Adds the "save to Media Library" control to an attachment that can be sent
+ * again later. Images and videos get it as a hover overlay; an audio player
+ * has no room for one, so the control sits beside it.
+ */
+const SavableAttachment = (props: {
+  attachment: AttachmentResource
+  children: ReactNode
+}) => {
+  const { attachment, children } = props
+  if (attachment.fileType === "audio") {
+    return (
+      <div className="flex items-center gap-1">
+        {children}
+        <SaveAttachmentButton attachment={attachment} />
+      </div>
+    )
+  }
+  if (attachment.fileType !== "image" && attachment.fileType !== "video") {
+    return children
+  }
+  return (
+    <div className="group/attachment relative w-fit max-w-full">
+      {children}
+      <SaveAttachmentButton
+        attachment={attachment}
+        className="absolute end-1 top-1 opacity-0 shadow focus-visible:opacity-100 group-hover/attachment:opacity-100"
+      />
     </div>
   )
 }

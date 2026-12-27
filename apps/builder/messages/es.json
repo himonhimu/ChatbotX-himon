@@ -1281,7 +1281,8 @@
     },
     "inbox": {
       "label": "Bandeja de entrada",
-      "placeholder": "Seleccionar una bandeja de entrada"
+      "placeholder": "Seleccionar una bandeja de entrada",
+      "all": "Todas las bandejas"
     },
     "inboxTeam": {
       "label": "Equipo de la bandeja de entrada"
@@ -2291,6 +2292,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Etapa del lead",
+      "updateFailed": "No se pudo actualizar la etapa del lead. Inténtalo de nuevo.",
+      "stages": {
+        "intake": "Entrada",
+        "qualified": "Calificado",
+        "converted": "Convertido",
+        "lost": "Perdido",
+        "notQualified": "No calificado"
+      },
+      "descriptions": {
+        "intake": "Leads nuevos o personas que te contactaron recientemente.",
+        "qualified": "Leads con un gran interés en tus productos o servicios.",
+        "converted": "Leads que cerraron un acuerdo o una compra con tu negocio.",
+        "lost": "Leads que no están interesados ahora, pero que quizá convenga retomar más adelante.",
+        "notQualified": "Leads que no encajan con tu negocio."
+      }
     }
   },
   "flows": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Agregar a favoritos",
     "removeFromFavourites": "Quitar de favoritos",
     "deleteFile": "Eliminar archivo",
+    "renameFile": "Renombrar archivo",
+    "fileName": "Nombre del archivo",
+    "renameFileFailed": "No se pudo renombrar el archivo. Inténtalo de nuevo.",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "playFailed": "No se pudo reproducir este archivo.",
     "selectOnlyOneFile": "Solo puedes seleccionar 1 archivo",
     "confirmDeleteFiles": "{count, plural, =1 {¿Eliminar 1 archivo?} other {¿Eliminar # archivos?}}",
     "confirmDeleteFilesDescription": "Estos archivos se eliminarán permanentemente del servidor. Esta acción no se puede deshacer.",
     "filesCount": "{count, plural, =0 {Sin archivos} =1 {1 archivo} other {# archivos}}",
     "openMediaLibrary": "Abrir biblioteca de medios",
-    "uploadFailed": "Error al subir {name}"
+    "uploadFailed": "Error al subir {name}",
+    "saveToLibrary": "Guardar en la biblioteca de medios",
+    "savedToLibrary": "Guardado en la biblioteca de medios",
+    "saveToLibraryFailed": "No se pudo guardar este archivo. Inténtalo de nuevo."
   },
   "adsCampaign": {
     "title": "Anuncios",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Campos del bot"
+  },
+  "backup": {
+    "title": "Copia de seguridad y restauración",
+    "description": "Haz una copia de seguridad de la base de datos y los archivos de chat de este servidor, o restáuralos desde una copia. Las copias se guardan en el servidor en {directory}. Descarga una copia para guardarla en otro lugar.",
+    "database": {
+      "title": "Base de datos",
+      "description": "Espacios de trabajo, contactos, conversaciones, mensajes, ajustes e inicios de sesión."
+    },
+    "files": {
+      "title": "Archivos",
+      "description": "Imágenes, audio, vídeo y documentos de los chats, además de los medios subidos."
+    },
+    "create": "Crear copia",
+    "upload": "Subir copia",
+    "empty": "Aún no hay copias.",
+    "running": {
+      "create": "Creando copia…",
+      "restore": "Restaurando…"
+    },
+    "progress": "{done} de {total}",
+    "uploading": "Subiendo… {percent}%",
+    "created": "Copia creada.",
+    "restored": "Restauración finalizada.",
+    "deleted": "Copia eliminada.",
+    "uploaded": "Copia subida.",
+    "restoreConfirmTitle": "¿Restaurar desde esta copia?",
+    "deleteConfirmTitle": "¿Eliminar esta copia?",
+    "restoreDatabaseWarning": "Esto sustituye todo el contenido de la base de datos por el de {name}. Se perderá todo lo añadido después de esa copia y es posible que se cierre tu sesión. No se puede deshacer.",
+    "restoreFilesWarning": "Esto vuelve a colocar todos los archivos de {name} en el almacenamiento y sobrescribe los que tengan la misma ruta. Los archivos que no estén en la copia se conservan.",
+    "deleteConfirm": "{name} se eliminará del servidor. No se puede deshacer.",
+    "errors": {
+      "invalidFormat": "Este archivo no es una copia válida.",
+      "schemaMismatch": "Esta copia se hizo con otra versión de la aplicación, por lo que no se puede restaurar aquí.",
+      "truncated": "El archivo de la copia está incompleto o dañado. No se cambió nada.",
+      "unknownTable": "Esta copia contiene datos que esta versión de la aplicación no reconoce. No se cambió nada.",
+      "offsetMismatch": "La subida se interrumpió. Vuelve a subir el archivo.",
+      "tooLarge": "La subida se rechazó porque una parte era demasiado grande.",
+      "wrongFileType": "Elige un archivo que termine en {extension}.",
+      "unknown": "Algo salió mal. Inténtalo de nuevo."
+    }
   }
 }

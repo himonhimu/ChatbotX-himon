@@ -17,6 +17,7 @@ import {
 import { getDomainFromHeader } from "@/lib/domain"
 import { serverErrorHandler } from "@/lib/errors/server-handler"
 import { safeJsonParse } from "@/lib/serialize"
+import { toBrowserUploadUrl } from "@/lib/upload/browser-upload-url"
 import { getUploadHandler } from "@/lib/upload/handlers"
 import { loadServableWorkspace } from "@/lib/workspace/load-servable-workspace"
 
@@ -106,7 +107,10 @@ export async function POST(req: NextRequest) {
 
     const { path } = result
 
-    const presignedPostUrl = await uploader.getPresignedUpload(path)
+    const presignedPostUrl = toBrowserUploadUrl(
+      await uploader.getPresignedUpload(path),
+      { endpoint: uploader.endpoint, bucket: uploader.bucketName },
+    )
     const publicUrl = new URL(path, storageUrl).toString()
 
     const file = await fileService.createPending({

@@ -1290,7 +1290,8 @@
     },
     "inbox": {
       "label": "Inbox",
-      "placeholder": "Select an inbox"
+      "placeholder": "Select an inbox",
+      "all": "All inboxes"
     },
     "inboxTeam": {
       "label": "Inbox Team"
@@ -2291,6 +2292,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Lead stage",
+      "updateFailed": "Couldn't update the lead stage. Please try again.",
+      "stages": {
+        "intake": "Intake",
+        "qualified": "Qualified",
+        "converted": "Converted",
+        "lost": "Lost",
+        "notQualified": "Not qualified"
+      },
+      "descriptions": {
+        "intake": "New leads or people who recently contacted you.",
+        "qualified": "Leads with a strong interest in your products or services.",
+        "converted": "Leads that made an agreement or purchase with your business.",
+        "lost": "Leads that aren't interested now but may be worth re-engaging later.",
+        "notQualified": "Leads that aren't a good fit for your business."
+      }
     }
   },
   "metaConversions": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Add to favourites",
     "removeFromFavourites": "Remove from favourites",
     "deleteFile": "Delete file",
+    "renameFile": "Rename file",
+    "fileName": "File name",
+    "renameFileFailed": "Couldn't rename the file. Please try again.",
+    "play": "Play",
+    "pause": "Pause",
+    "playFailed": "Couldn't play this file.",
     "selectOnlyOneFile": "You can only select up to 1 file",
     "confirmDeleteFiles": "{count, plural, =1 {Delete 1 file?} other {Delete # files?}}",
     "confirmDeleteFilesDescription": "These files will be permanently deleted from the server. This action cannot be undone.",
     "filesCount": "{count, plural, =0 {No files} =1 {1 file} other {# files}}",
     "openMediaLibrary": "Open Media Library",
-    "uploadFailed": "Failed to upload {name}"
+    "uploadFailed": "Failed to upload {name}",
+    "saveToLibrary": "Save to Media Library",
+    "savedToLibrary": "Saved to Media Library",
+    "saveToLibraryFailed": "Couldn't save this file. Please try again."
   },
   "adsCampaign": {
     "title": "Ads",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Bot Fields"
+  },
+  "backup": {
+    "title": "Backup & restore",
+    "description": "Back up this server's database and chat files, or restore them from a backup. Backups are kept on the server in {directory}. Download a copy to keep it somewhere else.",
+    "database": {
+      "title": "Database",
+      "description": "Workspaces, contacts, conversations, messages, settings and logins."
+    },
+    "files": {
+      "title": "Files",
+      "description": "Images, audio, video and documents from chats, plus uploaded media."
+    },
+    "create": "Create backup",
+    "upload": "Upload backup",
+    "empty": "No backups yet.",
+    "running": {
+      "create": "Creating backup…",
+      "restore": "Restoring…"
+    },
+    "progress": "{done} of {total}",
+    "uploading": "Uploading… {percent}%",
+    "created": "Backup created.",
+    "restored": "Restore finished.",
+    "deleted": "Backup deleted.",
+    "uploaded": "Backup uploaded.",
+    "restoreConfirmTitle": "Restore from this backup?",
+    "deleteConfirmTitle": "Delete this backup?",
+    "restoreDatabaseWarning": "This replaces everything in the database with the contents of {name}. Anything added after that backup was made will be lost, and you may be signed out. This cannot be undone.",
+    "restoreFilesWarning": "This puts every file from {name} back into storage, overwriting files with the same path. Files that are not in the backup are kept.",
+    "deleteConfirm": "{name} will be deleted from the server. This cannot be undone.",
+    "errors": {
+      "invalidFormat": "This file is not a valid backup.",
+      "schemaMismatch": "This backup was made on a different version of the app, so it cannot be restored here.",
+      "truncated": "The backup file is incomplete or damaged. Nothing was changed.",
+      "unknownTable": "This backup contains data this version of the app does not recognise. Nothing was changed.",
+      "offsetMismatch": "The upload was interrupted. Please upload the file again.",
+      "tooLarge": "The upload was rejected because a piece was too large.",
+      "wrongFileType": "Choose a file ending in {extension}.",
+      "unknown": "Something went wrong. Please try again."
+    }
   }
 }

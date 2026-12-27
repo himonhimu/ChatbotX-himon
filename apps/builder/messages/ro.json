@@ -1928,7 +1928,8 @@
     },
     "inbox": {
       "label": "Căsuță de mesaje",
-      "placeholder": "Selectează o căsuță de mesaje"
+      "placeholder": "Selectează o căsuță de mesaje",
+      "all": "Toate inboxurile"
     },
     "inboxTeam": {
       "label": "Echipa căsuței de mesaje"
@@ -2938,6 +2939,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Etapa lead-ului",
+      "updateFailed": "Etapa lead-ului nu a putut fi actualizată. Încearcă din nou.",
+      "stages": {
+        "intake": "Intrare",
+        "qualified": "Calificat",
+        "converted": "Convertit",
+        "lost": "Pierdut",
+        "notQualified": "Necalificat"
+      },
+      "descriptions": {
+        "intake": "Lead-uri noi sau persoane care te-au contactat recent.",
+        "qualified": "Lead-uri cu interes puternic pentru produsele sau serviciile tale.",
+        "converted": "Lead-uri care au încheiat un acord sau o achiziție cu afacerea ta.",
+        "lost": "Lead-uri care nu sunt interesate acum, dar care ar putea merita recontactate mai târziu.",
+        "notQualified": "Lead-uri care nu se potrivesc afacerii tale."
+      }
     }
   },
   "channels": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Adaugă la favorite",
     "removeFromFavourites": "Elimină din favorite",
     "deleteFile": "Șterge fișierul",
+    "renameFile": "Redenumește fișierul",
+    "fileName": "Numele fișierului",
+    "renameFileFailed": "Fișierul nu a putut fi redenumit. Încearcă din nou.",
+    "play": "Redă",
+    "pause": "Pauză",
+    "playFailed": "Acest fișier nu a putut fi redat.",
     "selectOnlyOneFile": "Poți selecta doar 1 fișier",
     "confirmDeleteFiles": "{count, plural, =1 {Ștergi 1 fișier?} other {Ștergi # fișiere?}}",
     "confirmDeleteFilesDescription": "Aceste fișiere vor fi șterse definitiv de pe server. Această acțiune nu poate fi anulată.",
     "filesCount": "{count, plural, =0 {Niciun fișier} =1 {1 fișier} other {# fișiere}}",
     "openMediaLibrary": "Deschide biblioteca media",
-    "uploadFailed": "Încărcarea {name} a eșuat"
+    "uploadFailed": "Încărcarea {name} a eșuat",
+    "saveToLibrary": "Salvează în biblioteca media",
+    "savedToLibrary": "Salvat în biblioteca media",
+    "saveToLibraryFailed": "Fișierul nu a putut fi salvat. Încearcă din nou."
   },
   "adsCampaign": {
     "title": "Reclame",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Câmpurile botului"
+  },
+  "backup": {
+    "title": "Backup și restaurare",
+    "description": "Fă backup la baza de date și la fișierele de chat ale acestui server sau restaurează-le dintr-un backup. Backupurile sunt păstrate pe server în {directory}. Descarcă o copie pentru a o păstra în altă parte.",
+    "database": {
+      "title": "Bază de date",
+      "description": "Spații de lucru, contacte, conversații, mesaje, setări și autentificări."
+    },
+    "files": {
+      "title": "Fișiere",
+      "description": "Imagini, audio, video și documente din conversații, plus fișierele media încărcate."
+    },
+    "create": "Creează backup",
+    "upload": "Încarcă backup",
+    "empty": "Încă nu există backupuri.",
+    "running": {
+      "create": "Se creează backupul…",
+      "restore": "Se restaurează…"
+    },
+    "progress": "{done} din {total}",
+    "uploading": "Se încarcă… {percent}%",
+    "created": "Backup creat.",
+    "restored": "Restaurare finalizată.",
+    "deleted": "Backup șters.",
+    "uploaded": "Backup încărcat.",
+    "restoreConfirmTitle": "Restaurezi din acest backup?",
+    "deleteConfirmTitle": "Ștergi acest backup?",
+    "restoreDatabaseWarning": "Tot conținutul bazei de date va fi înlocuit cu cel din {name}. Tot ce a fost adăugat după acel backup se pierde și este posibil să fii deconectat. Acțiunea nu poate fi anulată.",
+    "restoreFilesWarning": "Toate fișierele din {name} vor fi puse înapoi în spațiul de stocare, suprascriind fișierele cu aceeași cale. Fișierele care nu sunt în backup sunt păstrate.",
+    "deleteConfirm": "{name} va fi șters de pe server. Acțiunea nu poate fi anulată.",
+    "errors": {
+      "invalidFormat": "Acest fișier nu este un backup valid.",
+      "schemaMismatch": "Acest backup a fost făcut pe o altă versiune a aplicației, deci nu poate fi restaurat aici.",
+      "truncated": "Fișierul de backup este incomplet sau deteriorat. Nu s-a modificat nimic.",
+      "unknownTable": "Acest backup conține date pe care această versiune a aplicației nu le recunoaște. Nu s-a modificat nimic.",
+      "offsetMismatch": "Încărcarea a fost întreruptă. Încarcă fișierul din nou.",
+      "tooLarge": "Încărcarea a fost respinsă deoarece o parte era prea mare.",
+      "wrongFileType": "Alege un fișier care se termină în {extension}.",
+      "unknown": "Ceva nu a mers bine. Încearcă din nou."
+    }
   }
 }

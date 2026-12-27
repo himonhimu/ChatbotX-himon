@@ -2086,7 +2086,8 @@
     },
     "inbox": {
       "label": "Inkorg",
-      "placeholder": "Välj en inkorg"
+      "placeholder": "Välj en inkorg",
+      "all": "Alla inkorgar"
     },
     "inboxLink": {
       "label": "Länk till inkorg"
@@ -3048,6 +3049,24 @@
     },
     "adSource": {
       "label": "Ad source"
+    },
+    "leadStage": {
+      "label": "Leadfas",
+      "updateFailed": "Det gick inte att uppdatera leadfasen. Försök igen.",
+      "stages": {
+        "intake": "Intag",
+        "qualified": "Kvalificerad",
+        "converted": "Konverterad",
+        "lost": "Förlorad",
+        "notQualified": "Inte kvalificerad"
+      },
+      "descriptions": {
+        "intake": "Nya leads eller personer som nyligen har kontaktat dig.",
+        "qualified": "Leads med starkt intresse för dina produkter eller tjänster.",
+        "converted": "Leads som har ingått ett avtal eller gjort ett köp hos ditt företag.",
+        "lost": "Leads som inte är intresserade nu men kan vara värda att kontakta igen senare.",
+        "notQualified": "Leads som inte passar ditt företag."
+      }
     }
   },
   "flowAnalytics": {
@@ -5932,12 +5951,21 @@
     "addToFavourites": "Lägg till som favorit",
     "removeFromFavourites": "Ta bort som favorit",
     "deleteFile": "Ta bort fil",
+    "renameFile": "Byt namn på fil",
+    "fileName": "Filnamn",
+    "renameFileFailed": "Det gick inte att byta namn på filen. Försök igen.",
+    "play": "Spela upp",
+    "pause": "Pausa",
+    "playFailed": "Det gick inte att spela upp filen.",
     "selectOnlyOneFile": "Du kan bara välja 1 fil",
     "confirmDeleteFiles": "{count, plural, =1 {Ta bort 1 fil?} other {Ta bort # filer?}}",
     "confirmDeleteFilesDescription": "Dessa filer kommer att tas bort permanent från servern. Denna åtgärd kan inte ångras.",
     "filesCount": "{count, plural, =0 {Inga filer} =1 {1 fil} other {# filer}}",
     "openMediaLibrary": "Öppna mediebibliotek",
-    "uploadFailed": "Det gick inte att ladda upp {name}"
+    "uploadFailed": "Det gick inte att ladda upp {name}",
+    "saveToLibrary": "Spara i mediebiblioteket",
+    "savedToLibrary": "Sparad i mediebiblioteket",
+    "saveToLibraryFailed": "Det gick inte att spara filen. Försök igen."
   },
   "adsCampaign": {
     "title": "Annonser",
@@ -6126,5 +6154,45 @@
   },
   "accountFields": {
     "title": "Botfält"
+  },
+  "backup": {
+    "title": "Säkerhetskopiering och återställning",
+    "description": "Säkerhetskopiera serverns databas och chattfiler, eller återställ dem från en säkerhetskopia. Säkerhetskopior sparas på servern i {directory}. Ladda ner en kopia för att förvara den någon annanstans.",
+    "database": {
+      "title": "Databas",
+      "description": "Arbetsytor, kontakter, konversationer, meddelanden, inställningar och inloggningar."
+    },
+    "files": {
+      "title": "Filer",
+      "description": "Bilder, ljud, video och dokument från chattar samt uppladdad media."
+    },
+    "create": "Skapa säkerhetskopia",
+    "upload": "Ladda upp säkerhetskopia",
+    "empty": "Inga säkerhetskopior ännu.",
+    "running": {
+      "create": "Skapar säkerhetskopia…",
+      "restore": "Återställer…"
+    },
+    "progress": "{done} av {total}",
+    "uploading": "Laddar upp… {percent}%",
+    "created": "Säkerhetskopia skapad.",
+    "restored": "Återställningen är klar.",
+    "deleted": "Säkerhetskopia raderad.",
+    "uploaded": "Säkerhetskopia uppladdad.",
+    "restoreConfirmTitle": "Återställa från den här säkerhetskopian?",
+    "deleteConfirmTitle": "Radera den här säkerhetskopian?",
+    "restoreDatabaseWarning": "Detta ersätter allt i databasen med innehållet i {name}. Allt som lagts till efter säkerhetskopian går förlorat, och du kan bli utloggad. Detta kan inte ångras.",
+    "restoreFilesWarning": "Detta lägger tillbaka alla filer från {name} i lagringen och skriver över filer med samma sökväg. Filer som inte finns i säkerhetskopian behålls.",
+    "deleteConfirm": "{name} raderas från servern. Detta kan inte ångras.",
+    "errors": {
+      "invalidFormat": "Den här filen är inte en giltig säkerhetskopia.",
+      "schemaMismatch": "Säkerhetskopian gjordes med en annan version av appen och kan inte återställas här.",
+      "truncated": "Säkerhetskopian är ofullständig eller skadad. Inget ändrades.",
+      "unknownTable": "Säkerhetskopian innehåller data som den här versionen av appen inte känner igen. Inget ändrades.",
+      "offsetMismatch": "Uppladdningen avbröts. Ladda upp filen igen.",
+      "tooLarge": "Uppladdningen avvisades eftersom en del var för stor.",
+      "wrongFileType": "Välj en fil som slutar på {extension}.",
+      "unknown": "Något gick fel. Försök igen."
+    }
   }
 }

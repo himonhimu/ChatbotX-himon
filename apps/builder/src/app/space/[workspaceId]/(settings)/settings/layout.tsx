@@ -1,4 +1,7 @@
-import { isWorkspaceScheduledForDeletion } from "@chatbotx.io/business"
+import {
+  isSuperAdmin,
+  isWorkspaceScheduledForDeletion,
+} from "@chatbotx.io/business"
 import type { ReactNode } from "react"
 import { resolveGuardedWorkspaceId } from "@/lib/auth/require-workspace-permission"
 import { getCurrentUserAndTargetWorkspace } from "@/lib/auth/utils"
@@ -21,7 +24,10 @@ export default async function SettingLayout({
 
   return (
     <>
-      <SettingsTab scheduledForDeletion={scheduledForDeletion} />
+      <SettingsTab
+        scheduledForDeletion={scheduledForDeletion}
+        showBackup={result ? isSuperAdmin(result.user) : false}
+      />
       <div>{children}</div>
     </>
   )

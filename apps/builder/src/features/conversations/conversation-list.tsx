@@ -20,6 +20,7 @@ import { useDebouncedCallback } from "use-debounce"
 import type { ConversationFilters } from "../chat/store/chat-store"
 import { useChatStore } from "../chat/store/chat-store-provider"
 import { CreateContactDialog } from "../contacts/create-contact-dialog"
+import { useInboxOptionsByChannel } from "../inboxes/provider/inbox-hook"
 import { ConversationFilter } from "./conversation-filter"
 import ConversationItem from "./conversation-item"
 import { useConversationIdParam } from "./hooks/use-conversation-id-param"
@@ -56,6 +57,7 @@ export default function ConversationList({
   } = useChatStore((state) => state)
 
   const [showSearchInput, setShowSearchInput] = useState(false)
+  const inboxOptions = useInboxOptionsByChannel()
 
   // Check if there are more pages to load
   const hasNextPage =
@@ -102,6 +104,7 @@ export default function ConversationList({
       keyword: "",
       botCategory: conversationBotCategories.enum.all,
       channel: channelTypes.enum.omnichannel,
+      inboxId: "all",
       assignedId: assignerFilterTypes.enum.all,
       tags: [],
       contactFilter: {
@@ -131,6 +134,16 @@ export default function ConversationList({
               { label: "Bot", value: conversationBotCategories.enum.bot },
             ]}
           />
+
+          {inboxOptions.length > 1 && (
+            <SelectField
+              name="inboxId"
+              options={[
+                { label: t("fields.inbox.all"), value: "all" },
+                ...inboxOptions,
+              ]}
+            />
+          )}
 
           <Button
             className="px-2"

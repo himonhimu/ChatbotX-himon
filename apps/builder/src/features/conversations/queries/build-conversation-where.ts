@@ -9,6 +9,8 @@ import {
 } from "@chatbotx.io/database/queries"
 import type { ListConversationsRequest } from "@/features/conversations/schema/query"
 
+const ALL_INBOXES_FILTER = "all"
+
 type ConversationCursor = {
   lastActivityAt: Date | null
   id: string
@@ -127,6 +129,14 @@ export function buildConversationWhere(
   // it is never a real value stored on contactInboxes.channel.
   if (input.channel && input.channel !== channelTypes.enum.omnichannel) {
     where.contactInboxes = { channel: input.channel }
+  }
+
+  // ── inboxId (one connected inbox, e.g. a single Facebook Page) ───────────
+  if (input.inboxId && input.inboxId !== ALL_INBOXES_FILTER) {
+    where.contactInboxes = {
+      ...(isQueryWhere(where.contactInboxes) ? where.contactInboxes : {}),
+      inboxId: input.inboxId,
+    }
   }
 
   // ── keyword (smart contact search, including sourceId) ───────────────────
