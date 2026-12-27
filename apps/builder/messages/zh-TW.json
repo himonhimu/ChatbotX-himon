@@ -1451,7 +1451,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "開啟廣告"
     },
     "adSource": {
       "label": "Ad source"
@@ -1483,6 +1484,14 @@
     "disconnectFeatureDescription": "您確定要中斷 {feature} 的連線嗎？",
     "disconnectSuccess": "{feature} 已中斷連線",
     "reply": "回覆",
+    "recordVoice": "錄製語音訊息",
+    "discardRecording": "捨棄錄音",
+    "sendRecording": "傳送語音訊息",
+    "microphoneBlocked": "麥克風存取遭封鎖。請在瀏覽器中允許後再錄音。",
+    "voiceUnsupported": "此瀏覽器無法錄製語音訊息。",
+    "react": "回應",
+    "removeReaction": "移除回應",
+    "reactFailed": "無法傳送回應，請再試一次。",
     "privateReply": "私訊回覆",
     "viewMessage": "檢視訊息",
     "changeLikeState": "更改類似狀態",
@@ -3279,7 +3288,8 @@
       "windowExpired": "24 小時同步視窗已過期。請中斷並重新連接此號碼以再次同步。",
       "notEligible": "此號碼不符合歷史同步條件。",
       "triggerFailed": "無法啟動同步。請稍後重試。",
-      "unknown": "無法啟用同步。請稍後重試。"
+      "unknown": "無法啟用同步。請稍後重試。",
+      "alreadyRunning": "此帳號已有同步正在進行。請等待完成後再試。"
     },
     "inbox": {
       "phase": {
@@ -3302,7 +3312,42 @@
       "stalledHint": "這不是 Facebook 對話數量限制。大型收件匣會以 4 分鐘區塊匯入，Meta 在限速時可能會暫停工作。",
       "stalledUnknown": "未記錄錯誤。工作行程已停止回報進度。",
       "copyDetails": "複製詳細資料",
-      "diagnosticHeader": "ChatbotX coexist 同步"
+      "diagnosticHeader": "ChatbotX coexist 同步",
+      "syncHistory": "同步歷史紀錄",
+      "syncDialogTitle": "同步 Messenger 歷史紀錄",
+      "syncDialogDescription": "將已連結粉絲專頁的現有聯絡人與對話匯入收件匣。",
+      "syncPage": "粉絲專頁",
+      "startSync": "開始同步",
+      "loadConversationHistory": "載入對話歷史紀錄",
+      "loadingConversationHistory": "正在載入對話歷史紀錄…",
+      "conversationHistoryLoaded": "對話歷史紀錄已載入。",
+      "conversationHistoryFailed": "無法載入對話歷史紀錄，請再試一次。",
+      "getContactName": "取得聯絡人姓名",
+      "gettingContactName": "正在取得聯絡人姓名…",
+      "contactNameUpdated": "聯絡人姓名已更新。",
+      "contactNameUnavailable": "管道未傳回此聯絡人的姓名。",
+      "contactNameCoolingDown": "剛剛已為此聯絡人查詢過姓名，請幾分鐘後再試。",
+      "contactNameFailed": "無法取得聯絡人姓名，請再試一次。",
+      "viewFacebookProfile": "在 Facebook 上查看",
+      "facebookProfileUnavailable": "Facebook 上沒有此聯絡人的對話。",
+      "facebookProfileFailed": "無法在 Facebook 上開啟此聯絡人，請再試一次。"
+    },
+    "syncScope": {
+      "title": "同步多少歷史紀錄",
+      "appliesToAll": "適用於您在此步驟中同步的每個帳號。",
+      "all": "所有可用的歷史紀錄",
+      "allDescription": "匯入管道仍提供的所有對話。",
+      "recent": "最近的對話",
+      "recentDescription": "僅匯入最新的對話，從最新的開始。",
+      "since": "從指定日期開始",
+      "sinceDescription": "僅匯入該日期及之後的對話與訊息。",
+      "limitLabel": "對話數量",
+      "limitHelper": "介於 {min} 與 {max} 之間。",
+      "sinceLabel": "同步起始日期",
+      "validation": {
+        "limit": "請輸入 {min} 到 {max} 之間的整數。",
+        "since": "請選擇不在未來的日期。"
+      }
     }
   },
   "messenger": {

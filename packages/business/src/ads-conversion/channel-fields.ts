@@ -179,6 +179,40 @@ export type AdReferralInfo = {
   sourceUrl: string | null
 }
 
+/** Where the referral was received — the inbox it belongs to. */
+export type AdReferralOrigin = {
+  channel: string
+  /** `Inbox.sourceId`; for Messenger this is the Facebook Page ID. */
+  inboxSourceId: string | null | undefined
+}
+
+const NUMERIC_ID_RE = /^\d+$/
+
+/**
+ * Messenger ad referrals carry no `source_url` — only the ad's `post_id`.
+ * Facebook resolves `/<pageId>/posts/<postId>` to the ad's post (including
+ * unpublished "dark" posts), so the link can be built without a Graph call.
+ * Both ids must be purely numeric: they come from a webhook payload and end
+ * up in an anchor href.
+ */
+const buildAdPostUrl = (
+  referral: ContactInboxReferral,
+  origin: AdReferralOrigin | undefined,
+): string | null => {
+  const pageId = origin?.inboxSourceId
+  const postId = referral.postId
+  if (
+    origin?.channel !== "messenger" ||
+    !pageId ||
+    !postId ||
+    !NUMERIC_ID_RE.test(pageId) ||
+    !NUMERIC_ID_RE.test(postId)
+  ) {
+    return null
+  }
+  return `https://www.facebook.com/${pageId}/posts/${postId}`
+}
+
 /**
  * Channel-agnostic "did this ContactInbox originate from a paid ad click"
  * check for a single already-fetched `ContactInbox.referral`, mirroring
@@ -196,10 +230,12 @@ export type AdReferralInfo = {
  *
  * Returns `null` when the referral is absent or doesn't match either branch;
  * otherwise returns the compact `{ adTitle, sourceUrl }` shape (never the raw
- * referral).
+ * referral). When the referral has no `sourceUrl` and `origin` is a Messenger
+ * inbox, `sourceUrl` falls back to the ad post's Facebook link.
  */
 export function resolveAdReferral(
   referral: ContactInboxReferral | null | undefined,
+  origin?: AdReferralOrigin,
 ): AdReferralInfo | null {
   if (!referral) {
     return null
@@ -218,6 +254,6 @@ export function resolveAdReferral(
 
   return {
     adTitle: referral.adTitle ?? null,
-    sourceUrl: referral.sourceUrl ?? null,
+    sourceUrl: referral.sourceUrl ?? buildAdPostUrl(referral, origin),
   }
 }

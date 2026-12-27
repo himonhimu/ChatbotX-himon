@@ -249,6 +249,29 @@ describe("CoexistSyncRun type-discriminator scoping", () => {
     )
   })
 
+  test("findResumeCeiling ignores scoped runs (last N conversations / from a date)", async () => {
+    const findFirst = vi.fn().mockResolvedValue(null)
+    const repository = new CoexistSyncRunRepository()
+
+    await repository.findResumeCeiling({
+      integrationId: "integration-1",
+      channel: "messenger",
+      currentRunId: "run-1",
+      tx: { query: { coexistSyncRunModel: { findFirst } } } as never,
+    })
+
+    // A scoped run left older history unimported on purpose, so it must not
+    // become the boundary a later full sync stops at.
+    expect(findFirst).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: expect.objectContaining({
+          totalScan: 0,
+          scanFromAt: { isNull: true },
+        }),
+      }),
+    )
+  })
+
   test("tearDownActiveRunsForIntegration filters type: coexist", async () => {
     const where = vi.fn().mockResolvedValue(undefined)
     const set = vi.fn(() => ({ where }))

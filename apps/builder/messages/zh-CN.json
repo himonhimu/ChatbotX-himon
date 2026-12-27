@@ -936,7 +936,8 @@
       "notEligible": "此号码不符合历史同步条件。",
       "triggerFailed": "无法启动同步。请稍后重试。",
       "unknown": "无法激活同步。请稍后重试。",
-      "windowExpired": "24 小时同步窗口已过期。请中断并重新连接此号码以再次同步。"
+      "windowExpired": "24 小时同步窗口已过期。请中断并重新连接此号码以再次同步。",
+      "alreadyRunning": "此账号已有同步正在进行。请等待完成后再试。"
     },
     "success": {
       "disabled": "同步已停用。",
@@ -970,7 +971,42 @@
       "stalledHint": "这不是 Facebook 会话数量限制。大型收件箱按 4 分钟分块导入，Meta 在限速时可能会暂停任务。",
       "stalledUnknown": "未记录错误。工作进程已停止报告进度。",
       "copyDetails": "复制详情",
-      "diagnosticHeader": "ChatbotX coexist 同步"
+      "diagnosticHeader": "ChatbotX coexist 同步",
+      "syncHistory": "同步历史记录",
+      "syncDialogTitle": "同步 Messenger 历史记录",
+      "syncDialogDescription": "将已连接主页的现有联系人和对话导入收件箱。",
+      "syncPage": "主页",
+      "startSync": "开始同步",
+      "loadConversationHistory": "加载对话历史记录",
+      "loadingConversationHistory": "正在加载对话历史记录…",
+      "conversationHistoryLoaded": "对话历史记录已加载。",
+      "conversationHistoryFailed": "无法加载对话历史记录，请重试。",
+      "getContactName": "获取联系人姓名",
+      "gettingContactName": "正在获取联系人姓名…",
+      "contactNameUpdated": "联系人姓名已更新。",
+      "contactNameUnavailable": "渠道未返回此联系人的姓名。",
+      "contactNameCoolingDown": "刚刚已为此联系人查询过姓名，请几分钟后再试。",
+      "contactNameFailed": "无法获取联系人姓名，请重试。",
+      "viewFacebookProfile": "在 Facebook 上查看",
+      "facebookProfileUnavailable": "Facebook 上没有此联系人的对话。",
+      "facebookProfileFailed": "无法在 Facebook 上打开此联系人，请重试。"
+    },
+    "syncScope": {
+      "title": "同步多少历史记录",
+      "appliesToAll": "适用于您在此步骤中同步的每个账号。",
+      "all": "全部可用历史记录",
+      "allDescription": "导入渠道仍提供的所有对话。",
+      "recent": "最近的对话",
+      "recentDescription": "仅导入最新的对话，从最新的开始。",
+      "since": "从指定日期开始",
+      "sinceDescription": "仅导入该日期及之后的对话和消息。",
+      "limitLabel": "对话数量",
+      "limitHelper": "介于 {min} 和 {max} 之间。",
+      "sinceLabel": "同步起始日期",
+      "validation": {
+        "limit": "请输入 {min} 到 {max} 之间的整数。",
+        "since": "请选择不在未来的日期。"
+      }
     }
   },
   "condition": {
@@ -3010,7 +3046,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "打开广告"
     },
     "adSource": {
       "label": "Ad source"
@@ -3773,6 +3810,14 @@
     "none": "无",
     "poweredBy": "由 {name} 提供技术支持",
     "publishVersionSuccess": "新版本已发布",
+    "recordVoice": "录制语音消息",
+    "discardRecording": "放弃录音",
+    "sendRecording": "发送语音消息",
+    "microphoneBlocked": "麦克风访问被阻止。请在浏览器中允许后再录音。",
+    "voiceUnsupported": "此浏览器无法录制语音消息。",
+    "react": "回应",
+    "removeReaction": "移除回应",
+    "reactFailed": "无法发送回应，请重试。",
     "privateReply": "私信回复",
     "redoHistoryCleared": "重做历史记录已清除",
     "refreshTokenSuccessfully": "{feature} 权杖更新成功",

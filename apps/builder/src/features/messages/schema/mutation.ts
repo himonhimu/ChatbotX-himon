@@ -148,6 +148,24 @@ export const editMessageRequest = z.object({
 })
 export type EditMessageRequest = z.infer<typeof editMessageRequest>
 
+/** Emoji an agent can react with from the inbox (Messenger's own set). */
+export const MESSAGE_REACTION_EMOJIS = [
+  "❤️",
+  "😆",
+  "😮",
+  "😢",
+  "😠",
+  "👍",
+] as const
+
+export const reactToMessageRequest = z.object({
+  messageId: zodBigintAsString(),
+  createdAt: z.coerce.date(),
+  /** `null` removes the Page's reaction. */
+  emoji: z.enum(MESSAGE_REACTION_EMOJIS).nullable(),
+})
+export type ReactToMessageRequest = z.infer<typeof reactToMessageRequest>
+
 export const sendFileMessageRequest = z.object({
   contactId: zodBigintAsString(),
   channel: channelTypes,

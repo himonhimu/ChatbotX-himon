@@ -18,6 +18,7 @@ import { Loader2Icon } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { useEffect, useState } from "react"
 import { InboxCoexistSyncBanner } from "../coexist/components/inbox-coexist-sync-banner"
+import { InboxSyncHistoryDialog } from "../coexist/components/inbox-sync-history-dialog"
 import { useConversationIdParam } from "../conversations/hooks/use-conversation-id-param"
 import type { ConversationResource } from "../conversations/schema/resource"
 import {
@@ -111,6 +112,7 @@ export const ChatLayout = (props: ChatLayoutProps) => {
       )}
       {isMobile !== undefined && (
         <div className="flex min-h-0 flex-1 flex-col">
+          <InboxSyncHistoryDialog workspaceId={workspaceId} />
           <InboxCoexistSyncBanner workspaceId={workspaceId} />
           {isMobile === true && (
             // Fills the height `FullBleed` derives from the shell rather than

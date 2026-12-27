@@ -1,0 +1,17 @@
+{
+  "ambiguous_scale": "",
+  "code_only": false,
+  "epoch": "v0.9.105-s42-gbe689539aa0d",
+  "excludes": [],
+  "follow_symlinks": false,
+  "full_clean": true,
+  "gitignore": true,
+  "graph_mtime_ns": 1798097972385343122,
+  "graph_size": 55500676,
+  "html_present": true,
+  "no_cluster": false,
+  "rcfile": "",
+  "scan_digest": "9a59543472acd12eb4a944acc3a62841",
+  "scan_root": "/Users/minim4/Desktop/dev_projects/ChatbotX-himon",
+  "viz_node_limit": ""
+}

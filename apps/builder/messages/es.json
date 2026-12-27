@@ -2286,7 +2286,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Abrir anuncio"
     },
     "adSource": {
       "label": "Ad source"
@@ -3101,6 +3102,14 @@
     "disconnectFeatureDescription": "Are tú sure tú want un Desconectar el {feature}?",
     "disconnectSuccess": "{feature} disconnected correctamente",
     "reply": "Respuesta",
+    "recordVoice": "Grabar mensaje de voz",
+    "discardRecording": "Descartar grabación",
+    "sendRecording": "Enviar mensaje de voz",
+    "microphoneBlocked": "El acceso al micrófono está bloqueado. Permítelo en tu navegador para grabar.",
+    "voiceUnsupported": "Este navegador no puede grabar mensajes de voz.",
+    "react": "Reaccionar",
+    "removeReaction": "Quitar reacción",
+    "reactFailed": "No se pudo enviar la reacción. Inténtalo de nuevo.",
     "privateReply": "Respuesta privada",
     "viewMessage": "View mensaje",
     "changeLikeState": "Cambiar estado de Me gusta",
@@ -3246,7 +3255,8 @@
       "windowExpired": "The 24-hora sync window tiene caducado. Por favor, Desconectar y reConectar este number un sync again.",
       "notEligible": "This number es not eligible para historical sync.",
       "triggerFailed": "Could not start el sync. Por favor, try again later.",
-      "unknown": "Could not Activar sync. Por favor, try again later."
+      "unknown": "Could not Activar sync. Por favor, try again later.",
+      "alreadyRunning": "Ya hay una sincronización en curso para esta cuenta. Espera a que termine y vuelve a intentarlo."
     },
     "inbox": {
       "phase": {
@@ -3269,7 +3279,42 @@
       "stalledHint": "Esto no es un límite de conversaciones de Facebook. Las bandejas grandes se importan en bloques de 4 minutos, y Meta puede pausar el trabajo si hay límite de velocidad.",
       "stalledUnknown": "No se registró ningún error. El worker dejó de informar el progreso.",
       "copyDetails": "Copiar detalles",
-      "diagnosticHeader": "Sincronización coexist de ChatbotX"
+      "diagnosticHeader": "Sincronización coexist de ChatbotX",
+      "syncHistory": "Sincronizar historial",
+      "syncDialogTitle": "Sincronizar historial de Messenger",
+      "syncDialogDescription": "Importa los contactos y las conversaciones existentes de una página conectada a la bandeja de entrada.",
+      "syncPage": "Página",
+      "startSync": "Iniciar sincronización",
+      "loadConversationHistory": "Cargar historial de la conversación",
+      "loadingConversationHistory": "Cargando historial de la conversación…",
+      "conversationHistoryLoaded": "Historial de la conversación cargado.",
+      "conversationHistoryFailed": "No se pudo cargar el historial de la conversación. Inténtalo de nuevo.",
+      "getContactName": "Obtener nombre del contacto",
+      "gettingContactName": "Obteniendo nombre del contacto…",
+      "contactNameUpdated": "Nombre del contacto actualizado.",
+      "contactNameUnavailable": "El canal no devolvió un nombre para este contacto.",
+      "contactNameCoolingDown": "Se acaba de buscar el nombre de este contacto. Inténtalo de nuevo en unos minutos.",
+      "contactNameFailed": "No se pudo obtener el nombre del contacto. Inténtalo de nuevo.",
+      "viewFacebookProfile": "Ver en Facebook",
+      "facebookProfileUnavailable": "Facebook no tiene ninguna conversación para este contacto.",
+      "facebookProfileFailed": "No se pudo abrir este contacto en Facebook. Inténtalo de nuevo."
+    },
+    "syncScope": {
+      "title": "Cuánto historial sincronizar",
+      "appliesToAll": "Se aplica a todas las cuentas que sincronices en este paso.",
+      "all": "Todo el historial disponible",
+      "allDescription": "Importa todas las conversaciones que el canal aún ofrece.",
+      "recent": "Conversaciones más recientes",
+      "recentDescription": "Importa solo las últimas conversaciones, de la más reciente a la más antigua.",
+      "since": "Desde una fecha específica",
+      "sinceDescription": "Importa solo las conversaciones y los mensajes a partir de esa fecha.",
+      "limitLabel": "Número de conversaciones",
+      "limitHelper": "Entre {min} y {max}.",
+      "sinceLabel": "Sincronizar desde",
+      "validation": {
+        "limit": "Introduce un número entero entre {min} y {max}.",
+        "since": "Elige una fecha que no sea futura."
+      }
     }
   },
   "messenger": {

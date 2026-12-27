@@ -4,7 +4,10 @@ import {
   selectAdBadge,
 } from "@/features/conversations/utils/ad-badge"
 
-type Inbox = { channel: string; adReferral: { adTitle: string | null } | null }
+type Inbox = {
+  channel: string
+  adReferral: { adTitle: string | null; sourceUrl?: string | null } | null
+}
 
 const inbox = (channel: string, adReferral: Inbox["adReferral"]): Inbox => ({
   channel,
@@ -30,7 +33,7 @@ describe("selectAdBadge", () => {
         inbox("whatsapp", { adTitle: null }),
         inbox("messenger", null),
       ]),
-    ).toEqual({ channel: "whatsapp", adTitle: null })
+    ).toEqual({ channel: "whatsapp", adTitle: null, adUrl: null })
   })
 
   test("carries the ad inbox channel for the label and its adTitle", () => {
@@ -40,7 +43,7 @@ describe("selectAdBadge", () => {
         inbox("messenger", { adTitle: "Summer Sale" }),
         inbox("whatsapp", null),
       ]),
-    ).toEqual({ channel: "messenger", adTitle: "Summer Sale" })
+    ).toEqual({ channel: "messenger", adTitle: "Summer Sale", adUrl: null })
   })
 
   test("picks the first NON-EMPTY adTitle independently of which inbox triggered the badge", () => {
@@ -51,7 +54,7 @@ describe("selectAdBadge", () => {
         inbox("instagram", { adTitle: null }),
         inbox("instagram", { adTitle: "Winter Promo" }),
       ]),
-    ).toEqual({ channel: "instagram", adTitle: "Winter Promo" })
+    ).toEqual({ channel: "instagram", adTitle: "Winter Promo", adUrl: null })
   })
 
   test("takes channel from the first ad inbox when multiple channels are ad-attributed", () => {
@@ -60,7 +63,35 @@ describe("selectAdBadge", () => {
         inbox("whatsapp", { adTitle: "First Ad" }),
         inbox("messenger", { adTitle: "Second Ad" }),
       ]),
-    ).toEqual({ channel: "whatsapp", adTitle: "First Ad" })
+    ).toEqual({ channel: "whatsapp", adTitle: "First Ad", adUrl: null })
+  })
+})
+
+describe("selectAdBadge adUrl", () => {
+  test("takes the first http(s) ad link across the ad inboxes", () => {
+    expect(
+      selectAdBadge([
+        inbox("messenger", { adTitle: null, sourceUrl: null }),
+        inbox("messenger", {
+          adTitle: null,
+          sourceUrl: "https://www.facebook.com/1/posts/2",
+        }),
+      ])?.adUrl,
+    ).toBe("https://www.facebook.com/1/posts/2")
+  })
+
+  test("drops a link that is not http(s)", () => {
+    expect(
+      selectAdBadge([
+        inbox("messenger", { adTitle: "Ad", sourceUrl: "javascript:alert(1)" }),
+      ])?.adUrl,
+    ).toBeNull()
+  })
+
+  test("is null when no ad inbox has a link", () => {
+    expect(
+      selectAdBadge([inbox("whatsapp", { adTitle: "Ad" })])?.adUrl,
+    ).toBeNull()
   })
 })
 

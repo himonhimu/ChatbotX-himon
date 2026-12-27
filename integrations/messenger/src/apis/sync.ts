@@ -18,6 +18,10 @@ export type MessengerConversation = {
    *  resume to filter conversations against the within-run frontier and the
    *  cross-run ceiling. */
   updated_time?: string
+  /** Site-relative path of the thread in the Page's Facebook inbox
+   *  (`/<pageId>/inbox/<id>/?section=messages`). Only requested by
+   *  `findConversationByUser`. */
+  link?: string
 }
 
 /**
@@ -117,6 +121,43 @@ export const listConversations = (props: {
     return {
       data: response.data ?? [],
       after: nextCursor(response.paging),
+      bucUsage: parseBucHeader(headers.get("x-business-use-case-usage")),
+    }
+  })
+}
+
+/**
+ * The Page's conversation thread with one user (PSID), or `null` when Graph
+ * has none. Used to load a single contact's history on demand — the
+ * `user_id` filter spares walking the whole `/conversations` edge.
+ */
+export const findConversationByUser = (props: {
+  pageId: string
+  accessToken: string
+  version?: string
+  userId: string
+}): Promise<{
+  conversation: MessengerConversation | null
+  bucUsage?: BucUsage | null
+}> => {
+  const { pageId, accessToken, version = DEFAULT_API_VERSION, userId } = props
+  const endpoint = `${version}/${pageId}/conversations`
+
+  return rescue(endpoint, async () => {
+    const { data: response, headers } =
+      await facebookCoexistGraphClient.getWithHeaders<
+        GraphPage<MessengerConversation>
+      >(endpoint, {
+        headers: { Authorization: `Bearer ${accessToken}` },
+        searchParams: {
+          fields: "id,participants,updated_time,link",
+          platform: "MESSENGER",
+          user_id: userId,
+        },
+      })
+
+    return {
+      conversation: response.data?.[0] ?? null,
       bucUsage: parseBucHeader(headers.get("x-business-use-case-usage")),
     }
   })

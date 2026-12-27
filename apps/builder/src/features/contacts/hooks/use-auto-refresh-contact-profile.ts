@@ -62,12 +62,13 @@ type RefreshTarget = {
 }
 
 /**
- * Whether `conversation` is eligible for an auto-refresh attempt: a nameless
+ * Whether `conversation` is eligible for a profile refresh (the automatic one
+ * here, or the thread's manual "Get contact name" button): a nameless
  * contact with an on-demand-capable inbox, and if so, which inbox
  * (`selectOnDemandInbox`'s newest-capable-inbox pick). Pure — does not
  * consult `attemptedContactIds`; the effect still gates on that itself.
  */
-const selectRefreshTarget = (
+export const selectRefreshTarget = (
   conversation: ListConversationItemResource | null | undefined,
 ): RefreshTarget | null => {
   if (!(conversation?.contact && conversation.contactId)) {

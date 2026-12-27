@@ -123,6 +123,14 @@ export type CoexistRunCreateInput = {
   integrationId: string
   channel: CoexistChannel
   triggerSource: CoexistTriggerSource
+  /**
+   * Optional sync scope (Messenger history import only). `conversationLimit`
+   * caps the run at the N most recently updated conversations (persisted in
+   * `totalScan`); `syncFromAt` imports nothing older than that instant
+   * (persisted in `scanFromAt`). Both absent = the full history run.
+   */
+  conversationLimit?: number
+  syncFromAt?: Date
   tx?: DatabaseClient
 }
 
@@ -161,6 +169,9 @@ export type CoexistRunProgressInput = {
       // Provider `after` cursor for continuation resume (contact-scan and
       // Messenger coexist pull).
       | "resumeCursor"
+      // Lower bound a "last N conversations" Messenger run resolves once its
+      // contacts phase knows which conversations it kept.
+      | "scanFromAt"
     >
   >
   /**
@@ -270,6 +281,9 @@ export class CoexistSyncRunRepository {
         type: "coexist",
         status: "init",
         triggerSource: input.triggerSource,
+        // Sync scope — written explicitly so an unscoped run is unambiguous.
+        totalScan: input.conversationLimit ?? 0,
+        scanFromAt: input.syncFromAt ?? null,
         // `pendingPatches` and `claimToken` have no database default (see
         // AGENTS.md invariant 11 on phantom defaults) — write them explicitly
         // on every insert. A fresh run is unowned until a worker claims it.
@@ -818,6 +832,12 @@ export class CoexistSyncRunRepository {
         // (integrationId, channel) would otherwise become the next coexist
         // history run's ceiling, silently losing message history.
         type: "coexist",
+        // A scoped run ("last N chats" / "from a date") deliberately left
+        // older history unimported, so it must never become the boundary a
+        // later full sync stops at — only unscoped runs prove everything
+        // older than their watermark is already in the inbox.
+        totalScan: 0,
+        scanFromAt: { isNull: true },
       },
       orderBy: { startedAt: "desc" },
       columns: { startedAt: true, lastSyncedAt: true, status: true },
@@ -987,7 +1007,12 @@ export class CoexistSyncRunRepository {
     tx?: DatabaseClient
   }): Promise<Pick<
     CoexistSyncRunModel,
-    "attempts" | "currentError" | "messengerSyncPhase"
+    | "attempts"
+    | "currentError"
+    | "messengerSyncPhase"
+    | "totalScan"
+    | "currentScan"
+    | "scanFromAt"
   > | null> {
     const { tx = db } = input
     return (
@@ -997,6 +1022,9 @@ export class CoexistSyncRunRepository {
           attempts: true,
           currentError: true,
           messengerSyncPhase: true,
+          totalScan: true,
+          currentScan: true,
+          scanFromAt: true,
         },
       })) ?? null
     )

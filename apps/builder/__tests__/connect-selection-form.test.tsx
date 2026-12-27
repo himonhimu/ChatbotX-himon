@@ -712,4 +712,112 @@ describe("ConnectSelectionForm (coexist switches)", () => {
       aiReadsSyncedHistoryIds: ["id-1"],
     })
   })
+
+  describe("sync scope (Messenger)", () => {
+    const renderWithScope = (onSubmit = vi.fn()) => {
+      act(() => {
+        root.render(
+          <ConnectSelectionForm
+            coexist={{ ...coexist, syncScope: true }}
+            idsFieldName="pageIds"
+            items={makeItems(3)}
+            onSubmit={onSubmit}
+          />,
+        )
+      })
+      return onSubmit
+    }
+    const radios = () =>
+      Array.from(container.querySelectorAll<HTMLElement>('[role="radio"]'))
+    const submit = async () => {
+      await act(async () => {
+        continueButton()?.dispatchEvent(
+          new MouseEvent("click", { bubbles: true, cancelable: true }),
+        )
+        await Promise.resolve()
+        await Promise.resolve()
+      })
+    }
+
+    test("the scope choice is hidden until a row opts into sync", async () => {
+      renderWithScope()
+      const [, first] = checkboxes()
+      await click(first)
+      expect(container.textContent).not.toContain("coexist.syncScope.title")
+
+      await click(switches()[0])
+
+      expect(container.textContent).toContain("coexist.syncScope.title")
+      expect(radios()).toHaveLength(3)
+    })
+
+    test("a channel that does not offer a scope never shows the choice", async () => {
+      render()
+      const [, first] = checkboxes()
+      await click(first)
+      await click(switches()[0])
+
+      expect(container.textContent).not.toContain("coexist.syncScope.title")
+    })
+
+    test("the default scope is the full history", async () => {
+      const onSubmit = renderWithScope()
+      const [, first] = checkboxes()
+      await click(first)
+      await click(switches()[0])
+      await submit()
+
+      expect(onSubmit).toHaveBeenCalledWith({
+        pageIds: ["id-0"],
+        coexistIds: ["id-0"],
+        aiReadsSyncedHistoryIds: [],
+        syncScope: { mode: "all" },
+      })
+    })
+
+    test("picking 'most recent conversations' submits the default limit of 50", async () => {
+      const onSubmit = renderWithScope()
+      const [, first] = checkboxes()
+      await click(first)
+      await click(switches()[0])
+      await click(radios()[1])
+
+      expect(container.textContent).toContain("coexist.syncScope.limitLabel")
+      await submit()
+
+      expect(onSubmit).toHaveBeenCalledWith({
+        pageIds: ["id-0"],
+        coexistIds: ["id-0"],
+        aiReadsSyncedHistoryIds: [],
+        syncScope: { mode: "recent", conversationLimit: 50 },
+      })
+    })
+
+    test("picking 'from a date' without a date blocks submit with the translated error", async () => {
+      const onSubmit = renderWithScope()
+      const [, first] = checkboxes()
+      await click(first)
+      await click(switches()[0])
+      await click(radios()[2])
+      await submit()
+
+      expect(onSubmit).not.toHaveBeenCalled()
+      expect(container.textContent).toContain(
+        "coexist.syncScope.validation.since",
+      )
+    })
+
+    test("a plain connect (no row syncing) sends no scope", async () => {
+      const onSubmit = renderWithScope()
+      const [, first] = checkboxes()
+      await click(first)
+      await submit()
+
+      expect(onSubmit).toHaveBeenCalledWith({
+        pageIds: ["id-0"],
+        coexistIds: [],
+        aiReadsSyncedHistoryIds: [],
+      })
+    })
+  })
 })

@@ -3,7 +3,7 @@
 // module, and a field added there is a type error at every caller.
 import type { ConnectWhatsappViaSessionBody } from "@/features/integration-whatsapp/schema/connect-via-session"
 import { client } from "@/lib/orpc/orpc"
-import type { SetCoexistResponse } from "../schema/coexist"
+import type { CoexistSyncScope, SetCoexistResponse } from "../schema/coexist"
 import type { MessageKey } from "./message-key"
 
 /**
@@ -99,6 +99,13 @@ export type ConnectChannelConfig = {
   /** Coexist step description, channel-specific. */
   coexistDescriptionKey: MessageKey
   /**
+   * The channel's history pull honours a sync scope (everything / last N
+   * conversations / from a date), so its picker offers that choice. Only
+   * Messenger today — its worker walks `/conversations` newest-first and can
+   * stop early; the other channels import what the provider hands over.
+   */
+  coexistSyncScope: boolean
+  /**
    * The route the picker sends one connect through — the channel's own oRPC
    * procedure, wrapped so no caller names a channel itself and no caller can
    * send the wrong channel's body.
@@ -134,6 +141,7 @@ export const CONNECT_CHANNEL_REGISTRY = {
     connectRoute: MESSENGER_CONNECT_ROUTE,
     duplicatedKey: "channels.duplicated.messenger",
     coexistDescriptionKey: "coexist.descriptionMessenger",
+    coexistSyncScope: true,
     featureLabelKey: "fields.messenger.label",
     settingsPath: "messenger",
     tryAgainKey: "messenger.selectPage.tryAgain",
@@ -145,6 +153,7 @@ export const CONNECT_CHANNEL_REGISTRY = {
     connectRoute: INSTAGRAM_FACEBOOK_CONNECT_ROUTE,
     duplicatedKey: "channels.duplicated.instagram",
     coexistDescriptionKey: "coexist.descriptionInstagram",
+    coexistSyncScope: false,
     featureLabelKey: "fields.instagram.label",
     settingsPath: "instagram",
     tryAgainKey: "instagram.selectPage.tryAgain",
@@ -166,6 +175,7 @@ export const CONNECT_CHANNEL_REGISTRY = {
     connectRoute: WHATSAPP_CONNECT_ROUTE,
     duplicatedKey: "channels.duplicated.whatsapp",
     coexistDescriptionKey: "coexist.descriptionWhatsapp",
+    coexistSyncScope: false,
     featureLabelKey: "fields.whatsapp.label",
     settingsPath: "whatsapp",
     tryAgainKey: "whatsapp.selectPage.tryAgain",
@@ -178,6 +188,8 @@ export type SetCoexistBody = {
   integrationId: string
   enabled: boolean
   aiReadsSyncedHistory: boolean
+  /** Honoured by channels with `coexistSyncScope`; ignored by the rest. */
+  syncScope?: CoexistSyncScope
 }
 
 /** One channel's coexist call. */

@@ -2149,7 +2149,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "広告を開く"
     },
     "adSource": {
       "label": "Ad source"
@@ -3080,6 +3081,14 @@
     "disconnectFeatureDescription": "{feature}を切断してもよろしいですか？",
     "disconnectSuccess": "{feature}を切断しました",
     "reply": "返信",
+    "recordVoice": "ボイスメッセージを録音",
+    "discardRecording": "録音を破棄",
+    "sendRecording": "ボイスメッセージを送信",
+    "microphoneBlocked": "マイクへのアクセスがブロックされています。録音するにはブラウザで許可してください。",
+    "voiceUnsupported": "このブラウザではボイスメッセージを録音できません。",
+    "react": "リアクション",
+    "removeReaction": "リアクションを削除",
+    "reactFailed": "リアクションを送信できませんでした。もう一度お試しください。",
     "privateReply": "プライベート返信",
     "viewMessage": "メッセージを表示",
     "changeLikeState": "「いいね！」の状態を変更",
@@ -3225,7 +3234,8 @@
       "windowExpired": "24時間の同期期間が終了しました。再度同期するには、この番号を切断して再接続してください。",
       "notEligible": "この番号は履歴同期の対象ではありません。",
       "triggerFailed": "同期を開始できませんでした。しばらくしてからもう一度お試しください。",
-      "unknown": "同期を有効にできませんでした。しばらくしてからもう一度お試しください。"
+      "unknown": "同期を有効にできませんでした。しばらくしてからもう一度お試しください。",
+      "alreadyRunning": "このアカウントの同期はすでに実行中です。完了するまで待ってから、もう一度お試しください。"
     },
     "inbox": {
       "phase": {
@@ -3248,7 +3258,42 @@
       "stalledHint": "これは Facebook の会話数制限ではありません。大きな受信箱は 4 分ごとのチャンクで取り込み、Meta がレート制限するとジョブを一時停止します。",
       "stalledUnknown": "エラーは記録されていません。ワーカーが進捗の報告を停止しました。",
       "copyDetails": "詳細をコピー",
-      "diagnosticHeader": "ChatbotX coexist 同期"
+      "diagnosticHeader": "ChatbotX coexist 同期",
+      "syncHistory": "履歴を同期",
+      "syncDialogTitle": "Messengerの履歴を同期",
+      "syncDialogDescription": "接続済みのページから既存の連絡先と会話を受信トレイにインポートします。",
+      "syncPage": "ページ",
+      "startSync": "同期を開始",
+      "loadConversationHistory": "会話履歴を読み込む",
+      "loadingConversationHistory": "会話履歴を読み込み中…",
+      "conversationHistoryLoaded": "会話履歴を読み込みました。",
+      "conversationHistoryFailed": "会話履歴を読み込めませんでした。もう一度お試しください。",
+      "getContactName": "連絡先の名前を取得",
+      "gettingContactName": "連絡先の名前を取得中…",
+      "contactNameUpdated": "連絡先の名前を更新しました。",
+      "contactNameUnavailable": "チャネルからこの連絡先の名前が返されませんでした。",
+      "contactNameCoolingDown": "この連絡先の名前は直前に検索済みです。数分後にもう一度お試しください。",
+      "contactNameFailed": "連絡先の名前を取得できませんでした。もう一度お試しください。",
+      "viewFacebookProfile": "Facebookで表示",
+      "facebookProfileUnavailable": "この連絡先のFacebook上の会話はありません。",
+      "facebookProfileFailed": "Facebookでこの連絡先を開けませんでした。もう一度お試しください。"
+    },
+    "syncScope": {
+      "title": "同期する履歴の範囲",
+      "appliesToAll": "このステップで同期するすべてのアカウントに適用されます。",
+      "all": "利用可能なすべての履歴",
+      "allDescription": "チャネルが現在提供しているすべての会話をインポートします。",
+      "recent": "最近の会話",
+      "recentDescription": "最新の会話のみを新しい順にインポートします。",
+      "since": "特定の日付から",
+      "sinceDescription": "その日付以降の会話とメッセージのみをインポートします。",
+      "limitLabel": "会話数",
+      "limitHelper": "{min}〜{max}の範囲。",
+      "sinceLabel": "同期開始日",
+      "validation": {
+        "limit": "{min}〜{max}の整数を入力してください。",
+        "since": "未来ではない日付を選択してください。"
+      }
     }
   },
   "messenger": {

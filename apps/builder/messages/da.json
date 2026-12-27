@@ -2149,7 +2149,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Åbn annonce"
     },
     "adSource": {
       "label": "Ad source"
@@ -3101,6 +3102,14 @@
     "disconnectFeatureDescription": "Er du sikker du want til afbryd den {feature}?",
     "disconnectSuccess": "{feature} disconnected successfully",
     "reply": "Svar",
+    "recordVoice": "Optag talebesked",
+    "discardRecording": "Kassér optagelse",
+    "sendRecording": "Send talebesked",
+    "microphoneBlocked": "Adgang til mikrofonen er blokeret. Tillad den i din browser for at optage.",
+    "voiceUnsupported": "Denne browser kan ikke optage talebeskeder.",
+    "react": "Reager",
+    "removeReaction": "Fjern reaktion",
+    "reactFailed": "Reaktionen kunne ikke sendes. Prøv igen.",
     "privateReply": "Privat svar",
     "viewMessage": "Vis besked",
     "changeLikeState": "Change like state",
@@ -3246,7 +3255,8 @@
       "windowExpired": "Den 24-hour synkroniser window har udløbet. Venligst afbryd og forbind igen denne nummer til synkroniser igen.",
       "notEligible": "Denne nummer er ikke eligible for historical synkroniser.",
       "triggerFailed": "Could ikke start den synkroniser. Prøv igen senere.",
-      "unknown": "Could ikke aktivér synkroniser. Prøv igen senere."
+      "unknown": "Could ikke aktivér synkroniser. Prøv igen senere.",
+      "alreadyRunning": "En synkronisering kører allerede for denne konto. Vent, til den er færdig, og prøv igen."
     },
     "inbox": {
       "phase": {
@@ -3269,7 +3279,42 @@
       "stalledHint": "Dette er ikke en Facebook-samtalegrænse. Store indbakker importeres i 4-minutters bidder, og Meta kan pause jobbet ved rate limit.",
       "stalledUnknown": "Ingen fejl blev registreret. Workeren stoppede med at rapportere fremgang.",
       "copyDetails": "Kopiér detaljer",
-      "diagnosticHeader": "ChatbotX coexist-synkronisering"
+      "diagnosticHeader": "ChatbotX coexist-synkronisering",
+      "syncHistory": "Synkroniser historik",
+      "syncDialogTitle": "Synkroniser Messenger-historik",
+      "syncDialogDescription": "Importér eksisterende kontakter og samtaler fra en tilsluttet side til indbakken.",
+      "syncPage": "Side",
+      "startSync": "Start synkronisering",
+      "loadConversationHistory": "Indlæs samtalehistorik",
+      "loadingConversationHistory": "Indlæser samtalehistorik…",
+      "conversationHistoryLoaded": "Samtalehistorikken er indlæst.",
+      "conversationHistoryFailed": "Samtalehistorikken kunne ikke indlæses. Prøv igen.",
+      "getContactName": "Hent kontaktnavn",
+      "gettingContactName": "Henter kontaktnavn…",
+      "contactNameUpdated": "Kontaktnavnet er opdateret.",
+      "contactNameUnavailable": "Kanalen returnerede ikke et navn for denne kontakt.",
+      "contactNameCoolingDown": "Der er lige søgt efter et navn for denne kontakt. Prøv igen om et par minutter.",
+      "contactNameFailed": "Kontaktnavnet kunne ikke hentes. Prøv igen.",
+      "viewFacebookProfile": "Vis på Facebook",
+      "facebookProfileUnavailable": "Facebook har ingen samtale for denne kontakt.",
+      "facebookProfileFailed": "Kunne ikke åbne kontakten på Facebook. Prøv igen."
+    },
+    "syncScope": {
+      "title": "Hvor meget historik skal synkroniseres",
+      "appliesToAll": "Gælder for alle konti, du synkroniserer i dette trin.",
+      "all": "Al tilgængelig historik",
+      "allDescription": "Importér alle samtaler, som kanalen stadig stiller til rådighed.",
+      "recent": "Seneste samtaler",
+      "recentDescription": "Importér kun de seneste samtaler, nyeste først.",
+      "since": "Fra en bestemt dato",
+      "sinceDescription": "Importér kun samtaler og beskeder fra den dato og frem.",
+      "limitLabel": "Antal samtaler",
+      "limitHelper": "Mellem {min} og {max}.",
+      "sinceLabel": "Synkroniser fra",
+      "validation": {
+        "limit": "Indtast et helt tal mellem {min} og {max}.",
+        "since": "Vælg en dato, der ikke ligger i fremtiden."
+      }
     }
   },
   "messenger": {

@@ -11,6 +11,36 @@ const withNextIntl = createNextIntlPlugin({
 const appUrl = env.NEXT_PUBLIC_BUILDER_URL.replace(/\/$/, "")
 const storageUrl = env.NEXT_PUBLIC_STORAGE_URL ?? `${appUrl}/storage`
 
+/**
+ * Private attachments are served through presigned URLs minted against
+ * `S3_ENDPOINT`. With a plain-http endpoint (local RustFS/MinIO at
+ * `http://localhost:9000`) that host is not covered by the https-only wildcard
+ * below, and `next/image` THROWS on an unconfigured host — one inbound image
+ * would take the whole inbox down. Allow exactly the configured endpoint.
+ */
+const s3EndpointUrl = (() => {
+  try {
+    return process.env.S3_ENDPOINT ? new URL(process.env.S3_ENDPOINT) : null
+  } catch {
+    return null
+  }
+})()
+const httpStorageImagePatterns =
+  s3EndpointUrl?.protocol === "http:"
+    ? [
+        {
+          protocol: "http" as const,
+          hostname: s3EndpointUrl.hostname,
+          port: s3EndpointUrl.port,
+        },
+      ]
+    : []
+// The image optimizer refuses loopback/private sources unless told otherwise.
+// Only ever relaxed outside production, for a storage endpoint on this machine.
+const isLocalStorageEndpoint =
+  process.env.NODE_ENV !== "production" &&
+  ["localhost", "127.0.0.1"].includes(s3EndpointUrl?.hostname ?? "")
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   output: "standalone",
@@ -25,7 +55,11 @@ const nextConfig: NextConfig = {
     "@chatbotx.io/business",
   ],
   images: {
-    remotePatterns: [{ protocol: "https", hostname: "**" }],
+    remotePatterns: [
+      { protocol: "https", hostname: "**" },
+      ...httpStorageImagePatterns,
+    ],
+    ...(isLocalStorageEndpoint ? { dangerouslyAllowLocalIP: true } : {}),
   },
   // Type-checking is NOT part of `next build`: the in-build tsc pass duplicated
   // `check-types` and OOMs a default 4GB heap. The type gate lives in

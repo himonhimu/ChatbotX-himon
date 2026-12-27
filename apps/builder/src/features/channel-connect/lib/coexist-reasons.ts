@@ -13,6 +13,8 @@ export const COEXIST_KNOWN_REASONS = [
   "window_expired",
   "not_eligible",
   "trigger_failed",
+  // A scoped sync was requested while another run for the account is live.
+  "already_running",
 ] as const
 export type CoexistKnownReason = (typeof COEXIST_KNOWN_REASONS)[number]
 
@@ -24,6 +26,7 @@ export const COEXIST_REASON_MESSAGE_KEYS: Record<
   window_expired: "coexist.errors.windowExpired",
   not_eligible: "coexist.errors.notEligible",
   trigger_failed: "coexist.errors.triggerFailed",
+  already_running: "coexist.errors.alreadyRunning",
 }
 
 export function isCoexistKnownReason(

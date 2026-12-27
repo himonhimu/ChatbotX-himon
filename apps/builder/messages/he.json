@@ -1237,6 +1237,14 @@
     "disconnectFeatureDescription": "האם לנתק את {feature}?",
     "disconnectSuccess": "{feature} נותק בהצלחה",
     "reply": "תשובה",
+    "recordVoice": "הקלט הודעה קולית",
+    "discardRecording": "בטל הקלטה",
+    "sendRecording": "שלח הודעה קולית",
+    "microphoneBlocked": "הגישה למיקרופון חסומה. אפשר אותה בדפדפן כדי להקליט.",
+    "voiceUnsupported": "דפדפן זה אינו יכול להקליט הודעות קוליות.",
+    "react": "הגב",
+    "removeReaction": "הסר תגובה",
+    "reactFailed": "לא ניתן היה לשלוח את התגובה. נסה שוב.",
     "privateReply": "תגובה פרטית",
     "viewMessage": "הצגת הודעה",
     "changeLikeState": "שינוי מצב לייק",
@@ -1469,7 +1477,8 @@
       "windowExpired": "חלון הסנכרון בן 24 השעות פג. נתקו וחברו מחדש מספר זה כדי לסנכרן שוב.",
       "notEligible": "מספר זה אינו זכאי לסנכרון היסטורי.",
       "triggerFailed": "לא ניתן היה להתחיל את הסנכרון. נסו שוב מאוחר יותר.",
-      "unknown": "לא ניתן היה להפעיל את הסנכרון. נסו שוב מאוחר יותר."
+      "unknown": "לא ניתן היה להפעיל את הסנכרון. נסו שוב מאוחר יותר.",
+      "alreadyRunning": "כבר פועל סנכרון עבור חשבון זה. יש להמתין לסיומו ולנסות שוב."
     },
     "inbox": {
       "phase": {
@@ -1492,7 +1501,42 @@
       "stalledHint": "זה אינו מגבלת שיחות של פייסבוק. תיבות דואר גדולות מיובאות במקטעים של 4 דקות, ו-Meta עשויה להשהות את המשימה במגבלת קצב.",
       "stalledUnknown": "לא נרשמה שגיאה. ה-worker הפסיק לדווח על התקדמות.",
       "copyDetails": "העתק פרטים",
-      "diagnosticHeader": "סנכרון coexist של ChatbotX"
+      "diagnosticHeader": "סנכרון coexist של ChatbotX",
+      "syncHistory": "סנכרון היסטוריה",
+      "syncDialogTitle": "סנכרון היסטוריית Messenger",
+      "syncDialogDescription": "ייבוא אנשי קשר ושיחות קיימים מדף מחובר אל תיבת הדואר הנכנס.",
+      "syncPage": "דף",
+      "startSync": "התחלת סנכרון",
+      "loadConversationHistory": "טעינת היסטוריית השיחה",
+      "loadingConversationHistory": "טוען את היסטוריית השיחה…",
+      "conversationHistoryLoaded": "היסטוריית השיחה נטענה.",
+      "conversationHistoryFailed": "לא ניתן היה לטעון את היסטוריית השיחה. יש לנסות שוב.",
+      "getContactName": "קבלת שם איש הקשר",
+      "gettingContactName": "מקבל את שם איש הקשר…",
+      "contactNameUpdated": "שם איש הקשר עודכן.",
+      "contactNameUnavailable": "הערוץ לא החזיר שם עבור איש קשר זה.",
+      "contactNameCoolingDown": "חיפוש שם בוצע זה עתה עבור איש קשר זה. יש לנסות שוב בעוד מספר דקות.",
+      "contactNameFailed": "לא ניתן היה לקבל את שם איש הקשר. יש לנסות שוב.",
+      "viewFacebookProfile": "הצג בפייסבוק",
+      "facebookProfileUnavailable": "אין בפייסבוק שיחה עבור איש קשר זה.",
+      "facebookProfileFailed": "לא ניתן היה לפתוח את איש הקשר בפייסבוק. נסה שוב."
+    },
+    "syncScope": {
+      "title": "כמה היסטוריה לסנכרן",
+      "appliesToAll": "חל על כל חשבון שמסונכרן בשלב זה.",
+      "all": "כל ההיסטוריה הזמינה",
+      "allDescription": "ייבוא כל השיחות שהערוץ עדיין מספק.",
+      "recent": "השיחות האחרונות",
+      "recentDescription": "ייבוא השיחות האחרונות בלבד, מהחדשה לישנה.",
+      "since": "מתאריך מסוים",
+      "sinceDescription": "ייבוא שיחות והודעות מאותו תאריך ואילך בלבד.",
+      "limitLabel": "מספר השיחות",
+      "limitHelper": "בין {min} ל-{max}.",
+      "sinceLabel": "סנכרון החל מ-",
+      "validation": {
+        "limit": "יש להזין מספר שלם בין {min} ל-{max}.",
+        "since": "יש לבחור תאריך שאינו בעתיד."
+      }
     }
   },
   "omnichannel": {
@@ -4855,7 +4899,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "פתח מודעה"
     },
     "adSource": {
       "label": "Ad source"

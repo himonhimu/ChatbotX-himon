@@ -7,6 +7,7 @@ import { zodBigintAsString } from "@chatbotx.io/utils"
 import { endOfHour } from "date-fns"
 import z from "zod"
 import type { ListConversationsRequest } from "@/features/conversations/schema/query"
+import { resolveInboxLogoUrl } from "@/features/conversations/utils/inbox-labels"
 import { decodeCursor, encodeCursor } from "@/lib/pagination"
 import type {
   ConversationContactInboxResource,
@@ -30,7 +31,11 @@ const mapConversationContactInboxes = (
 ): ConversationContactInboxResource[] =>
   contactInboxes.map(({ referral, ...rest }) => ({
     ...rest,
-    adReferral: resolveAdReferral(referral),
+    inboxLogoUrl: resolveInboxLogoUrl(rest.channel, rest.inbox?.sourceId),
+    adReferral: resolveAdReferral(referral, {
+      channel: rest.channel,
+      inboxSourceId: rest.inbox?.sourceId,
+    }),
   }))
 
 const conversationCursorSchema = z.object({

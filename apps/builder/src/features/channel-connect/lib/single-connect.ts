@@ -2,6 +2,7 @@
 
 import type { ConnectSessionErrorCode } from "@chatbotx.io/business/inbox/connect-outcome-types"
 import type { ConnectActionResultWire, ConnectOutcome } from "../schema"
+import type { CoexistSyncScope } from "../schema/coexist"
 import { coexistUnavailable, setCoexist } from "./coexist-client"
 import type { MessageKey } from "./message-key"
 import type { ConnectTarget } from "./picker-items"
@@ -47,12 +48,14 @@ async function enableCoexist({
   outcome,
   channel,
   aiReadsSyncedHistory,
+  syncScope,
   t,
   workspaceId,
 }: {
   outcome: ConnectOutcome & { integrationId: string }
   channel: ConnectPickerChannel
   aiReadsSyncedHistory: boolean
+  syncScope: CoexistSyncScope | undefined
   t: Translate
   workspaceId: string | undefined
 }): Promise<void> {
@@ -66,6 +69,7 @@ async function enableCoexist({
         integrationId: outcome.integrationId,
         enabled: true,
         aiReadsSyncedHistory,
+        syncScope,
         t,
       })
     : coexistUnavailable(t)
@@ -98,6 +102,7 @@ async function runRequestedCoexist<TItem extends ConnectTarget, TResult>({
     outcome,
     channel,
     aiReadsSyncedHistory: item.aiReadsSyncedHistory ?? false,
+    syncScope: item.syncScope,
     t,
     workspaceId: resolveCoexistWorkspaceId(),
   })

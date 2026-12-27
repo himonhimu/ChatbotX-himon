@@ -155,7 +155,9 @@ export const coexistSyncRunModel = pgTable(
     lastHeartbeatAt: timestamp(timestampConfig),
 
     // progress (live counters — updated as job runs)
-    // total items planned (e.g. total conversations)
+    // total items planned (e.g. total conversations). For a Messenger
+    // history run this is the operator-picked "last N conversations" cap;
+    // 0 = no cap.
     totalScan: integer().notNull().default(0),
     // items processed so far
     currentScan: integer().notNull().default(0),
@@ -219,7 +221,10 @@ export const coexistSyncRunModel = pgTable(
 
     // Scan lower bound: the operator-picked "scan inbox from" time, and the
     // walk ceiling the engine stops at (the same role `startedAt`/prior-run
-    // `lastSyncedAt` plays for coexist's `findResumeCeiling`).
+    // `lastSyncedAt` plays for coexist's `findResumeCeiling`). A scoped
+    // Messenger history run (`type = 'coexist'`) reuses it as its own lower
+    // bound: the picked "sync from" date, or — for a "last N conversations"
+    // run — the boundary the contacts phase resolved.
     scanFromAt: timestamp(timestampConfig),
     // The user who requested the scan (v1's `user_id`). `set null` so
     // deleting the user does not cascade into losing scan history.

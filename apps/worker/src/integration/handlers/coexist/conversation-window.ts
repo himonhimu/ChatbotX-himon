@@ -29,6 +29,12 @@ export type ConversationWindowInput<T> = {
    *  were imported by a previous successful/partial run. */
   ceiling: Date | null
   currentOldest: Date | null
+  /**
+   * How many more items the walk may still take (a "last N conversations"
+   * scope). Reaching it stops the walk exactly like the ceiling does; `0`
+   * takes nothing. Omitted = no cap.
+   */
+  remaining?: number
 }
 
 /**
@@ -40,10 +46,14 @@ export type ConversationWindowInput<T> = {
 export function filterConversationWindow<T>(
   input: ConversationWindowInput<T>,
 ): ConversationWindowResult<T> {
-  const { items, getUpdatedAt, frontier, ceiling } = input
+  const { items, getUpdatedAt, frontier, ceiling, remaining } = input
   let stopAll = false
   let oldestProcessed = input.currentOldest
   const itemsToProcess: T[] = []
+
+  if (remaining !== undefined && remaining <= 0) {
+    return { itemsToProcess, stopAll: true, oldestProcessed }
+  }
 
   for (const item of items) {
     const updatedAt = getUpdatedAt(item)
@@ -65,6 +75,11 @@ export function filterConversationWindow<T>(
 
     if (oldestProcessed === null || updatedAt < oldestProcessed) {
       oldestProcessed = updatedAt
+    }
+
+    if (remaining !== undefined && itemsToProcess.length >= remaining) {
+      stopAll = true
+      break
     }
   }
 

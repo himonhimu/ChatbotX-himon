@@ -156,6 +156,53 @@ describe("coexistService", () => {
     expect(mocks.createRun).toHaveBeenCalled()
   })
 
+  test("enable persists the picked sync scope on the new run", async () => {
+    await coexistService.enable({
+      workspaceId: "workspace-1",
+      integrationId: "integration-1",
+      channel: "messenger",
+      syncScope: { mode: "recent", conversationLimit: 50 },
+    })
+    expect(mocks.createRun).toHaveBeenLastCalledWith(
+      expect.objectContaining({
+        conversationLimit: 50,
+        syncFromAt: undefined,
+      }),
+    )
+
+    const since = new Date("2026-01-01T00:00:00.000Z")
+    await coexistService.enable({
+      workspaceId: "workspace-1",
+      integrationId: "integration-1",
+      channel: "messenger",
+      syncScope: { mode: "since", since },
+    })
+    expect(mocks.createRun).toHaveBeenLastCalledWith(
+      expect.objectContaining({
+        conversationLimit: undefined,
+        syncFromAt: since,
+      }),
+    )
+  })
+
+  test("enable refuses a scoped sync while another run is live, rather than answering with the old run", async () => {
+    mocks.findLiveRun.mockResolvedValueOnce({
+      id: "run-live",
+      status: "running",
+    })
+
+    await expect(
+      coexistService.enable({
+        workspaceId: "workspace-1",
+        integrationId: "integration-1",
+        channel: "messenger",
+        syncScope: { mode: "recent", conversationLimit: 50 },
+      }),
+    ).resolves.toEqual({ success: false, reason: "already_running" })
+
+    expect(mocks.createRun).not.toHaveBeenCalled()
+  })
+
   // Re-confirming the popup while a WhatsApp run is parked in
   // `waiting` used to create a SECOND live run — the partial unique index only
   // dedups `init`. The buffer flush then picked the newest and the older run

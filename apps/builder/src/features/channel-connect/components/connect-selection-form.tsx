@@ -10,17 +10,31 @@ import { useForm, useWatch } from "react-hook-form"
 import { z } from "zod"
 import { useCoexistSelection } from "../hooks/use-coexist-selection"
 import { dropUnselectedCoexistIds } from "../lib/coexist-selection"
+import {
+  type CoexistSyncScopeFormValues,
+  isValidConversationLimit,
+  parseSyncSince,
+  toCoexistSyncScope,
+} from "../lib/coexist-sync-scope"
 import type { MessageKey } from "../lib/message-key"
 import type { ConnectPickerItem } from "../lib/picker-items"
 import { selectAllState } from "../lib/select-all"
 import { MAX_CONNECT_SELECTIONS, uniqueIds } from "../schema"
+import {
+  COEXIST_SYNC_DEFAULT_CONVERSATIONS,
+  COEXIST_SYNC_MAX_CONVERSATIONS,
+  COEXIST_SYNC_MIN_CONVERSATIONS,
+  type CoexistSyncScope,
+  coexistSyncModes,
+} from "../schema/coexist"
+import { CoexistSyncScopeFields } from "./coexist-sync-scope-fields"
 import { ConnectSelectionHeader } from "./connect-selection-header"
 
 type ConnectSelectionFormValues = {
   selectedIds: string[]
   coexistIds: string[]
   aiReadsSyncedHistoryIds: string[]
-}
+} & CoexistSyncScopeFormValues
 
 /** What `onSubmit` receives: the picked ids under the caller's own field name, plus the coexist opt-in. Referenced through `ConnectSelectionFormProps` — callers infer it. */
 type ConnectSelectionValues<TFieldName extends string> = Record<
@@ -31,6 +45,12 @@ type ConnectSelectionValues<TFieldName extends string> = Record<
   coexistIds: string[]
   /** Always a subset of `coexistIds`. */
   aiReadsSyncedHistoryIds: string[]
+  /**
+   * How much history the syncing rows import — one answer for the whole
+   * step. Present only when the channel offers a scope (`coexist.syncScope`)
+   * AND at least one row opted into sync.
+   */
+  syncScope?: CoexistSyncScope
 }
 
 export type ConnectSelectionFormProps<TFieldName extends string> = {
@@ -46,24 +66,63 @@ export type ConnectSelectionFormProps<TFieldName extends string> = {
    * pass `CONNECT_CHANNEL_REGISTRY[channel].coexistDescriptionKey`. Absent, no
    * row carries a coexist switch and the submitted `coexistIds` stay empty.
    */
-  coexist?: { descriptionKey: MessageKey }
+  coexist?: {
+    descriptionKey: MessageKey
+    /**
+     * Offer the "how much history" choice (everything / last N conversations
+     * / from a date). Only for a channel whose pull honours it — Messenger.
+     */
+    syncScope?: boolean
+  }
 }
 
 /**
  * The picker's own form: the 1..max / no-duplicates rule plus the two coexist
  * id lists, all starting empty (every row's sync switch starts OFF).
  */
-function useSelectionForm(max: number) {
+function useSelectionForm(max: number, syncScope: boolean) {
   const t = useTranslations()
-  const schema = z.object({
-    selectedIds: uniqueIds(max, {
-      min: t("channels.connectMany.validation.min"),
-      max: t("channels.connectMany.validation.max", { max }),
-      duplicate: t("channels.connectMany.validation.duplicate"),
-    }),
-    coexistIds: z.array(z.string()),
-    aiReadsSyncedHistoryIds: z.array(z.string()),
-  })
+  const schema = z
+    .object({
+      selectedIds: uniqueIds(max, {
+        min: t("channels.connectMany.validation.min"),
+        max: t("channels.connectMany.validation.max", { max }),
+        duplicate: t("channels.connectMany.validation.duplicate"),
+      }),
+      coexistIds: z.array(z.string()),
+      aiReadsSyncedHistoryIds: z.array(z.string()),
+      syncMode: z.enum(coexistSyncModes),
+      syncConversationLimit: z.number().optional(),
+      syncSince: z.string().optional(),
+    })
+    .superRefine((values, ctx) => {
+      // The scope fields only matter — and are only on screen — while a row
+      // is actually syncing; a half-filled scope must never block a plain
+      // connect.
+      if (!(syncScope && hasSyncingRow(values))) {
+        return
+      }
+      if (
+        values.syncMode === "recent" &&
+        !isValidConversationLimit(values.syncConversationLimit)
+      ) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["syncConversationLimit"],
+          message: t("coexist.syncScope.validation.limit", {
+            min: COEXIST_SYNC_MIN_CONVERSATIONS,
+            max: COEXIST_SYNC_MAX_CONVERSATIONS,
+          }),
+        })
+      }
+      if (values.syncMode === "since" && !parseSyncSince(values.syncSince)) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["syncSince"],
+          message: t("coexist.syncScope.validation.since"),
+        })
+      }
+    })
   return useForm<ConnectSelectionFormValues>({
     resolver: zodResolver(schema),
     mode: "onChange",
@@ -71,8 +130,21 @@ function useSelectionForm(max: number) {
       selectedIds: [],
       coexistIds: [],
       aiReadsSyncedHistoryIds: [],
+      syncMode: "all",
+      syncConversationLimit: COEXIST_SYNC_DEFAULT_CONVERSATIONS,
+      syncSince: undefined,
     },
   })
+}
+
+/** At least one picked row has its sync switch on. */
+function hasSyncingRow(values: {
+  selectedIds: string[]
+  coexistIds: string[]
+}): boolean {
+  return (
+    dropUnselectedCoexistIds(values.coexistIds, values.selectedIds).length > 0
+  )
 }
 
 /**
@@ -83,12 +155,19 @@ function useSelectionForm(max: number) {
 function toSelectionValues<TFieldName extends string>(
   idsFieldName: TFieldName,
   values: ConnectSelectionFormValues,
+  syncScopeOffered: boolean,
 ): ConnectSelectionValues<TFieldName> {
   const coexistIds = dropUnselectedCoexistIds(
     values.coexistIds,
     values.selectedIds,
   )
+  const syncScope =
+    syncScopeOffered && coexistIds.length > 0
+      ? toCoexistSyncScope(values)
+      : null
   return {
+    // Omitted (not `undefined`) when there is no scope to send.
+    ...(syncScope ? { syncScope } : {}),
     [idsFieldName]: values.selectedIds,
     coexistIds,
     aiReadsSyncedHistoryIds: dropUnselectedCoexistIds(
@@ -145,7 +224,8 @@ export function ConnectSelectionForm<TFieldName extends string>({
   onCancel,
   coexist,
 }: ConnectSelectionFormProps<TFieldName>) {
-  const form = useSelectionForm(max)
+  const syncScopeOffered = coexist?.syncScope ?? false
+  const form = useSelectionForm(max, syncScopeOffered)
 
   const selectedIds =
     useWatch({ control: form.control, name: "selectedIds" }) ?? []
@@ -174,7 +254,7 @@ export function ConnectSelectionForm<TFieldName extends string>({
   const isSubmitting = externalSubmitting ?? form.formState.isSubmitting
 
   const handleSubmit = form.handleSubmit((values) =>
-    onSubmit(toSelectionValues(idsFieldName, values)),
+    onSubmit(toSelectionValues(idsFieldName, values, syncScopeOffered)),
   )
 
   const options = items.map((item) => ({
@@ -208,6 +288,10 @@ export function ConnectSelectionForm<TFieldName extends string>({
         </div>
 
         {coexist && coexistSelection.panel(coexist.descriptionKey)}
+
+        {syncScopeOffered && coexistSelection.coexistIds.length > 0 && (
+          <CoexistSyncScopeFields />
+        )}
 
         <SelectionFormFooter
           isSubmitting={isSubmitting}

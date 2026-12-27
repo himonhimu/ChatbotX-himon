@@ -2286,7 +2286,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "فتح الإعلان"
     },
     "adSource": {
       "label": "Ad source"
@@ -3101,6 +3102,14 @@
     "disconnectFeatureDescription": "هل أنت متأكد من رغبتك في قطع اتصال {feature}؟",
     "disconnectSuccess": "تم قطع اتصال {feature} بنجاح",
     "reply": "رد",
+    "recordVoice": "تسجيل رسالة صوتية",
+    "discardRecording": "تجاهل التسجيل",
+    "sendRecording": "إرسال الرسالة الصوتية",
+    "microphoneBlocked": "الوصول إلى الميكروفون محظور. اسمح به في المتصفح للتسجيل.",
+    "voiceUnsupported": "هذا المتصفح لا يدعم تسجيل الرسائل الصوتية.",
+    "react": "تفاعل",
+    "removeReaction": "إزالة التفاعل",
+    "reactFailed": "تعذر إرسال التفاعل. حاول مرة أخرى.",
     "privateReply": "رد خاص",
     "viewMessage": "عرض الرسالة",
     "changeLikeState": "تغيير حالة الإعجاب",
@@ -3246,7 +3255,8 @@
       "windowExpired": "انتهت نافذة المزامنة البالغة 24 ساعة. يُرجى قطع اتصال هذا الرقم وإعادة ربطه للمزامنة مجددًا.",
       "notEligible": "هذا الرقم غير مؤهل لمزامنة البيانات السابقة.",
       "triggerFailed": "تعذّر بدء المزامنة. يُرجى المحاولة لاحقًا.",
-      "unknown": "تعذّر تفعيل المزامنة. يُرجى المحاولة لاحقًا."
+      "unknown": "تعذّر تفعيل المزامنة. يُرجى المحاولة لاحقًا.",
+      "alreadyRunning": "هناك مزامنة قيد التشغيل بالفعل لهذا الحساب. انتظر حتى تنتهي ثم حاول مرة أخرى."
     },
     "inbox": {
       "phase": {
@@ -3269,7 +3279,42 @@
       "stalledHint": "هذا ليس حد محادثات فيسبوك. يتم استيراد صناديق الوارد الكبيرة على دفعات مدتها 4 دقائق، وقد يوقف ميتا المهمة عند تجاوز حد المعدل.",
       "stalledUnknown": "لم يُسجَّل خطأ. توقف العامل عن الإبلاغ عن التقدم.",
       "copyDetails": "نسخ التفاصيل",
-      "diagnosticHeader": "مزامنة ChatbotX coexist"
+      "diagnosticHeader": "مزامنة ChatbotX coexist",
+      "syncHistory": "مزامنة السجل",
+      "syncDialogTitle": "مزامنة سجل Messenger",
+      "syncDialogDescription": "استيراد جهات الاتصال والمحادثات الحالية من صفحة متصلة إلى صندوق الوارد.",
+      "syncPage": "الصفحة",
+      "startSync": "بدء المزامنة",
+      "loadConversationHistory": "تحميل سجل المحادثة",
+      "loadingConversationHistory": "جارٍ تحميل سجل المحادثة…",
+      "conversationHistoryLoaded": "تم تحميل سجل المحادثة.",
+      "conversationHistoryFailed": "تعذّر تحميل سجل المحادثة. يُرجى المحاولة مرة أخرى.",
+      "getContactName": "جلب اسم جهة الاتصال",
+      "gettingContactName": "جارٍ جلب اسم جهة الاتصال…",
+      "contactNameUpdated": "تم تحديث اسم جهة الاتصال.",
+      "contactNameUnavailable": "لم تُرجع القناة اسمًا لجهة الاتصال هذه.",
+      "contactNameCoolingDown": "تم البحث عن اسم جهة الاتصال هذه للتو. حاول مرة أخرى بعد بضع دقائق.",
+      "contactNameFailed": "تعذّر جلب اسم جهة الاتصال. يُرجى المحاولة مرة أخرى.",
+      "viewFacebookProfile": "عرض على فيسبوك",
+      "facebookProfileUnavailable": "لا توجد محادثة لهذه الجهة على فيسبوك.",
+      "facebookProfileFailed": "تعذر فتح جهة الاتصال على فيسبوك. حاول مرة أخرى."
+    },
+    "syncScope": {
+      "title": "مقدار السجل المراد مزامنته",
+      "appliesToAll": "ينطبق على كل حساب تقوم بمزامنته في هذه الخطوة.",
+      "all": "كل السجل المتاح",
+      "allDescription": "استيراد كل المحادثات التي ما زالت القناة توفرها.",
+      "recent": "أحدث المحادثات",
+      "recentDescription": "استيراد أحدث المحادثات فقط، الأحدث أولاً.",
+      "since": "من تاريخ محدد",
+      "sinceDescription": "استيراد المحادثات والرسائل من ذلك التاريخ فصاعداً فقط.",
+      "limitLabel": "عدد المحادثات",
+      "limitHelper": "بين {min} و{max}.",
+      "sinceLabel": "المزامنة من",
+      "validation": {
+        "limit": "أدخل عدداً صحيحاً بين {min} و{max}.",
+        "since": "اختر تاريخاً ليس في المستقبل."
+      }
     }
   },
   "messenger": {

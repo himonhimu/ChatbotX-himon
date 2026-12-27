@@ -46,11 +46,29 @@ export type CoexistEnableInput = {
    *  the AI reads the synced history. Written only on enable — `disable`
    *  never touches the column. */
   aiReadsSyncedHistory?: boolean
+  /** How much history the run imports. Honoured by the Messenger pull only;
+   *  omitted (or `all`) keeps the full-history behaviour. */
+  syncScope?: CoexistSyncScope
 }
+
+/**
+ * Operator-picked scope for a history import:
+ *  - `all`    — everything the channel exposes (the default);
+ *  - `recent` — only the N most recently updated conversations;
+ *  - `since`  — only conversations/messages at or after `since`.
+ */
+export type CoexistSyncScope =
+  | { mode: "all" }
+  | { mode: "recent"; conversationLimit: number }
+  | { mode: "since"; since: Date }
 
 export type CoexistEnableResult =
   | { success: true; runId: string }
   | { success: false; reason: "not_found" }
+  /** A scoped sync was requested while another run is still live — the live
+   *  run cannot change scope mid-walk, so the request is refused rather than
+   *  silently answered with the old run. */
+  | { success: false; reason: "already_running" }
 
 export type CoexistDisableResult =
   | { success: true }
@@ -113,6 +131,11 @@ class CoexistService extends BaseService {
         tx,
       })
       if (liveRun) {
+        // Only an explicit scope is refused: an unscoped re-confirm keeps
+        // getting the live run back, exactly as before.
+        if (input.syncScope) {
+          return { success: false, reason: "already_running" } as const
+        }
         return { success: true, runId: liveRun.id } as const
       }
 
@@ -121,6 +144,12 @@ class CoexistService extends BaseService {
         integrationId: input.integrationId,
         channel: input.channel,
         triggerSource: input.triggerSource ?? "popup-enable",
+        conversationLimit:
+          input.syncScope?.mode === "recent"
+            ? input.syncScope.conversationLimit
+            : undefined,
+        syncFromAt:
+          input.syncScope?.mode === "since" ? input.syncScope.since : undefined,
         tx,
       })
 

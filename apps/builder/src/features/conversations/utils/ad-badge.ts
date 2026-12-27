@@ -8,7 +8,7 @@ import {
 // fields (e.g. `sourceUrl`) never has to touch the badge logic or its tests.
 type AdBadgeInput = {
   channel: string
-  adReferral: { adTitle: string | null } | null
+  adReferral: { adTitle: string | null; sourceUrl?: string | null } | null
 }
 
 // i18n key per ad channel — WhatsApp CTWA (Click-To-WhatsApp), Messenger CTM
@@ -46,7 +46,15 @@ export type AdBadge = {
   channel: string
   /** First non-empty ad title across the ad inboxes, for the tooltip. */
   adTitle: string | null
+  /**
+   * Link to the ad itself, from the first ad inbox that has one. Only ever an
+   * http(s) URL — the value originates in a webhook payload and is opened on
+   * click, so anything else (e.g. `javascript:`) is dropped here.
+   */
+  adUrl: string | null
 }
+
+const HTTP_URL_RE = /^https?:\/\//
 
 /**
  * Selects the single inbox "Ads" badge for a conversation from its
@@ -77,5 +85,12 @@ export function selectAdBadge(
     adTitle:
       adInboxes.find((contactInbox) => contactInbox.adReferral?.adTitle)
         ?.adReferral?.adTitle ?? null,
+    adUrl:
+      adInboxes
+        .map((contactInbox) => contactInbox.adReferral?.sourceUrl)
+        .find(
+          (sourceUrl): sourceUrl is string =>
+            typeof sourceUrl === "string" && HTTP_URL_RE.test(sourceUrl),
+        ) ?? null,
   }
 }

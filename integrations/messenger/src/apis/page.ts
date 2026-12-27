@@ -16,6 +16,9 @@ export const PAGE_SUBSCRIBE_SCOPES = [
   "messaging_postbacks",
   "messaging_optins",
   "message_reads",
+  // Without this Meta never delivers a `reaction` event, so the webhook's
+  // reaction branch (-> `messageReaction` job) is dead code for the Page.
+  "message_reactions",
   "messaging_referrals",
   "message_echoes",
   "messaging_customer_information",

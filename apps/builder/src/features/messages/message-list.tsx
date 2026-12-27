@@ -3,7 +3,7 @@
 import { Skeleton } from "@chatbotx.io/ui/components/ui/skeleton"
 import { useTranslations } from "next-intl"
 import { useAction } from "next-safe-action/hooks"
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useMemo, useRef, useState } from "react"
 import { type GridComponents, Virtuoso } from "react-virtuoso"
 import { toast } from "sonner"
 import { useWorkspaceId } from "@/hooks/routing"
@@ -12,7 +12,9 @@ import { ConversationInfo } from "../conversations/components/conversation-info"
 import { changeMessageAttributesAction } from "./actions/change-message-attributes.action"
 import { deleteMessageAction } from "./actions/delete-message.action"
 import { editMessageAction } from "./actions/edit-message.action"
+import { reactToMessageAction } from "./actions/react-to-message.action"
 import { MessageItem } from "./components/message-item"
+import { resolveMessageReactions } from "./lib/reactions"
 import type { MessageResourceWithRelations } from "./schema/resource"
 
 const MESSAGE_LIST_PER_PAGE = 20
@@ -33,7 +35,12 @@ export function MessageList() {
     markMessagesRestored,
     updateMessageText,
     updateMessageAttributes,
+    appendMessage,
+    conversations,
   } = useChatStore((state) => state)
+  const activeConversation = conversations.find(
+    (conversation) => conversation.id === activeConversationId,
+  )
 
   const { execute: deleteMessage } = useAction(
     deleteMessageAction.bind(null, workspaceId, activeConversationId ?? ""),
@@ -69,6 +76,41 @@ export function MessageList() {
       },
     },
   )
+
+  const {
+    execute: reactToMessage,
+    isPending: isReactPending,
+    input: reactInput,
+  } = useAction(
+    reactToMessageAction.bind(null, workspaceId, activeConversationId ?? ""),
+    {
+      onSuccess: ({ data }) => {
+        if (data?.reaction) {
+          appendMessage(data.reaction as MessageResourceWithRelations)
+        }
+      },
+      onError: ({ error }) => {
+        toast.error(error.serverError ?? t("messages.reactFailed"))
+      },
+    },
+  )
+
+  // Reacting goes through Messenger's Send API, so it is only offered on a
+  // contact's message that sits on a Messenger inbox.
+  const messengerContactInboxIds = useMemo(
+    () =>
+      new Set(
+        (activeConversation?.contactInboxes ?? [])
+          .filter((contactInbox) => contactInbox.channel === "messenger")
+          .map((contactInbox) => contactInbox.id),
+      ),
+    [activeConversation],
+  )
+  const canReactTo = (message: MessageResourceWithRelations) =>
+    message.messageType === "incoming" &&
+    message.type !== "comment" &&
+    Boolean(message.sourceId) &&
+    messengerContactInboxIds.has(message.contactInboxId)
 
   const { execute: changeMessageAttributes } = useAction(
     changeMessageAttributesAction.bind(
@@ -178,6 +220,22 @@ export function MessageList() {
     })
   }
 
+  // Reactions are pinned on the bubble they belong to; their activity rows
+  // drop out of the list. Everything Virtuoso sees (data, prepend math) is
+  // based on `visibleMessages` so the indexes stay consistent.
+  const { reactions, visibleMessages } = useMemo(() => {
+    const resolved = resolveMessageReactions(messages)
+    return {
+      reactions: resolved.byMessageId,
+      visibleMessages:
+        resolved.hiddenMessageIds.size === 0
+          ? messages
+          : messages.filter(
+              (message) => !resolved.hiddenMessageIds.has(message.id),
+            ),
+    }
+  }, [messages])
+
   const [firstItemIndex, setFirstItemIndex] = useState(START_INDEX)
   const prevLengthRef = useRef(0)
   const prependPendingRef = useRef(false)
@@ -219,13 +277,13 @@ export function MessageList() {
 
   useEffect(() => {
     const prevLength = prevLengthRef.current
-    const delta = messages.length - prevLength
+    const delta = visibleMessages.length - prevLength
     if (delta > 0 && prependPendingRef.current) {
       setFirstItemIndex((idx) => idx - delta)
       prependPendingRef.current = false
     }
-    prevLengthRef.current = messages.length
-  }, [messages.length])
+    prevLengthRef.current = visibleMessages.length
+  }, [visibleMessages.length])
 
   const loadMoreItems = () => {
     if (isLoadMoreMessage || !hasNextMessagePage || messages.length === 0) {
@@ -246,12 +304,15 @@ export function MessageList() {
           List: MessageComponentList,
           Header: MessageComponentHeader,
         }}
-        data={messages}
+        data={visibleMessages}
         firstItemIndex={firstItemIndex}
         followOutput
         initialTopMostItemIndex={{ index: "LAST" }}
         itemContent={(_, message) => (
           <MessageItem
+            isReactPending={
+              isReactPending && reactInput?.messageId === message.id
+            }
             key={message.id}
             message={message}
             onChangeHide={() => handleChangeHideState(message)}
@@ -264,7 +325,18 @@ export function MessageList() {
             }}
             onEdit={handleEditMessage}
             onPrivateReply={handlePrivateReplyComment}
+            onReact={
+              canReactTo(message)
+                ? (emoji) =>
+                    reactToMessage({
+                      messageId: message.id,
+                      createdAt: message.createdAt,
+                      emoji,
+                    })
+                : undefined
+            }
             onReply={handleReplyComment}
+            reaction={reactions.get(message.id)}
           />
         )}
         startReached={loadMoreItems}

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react"
+import type { CoexistSyncScope } from "../schema/coexist"
 
 /**
  * One selectable row on the picker (`ConnectSelectionForm`) and one row in
@@ -30,6 +31,12 @@ export type ConnectPickerItem = {
    * account's own history.
    */
   aiReadsSyncedHistory?: boolean
+  /**
+   * How much history this row's sync imports (everything / last N
+   * conversations / from a date). Only meaningful when `coexist` is true and
+   * the channel honours a scope; absent = the full history.
+   */
+  syncScope?: CoexistSyncScope
 }
 
 /**
@@ -40,7 +47,7 @@ export type ConnectPickerItem = {
  */
 export type ConnectTarget = Pick<
   ConnectPickerItem,
-  "id" | "name" | "coexist" | "aiReadsSyncedHistory"
+  "id" | "name" | "coexist" | "aiReadsSyncedHistory" | "syncScope"
 >
 
 /**

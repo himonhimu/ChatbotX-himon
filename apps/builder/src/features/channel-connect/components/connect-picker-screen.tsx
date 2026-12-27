@@ -187,7 +187,10 @@ export function ConnectPickerScreen<
       <ConnectSelectionForm
         coexist={
           isCoexistChannel(channel)
-            ? { descriptionKey: config.coexistDescriptionKey }
+            ? {
+                descriptionKey: config.coexistDescriptionKey,
+                syncScope: config.coexistSyncScope,
+              }
             : undefined
         }
         idsFieldName={idsFieldName}
@@ -204,6 +207,7 @@ export function ConnectPickerScreen<
               ...item,
               aiReadsSyncedHistory: aiIds.has(item.id),
               coexist: coexistIds.has(item.id),
+              syncScope: coexistIds.has(item.id) ? values.syncScope : undefined,
             }))
           return flow.start(selected)
         }}

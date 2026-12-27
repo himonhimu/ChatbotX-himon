@@ -750,7 +750,8 @@
       "notEligible": "Det här numret är inte berättigat till historisk synkronisering.",
       "triggerFailed": "Det gick inte att starta synkroniseringen. Försök igen senare.",
       "unknown": "Det gick inte att aktivera synkroniseringen. Försök igen senare.",
-      "windowExpired": "Synkroniseringsperioden på 24 timmar har löpt ut. Koppla från och återanslut numret för att synkronisera igen."
+      "windowExpired": "Synkroniseringsperioden på 24 timmar har löpt ut. Koppla från och återanslut numret för att synkronisera igen.",
+      "alreadyRunning": "En synkronisering körs redan för det här kontot. Vänta tills den är klar och försök igen."
     },
     "success": {
       "disabled": "Synkroniseringen har inaktiverats.",
@@ -784,7 +785,42 @@
       "stalledHint": "Detta är inte en Facebook-konversationsgräns. Stora inkorgar importeras i 4-minutersblock, och Meta kan pausa jobbet vid rate limit.",
       "stalledUnknown": "Inget fel registrerades. Workern slutade rapportera framsteg.",
       "copyDetails": "Kopiera detaljer",
-      "diagnosticHeader": "ChatbotX coexist-synk"
+      "diagnosticHeader": "ChatbotX coexist-synk",
+      "syncHistory": "Synkronisera historik",
+      "syncDialogTitle": "Synkronisera Messenger-historik",
+      "syncDialogDescription": "Importera befintliga kontakter och konversationer från en ansluten sida till inkorgen.",
+      "syncPage": "Sida",
+      "startSync": "Starta synkronisering",
+      "loadConversationHistory": "Läs in konversationshistorik",
+      "loadingConversationHistory": "Läser in konversationshistorik…",
+      "conversationHistoryLoaded": "Konversationshistoriken har lästs in.",
+      "conversationHistoryFailed": "Det gick inte att läsa in konversationshistoriken. Försök igen.",
+      "getContactName": "Hämta kontaktens namn",
+      "gettingContactName": "Hämtar kontaktens namn…",
+      "contactNameUpdated": "Kontaktens namn har uppdaterats.",
+      "contactNameUnavailable": "Kanalen returnerade inget namn för den här kontakten.",
+      "contactNameCoolingDown": "En namnsökning kördes nyss för den här kontakten. Försök igen om några minuter.",
+      "contactNameFailed": "Det gick inte att hämta kontaktens namn. Försök igen.",
+      "viewFacebookProfile": "Visa på Facebook",
+      "facebookProfileUnavailable": "Facebook har ingen konversation för den här kontakten.",
+      "facebookProfileFailed": "Det gick inte att öppna kontakten på Facebook. Försök igen."
+    },
+    "syncScope": {
+      "title": "Hur mycket historik som ska synkroniseras",
+      "appliesToAll": "Gäller för alla konton du synkroniserar i det här steget.",
+      "all": "All tillgänglig historik",
+      "allDescription": "Importera alla konversationer som kanalen fortfarande tillhandahåller.",
+      "recent": "Senaste konversationerna",
+      "recentDescription": "Importera bara de senaste konversationerna, nyast först.",
+      "since": "Från ett visst datum",
+      "sinceDescription": "Importera bara konversationer och meddelanden från det datumet och framåt.",
+      "limitLabel": "Antal konversationer",
+      "limitHelper": "Mellan {min} och {max}.",
+      "sinceLabel": "Synkronisera från",
+      "validation": {
+        "limit": "Ange ett heltal mellan {min} och {max}.",
+        "since": "Välj ett datum som inte ligger i framtiden."
+      }
     }
   },
   "condition": {
@@ -3007,7 +3043,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Öppna annons"
     },
     "adSource": {
       "label": "Ad source"
@@ -3775,6 +3812,14 @@
     "noVersionsFound": "Inga publicerade versioner hittades",
     "poweredBy": "Drivs av {name}",
     "publishVersionSuccess": "En ny version har publicerats",
+    "recordVoice": "Spela in röstmeddelande",
+    "discardRecording": "Kasta inspelningen",
+    "sendRecording": "Skicka röstmeddelande",
+    "microphoneBlocked": "Åtkomst till mikrofonen är blockerad. Tillåt den i webbläsaren för att spela in.",
+    "voiceUnsupported": "Den här webbläsaren kan inte spela in röstmeddelanden.",
+    "react": "Reagera",
+    "removeReaction": "Ta bort reaktion",
+    "reactFailed": "Det gick inte att skicka reaktionen. Försök igen.",
     "privateReply": "Privat svar",
     "redoHistoryCleared": "Historiken för Gör om har rensats",
     "refreshTokenSuccessfully": "Token för {feature} har uppdaterats",

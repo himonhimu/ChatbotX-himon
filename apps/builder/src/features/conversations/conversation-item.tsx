@@ -23,7 +23,7 @@ import {
 } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { useAction } from "next-safe-action/hooks"
-import { useEffect, useMemo } from "react"
+import { type KeyboardEvent, type MouseEvent, useEffect, useMemo } from "react"
 import { toast } from "sonner"
 import { useUserAvatarUrl } from "@/lib/auth/avatar"
 import { useChatStore } from "../chat/store/chat-store-provider"
@@ -33,6 +33,7 @@ import { readConversationAction } from "./actions/read-conversation.action"
 import { resolveLastMessagePreview } from "./queries/resolve-last-message-preview"
 import type { ListConversationItemResource } from "./schema/resource"
 import { adBadgeLabelKey, selectAdBadge } from "./utils/ad-badge"
+import { selectInboxLabels } from "./utils/inbox-labels"
 
 type ConversationItemProps = {
   conversation: ListConversationItemResource
@@ -104,24 +105,58 @@ const AD_BADGE_STYLE = {
 // Compact violet "Ads" pill shown on the conversation row's bottom line when
 // the contact arrived from a Meta ad. The ad title (when present) is surfaced
 // in a tooltip. Channel-specific label (CTWA/CTM/CTID) is resolved by the caller.
+//
+// With an `adUrl` the pill opens the ad in a new tab. The whole row is already
+// a <button>, so the pill cannot be a nested <a>/<button>: it is a `role="link"`
+// span that stops the event from also selecting the conversation.
 function AdBadgePill({
   label,
   adTitle,
+  adUrl,
+  openAdLabel,
 }: {
   label: string
   adTitle: string | null
+  adUrl: string | null
+  openAdLabel: string
 }) {
+  const openAd = (event: MouseEvent | KeyboardEvent) => {
+    if (!adUrl) {
+      return
+    }
+    event.stopPropagation()
+    event.preventDefault()
+    window.open(adUrl, "_blank", "noopener,noreferrer")
+  }
+
   const pill = (
     <Badge
-      className="shrink-0 rounded px-1.5 py-0 font-medium text-[10px] leading-4"
+      className={cn(
+        "shrink-0 rounded px-1.5 py-0 font-medium text-[10px] leading-4",
+        adUrl && "cursor-pointer hover:underline",
+      )}
       style={AD_BADGE_STYLE}
       variant="outline"
+      {...(adUrl
+        ? {
+            role: "link",
+            tabIndex: 0,
+            "aria-label": openAdLabel,
+            onClick: openAd,
+            onKeyDown: (event: KeyboardEvent) => {
+              if (event.key === "Enter" || event.key === " ") {
+                openAd(event)
+              }
+            },
+          }
+        : {})}
     >
       {label}
     </Badge>
   )
 
-  if (!adTitle) {
+  const tooltip = adTitle ?? (adUrl ? openAdLabel : null)
+  if (!tooltip) {
     return pill
   }
 
@@ -129,7 +164,7 @@ function AdBadgePill({
     <Tooltip>
       <TooltipTrigger render={pill} />
       <TooltipContent align="center" side="top">
-        {adTitle}
+        {tooltip}
       </TooltipContent>
     </Tooltip>
   )
@@ -159,6 +194,15 @@ export default function ConversationItem({
   // (see `resolveAdReferral`); `selectAdBadge` picks the first non-empty
   // adTitle for the tooltip independently of which inbox triggered the badge.
   const adBadge = selectAdBadge(conversation.contactInboxes)
+  // The inbox (Page / account / number) each conversation belongs to. With
+  // several inboxes on one channel the channel icon alone cannot tell them
+  // apart, so the name is printed on the row — deduplicated, since a contact
+  // can hold more than one contactInbox on the same inbox.
+  // `inbox` is typed as always present, but a conversation pushed in over
+  // realtime (a brand-new inbound message) can carry contactInboxes without
+  // the joined inbox — read it defensively, since this runs on every render.
+  const inboxLabels = selectInboxLabels(conversation.contactInboxes)
+  const inboxNames = inboxLabels.map((label) => label.name).join(", ")
 
   const contactAvatar = useMemo(
     () => (
@@ -279,15 +323,32 @@ export default function ConversationItem({
             {previewText}
           </div>
           <div className="flex items-center justify-between gap-1 text-xs">
-            {adBadge ? (
-              <AdBadgePill
-                adTitle={adBadge.adTitle}
-                label={t(adBadgeLabelKey(adBadge.channel))}
-              />
-            ) : (
-              <span />
-            )}
-            <span className="text-neutral-400">
+            <span className="flex min-w-0 items-center gap-1">
+              {adBadge && (
+                <AdBadgePill
+                  adTitle={adBadge.adTitle}
+                  adUrl={adBadge.adUrl}
+                  label={t(adBadgeLabelKey(adBadge.channel))}
+                  openAdLabel={t("fields.adReferral.openAd")}
+                />
+              )}
+              {inboxNames && (
+                <span
+                  className="flex min-w-0 items-center gap-1 text-muted-foreground"
+                  title={inboxNames}
+                >
+                  {inboxLabels.map((label) =>
+                    label.logoUrl ? (
+                      <Avatar className="size-4 shrink-0" key={label.name}>
+                        <AvatarImage alt="" src={label.logoUrl} />
+                      </Avatar>
+                    ) : null,
+                  )}
+                  <span className="truncate text-start">{inboxNames}</span>
+                </span>
+              )}
+            </span>
+            <span className="shrink-0 text-neutral-400">
               {conversation.lastActivityAt
                 ? formatDistanceToNowStrict(conversation.lastActivityAt)
                 : " "}

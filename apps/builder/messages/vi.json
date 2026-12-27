@@ -2286,7 +2286,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Mở quảng cáo"
     },
     "adSource": {
       "label": "Ad source"
@@ -3101,6 +3102,14 @@
     "disconnectFeatureDescription": "Bạn có chắc chắn muốn ngắt kết nối {feature}?",
     "disconnectSuccess": "Đã ngắt kết nối {feature} thành công",
     "reply": "Trả lời",
+    "recordVoice": "Ghi âm tin nhắn thoại",
+    "discardRecording": "Hủy bản ghi",
+    "sendRecording": "Gửi tin nhắn thoại",
+    "microphoneBlocked": "Quyền truy cập micrô bị chặn. Hãy cho phép trong trình duyệt để ghi âm.",
+    "voiceUnsupported": "Trình duyệt này không thể ghi âm tin nhắn thoại.",
+    "react": "Thả cảm xúc",
+    "removeReaction": "Gỡ cảm xúc",
+    "reactFailed": "Không thể gửi cảm xúc. Vui lòng thử lại.",
     "privateReply": "Trả lời riêng tư",
     "viewMessage": "Xem tin nhắn",
     "changeLikeState": "Thay đổi trạng thái thích",
@@ -3246,7 +3255,8 @@
       "windowExpired": "Cửa sổ đồng bộ 24 giờ đã hết hạn. Vui lòng ngắt kết nối và kết nối lại số này để đồng bộ.",
       "notEligible": "Số này không đủ điều kiện đồng bộ lịch sử.",
       "triggerFailed": "Không thể bắt đầu đồng bộ. Vui lòng thử lại sau.",
-      "unknown": "Không thể bật đồng bộ. Vui lòng thử lại sau."
+      "unknown": "Không thể bật đồng bộ. Vui lòng thử lại sau.",
+      "alreadyRunning": "Đã có một lượt đồng bộ đang chạy cho tài khoản này. Hãy chờ hoàn tất rồi thử lại."
     },
     "inbox": {
       "phase": {
@@ -3269,7 +3279,42 @@
       "stalledHint": "Đây không phải giới hạn hội thoại Facebook. Hộp thư lớn được nhập theo từng khối 4 phút, và Meta có thể tạm dừng khi bị giới hạn tốc độ.",
       "stalledUnknown": "Không ghi nhận lỗi. Worker đã ngừng báo tiến trình.",
       "copyDetails": "Sao chép chi tiết",
-      "diagnosticHeader": "Đồng bộ coexist ChatbotX"
+      "diagnosticHeader": "Đồng bộ coexist ChatbotX",
+      "syncHistory": "Đồng bộ lịch sử",
+      "syncDialogTitle": "Đồng bộ lịch sử Messenger",
+      "syncDialogDescription": "Nhập các liên hệ và cuộc trò chuyện hiện có từ một Trang đã kết nối vào hộp thư đến.",
+      "syncPage": "Trang",
+      "startSync": "Bắt đầu đồng bộ",
+      "loadConversationHistory": "Tải lịch sử cuộc trò chuyện",
+      "loadingConversationHistory": "Đang tải lịch sử cuộc trò chuyện…",
+      "conversationHistoryLoaded": "Đã tải lịch sử cuộc trò chuyện.",
+      "conversationHistoryFailed": "Không thể tải lịch sử cuộc trò chuyện. Vui lòng thử lại.",
+      "getContactName": "Lấy tên liên hệ",
+      "gettingContactName": "Đang lấy tên liên hệ…",
+      "contactNameUpdated": "Đã cập nhật tên liên hệ.",
+      "contactNameUnavailable": "Kênh không trả về tên cho liên hệ này.",
+      "contactNameCoolingDown": "Vừa tra cứu tên cho liên hệ này. Hãy thử lại sau vài phút.",
+      "contactNameFailed": "Không thể lấy tên liên hệ. Vui lòng thử lại.",
+      "viewFacebookProfile": "Xem trên Facebook",
+      "facebookProfileUnavailable": "Facebook không có cuộc trò chuyện nào cho liên hệ này.",
+      "facebookProfileFailed": "Không thể mở liên hệ này trên Facebook. Vui lòng thử lại."
+    },
+    "syncScope": {
+      "title": "Đồng bộ bao nhiêu lịch sử",
+      "appliesToAll": "Áp dụng cho mọi tài khoản bạn đồng bộ ở bước này.",
+      "all": "Toàn bộ lịch sử hiện có",
+      "allDescription": "Nhập mọi cuộc trò chuyện mà kênh vẫn còn cung cấp.",
+      "recent": "Các cuộc trò chuyện gần đây nhất",
+      "recentDescription": "Chỉ nhập những cuộc trò chuyện mới nhất, từ mới đến cũ.",
+      "since": "Từ một ngày cụ thể",
+      "sinceDescription": "Chỉ nhập các cuộc trò chuyện và tin nhắn từ ngày đó trở đi.",
+      "limitLabel": "Số cuộc trò chuyện",
+      "limitHelper": "Từ {min} đến {max}.",
+      "sinceLabel": "Đồng bộ từ",
+      "validation": {
+        "limit": "Nhập một số nguyên từ {min} đến {max}.",
+        "since": "Chọn một ngày không nằm trong tương lai."
+      }
     }
   },
   "messenger": {

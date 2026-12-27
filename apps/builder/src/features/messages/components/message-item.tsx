@@ -42,9 +42,14 @@ import { useTranslations } from "next-intl"
 import { useState } from "react"
 import type { AttachmentResource } from "@/features/attachments/schema/resource"
 import { useAttachmentUrl } from "@/features/attachments/utils"
+import type { MessageReaction } from "../lib/reactions"
 import type { MessageResourceWithRelations } from "../schema/resource"
 import { MessageActions, MessageActionsEditor } from "./message-actions"
 import { MessageBubble } from "./message-bubble"
+import {
+  type MessageReactionEmoji,
+  MessageReactionPicker,
+} from "./message-reaction-picker"
 
 type MessageItemProps = {
   message: MessageResourceWithRelations
@@ -58,6 +63,11 @@ type MessageItemProps = {
   avatarUrl?: string
   onChangeHide?: () => void
   onChangeLike?: () => void
+  /** Reactions pinned on the bubble's corner (contact's and the Page's). */
+  reaction?: MessageReaction
+  /** Present when an agent may react to this message (Messenger, incoming). */
+  onReact?: (emoji: MessageReactionEmoji | null) => void
+  isReactPending?: boolean
   onDelete?: () => void
   onEdit?: (message: {
     id: string
@@ -80,6 +90,9 @@ export const MessageItem = (props: MessageItemProps) => {
     message,
     guestDisplay = false,
     avatarUrl,
+    reaction,
+    onReact,
+    isReactPending,
     onChangeLike,
     onChangeHide,
     onReply,
@@ -119,6 +132,7 @@ export const MessageItem = (props: MessageItemProps) => {
   const isHidden = attributes?.hidden === true
   const hasAttachments = !!message.attachments?.length
   const storyReply = getStoryReplyEntity(message.contentAttributes)
+  const hasReaction = Boolean(reaction?.contact || reaction?.page)
 
   return (
     <MessageBubble
@@ -134,7 +148,12 @@ export const MessageItem = (props: MessageItemProps) => {
           </AvatarFallback>
         </Avatar>
       )}
-      <div className="flex min-h-11 max-w-[70%] flex-col gap-1">
+      <div
+        className={cn(
+          "relative flex min-h-11 max-w-[70%] flex-col gap-1",
+          hasReaction && "mb-3",
+        )}
+      >
         {storyReply && <StoryReplyContext story={storyReply.story} />}
         {isComment ? (
           (message.text ||
@@ -203,6 +222,12 @@ export const MessageItem = (props: MessageItemProps) => {
           </>
         )}
         {RenderContentAttributes(props)}
+        {hasReaction && (
+          <span className="absolute end-1 -bottom-3 flex h-5 min-w-5 items-center justify-center rounded-full border bg-background px-1 text-xs leading-none shadow-sm">
+            {reaction?.contact}
+            {reaction?.page}
+          </span>
+        )}
       </div>
 
       <div className="flex">
@@ -221,6 +246,13 @@ export const MessageItem = (props: MessageItemProps) => {
               </p>
             </TooltipContent>
           </Tooltip>
+        )}
+        {onReact && !isDeleted && (
+          <MessageReactionPicker
+            current={reaction?.page}
+            isPending={isReactPending}
+            onReact={onReact}
+          />
         )}
         {isComment && !isEditing && message.messageType === "incoming" && (
           <Button

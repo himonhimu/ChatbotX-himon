@@ -30,6 +30,7 @@ import { dispatchAdsConversionJob } from "./handlers/ads-conversion/registry"
 import { runChallenge } from "./handlers/challenge"
 import { coexistAttachmentDownload } from "./handlers/coexist/attachment-download"
 import { coexistInstagramSync } from "./handlers/coexist/instagram-sync"
+import { coexistMessengerConversationSync } from "./handlers/coexist/messenger-conversation-sync"
 import { coexistMessengerSync } from "./handlers/coexist/messenger-sync"
 import { coexistWhatsappBuffer } from "./handlers/coexist/whatsapp-buffer"
 import { coexistWhatsappFlush } from "./handlers/coexist/whatsapp-flush"
@@ -335,6 +336,10 @@ async function startIntegrationWorker() {
               }
               case IntegrationJobAction.coexistMessengerSync: {
                 await coexistMessengerSync(job.data.data)
+                return
+              }
+              case IntegrationJobAction.coexistMessengerConversationSync: {
+                await coexistMessengerConversationSync(job.data.data)
                 return
               }
               case IntegrationJobAction.coexistInstagramSync: {

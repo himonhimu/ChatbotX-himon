@@ -2933,7 +2933,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Deschide anunțul"
     },
     "adSource": {
       "label": "Ad source"
@@ -3101,6 +3102,14 @@
     "disconnectFeatureDescription": "Ești sigur că vrei să deconectezi {feature}?",
     "disconnectSuccess": "{feature} deconectat cu succes",
     "reply": "Răspunde",
+    "recordVoice": "Înregistrează mesaj vocal",
+    "discardRecording": "Renunță la înregistrare",
+    "sendRecording": "Trimite mesajul vocal",
+    "microphoneBlocked": "Accesul la microfon este blocat. Permite-l în browser pentru a înregistra.",
+    "voiceUnsupported": "Acest browser nu poate înregistra mesaje vocale.",
+    "react": "Reacționează",
+    "removeReaction": "Elimină reacția",
+    "reactFailed": "Reacția nu a putut fi trimisă. Încearcă din nou.",
     "privateReply": "Răspuns privat",
     "viewMessage": "Vezi mesajul",
     "changeLikeState": "Schimbă starea de apreciere",
@@ -3246,7 +3255,8 @@
       "windowExpired": "Fereastra de sincronizare de 24 de ore a expirat. Deconectează și reconectează acest număr pentru a sincroniza din nou.",
       "notEligible": "Acest număr nu este eligibil pentru sincronizarea istoricului.",
       "triggerFailed": "Sincronizarea nu a putut fi pornită. Te rugăm să încerci din nou mai târziu.",
-      "unknown": "Sincronizarea nu a putut fi activată. Te rugăm să încerci din nou mai târziu."
+      "unknown": "Sincronizarea nu a putut fi activată. Te rugăm să încerci din nou mai târziu.",
+      "alreadyRunning": "O sincronizare rulează deja pentru acest cont. Așteaptă să se termine, apoi încearcă din nou."
     },
     "inbox": {
       "phase": {
@@ -3269,7 +3279,42 @@
       "stalledHint": "Aceasta nu este o limită de conversații Facebook. Inboxurile mari se importă în blocuri de 4 minute, iar Meta poate întrerupe jobul la rate limit.",
       "stalledUnknown": "Nu a fost înregistrată nicio eroare. Workerul a încetat să raporteze progresul.",
       "copyDetails": "Copiază detaliile",
-      "diagnosticHeader": "Sincronizare coexist ChatbotX"
+      "diagnosticHeader": "Sincronizare coexist ChatbotX",
+      "syncHistory": "Sincronizează istoricul",
+      "syncDialogTitle": "Sincronizează istoricul Messenger",
+      "syncDialogDescription": "Importă contactele și conversațiile existente dintr-o Pagină conectată în inbox.",
+      "syncPage": "Pagină",
+      "startSync": "Pornește sincronizarea",
+      "loadConversationHistory": "Încarcă istoricul conversației",
+      "loadingConversationHistory": "Se încarcă istoricul conversației…",
+      "conversationHistoryLoaded": "Istoricul conversației a fost încărcat.",
+      "conversationHistoryFailed": "Istoricul conversației nu a putut fi încărcat. Încearcă din nou.",
+      "getContactName": "Obține numele contactului",
+      "gettingContactName": "Se obține numele contactului…",
+      "contactNameUpdated": "Numele contactului a fost actualizat.",
+      "contactNameUnavailable": "Canalul nu a returnat un nume pentru acest contact.",
+      "contactNameCoolingDown": "Tocmai a fost căutat un nume pentru acest contact. Încearcă din nou peste câteva minute.",
+      "contactNameFailed": "Numele contactului nu a putut fi obținut. Încearcă din nou.",
+      "viewFacebookProfile": "Vezi pe Facebook",
+      "facebookProfileUnavailable": "Facebook nu are nicio conversație pentru acest contact.",
+      "facebookProfileFailed": "Contactul nu a putut fi deschis pe Facebook. Încearcă din nou."
+    },
+    "syncScope": {
+      "title": "Cât istoric să fie sincronizat",
+      "appliesToAll": "Se aplică fiecărui cont pe care îl sincronizezi în acest pas.",
+      "all": "Tot istoricul disponibil",
+      "allDescription": "Importă toate conversațiile pe care canalul le mai oferă.",
+      "recent": "Cele mai recente conversații",
+      "recentDescription": "Importă doar ultimele conversații, începând cu cea mai nouă.",
+      "since": "De la o anumită dată",
+      "sinceDescription": "Importă doar conversațiile și mesajele începând cu acea dată.",
+      "limitLabel": "Număr de conversații",
+      "limitHelper": "Între {min} și {max}.",
+      "sinceLabel": "Sincronizează de la",
+      "validation": {
+        "limit": "Introdu un număr întreg între {min} și {max}.",
+        "since": "Alege o dată care nu este în viitor."
+      }
     }
   },
   "messenger": {

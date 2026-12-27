@@ -104,23 +104,23 @@
 - **Analytics:** Track performance metrics, user engagement, and campaign results
 - **APIs, CLI, and MCP:** Build advanced agent workflows with MCP-compatible clients
 
-| ![AI Agents and Flows](.github/assets/readme/1-ai-agents-and-flows.webp) | ![Live Chat and Team](.github/assets/readme/2-live-chat-and-team.webp) |
-| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| ![Broadcast and Sequence](.github/assets/readme/3-broadcast-and-sequence.webp) | ![Growth Tools](.github/assets/readme/4-growth-tools.webp) |
-| ![Import Contacts](.github/assets/readme/5-import-contacts.webp) | ![OpenClaw and Hermes](.github/assets/readme/6-openclaw-hermes.webp) |
+| ![AI Agents and Flows](.github/assets/readme/1-ai-agents-and-flows.webp)       | ![Live Chat and Team](.github/assets/readme/2-live-chat-and-team.webp) |
+| ------------------------------------------------------------------------------ | ---------------------------------------------------------------------- |
+| ![Broadcast and Sequence](.github/assets/readme/3-broadcast-and-sequence.webp) | ![Growth Tools](.github/assets/readme/4-growth-tools.webp)             |
+| ![Import Contacts](.github/assets/readme/5-import-contacts.webp)               | ![OpenClaw and Hermes](.github/assets/readme/6-openclaw-hermes.webp)   |
 
 ## Why ChatbotX?
 
-| Feature | ManyChat | ChatbotX |
-|---|---:|---:|
-| Self-Hosted | ❌ | ✅ |
-| White Label | ❌ | ✅ |
-| CLI & MCP | ❌ | ✅ |
-| Cost Growth | ✅ | ❌ |
-| Public API | Limited | ✅ |
-| Omnichannel | Limited | ✅ |
-| AI Agents | Limited | ✅ |
-| AI Credits | Add-on | BYOK |
+| Feature     | ManyChat | ChatbotX |
+| ----------- | -------: | -------: |
+| Self-Hosted |       ❌ |       ✅ |
+| White Label |       ❌ |       ✅ |
+| CLI & MCP   |       ❌ |       ✅ |
+| Cost Growth |       ✅ |       ❌ |
+| Public API  |  Limited |       ✅ |
+| Omnichannel |  Limited |       ✅ |
+| AI Agents   |  Limited |       ✅ |
+| AI Credits  |   Add-on |     BYOK |
 
 ## Tech Stack
 
@@ -226,3 +226,14 @@ We're also working hard to bring open-source mobile apps to **iOS and Android** 
 ## License
 
 ChatbotX' Community Edition is released as open source under the [MIT License](https://github.com/ChatbotXIO/ChatbotX/blob/main/LICENSE) and enterprise features are released under [Commercial License](https://github.com/ChatbotXIO/ChatbotX/blob/main/apps/builder/src/enterprise/LICENSE)
+
+PGPASSWORD=secretkey psql -h localhost -p 5433 -U chatbotx -d chatbotx -v ON_ERROR_STOP=1 <<'EOF'
+BEGIN;
+TRUNCATE "Workspace", "Message", "Attachment", "MessageCleanup",
+"CoexistSyncRun", "WhatsappCoexistStaging", "FlowAnalyticsSession",
+"ContactActiveHourly", "ContactActiveMonthly", "AnalyticsManifestStatus" CASCADE;
+UPDATE "UserQuota" SET "contactsUsed"=0, "workspacesUsed"=0, "channelsUsed"=0,
+"teamMembersUsed"=0, "macUsed"=0, "botMessagesUsed"=0,
+"monthlyBotMessagesUsed"=0, "channelsTornDownAt"=NULL;
+COMMIT;
+EOF

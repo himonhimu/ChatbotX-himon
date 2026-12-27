@@ -137,4 +137,64 @@ describe("resolveAdReferral", () => {
 
     expect(resolveAdReferral(referral)).toBeNull()
   })
+
+  test("builds the Facebook ad post link for a Messenger referral without sourceUrl", () => {
+    const referral: ContactInboxReferral = {
+      adId: "999",
+      source: "ADS",
+      postId: "122166283449350930",
+    }
+
+    expect(
+      resolveAdReferral(referral, {
+        channel: "messenger",
+        inboxSourceId: "1198865896636694",
+      }),
+    ).toEqual({
+      adTitle: null,
+      sourceUrl:
+        "https://www.facebook.com/1198865896636694/posts/122166283449350930",
+    })
+  })
+
+  test("prefers the referral's own sourceUrl over the built link", () => {
+    const referral: ContactInboxReferral = {
+      adId: "999",
+      source: "ADS",
+      postId: "123",
+      sourceUrl: "https://fb.com/ad/123",
+    }
+
+    expect(
+      resolveAdReferral(referral, { channel: "messenger", inboxSourceId: "1" })
+        ?.sourceUrl,
+    ).toBe("https://fb.com/ad/123")
+  })
+
+  test("builds no link off Messenger, without a post id, or for non-numeric ids", () => {
+    const base: ContactInboxReferral = { adId: "999", source: "ADS" }
+
+    expect(
+      resolveAdReferral(
+        { ...base, postId: "123" },
+        { channel: "instagram", inboxSourceId: "1" },
+      )?.sourceUrl,
+    ).toBeNull()
+    expect(
+      resolveAdReferral(base, { channel: "messenger", inboxSourceId: "1" })
+        ?.sourceUrl,
+    ).toBeNull()
+    expect(
+      resolveAdReferral(
+        { ...base, postId: "12/../x" },
+        { channel: "messenger", inboxSourceId: "1" },
+      )?.sourceUrl,
+    ).toBeNull()
+    expect(
+      resolveAdReferral(
+        { ...base, postId: "123" },
+        { channel: "messenger", inboxSourceId: null },
+      )?.sourceUrl,
+    ).toBeNull()
+  })
 })

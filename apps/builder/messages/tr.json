@@ -2286,7 +2286,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Reklamı aç"
     },
     "adSource": {
       "label": "Ad source"
@@ -3101,6 +3102,14 @@
     "disconnectFeatureDescription": "{feature} bağlantısını kesmek istediğinizden emin misiniz?",
     "disconnectSuccess": "{feature} bağlantısı başarıyla kesildi",
     "reply": "Yanıtla",
+    "recordVoice": "Sesli mesaj kaydet",
+    "discardRecording": "Kaydı sil",
+    "sendRecording": "Sesli mesajı gönder",
+    "microphoneBlocked": "Mikrofon erişimi engellendi. Kayıt için tarayıcınızda izin verin.",
+    "voiceUnsupported": "Bu tarayıcı sesli mesaj kaydedemiyor.",
+    "react": "Tepki ver",
+    "removeReaction": "Tepkiyi kaldır",
+    "reactFailed": "Tepki gönderilemedi. Lütfen tekrar deneyin.",
     "privateReply": "Özel yanıt",
     "viewMessage": "Mesajı görüntüle",
     "changeLikeState": "Beğeni durumunu değiştir",
@@ -3246,7 +3255,8 @@
       "windowExpired": "24 saatlik senkronizasyon penceresinin süresi doldu. Tekrar senkronize etmek için bu numaranın bağlantısını kesip yeniden bağlayın.",
       "notEligible": "Bu numara geçmiş verilerin senkronizasyonu için uygun değil.",
       "triggerFailed": "Senkronizasyon başlatılamadı. Lütfen daha sonra tekrar deneyin.",
-      "unknown": "Senkronizasyon etkinleştirilemedi. Lütfen daha sonra tekrar deneyin."
+      "unknown": "Senkronizasyon etkinleştirilemedi. Lütfen daha sonra tekrar deneyin.",
+      "alreadyRunning": "Bu hesap için zaten bir senkronizasyon çalışıyor. Bitmesini bekleyip tekrar deneyin."
     },
     "inbox": {
       "phase": {
@@ -3269,7 +3279,42 @@
       "stalledHint": "Bu bir Facebook konuşma limiti değil. Büyük gelen kutuları 4 dakikalık parçalar halinde içe aktarılır ve Meta hız sınırında işi duraklatabilir.",
       "stalledUnknown": "Hata kaydedilmedi. Worker ilerlemeyi bildirmeyi durdurdu.",
       "copyDetails": "Ayrıntıları kopyala",
-      "diagnosticHeader": "ChatbotX coexist senkronizasyonu"
+      "diagnosticHeader": "ChatbotX coexist senkronizasyonu",
+      "syncHistory": "Geçmişi senkronize et",
+      "syncDialogTitle": "Messenger geçmişini senkronize et",
+      "syncDialogDescription": "Bağlı bir Sayfadaki mevcut kişileri ve konuşmaları gelen kutusuna aktarın.",
+      "syncPage": "Sayfa",
+      "startSync": "Senkronizasyonu başlat",
+      "loadConversationHistory": "Konuşma geçmişini yükle",
+      "loadingConversationHistory": "Konuşma geçmişi yükleniyor…",
+      "conversationHistoryLoaded": "Konuşma geçmişi yüklendi.",
+      "conversationHistoryFailed": "Konuşma geçmişi yüklenemedi. Lütfen tekrar deneyin.",
+      "getContactName": "Kişi adını getir",
+      "gettingContactName": "Kişi adı getiriliyor…",
+      "contactNameUpdated": "Kişi adı güncellendi.",
+      "contactNameUnavailable": "Kanal bu kişi için bir ad döndürmedi.",
+      "contactNameCoolingDown": "Bu kişi için az önce bir ad araması yapıldı. Birkaç dakika sonra tekrar deneyin.",
+      "contactNameFailed": "Kişi adı alınamadı. Lütfen tekrar deneyin.",
+      "viewFacebookProfile": "Facebook'ta görüntüle",
+      "facebookProfileUnavailable": "Facebook'ta bu kişi için bir konuşma yok.",
+      "facebookProfileFailed": "Bu kişi Facebook'ta açılamadı. Lütfen tekrar deneyin."
+    },
+    "syncScope": {
+      "title": "Ne kadar geçmiş senkronize edilsin",
+      "appliesToAll": "Bu adımda senkronize ettiğiniz her hesap için geçerlidir.",
+      "all": "Mevcut tüm geçmiş",
+      "allDescription": "Kanalın hâlâ sunduğu tüm konuşmaları içe aktarır.",
+      "recent": "En son konuşmalar",
+      "recentDescription": "Yalnızca en son konuşmaları, en yeniden başlayarak içe aktarır.",
+      "since": "Belirli bir tarihten itibaren",
+      "sinceDescription": "Yalnızca o tarihten sonraki konuşmaları ve mesajları içe aktarır.",
+      "limitLabel": "Konuşma sayısı",
+      "limitHelper": "{min} ile {max} arasında.",
+      "sinceLabel": "Şu tarihten itibaren senkronize et",
+      "validation": {
+        "limit": "{min} ile {max} arasında bir tam sayı girin.",
+        "since": "Gelecekte olmayan bir tarih seçin."
+      }
     }
   },
   "messenger": {

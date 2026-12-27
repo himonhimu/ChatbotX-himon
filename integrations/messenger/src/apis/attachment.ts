@@ -44,6 +44,31 @@ export const uploadAttachment = (
   )
 }
 
+/**
+ * Messenger ships voice clips in an MP4 container, so the CDN labels them
+ * `video/mp4`. Going by that alone files a voice message as a video and the
+ * inbox renders an empty video player. The webhook's own attachment type is
+ * the authority for audio; the mime type is relabelled to match so the
+ * `<audio>` element is handed a type it accepts.
+ */
+export const resolveAttachmentKind = (
+  attachmentType: MessengerAttachment["type"],
+  contentType: string,
+): { fileType: FileType; mimeType: string } => {
+  if (attachmentType === "audio") {
+    return {
+      fileType: "audio",
+      mimeType: contentType.startsWith("video/")
+        ? contentType.replace("video/", "audio/")
+        : contentType,
+    }
+  }
+  return {
+    fileType: guessFileTypeFromMimeType(contentType),
+    mimeType: contentType,
+  }
+}
+
 export const getMessageAttachmentEntity = async ({
   ctx,
   attachment,
@@ -68,8 +93,10 @@ export const getMessageAttachmentEntity = async ({
 
   const originPath = `${ctx.storagePrefix}/${createId()}`
   const bytes = await response.arrayBuffer()
-  const mimeType = response.headers.get("content-type") ?? "image/png"
-  const fileType = guessFileTypeFromMimeType(mimeType)
+  const { fileType, mimeType } = resolveAttachmentKind(
+    attachment.type,
+    response.headers.get("content-type") ?? "image/png",
+  )
 
   await ctx.uploader?.putObject(originPath, Buffer.from(bytes), {
     ACL: "public-read",

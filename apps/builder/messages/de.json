@@ -2149,7 +2149,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Anzeige öffnen"
     },
     "adSource": {
       "label": "Ad source"
@@ -3101,6 +3102,14 @@
     "disconnectFeatureDescription": "Möchten Sie die Verbindung mit {feature} wirklich trennen?",
     "disconnectSuccess": "Verbindung mit {feature} erfolgreich getrennt",
     "reply": "Antworten",
+    "recordVoice": "Sprachnachricht aufnehmen",
+    "discardRecording": "Aufnahme verwerfen",
+    "sendRecording": "Sprachnachricht senden",
+    "microphoneBlocked": "Der Mikrofonzugriff ist blockiert. Erlaube ihn im Browser, um aufzunehmen.",
+    "voiceUnsupported": "Dieser Browser kann keine Sprachnachrichten aufnehmen.",
+    "react": "Reagieren",
+    "removeReaction": "Reaktion entfernen",
+    "reactFailed": "Die Reaktion konnte nicht gesendet werden. Bitte erneut versuchen.",
     "privateReply": "Private Antwort",
     "viewMessage": "Nachricht anzeigen",
     "changeLikeState": "Gefällt-mir-Status ändern",
@@ -3246,7 +3255,8 @@
       "windowExpired": "Das 24-Stunden-Synchronisierungsfenster ist abgelaufen. Trennen Sie diese Nummer und verbinden Sie sie erneut.",
       "notEligible": "Diese Nummer ist nicht für die historische Synchronisierung berechtigt.",
       "triggerFailed": "Die Synchronisierung konnte nicht gestartet werden. Versuchen Sie es später erneut.",
-      "unknown": "Die Synchronisierung konnte nicht aktiviert werden. Versuchen Sie es später erneut."
+      "unknown": "Die Synchronisierung konnte nicht aktiviert werden. Versuchen Sie es später erneut.",
+      "alreadyRunning": "Für dieses Konto läuft bereits eine Synchronisierung. Warte, bis sie abgeschlossen ist, und versuche es dann erneut."
     },
     "inbox": {
       "phase": {
@@ -3269,7 +3279,42 @@
       "stalledHint": "Das ist kein Facebook-Gesprächslimit. Große Posteingänge werden in 4-Minuten-Blöcken importiert, und Meta kann den Job bei Rate-Limits pausieren.",
       "stalledUnknown": "Kein Fehler wurde aufgezeichnet. Der Worker hat den Fortschritt nicht mehr gemeldet.",
       "copyDetails": "Details kopieren",
-      "diagnosticHeader": "ChatbotX Coexist-Sync"
+      "diagnosticHeader": "ChatbotX Coexist-Sync",
+      "syncHistory": "Verlauf synchronisieren",
+      "syncDialogTitle": "Messenger-Verlauf synchronisieren",
+      "syncDialogDescription": "Importiere vorhandene Kontakte und Unterhaltungen von einer verbundenen Seite in den Posteingang.",
+      "syncPage": "Seite",
+      "startSync": "Synchronisierung starten",
+      "loadConversationHistory": "Unterhaltungsverlauf laden",
+      "loadingConversationHistory": "Unterhaltungsverlauf wird geladen…",
+      "conversationHistoryLoaded": "Unterhaltungsverlauf geladen.",
+      "conversationHistoryFailed": "Der Unterhaltungsverlauf konnte nicht geladen werden. Bitte versuche es erneut.",
+      "getContactName": "Kontaktnamen abrufen",
+      "gettingContactName": "Kontaktname wird abgerufen…",
+      "contactNameUpdated": "Kontaktname aktualisiert.",
+      "contactNameUnavailable": "Der Kanal hat für diesen Kontakt keinen Namen zurückgegeben.",
+      "contactNameCoolingDown": "Für diesen Kontakt wurde gerade erst ein Name abgefragt. Versuche es in ein paar Minuten erneut.",
+      "contactNameFailed": "Der Kontaktname konnte nicht abgerufen werden. Bitte versuche es erneut.",
+      "viewFacebookProfile": "Auf Facebook ansehen",
+      "facebookProfileUnavailable": "Facebook hat keine Unterhaltung für diesen Kontakt.",
+      "facebookProfileFailed": "Der Kontakt konnte nicht auf Facebook geöffnet werden. Bitte erneut versuchen."
+    },
+    "syncScope": {
+      "title": "Wie viel Verlauf synchronisiert werden soll",
+      "appliesToAll": "Gilt für jedes Konto, das du in diesem Schritt synchronisierst.",
+      "all": "Gesamter verfügbarer Verlauf",
+      "allDescription": "Alle Unterhaltungen importieren, die der Kanal noch bereitstellt.",
+      "recent": "Neueste Unterhaltungen",
+      "recentDescription": "Nur die neuesten Unterhaltungen importieren, die jüngsten zuerst.",
+      "since": "Ab einem bestimmten Datum",
+      "sinceDescription": "Nur Unterhaltungen und Nachrichten ab diesem Datum importieren.",
+      "limitLabel": "Anzahl der Unterhaltungen",
+      "limitHelper": "Zwischen {min} und {max}.",
+      "sinceLabel": "Synchronisieren ab",
+      "validation": {
+        "limit": "Gib eine ganze Zahl zwischen {min} und {max} ein.",
+        "since": "Wähle ein Datum, das nicht in der Zukunft liegt."
+      }
     }
   },
   "messenger": {

@@ -122,6 +122,8 @@ export type ChatActions = {
     },
   ) => void
   loadMoreMessages: (workspaceId: string, perPage: number) => Promise<void>
+  /** Drops the loaded messages of the active conversation and refetches the first page. */
+  reloadMessages: (workspaceId: string, perPage: number) => Promise<void>
   handleNewMessage: (message: MessageResourceWithRelations) => void
   setReplyToMessage: (
     message: MessageResourceWithRelations | null,
@@ -559,6 +561,16 @@ export const createChatStore = () => {
           return base
         }),
       }))
+    },
+
+    reloadMessages: async (workspaceId: string, perPage: number) => {
+      set({
+        messages: [],
+        nextCursorMessage: null,
+        hasNextMessagePage: true,
+        isLoadMoreMessage: false,
+      })
+      await get().loadMoreMessages(workspaceId, perPage)
     },
 
     loadMoreMessages: async (workspaceId: string, perPage: number) => {

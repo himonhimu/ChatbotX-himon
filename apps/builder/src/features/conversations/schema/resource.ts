@@ -45,6 +45,9 @@ export const adReferralResource = z.object({
 // APIs that nest the shared `contactInboxResource`.
 export const conversationContactInboxResource = contactInboxResource.extend({
   adReferral: adReferralResource.nullable(),
+  // Public logo of the inbox (a Messenger Page's picture), resolved
+  // server-side. Nullish: realtime-pushed and pre-deploy payloads lack it.
+  inboxLogoUrl: z.string().nullish(),
   lastMessageAt: z.date().nullable(),
 })
 export type ConversationContactInboxResource = z.infer<

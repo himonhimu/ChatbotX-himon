@@ -1,4 +1,5 @@
 import { clientErrorHandler } from "@/lib/errors/client-handler"
+import type { CoexistSyncScope } from "../schema/coexist"
 import {
   COEXIST_REASON_MESSAGE_KEYS,
   isCoexistKnownReason,
@@ -23,6 +24,8 @@ export type SetCoexistParams = {
   integrationId: string
   enabled: boolean
   aiReadsSyncedHistory: boolean
+  /** How much history to import; absent = everything. */
+  syncScope?: CoexistSyncScope
   /**
    * The caller's `useTranslations()` — the failure copy is resolved here so
    * every surface (batch row sub-line, single-path toast) shows the same text
@@ -60,6 +63,7 @@ export async function setCoexist({
   integrationId,
   enabled,
   aiReadsSyncedHistory,
+  syncScope,
   t,
 }: SetCoexistParams): Promise<CoexistCallResult> {
   try {
@@ -68,6 +72,8 @@ export async function setCoexist({
       integrationId,
       enabled,
       aiReadsSyncedHistory,
+      // Omitted (not `undefined`) so an unscoped call keeps its exact body.
+      ...(syncScope ? { syncScope } : {}),
     })
 
     return result.success

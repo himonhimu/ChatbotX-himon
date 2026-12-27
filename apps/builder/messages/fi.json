@@ -2149,7 +2149,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Avaa mainos"
     },
     "adSource": {
       "label": "Ad source"
@@ -3101,6 +3102,14 @@
     "disconnectFeatureDescription": "Haluatko varmasti katkaista kohteen {feature} yhteyden?",
     "disconnectSuccess": "Kohteen {feature} yhteys katkaistiin",
     "reply": "Vastaa",
+    "recordVoice": "Äänitä ääniviesti",
+    "discardRecording": "Hylkää äänitys",
+    "sendRecording": "Lähetä ääniviesti",
+    "microphoneBlocked": "Mikrofonin käyttö on estetty. Salli se selaimessa äänittääksesi.",
+    "voiceUnsupported": "Tämä selain ei voi äänittää ääniviestejä.",
+    "react": "Reagoi",
+    "removeReaction": "Poista reaktio",
+    "reactFailed": "Reaktiota ei voitu lähettää. Yritä uudelleen.",
     "privateReply": "Yksityinen vastaus",
     "viewMessage": "Näytä viesti",
     "changeLikeState": "Vaihda tykkäystilaa",
@@ -3246,7 +3255,8 @@
       "windowExpired": "24 tunnin synkronointi-ikkuna on vanhentunut. Synkronoi uudelleen katkaisemalla tämän numeron yhteys ja yhdistämällä se uudelleen.",
       "notEligible": "Tämä numero ei täytä historiallisen synkronoinnin ehtoja.",
       "triggerFailed": "Synkronointia ei voitu aloittaa. Yritä myöhemmin uudelleen.",
-      "unknown": "Synkronointia ei voitu ottaa käyttöön. Yritä myöhemmin uudelleen."
+      "unknown": "Synkronointia ei voitu ottaa käyttöön. Yritä myöhemmin uudelleen.",
+      "alreadyRunning": "Tälle tilille on jo käynnissä synkronointi. Odota sen valmistumista ja yritä uudelleen."
     },
     "inbox": {
       "phase": {
@@ -3269,7 +3279,42 @@
       "stalledHint": "Tämä ei ole Facebookin keskustelurajoitus. Suuret postilaatikot tuodaan 4 minuutin erissä, ja Meta voi keskeyttää työn nopeusrajoituksen takia.",
       "stalledUnknown": "Virhettä ei tallennettu. Worker lopetti edistymisen ilmoittamisen.",
       "copyDetails": "Kopioi tiedot",
-      "diagnosticHeader": "ChatbotX coexist -synkronointi"
+      "diagnosticHeader": "ChatbotX coexist -synkronointi",
+      "syncHistory": "Synkronoi historia",
+      "syncDialogTitle": "Synkronoi Messenger-historia",
+      "syncDialogDescription": "Tuo yhdistetyn sivun nykyiset yhteystiedot ja keskustelut saapuneet-kansioon.",
+      "syncPage": "Sivu",
+      "startSync": "Aloita synkronointi",
+      "loadConversationHistory": "Lataa keskusteluhistoria",
+      "loadingConversationHistory": "Ladataan keskusteluhistoriaa…",
+      "conversationHistoryLoaded": "Keskusteluhistoria ladattu.",
+      "conversationHistoryFailed": "Keskusteluhistorian lataaminen epäonnistui. Yritä uudelleen.",
+      "getContactName": "Hae yhteystiedon nimi",
+      "gettingContactName": "Haetaan yhteystiedon nimeä…",
+      "contactNameUpdated": "Yhteystiedon nimi päivitetty.",
+      "contactNameUnavailable": "Kanava ei palauttanut nimeä tälle yhteystiedolle.",
+      "contactNameCoolingDown": "Tämän yhteystiedon nimeä haettiin juuri. Yritä uudelleen muutaman minuutin kuluttua.",
+      "contactNameFailed": "Yhteystiedon nimen hakeminen epäonnistui. Yritä uudelleen.",
+      "viewFacebookProfile": "Näytä Facebookissa",
+      "facebookProfileUnavailable": "Facebookissa ei ole keskustelua tälle yhteystiedolle.",
+      "facebookProfileFailed": "Yhteystietoa ei voitu avata Facebookissa. Yritä uudelleen."
+    },
+    "syncScope": {
+      "title": "Kuinka paljon historiaa synkronoidaan",
+      "appliesToAll": "Koskee kaikkia tässä vaiheessa synkronoitavia tilejä.",
+      "all": "Kaikki saatavilla oleva historia",
+      "allDescription": "Tuo kaikki keskustelut, jotka kanava vielä tarjoaa.",
+      "recent": "Viimeisimmät keskustelut",
+      "recentDescription": "Tuo vain uusimmat keskustelut, uusin ensin.",
+      "since": "Tietystä päivämäärästä alkaen",
+      "sinceDescription": "Tuo vain keskustelut ja viestit kyseisestä päivästä eteenpäin.",
+      "limitLabel": "Keskustelujen määrä",
+      "limitHelper": "Väliltä {min}–{max}.",
+      "sinceLabel": "Synkronoi alkaen",
+      "validation": {
+        "limit": "Anna kokonaisluku väliltä {min}–{max}.",
+        "since": "Valitse päivämäärä, joka ei ole tulevaisuudessa."
+      }
     }
   },
   "messenger": {

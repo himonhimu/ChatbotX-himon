@@ -169,7 +169,21 @@ function sortConnectableFirst(
 
 const FACEBOOK_OAUTH_BASE = "https://www.facebook.com"
 
-export const MESSENGER_SCOPES = [
+/**
+ * Scopes a deployment's Meta app cannot request (comma-separated, from
+ * `MESSENGER_OAUTH_EXCLUDED_SCOPES`). Meta rejects the whole login dialog with
+ * "Invalid Scopes" when one requested scope is not enabled on the app, so an
+ * app without e.g. the ads or Facebook Login use case can drop those scopes
+ * here instead of being unable to connect at all. Unset = request everything.
+ */
+const excludedMessengerScopes = new Set(
+  (process.env.MESSENGER_OAUTH_EXCLUDED_SCOPES ?? "")
+    .split(",")
+    .map((scope) => scope.trim())
+    .filter(Boolean),
+)
+
+const ALL_MESSENGER_SCOPES = [
   "email",
   "public_profile",
   "pages_manage_ads",
@@ -183,6 +197,10 @@ export const MESSENGER_SCOPES = [
   "business_management",
   "pages_utility_messaging",
 ]
+
+export const MESSENGER_SCOPES = ALL_MESSENGER_SCOPES.filter(
+  (scope) => !excludedMessengerScopes.has(scope),
+)
 
 /**
  * `MESSENGER_SCOPES` minus the two identity-only scopes (`email`,

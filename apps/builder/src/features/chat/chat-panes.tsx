@@ -11,6 +11,9 @@ import { useTranslations } from "next-intl"
 import { useAction } from "next-safe-action/hooks"
 import type { ReactNode } from "react"
 import { toast } from "sonner"
+import { LoadConversationHistoryButton } from "../coexist/components/load-conversation-history-button"
+import { ViewFacebookProfileButton } from "../coexist/components/view-facebook-profile-button"
+import { GetContactNameButton } from "../contacts/components/get-contact-name-button"
 import { ContactInboxPanel } from "../contacts/contact-inbox-panel"
 import { disableBotAction } from "../conversations/actions/disable-bot.action"
 import ConversationList from "../conversations/conversation-list"
@@ -135,6 +138,27 @@ export function MessageThreadPane({
               {t("messages.botIsActive")}
             </Button>
           )}
+          {/* Per-conversation fetch actions. Each button decides for itself
+              whether it applies; `empty:hidden` drops the bar when none do.
+              Keyed by conversation so one thread's in-flight request never
+              shows its spinner on another. */}
+          <div className="flex shrink-0 flex-wrap justify-center gap-1 border-b px-3 py-1.5 empty:hidden">
+            <GetContactNameButton
+              conversationId={activeConversation.id}
+              key={`name-${activeConversation.id}`}
+              workspaceId={workspaceId}
+            />
+            <LoadConversationHistoryButton
+              conversationId={activeConversation.id}
+              key={`history-${activeConversation.id}`}
+              workspaceId={workspaceId}
+            />
+            <ViewFacebookProfileButton
+              conversationId={activeConversation.id}
+              key={`profile-${activeConversation.id}`}
+              workspaceId={workspaceId}
+            />
+          </div>
           <MessageList />
           <MessageInput />
         </div>

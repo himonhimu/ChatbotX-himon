@@ -43,6 +43,7 @@ import { createMessageRequest } from "../schema/mutation"
 import { FileUploadPreview } from "./file-upload"
 import { InputMenu } from "./input-menu"
 import { MediaFilePreview } from "./media-file-preview"
+import { VoiceRecorder } from "./voice-recorder"
 
 const CHANNEL_WINDOW_SECONDS: Record<ChannelType, number> = {
   api: 0,
@@ -265,6 +266,19 @@ export const MessageInput = () => {
     }
     handleSubmitWithAction()
   }, [replyToMessage, lastContactComment, form, handleSubmitWithAction])
+
+  // A recorded voice clip is sent straight away as an ordinary file
+  // attachment — the same path the paperclip uses.
+  const [isRecordingVoice, setIsRecordingVoice] = useState(false)
+  const sendVoiceMessage = useCallback(
+    (file: File) => {
+      form.setValue("files", [Object.assign(file, { preview: "" })], {
+        shouldValidate: true,
+      })
+      sendMessage()
+    },
+    [form, sendMessage],
+  )
 
   // Memoize keyboard handler
   const onKeyDown = useCallback(
@@ -507,8 +521,10 @@ export const MessageInput = () => {
             </div>
 
             <div className="message-toolbar flex shrink-0 items-center gap-2">
-              {!hasFiles && <InputMenu setContent={setContent} />}
-              {!isInstagramPostComment && (
+              {!(hasFiles || isRecordingVoice) && (
+                <InputMenu setContent={setContent} />
+              )}
+              {!(isInstagramPostComment || isRecordingVoice) && (
                 <>
                   <Button
                     aria-label="Attach file"
@@ -550,21 +566,34 @@ export const MessageInput = () => {
                   </MediaLibraryTrigger>
                 </>
               )}
-              <Button
-                aria-label="Send message"
-                className="px-2 py-1.5 [&_svg]:size-5"
-                disabled={
-                  !form.formState.isValid || form.formState.isSubmitting
-                }
-                type="submit"
-                variant="ghost"
-              >
-                <SendHorizonalIcon
-                  aria-hidden="true"
-                  height="32px"
-                  width="32px"
+              {!isInstagramPostComment && (
+                <VoiceRecorder
+                  disabled={
+                    form.formState.isSubmitting ||
+                    hasFiles ||
+                    selectedMediaFiles.length > 0
+                  }
+                  onRecorded={sendVoiceMessage}
+                  onRecordingChange={setIsRecordingVoice}
                 />
-              </Button>
+              )}
+              {!isRecordingVoice && (
+                <Button
+                  aria-label="Send message"
+                  className="px-2 py-1.5 [&_svg]:size-5"
+                  disabled={
+                    !form.formState.isValid || form.formState.isSubmitting
+                  }
+                  type="submit"
+                  variant="ghost"
+                >
+                  <SendHorizonalIcon
+                    aria-hidden="true"
+                    height="32px"
+                    width="32px"
+                  />
+                </Button>
+              )}
             </div>
           </div>
         </form>

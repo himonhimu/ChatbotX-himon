@@ -1092,4 +1092,172 @@ describe("coexistMessengerSync", () => {
       "phase=contacts page 1 processed",
     )
   })
+
+  // ── Sync scope picked at connect time ────────────────────────────────────
+
+  const minutesAgo = (minutes: number) =>
+    new Date(Date.now() - minutes * 60 * 1000)
+
+  const convAt = (id: string, userId: string, updatedAt: Date) => ({
+    ...makeConversation(id, userId),
+    updated_time: updatedAt.toISOString(),
+  })
+
+  const linkFor = (userId: string) => ({
+    sourceId: userId,
+    contactInboxId: `ci-${userId}`,
+    contactId: `contact-${userId}`,
+    conversationId: `conv-inbox-${userId}`,
+  })
+
+  it("recent scope — imports only the newest N conversations, then fetches messages for just those", async () => {
+    mockFindByIdMessenger.mockResolvedValue(fakeIntegration)
+    mockFindOrFail.mockResolvedValue(fakeInbox)
+    wireSelectChain(defaultRunRow(), [
+      linkFor("user-1"),
+      linkFor("user-2"),
+      linkFor("user-3"),
+    ])
+    mockFindInitState.mockResolvedValue({
+      attempts: 0,
+      currentError: null,
+      messengerSyncPhase: "contacts",
+      totalScan: 2,
+      currentScan: 0,
+      scanFromAt: null,
+    })
+
+    const secondNewest = minutesAgo(20)
+    const pageOfThree = {
+      data: [
+        convAt("conv-1", "user-1", minutesAgo(10)),
+        convAt("conv-2", "user-2", secondNewest),
+        convAt("conv-3", "user-3", minutesAgo(30)),
+      ],
+      after: "more-pages-exist",
+    }
+    // Contacts walk, then the messages re-walk — same newest-first page.
+    mockListConversations.mockResolvedValue(pageOfThree)
+    mockListMessages.mockResolvedValue({ data: [], after: undefined })
+
+    await coexistMessengerSync({ runId, integrationId, workspaceId })
+
+    // Contacts phase kept 2 of the 3 conversations and did not page further.
+    expect(mockBulkImportContacts).toHaveBeenCalledOnce()
+    const [contactArgs] = mockBulkImportContacts.mock.calls[0] as [
+      { contacts: Array<{ sourceId: string }> },
+    ]
+    expect(contactArgs.contacts.map((contact) => contact.sourceId)).toEqual([
+      "user-1",
+      "user-2",
+    ])
+
+    // The phase flip persists the boundary 1 ms below the oldest kept chat.
+    const transition = mockUpdateProgress.mock.calls
+      .map((args) => args[0] as { fields: Record<string, unknown> })
+      .find((payload) => payload.fields.messengerSyncPhase === "messages")
+    expect(transition?.fields.scanFromAt).toEqual(
+      new Date(secondNewest.getTime() - 1),
+    )
+
+    // One contacts page + one messages page; the cursor is never followed.
+    expect(mockListConversations).toHaveBeenCalledTimes(2)
+    // Messages are fetched for the two kept conversations only.
+    const fetchedConversationIds = mockListMessages.mock.calls.map(
+      (args) => (args[0] as { conversationId: string }).conversationId,
+    )
+    expect(fetchedConversationIds.sort()).toEqual(["conv-1", "conv-2"])
+  })
+
+  it("recent scope — a continuation that already reached the cap skips straight to messages", async () => {
+    mockFindByIdMessenger.mockResolvedValue(fakeIntegration)
+    mockFindOrFail.mockResolvedValue(fakeInbox)
+    const oldestKept = minutesAgo(20)
+    wireSelectChain({ ...defaultRunRow(), lastSyncedAt: oldestKept }, [
+      linkFor("user-1"),
+    ])
+    mockFindInitState.mockResolvedValue({
+      attempts: 0,
+      currentError: null,
+      messengerSyncPhase: "contacts",
+      totalScan: 2,
+      currentScan: 2,
+      scanFromAt: null,
+    })
+    mockListConversations.mockResolvedValue({ data: [], after: undefined })
+
+    await coexistMessengerSync({ runId, integrationId, workspaceId })
+
+    expect(mockBulkImportContacts).not.toHaveBeenCalled()
+    const transition = mockUpdateProgress.mock.calls
+      .map((args) => args[0] as { fields: Record<string, unknown> })
+      .find((payload) => payload.fields.messengerSyncPhase === "messages")
+    expect(transition?.fields.scanFromAt).toEqual(
+      new Date(oldestKept.getTime() - 1),
+    )
+  })
+
+  it("since scope — stops the walk at the picked date and never imports older messages", async () => {
+    mockFindByIdMessenger.mockResolvedValue(fakeIntegration)
+    mockFindOrFail.mockResolvedValue(fakeInbox)
+    wireSelectChain(defaultRunRow(), [linkFor("user-1"), linkFor("user-2")])
+    const since = minutesAgo(60)
+    mockFindInitState.mockResolvedValue({
+      attempts: 0,
+      currentError: null,
+      messengerSyncPhase: "messages",
+      totalScan: 0,
+      currentScan: 0,
+      scanFromAt: since,
+    })
+
+    mockListConversations.mockResolvedValueOnce({
+      data: [
+        convAt("conv-new", "user-1", minutesAgo(10)),
+        convAt("conv-old", "user-2", minutesAgo(120)),
+      ],
+      after: "should-not-be-followed",
+    })
+    mockListMessages.mockResolvedValueOnce({
+      data: [
+        makeMessage("msg-after", "user-1", minutesAgo(15).toISOString()),
+        makeMessage("msg-before", "user-1", minutesAgo(90).toISOString()),
+      ],
+      after: undefined,
+    })
+
+    await coexistMessengerSync({ runId, integrationId, workspaceId })
+
+    expect(mockListConversations).toHaveBeenCalledOnce()
+    expect(mockListMessages).toHaveBeenCalledOnce()
+    const [bulkArgs] = mockBulkImportMessages.mock.calls[0] as [
+      { messages: Array<{ sourceId: string }> },
+    ]
+    expect(bulkArgs.messages.map((message) => message.sourceId)).toEqual([
+      "msg-after",
+    ])
+  })
+
+  it("since scope — a newer prior-run boundary still wins over the picked date", async () => {
+    mockFindByIdMessenger.mockResolvedValue(fakeIntegration)
+    mockFindOrFail.mockResolvedValue(fakeInbox)
+    mockFindResumeCeiling.mockResolvedValue(minutesAgo(30))
+    mockFindInitState.mockResolvedValue({
+      attempts: 0,
+      currentError: null,
+      messengerSyncPhase: "messages",
+      totalScan: 0,
+      currentScan: 0,
+      scanFromAt: minutesAgo(600),
+    })
+    mockListConversations.mockResolvedValueOnce({
+      data: [convAt("conv-already-imported", "user-999", minutesAgo(45))],
+      after: "should-not-be-followed",
+    })
+
+    await coexistMessengerSync({ runId, integrationId, workspaceId })
+
+    expect(mockListMessages).not.toHaveBeenCalled()
+    expect(mockListConversations).toHaveBeenCalledOnce()
+  })
 })

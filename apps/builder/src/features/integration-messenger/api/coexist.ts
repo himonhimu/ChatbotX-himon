@@ -18,14 +18,20 @@ export const integrationMessengerCoexistAPIs = {
     .output(setCoexistResponseSchema)
     .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
     .handler(async ({ input }) => {
-      const { workspaceId, integrationId, enabled, aiReadsSyncedHistory } =
-        input
+      const {
+        workspaceId,
+        integrationId,
+        enabled,
+        aiReadsSyncedHistory,
+        syncScope,
+      } = input
       return await (enabled
         ? coexistService.enable({
             workspaceId,
             integrationId,
             channel: "messenger",
             aiReadsSyncedHistory,
+            syncScope,
           })
         : coexistService.disable({
             workspaceId,

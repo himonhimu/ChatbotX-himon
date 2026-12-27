@@ -2286,7 +2286,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Open ad"
     },
     "adSource": {
       "label": "Ad source"
@@ -3288,6 +3289,14 @@
     "disconnectFeatureDescription": "Are you sure you want to disconnect the {feature}?",
     "disconnectSuccess": "{feature} disconnected successfully",
     "reply": "Reply",
+    "recordVoice": "Record voice message",
+    "discardRecording": "Discard recording",
+    "sendRecording": "Send voice message",
+    "microphoneBlocked": "Microphone access is blocked. Allow it in your browser to record.",
+    "voiceUnsupported": "This browser can't record voice messages.",
+    "react": "React",
+    "removeReaction": "Remove reaction",
+    "reactFailed": "Couldn't send the reaction. Please try again.",
     "privateReply": "Private reply",
     "viewMessage": "View message",
     "changeLikeState": "Change like state",
@@ -3433,7 +3442,8 @@
       "windowExpired": "The 24-hour sync window has expired. Please disconnect and reconnect this number to sync again.",
       "notEligible": "This number is not eligible for historical sync.",
       "triggerFailed": "Could not start the sync. Please try again later.",
-      "unknown": "Could not enable sync. Please try again later."
+      "unknown": "Could not enable sync. Please try again later.",
+      "alreadyRunning": "A sync is already running for this account. Wait for it to finish, then try again."
     },
     "inbox": {
       "phase": {
@@ -3456,7 +3466,42 @@
       "stalledHint": "This is not a Facebook conversation limit. Large inboxes import in 4-minute chunks, and Meta may pause the job when rate-limited.",
       "stalledUnknown": "No error was recorded. The worker stopped reporting progress.",
       "copyDetails": "Copy details",
-      "diagnosticHeader": "ChatbotX coexist sync"
+      "diagnosticHeader": "ChatbotX coexist sync",
+      "syncHistory": "Sync history",
+      "syncDialogTitle": "Sync Messenger history",
+      "syncDialogDescription": "Import existing contacts and conversations from a connected Page into the inbox.",
+      "syncPage": "Page",
+      "startSync": "Start sync",
+      "loadConversationHistory": "Load conversation history",
+      "loadingConversationHistory": "Loading conversation history…",
+      "conversationHistoryLoaded": "Conversation history loaded.",
+      "conversationHistoryFailed": "Couldn't load the conversation history. Please try again.",
+      "getContactName": "Get contact name",
+      "gettingContactName": "Getting contact name…",
+      "contactNameUpdated": "Contact name updated.",
+      "contactNameUnavailable": "The channel didn't return a name for this contact.",
+      "contactNameCoolingDown": "A name lookup just ran for this contact. Try again in a few minutes.",
+      "contactNameFailed": "Couldn't get the contact name. Please try again.",
+      "viewFacebookProfile": "View on Facebook",
+      "facebookProfileUnavailable": "Facebook has no conversation for this contact.",
+      "facebookProfileFailed": "Couldn't open this contact on Facebook. Please try again."
+    },
+    "syncScope": {
+      "title": "How much history to sync",
+      "appliesToAll": "Applies to every account you sync in this step.",
+      "all": "All available history",
+      "allDescription": "Import every conversation the channel still provides.",
+      "recent": "Most recent conversations",
+      "recentDescription": "Import only the latest conversations, newest first.",
+      "since": "From a specific date",
+      "sinceDescription": "Import only conversations and messages from that date onwards.",
+      "limitLabel": "Number of conversations",
+      "limitHelper": "Between {min} and {max}.",
+      "sinceLabel": "Sync from",
+      "validation": {
+        "limit": "Enter a whole number between {min} and {max}.",
+        "since": "Pick a date that is not in the future."
+      }
     }
   },
   "messenger": {

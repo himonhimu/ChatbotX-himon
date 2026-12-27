@@ -1,17 +1,24 @@
-# Graph Report - ChatbotX-himon  (2026-12-01)
+# Graph Report - ChatbotX-himon  (2026-12-24)
 
 ## Corpus Check
-- Large corpus: 7227 files · ~11,975,349 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
+- 7174 files · ~11,980,589 words
+- Verdict: corpus is large enough that graph structure adds value.
+- Unclassified: 44 file(s) not represented in the graph (top: (none) 18, .css 7, .example 4)
 
 ## Summary
-- 37035 nodes · 118951 edges · 1168 communities (911 shown, 257 thin omitted)
+- 37063 nodes · 119042 edges · 1174 communities (913 shown, 261 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 1200 edges (avg confidence: 0.85)
-- Token cost: 1,193,043 input · 0 output
+- Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `0b3bfc90`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- Form Fields & Flow Editors
+- ref_lucide_react
 - Buttons & Dialogs UI
-- Database Client & Repositories
+- createId
 - Tooltips & Dropdown Menus
 - Cards & Input Forms
 - Vitest Test Suites
@@ -21,108 +28,108 @@
 - Flow Step Zod Schemas
 - Messenger Integration APIs
 - Flow Step Viewers
-- UI Kit & cn Utility
+- webchat-message-input.tsx
 - Drizzle Relations
 - Instagram Integration
-- Ads Analytics & Date Pickers
+- cn
 - Instagram-Facebook Integration
-- AI Provider Integrations & Encryption
+- worker/src/lib/logger.ts
 - WhatsApp Cloud API Client
 - Inbound Message Queue Workers
 - Workspace Pages & Safe Actions
-- Appointments & Flow Services
-- Message Sender & Button Steps
+- appointment-calendar/service.ts
+- message-sender.ts
 - Variables & Action Executor
-- Flow Step Editors (i18n)
+- ai-edit-image.ts
 - Event Bus & Analytics Events
-- Default Worker & Tag Sync
+- send-conversion-event.ts
 - Builder Package Dependencies
-- Scheduled Jobs & Worker Config
-- Workspace Action Client
-- BullMQ Queues & Redis
-- Contact & Workspace Services
-- Flow Execution Handlers
-- WhatsApp Message Handlers
+- logger/src/index.ts
+- business/src/index.ts
+- worker-config/src/index.ts
+- database/src/repositories/index.ts
+- ref.ts
+- whatsapp/src/handlers/message/outgoing-message/index.ts
 - Database Schema Tables
 - Tables & Toolbar UI
-- Inbox & Contact Detail UI
+- contact-detail.tsx
 - Flow Node Type Schemas
-- Channel Types & Rules
+- nodes/send-message.ts
 - Chat Worker & Realtime Messages
-- Heavy Worker & File Storage
+- resolveTenantSettings
 - SDK Integration Base
-- Database Types & Error Log
+- database/src/types.ts
 - Zalo Integration
-- oRPC Auth Middleware
-- Ads Conversion & Contact Inbox Repos
+- ref_zod
+- ads-conversion-event/repository.ts
 - API Rate Limit & Token Auth Tests
-- WhatsApp Number Connect
-- Channel Connect Services & Errors
+- prepare-connect-input.ts
+- create-broadcast.action.test.ts
 - Template Install & Products
 - Telegram Integration
 - TikTok Integration & Token Refresh
 - Zustand Stores & Client Errors
-- Booking & Public Pages
+- schedule/page.tsx
 - Custom Fields & JS Execution
 - Ads Conversion Service
-- Worker Logger & Comment Automation
-- Redis Cache & Messaging Ads Connection
+- comment-automation/index.ts
+- ref_ioredis
 - React Flow Canvas
-- Trigger & Webhook Services
-- Contact Permissions & Scopes
-- Messenger Send Media
+- webhook-matcher.service.ts
+- contact-tag.ts
+- whatsapp/src/handlers/message/incomming-message.ts
 - WhatsApp Connect Form
 - Contact Sequences & Scheduler
 - Initial DB Migration
 - FB & IG Comment Schemas
-- Templates, Coupons & Exceptions
-- Workspace Route Params & Providers
-- Super Admin & CAPI Scope Checks
-- Tag Service & Instagram Updates
+- template/service.ts
+- require-workspace-permission.ts
+- ChatbotXException
+- conversation/service.ts
 - Business Contact Scan
 - Facebook Ads Apis
 - Worker Integration
 - Business Integration Whatsapp
 - Business Broadcast
-- Analytics Repositories
-- Builder Lib
+- TimeRangeQuery
+- auth-instances.ts
 - Analytics Schemas
-- Worker  Tests 
-- Builder App
-- Builder Integration Messenger
+- @chatbotx.io/database
+- auth/utils.ts
+- steps/whatsapp-option-list.ts
 - Analytics Schemas
-- Business Messaging Ads
-- Builder Flows
+- messaging-ads/service.ts
+- spreadsheet-write-mapping.ts
 - Builder Contact Filter
-- Meta Catalog Lib
+- meta-catalog/src/schemas.ts
 - Builder  Tests 
 - Business User Quota
 - Database Queries
-- Builder App
-- Builder  Tests 
-- Builder Broadcasts
+- minigames/queries/index.ts
+- variables/src/utils.ts
+- broadcasts-calendar.tsx
 - Builder Folders
 - Builder Integration Instagram
-- Builder Sequences
+- delay.ts
 - Analytics Services
-- Builder Ai Mcp Servers
-- Builder Integration Api
-- Api Handlers
+- ai-tools-store.ts
+- [...integration]/callback.ts
+- mailchimp/src/schemas.ts
 - Builder Ads Campaign
-- Business Sequence
-- Builder Contacts
-- Ai Server
-- Builder  Tests 
+- packages_database_src_client_and
+- contacts/schema/query.ts
+- schema/ads-conversion-event.ts
+- channel-reconnect-actions.test.ts
 - Business Enterprise
 - Builder Ads Campaign
-- Worker Integration
-- Builder App
-- Builder Channel Connect
-- Builder App
-- Builder Conversations
+- ChannelError
+- ref_nuqs
+- use-connect-batch.ts
+- workspace-deletion-tab-sync.tsx
+- list-conversations.query.ts
 - Builder Contact Filter
 - Builder Contact Scan
-- Builder App
+- getIdFromParams
 - Worker Trigger
 - Mail Emails
 - Builder Contact Filter
@@ -130,33 +137,33 @@
 - Worker Default
 - Database Partials
 - Flow Config Import Export
-- Builder Lib
+- instagram-facebook/select/page.tsx
 - Active Campaign Schemas
 - Vitest Config Node
 - Builder Spreadsheets
 - Builder Flows
 - Builder Components
-- Builder Triggers
-- Business Contact
+- actions/schema/index.ts
+- use-auto-refresh-contact-profile.test.tsx
 - Ui Package
-- Builder Appointment Calendars
+- assertCurrentUserCanAccessChatbot
 - Builder  Tests 
-- Analytics Services
-- Ui Components
-- Messenger  Tests 
-- Worker Ai Agent
+- sequence-stats.ts
+- app-sidebar.tsx
+- edit-image.ts
+- text-extractor.ts
 - Javascript Executor Server
-- Meta Conversions Apis
+- meta-conversions/src/apis/events.ts
 - Business Package
-- Ui Components
+- messaging-ad.ts
 - Builder I18N
 - Analytics Schemas
 - Events Base Emitter
 - Builder App
-- Builder Automated Response
+- automated-response-type-scope.test.ts
 - Get Response Schemas
 - Builder App
-- Builder  Tests 
+- move-broadcast-to-draft-dialog.test.tsx
 - Database Drizzle
 - Klaviyo Schemas
 - Automated Response Enqueue Flow Action
@@ -168,28 +175,28 @@
 - Analytics Repositories
 - Utils Temporal Input
 - Ui Components
-- Builder Facebook Lead Ad Automation
+- facebook-lead-ad-automation/api/public.ts
 - Business Net
 - Builder Integration Whatsapp
 - Whatsapp Package
 - Database Drizzle
 - Builder Custom Fields
 - Analytics Schemas
-- Business Automation Throttle
+- default-reply/throttle.ts
 - Builder Channel Connect
 - Mailer Lite Schemas
 - Database Drizzle
 - Builder Lib
-- Builder  Tests 
-- Builder Contacts
+- whatsapp-reconnect-action.test.ts
+- contacts-tags-and-fields-public-api.test.ts
 - Worker  Tests 
 - Biome
 - Messenger Package
-- Builder Channel Connect
-- Database Queries
-- Database Schema
+- whatsapp-phone-verification-panel.tsx
+- output-value.ts
+- schema/reflink.ts
 - Utils Package
-- Builder Channel Connect
+- row-status.ts
 - Ai Models
 - Moosend Schemas
 - Database Sharding
@@ -197,7 +204,7 @@
 - Instagram Facebook Package
 - Instagram Package
 - Variables Package
-- Builder Integration Webchat
+- guest-sesssion-store.ts
 - Worker Integration
 - Zalo Package
 - Analytics Package
@@ -206,66 +213,66 @@
 - Filesystem Package
 - Worker Config Package
 - Builder Package
-- Builder Ig Stories
+- ig-stories/schema/action.ts
 - Builder Ads
 - Automated Response Package
-- Business Ads Analytics
+- ads-analytics/service.ts
 - Database Drizzle
 - Ui Components
-- Analytics Nextjs Components
+- auth/src/server.ts
 - Javascript Executor Package
 - Whatsapp Handlers
-- Business Media Library
+- platform-credential/service.ts
 - Analytics Nextjs Components
 - Tiktok Package
 - Imports Package
-- Cli Index
+- src/config.ts
 - Drip Schemas
 - Telegram Package
 - Database Drizzle
-- Database Partials
-- Builder Dynamic Images
-- Builder Workspace Members
-- Builder Messages
+- contactModel
+- oauth-referer.ts
+- inbox-teams/api/public.ts
+- get-user-data.test.ts
 - Meta Catalog Package
 - Business Ai Agent
-- Database Partials
+- timestampConfig
 - Builder Minigames
 - Mail Package
 - Vitest Config Package
-- Builder Import
-- Builder Enterprise
-- Builder Tags
-- Builder Integration Messenger
-- Builder User Persistent Menus
+- category-sidebar.tsx
+- messenger-helpers.ts
+- tags/schema/query.ts
+- ai-mcp-servers-create.tsx
+- routable-handle.ts
 - Mcp Server Package
 - Realtime Package
-- Worker Package
+- dependencies
 - Worker Integration
-- Worker Schedule
+- sync-user-quota-reconcile.test.ts
 - Facebook Ads Package
 - Business Package
 - Business Questionnaire
-- Business Meta Conversions
+- mapper.ts
 - Agents
 - Builder Broadcasts
 - Cli Package
 - Api Package
-- Analytics Nextjs Components
+- useAnalysisStore
 - Business Meta Conversions
 - Ui Components
 - Worker Config Queues
-- Worker Default
+- sync-tag.ts
 - Worker Integration
-- Worker Config Message Queue
+- worker-consumer.ts
 - Worker  Tests 
 - Database Repositories
 - Encryption Encryption
 - Redis Package
-- Builder Integration Whatsapp
+- whatsapp-connect-sections.tsx
 - Builder Integration Openai Compatible
 - Database Partials
-- Builder Questionnaires
+- questionnaires/schema/query.ts
 -  Github Workflows
 - Google Sheets Package
 - Database Drizzle
@@ -273,7 +280,7 @@
 - Partysocket Config Package
 - Turbo
 - Ui Components
-- Builder Broadcasts
+- broadcasts/schema/action.ts
 - Builder Media Library
 - Builder Questionnaires
 - Worker  Tests 
@@ -284,15 +291,15 @@
 - Database Partials
 - Imports Modules
 - Kafka Package
-- Builder App
-- Builder Broadcasts
+- [integrationId]/route.ts
+- broadcast-flow-type-selector.tsx
 - Business Inbox
-- Builder Integration Webchat
+- update-instagram-action.ts
 - Worker Integration
 - Meta Conversions Package
 - Openai Package
 - Smtp Package
-- Business Platform
+- provisioning.ts
 - Database Drizzle
 - Database Partials
 - Flow Config Package
@@ -300,9 +307,9 @@
 - Builder Lib
 - Builder Appointment Calendars
 - Builder Conditions
-- Builder Flows
+- contact-scan/adapters/messenger.ts
 - Builder Workspaces
-- Worker Package
+- worker/package.json
 - Database Repositories
 - Worker  Tests 
 - Get Response Package
@@ -330,16 +337,16 @@
 - Database Partials
 - Builder System Fields
 - Builder Integration Smtp
-- Minigame Ui Components
+- lucky-wheel-art.tsx
 - Builder  Tests 
 - Worker Default
 - Database Drizzle
 - Sdk Package
-- Builder App
-- Builder Broadcasts
-- Builder Integration Webchat
+- ConditionEvaluator
+- template-start-step.ts
+- isCloud
 - Builder  Tests 
-- Utils Meta Capi
+- meta-conversions/schema.ts
 - Business Minigame
 - Webchat Package
 - Analytics Schemas
@@ -347,22 +354,22 @@
 - Redis Dragonfly Client
 - Scheduler Package
 - Builder Enterprise
-- Builder Messages
-- Builder  Tests 
+- create-message-action.test.ts
+- pricing-nav-item.tsx
 - Worker Package
-- Worker Sequence Scheduler
+- ReconcileJob
 - Worker  Tests 
-- Business Workspace Lifecycle
+- WorkspaceLifecycleService
 - Database Sharding
 - Database Sharding
 - Minigame Ui Components
 - Typescript Config Library
 - Builder App
 - Builder  Tests 
-- Builder Contact Filter
-- Builder Flows
-- Builder Integration Whatsapp
-- Instagram Facebook Apis
+- meta-conversions/src/exception.ts
+- QuotaMetric
+- invalidateCacheByTags
+- time-series.ts
 - Scheduler Scheduler Client
 - Worker  Tests 
 - Business  Tests 
@@ -371,24 +378,24 @@
 - Ui Components
 - Builder  Tests 
 - Database Repositories
-- Analytics  Tests 
+- error-log/service.ts
 - Business Contact Locale
-- Business Dynamic Image
-- Database Scripts
+- sidebar.tsx
+- bootstrap-message-shard.ts
 - Database Repositories
 - Javascript Sandbox Package
 - Logger Package
-- Builder Products
-- Builder Reflinks
+- [...all]/route.ts
+- dynamic-image-editor.tsx
 - Worker Package
-- Instagram Apis
+- contact-scan/adapters/instagram.ts
 - Docs Push Notifications
 - Minigame Ui Package
 - Tsconfig Base
 - Ui Components
-- Business Ads Analytics
-- Builder Contact Filter
-- Builder Minigames
+- setup-dom.ts
+- contacts-filter-fields-public-api.test.ts
+- minigames/api/public.ts
 - Builder Templates
 - Utils Request
 - Builder  Tests 
@@ -398,25 +405,25 @@
 - Business Dynamic Image
 - Business  Tests 
 - Scheduler Docker
-- Builder  Tests 
-- Builder Enterprise
+- update-webchat-action-permission.test.ts
+- javascript-sandbox/src/client.ts
 - Builder Contact Filter
-- Builder Facebook Lead Ad Automation
+- facebook-lead-ad-automation-create-lib.test.ts
 - Builder Integration Messenger
 - Builder Meta Conversions
 - Builder  Tests 
 - Mcp Server Openapi Loader
-- Worker Sequence Scheduler
-- Worker  Tests 
+- sync-external-calendar-event.ts
+- sync-tag-create-attach.test.ts
 - Instagram Apis
 - Business Meta Conversions
 - Database Package
 - Ui Components
 - Builder Broadcasts
 - Cli Tsconfig
-- Ai Core
-- Business Meta Conversions
-- Business User Persistent Menu
+- ig-story-posts-store-context.tsx
+- broadcasts-calendar.test.tsx
+- notFoundException
 - Business  Tests 
 - Database Scripts
 - Database  Tests 
@@ -424,11 +431,11 @@
 - Builder Components
 - Builder Booking Webview
 - Builder Integration Facebook Ads
-- Builder Device Tokens
+- meta-catalog/src/lib/http-client.ts
 - Builder Coupons
-- Builder Flows
+- FbCommentAutomationService
 - Builder  Tests 
-- Mcp Server Server
+- verification/actions.ts
 - Mcp Server Server
 - Mcp Server Tsconfig
 - Worker Integration
@@ -436,8 +443,8 @@
 -  Github Issue Template
 -  Github Issue Template
 -  Github Workflows
-- Business Messaging Ads Connection
-- Ui Components
+- dynamic-email.ts
+- submit-booking.action.ts
 - Analytics Repositories
 - Business Dynamic Image
 - Business  Tests 
@@ -445,26 +452,26 @@
 - Database Drizzle
 - Database Package
 - Database Sharding
-- Flow Config Template Structure
+- send-wa-message-template.ts
 - Scripts Normalize Field Values Mts
+- presigned-upload-route.test.ts
+- send-text/index.ts
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
-- Builder  Tests 
-- Builder  Tests 
-- Worker Integration
+- contact-scan-instagram-adapter.test.ts
 - Worker Sequence Scheduler
-- Worker  Tests 
+- remote-product.ts
 - Worker  Tests 
 - Telegram Tsconfig
 - Tiktok Tsconfig
 - Analytics Nextjs Package
-- Business Automated Response
+- webhook/service.ts
 - Business Meta Conversions
 - Database Drizzle
 - Database Drizzle
 - Builder Public
-- Builder Lib
+- BaseCache
 - Builder  Tests 
 - Worker  Tests 
 - Worker  Tests 
@@ -475,17 +482,17 @@
 - Analytics  Tests 
 - Database Sharding
 - Database Sharding
-- Builder Magic Links
-- Builder  Tests 
-- Builder Help Items
-- Builder Personas
-- Builder Webhooks
+- app/minigames/page.tsx
+- use-ai-tool-multi-select-groups.ts
+- contacts-import-template.ts
+- rich-response.test.ts
+- contact-analytics.service.test.ts
 - Builder Workspaces
 - Builder  Tests 
 - Builder  Tests 
 - Mcp Server Readme
 - Worker  Tests 
-- Worker  Tests 
+- business/__tests__/contact-profile-refresh.test.ts
 - Worker  Tests 
 -  Github Workflows
 - Instagram Facebook Readme
@@ -494,74 +501,74 @@
 - Database Drizzle
 - Database Drizzle
 - Database Package
-- Builder Ai Agents
-- Analytics Nextjs Provider
-- Builder Broadcasts
-- Builder Broadcasts
-- Builder Contact Notes
+- drawer.tsx
+- use-sequence-step.ts
+- received-message.test.ts
+- contact-list-filter.tsx
+- ai-agents/page.tsx
 - Flow Config Steps
-- Builder Saved Replies
-- Builder Lib
+- broadcast-row-actions.ts
+- create-message-template-dialog.tsx
 - Builder  Tests 
 - Business Contact
 - Worker  Tests 
-- Worker  Tests 
-- Business Ads Analytics
+- use-sequence-step.test.tsx
+- cli/src/index.ts
 - Business  Tests 
 - Database Drizzle
 - Database Partials
 - Database Repositories
 - Kafka Admin
-- Ui Components
+- filters.ts
 -  Agents Skills
-- Builder Appointment Management
+- appointment-management-actions.test.ts
 - Builder Coexist
-- Builder Saved Replies
-- Builder Workspaces
-- Worker  Tests 
+- appointments/page.tsx
+- typing/index.ts
+- attachment-download.ts
 -  Github Assets
 -  Github Workflows
 - Google Sheets Test Handlers
-- Flow Config Steps
+- broadcast-status-actions.test.ts
 - Whatsapp  Tests 
 - Package
 - Package
 - Package
 - Ai Package
 - Business Package
-- Business Minigame
+- commands/utils.ts
 - Database Drizzle
 - Database Drizzle
-- Database Repositories
-- Database Repositories
+- submit-availability-range.action.ts
+- webhook/repository.ts
 - Kafka Docker Compose
 - Minigame Ui Components
 - Typescript Config Nextjs
--  Agents Skills
+- ads-campaign-public-api.test.ts
 -  Agents Skills
 -  Agents Skills
 - Builder  Tests 
-- Builder Contacts
-- Builder External Calendars
-- Builder Flows
-- Builder Integration Openrouter
+- integration-webhook-freeze.test.ts
+- use-delay-state.test.tsx
+- webchats-public-api.test.ts
+- bar-chart.tsx
 - Builder  Tests 
 - Builder  Tests 
 - Builder Tsconfig
-- Worker Integration
-- Worker Sequence Scheduler
-- Worker  Tests 
-- Worker  Tests 
+- distributed-store.ts
+- facebook-custom-audience.ts
+- steps/questionnaires.ts
+- date-format.ts
 - Docker Compose Dev
 - Docs Reviews
 -  Github Workflows
-- Whatsapp  Tests 
+- src/index.tsx
 - Business  Tests 
 - Business  Tests 
 - Database Turbo
 - Builder Common
-- Builder Folders
-- Builder Platform Channels
+- conversations-public-api.test.ts
+- questionnaires-public-api.test.ts
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
@@ -574,18 +581,18 @@
 - Lefthook
 - Business  Tests 
 - Database Repositories
-- Minigame Ui Components
+- resume-broadcast-dialog.test.tsx
 - Scheduler Docker
 - Ui Tsconfig
 - Builder Package
 - Builder Ads
 - Builder Ai Tools
-- Builder Broadcasts
-- Builder Contacts
+- broadcasts/schema/query.ts
+- stop-broadcast-dialog.test.tsx
 - Builder Custom Fields
 - Builder  Tests 
 - Builder Lib
-- Builder Lib
+- maintain-mac-partitions.ts
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
@@ -593,30 +600,30 @@
 - Builder  Tests 
 - Builder  Tests 
 - Worker  Tests 
-- Worker  Tests 
+- coexist-whatsapp-flush-lifecycle.test.ts
 - Docker Compose Dev
 - Docker Compose
-- Docs Contact Scan
+- purge-error-logs.test.ts
 - Docs Support Access
 - Whatsapp  Tests 
 - Business  Tests 
 - Database Drizzle
 - Database Scripts
-- Database  Tests 
-- Flow Config Steps
+- message-stats.repository.ts
+- FlowStatsRepository
 - Kafka Docker Compose
 - Kafka Docker Compose
 - Scheduler Docker
 - Typescript Config Package
 -  Agents Skills
--  Agents Skills
--  Agents Skills
+- Data Access Layer Rule
+- processCommentAutomation loop
 -  Agents Skills
 - Builder Contact Scan
 - Builder Flows
+- steps/send-multiple-images.ts
 - Builder Flows
-- Builder Flows
-- Builder Minigames
+- automation-throttle.test.ts
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
@@ -624,7 +631,7 @@
 - Builder  Tests 
 - Builder  Tests 
 - Worker  Tests 
-- Worker  Tests 
+- click-url.ts
 - Docs Ads Conversion Tracking
 -  Github Assets
 -  Github Workflows
@@ -638,14 +645,14 @@
 - Business  Tests 
 - Business  Tests 
 - Database Drizzle
-- Database Partials
+- integration-llm-connect-actions.test.ts
 - Database Sharding
 - Kafka Docker Compose
--  Agents Rules
+- publish-flow-action.test.ts
 -  Agents Skills
 - Builder Flows
-- Builder Product Categories
-- Builder Products
+- scripts
+- sequences/schema/action.ts
 - Builder Tags
 - Builder Workspaces
 - Builder  Tests 
@@ -670,16 +677,16 @@
 - Mcp Server Package
 - Realtime Partykit
 - Worker  Tests 
-- Worker Default
+- products/handler.ts
 - Worker  Tests 
-- Worker  Tests 
+- gif-finder.tsx
 - Worker  Tests 
 - Docker Compose
 - Docker Compose Dev
 - Docker Compose Dev
 - Docker Compose
-- Docs Developer
-- Docs Flows
+- Token scopes allow-list (workspaceApiTokenScopes)
+- emoji-list.tsx
 - Docs Tenancy
 - Docs Fb Comment Automation
 -  Github Workflows
@@ -691,7 +698,7 @@
 - Business  Tests 
 - Business  Tests 
 - Business  Tests 
-- Imports Modules
+- use-delay-state.ts
 - Events Tsconfig
 - Kafka Tsconfig
 - Redis Tsconfig
@@ -704,11 +711,11 @@
 - Builder Integration Gemini
 - Builder Integration Openrouter
 - Builder  Tests 
-- Builder  Tests 
+- ads-campaign-insights-api.test.ts
+- broadcast-template-targets.test.tsx
 - Builder Dynamic Images
-- Builder Dynamic Images
-- Builder Integration Gemini
-- Builder Magic Links
+- qr-codes-public-api.test.ts
+- scripts
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
@@ -721,19 +728,19 @@
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
-- Builder  Tests 
+- flow-edit-toolbar-keyboard.ts
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
 - Javascript Executor Tsconfig
 - Realtime  Tests 
 - Realtime Tsconfig
-- Worker Integration
+- carousel-image/partial.tsx
 - Worker  Tests 
 - Worker  Tests 
+- contact-scan-status-api.test.ts
 - Worker  Tests 
-- Worker  Tests 
-- Worker  Tests 
+- export-contacts-fields.test.ts
 - Worker  Tests 
 - Worker  Tests 
 - Worker  Tests 
@@ -769,8 +776,13 @@
 - Typescript Config React Library
 - Vitest Config Tsconfig
 - Scripts Audit Bot Field Reserved Names Mts
-- Builder Ai Mcp Servers
-- Builder Broadcasts
+- instagram-facebook/__tests__/send-flow-step-comment-anchor.test.ts
+- flow-detail.tsx
+- Builder  Tests 
+- Builder  Tests 
+- Builder  Tests 
+- Builder  Tests 
+- ai-file.service.test.ts
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
@@ -780,12 +792,7 @@
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
-- Builder  Tests 
-- Builder  Tests 
-- Builder  Tests 
-- Builder  Tests 
-- Builder  Tests 
-- Builder  Tests 
+- datetime-picker/page.tsx
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
@@ -800,13 +807,13 @@
 - Worker  Tests 
 - Worker  Tests 
 - Worker  Tests 
-- Worker  Tests 
+- messaging-ads-scopes.ts
 - Worker Tsconfig
 - Docker Compose Dev
 - Docker Compose Dev
 - Docker Compose Dev
 - Docker Compose Dev
-- Docs Developer
+- fb-comments-facebook-posts-api.test.ts
 -  Github Assets
 -  Github Issue Template
 - Api Tsconfig
@@ -829,7 +836,7 @@
 - Zalo Tsconfig
 - Analytics  Tests 
 - Business Broadcast
-- Business Integration Facebook Ads
+- refresh-contact-profile-action.test.ts
 - Business Messaging Ads
 - Business  Tests 
 - Business  Tests 
@@ -840,7 +847,7 @@
 - Business  Tests 
 - Database Partials
 - Database Partials
-- Database Schema
+- safe-action-error-logging.test.ts
 - Database  Tests 
 - Filesystem Tsconfig
 - Kafka Docker Compose
@@ -853,21 +860,21 @@
 - Ui Turbo
 - Utils Tsconfig
 - Worker Config Tsconfig
--  Agents Rules
--  Agents Skills
+- Server
+- schedule-worker-audit-context.test.ts
 - Builder Docker
 - Builder Public
 - Builder Integration Openai
 - Builder Broadcasts
-- Builder Integration Whatsapp
+- webhook-worker-audit-context.test.ts
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
+- automatic-events-webhook.test.ts
 - Worker  Tests 
-- Worker  Tests 
-- Worker  Tests 
+- presets.ts
 - Worker  Tests 
 - Worker  Tests 
 - Analytics Tsconfig
@@ -882,30 +889,30 @@
 - Business  Tests 
 - Business  Tests 
 - Business  Tests 
-- Business  Tests 
+- with-blocked-owner-guard.test.ts
 - Database Drizzle
 - Database Drizzle
 - Database Drizzle
 - Database Drizzle
-- Database  Tests 
+- deep-replace-contact-variables.test.ts
 - Event Bus Tsconfig
 - Kafka Docker Compose
 - Scheduler Docker
-- Sequence Scheduler  Tests 
+- (e-commerce)/layout.tsx
 - Builder Package
-- Builder Ads
-- Builder Lib
+- chat-store-update-contact.test.ts
+- email-topic-open-route.test.ts
+- Builder  Tests 
+- list-conversations-ad-referral.test.ts
 - Builder  Tests 
 - Builder  Tests 
 - Builder  Tests 
-- Builder  Tests 
-- Builder  Tests 
 - Worker  Tests 
+- bulk-tag-contacts-handler.test.ts
 - Worker  Tests 
-- Worker  Tests 
-- Worker  Tests 
-- Worker  Tests 
-- Worker  Tests 
+- instagram-facebook/__tests__/send-message-multiple-images.test.ts
+- instagram/__tests__/send-multiple-images.test.ts
+- telegram/__tests__/send-message-multiple-images.test.ts
 - Worker  Tests 
 - Business  Tests 
 - Docker Compose Override
@@ -915,24 +922,24 @@
 - Instagram  Tests 
 - Messenger  Tests 
 - Messenger  Tests 
-- Messenger  Tests 
+- tiktok/__tests__/send-multiple-images.test.ts
 - Ai Package
 - Ai Package
 - Analytics Nextjs Package
 - Analytics Nextjs Package
-- Analytics  Tests 
+- whatsapp/__tests__/outgoing-message-ids.test.ts
 - Automated Response  Tests 
-- Business Package
-- Business Integration Google Sheet
+- zalo/__tests__/outgoing-message-ids.test.ts
+- bot-field-resolve-by-name-and-type.test.ts
 - Business  Tests 
 - Business  Tests 
 - Business  Tests 
 - Business  Tests 
 - Business  Tests 
+- meta-catalog-import-service.test.ts
 - Business  Tests 
 - Business  Tests 
-- Business  Tests 
-- Business  Tests 
+- media-library-file-repository.test.ts
 - Business  Tests 
 - Business  Tests 
 - Business  Tests 
@@ -951,33 +958,33 @@
 - Builder Public
 - Builder Public
 - Builder Common
-- Builder Integration Tiktok
-- Builder  Tests 
-- Builder  Tests 
-- Builder  Tests 
+- scripts
+- shouldShowBroadcastsEmptyState
+- delete-tag-action.test.ts
+- inbox-route-guards.test.ts
 - Javascript Executor Docker
 - Worker Lib
-- Worker  Tests 
-- Worker  Tests 
-- Worker  Tests 
+- evaluate-conversion-trigger.test.ts
+- integration-routing.test.ts
+- scan-contact-scans.test.ts
 -  Claude Commands
 -  Devin Rules
 -  Cursor Mcp
-- Messenger  Tests 
+- sync-retarget-audience.test.ts
 -  Mcp
 - Package
+- automated-response.service.test.ts
 - Business  Tests 
-- Business  Tests 
-- Business  Tests 
-- Business  Tests 
-- Business  Tests 
-- Business  Tests 
+- contact-service-update-events.test.ts
+- has-workspace-access.test.ts
+- inbox-team-service-members.test.ts
+- integration-zalo-service.test.ts
 - Business  Tests 
 - Database Drizzle
 - Database Drizzle
 - Database Scripts
 - Database Schema
-- Filesystem Schemas
+- meta-catalog-operation-service.test.ts
 - Scheduler Docker
 - Pnpm Workspace
 - Tsconfig
@@ -993,44 +1000,44 @@
 - Worker Package
 - Worker Package
 - Worker Package
+- template-keywords-adapter.test.ts
+- Worker Package
+- whatsapp-business-account.service.test.ts
+- Worker Package
+- integration-messenger-repository-personas.test.ts
+- Worker Package
+- Worker Package
+- Worker Package
+- whatsapp-business-account-repository.test.ts
+- Worker Package
+- tippy.js
+- Worker Package
+- Worker Package
+- @tiptap/pm
+- Worker Package
+- @chatbotx.io/encryption@workspace:*
+- @chatbotx.io/events@workspace:*
+- @chatbotx.io/integration-api@workspace:*
+- Worker Package
+- Worker Package
+- @chatbotx.io/integration-chatbotx@workspace:*
+- Worker Package
+- @chatbotx.io/integration-google-calendar@workspace:*
 - Worker Package
 - Worker Package
 - Worker Package
 - Worker Package
+- @chatbotx.io/integration-meta-catalog@workspace:*
+- @chatbotx.io/integration-meta-conversions@workspace:*
 - Worker Package
 - Worker Package
 - Worker Package
+- @chatbotx.io/integration-smtp@workspace:*
 - Worker Package
 - Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
-- Worker Package
+- @chatbotx.io/integration-whatsapp@workspace:*
+- @chatbotx.io/integration-zalo@workspace:*
+- @chatbotx.io/mail@workspace:*
 - Worker Package
 - Worker Package
 - Worker Package
@@ -1061,7 +1068,7 @@
 - Database Drizzle
 - Database Scripts
 - Database Scripts
-- Database  Tests 
+- date-fns@^4.1.0
 - Scheduler Docker
 - Scheduler Docker
 - Ui Postcss Config Mjs
@@ -1078,6 +1085,11 @@
 - Builder Public
 - Builder Public
 - Business Dynamic Image
+- html-to-text@^9.0.5
+- ioredis@5.10.1
+- jsonrepair
+- libphonenumber-js@^1.12.42
+- remeda@^2.34.0
 
 ## God Nodes (most connected - your core abstractions)
 1. `Button()` - 1081 edges
@@ -1092,16 +1104,16 @@
 10. `ChatbotXException` - 366 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `Per-integration ./test-handlers exports` --conceptually_related_to--> `instagramFacebook integration`  [AMBIGUOUS]
+  packages/vitest-config/README.md → integrations/instagram-facebook/README.md
 - `Devin rule: Git conventions mirror` --semantically_similar_to--> `/commit command`  [INFERRED] [semantically similar]
   .devin/rules/git.md → .claude/commands/commit.md
 - `Devin rule: Ultracite code standards` --semantically_similar_to--> `Code Style Preference (codex)`  [INFERRED] [semantically similar]
   .devin/rules/ultracite.md → .codex/code-style.md
-- `Per-integration ./test-handlers exports` --conceptually_related_to--> `instagramFacebook integration`  [AMBIGUOUS]
-  packages/vitest-config/README.md → integrations/instagram-facebook/README.md
+- `validationError()` --calls--> `validationException()`  [EXTRACTED]
+  apps/builder/__tests__/create-broadcast.action.test.ts → packages/business/src/errors.ts
 - `callRoute()` --calls--> `encodeButtonPayload()`  [EXTRACTED]
   apps/builder/__tests__/magic-link-route.test.ts → packages/flow-config/src/util.ts
-- `makeWaitNode()` --calls--> `waitNodeDefaultFn()`  [EXTRACTED]
-  apps/builder/__tests__/publish-flow-channel-validation.test.ts → packages/flow-config/src/nodes/wait.ts
 
 ## Import Cycles
 - 2-file cycle: `apps/worker/src/chat/handlers/send-flow-step.ts -> apps/worker/src/chat/handlers/send-whatsapp-template.ts -> apps/worker/src/chat/handlers/send-flow-step.ts`
@@ -1109,15 +1121,15 @@
 - 2-file cycle: `integrations/whatsapp/src/api/verification.ts -> integrations/whatsapp/src/index.ts -> integrations/whatsapp/src/api/verification.ts`
 - 2-file cycle: `integrations/whatsapp/src/api/waba-setup.ts -> integrations/whatsapp/src/index.ts -> integrations/whatsapp/src/api/waba-setup.ts`
 - 2-file cycle: `packages/business/src/integration-whatsapp/service.ts -> packages/business/src/meta-conversions/service.ts -> packages/business/src/integration-whatsapp/service.ts`
-- 2-file cycle: `packages/business/src/contact/create-with-inbox.ts -> packages/business/src/contact/service.ts -> packages/business/src/contact/create-with-inbox.ts`
 - 2-file cycle: `packages/business/src/contact/list.ts -> packages/business/src/contact/service.ts -> packages/business/src/contact/list.ts`
 - 2-file cycle: `packages/business/src/contact/service.ts -> packages/business/src/contact/update-fields.ts -> packages/business/src/contact/service.ts`
+- 2-file cycle: `packages/business/src/contact/create-with-inbox.ts -> packages/business/src/contact/service.ts -> packages/business/src/contact/create-with-inbox.ts`
 - 2-file cycle: `packages/redis/src/cache-utils.ts -> packages/redis/src/index.ts -> packages/redis/src/cache-utils.ts`
 - 2-file cycle: `packages/database/src/client.ts -> packages/database/src/timescale.ts -> packages/database/src/client.ts`
 - 2-file cycle: `packages/database/src/schema/auth-user.ts -> packages/database/src/schema/enterprise/tenant.ts -> packages/database/src/schema/auth-user.ts`
-- 3-file cycle: `apps/builder/src/features/minigames/actions/play-minigame.action.ts -> apps/builder/src/features/minigames/components/play/minigame-play-screen-registry.tsx -> apps/builder/src/features/minigames/components/play/jackpot-play-screen.tsx -> apps/builder/src/features/minigames/actions/play-minigame.action.ts`
-- 3-file cycle: `apps/builder/src/features/minigames/actions/play-minigame.action.ts -> apps/builder/src/features/minigames/components/play/minigame-play-screen-registry.tsx -> apps/builder/src/features/minigames/components/play/draw-lots-play-screen.tsx -> apps/builder/src/features/minigames/actions/play-minigame.action.ts`
 - 3-file cycle: `apps/builder/src/features/minigames/actions/play-minigame.action.ts -> apps/builder/src/features/minigames/components/play/minigame-play-screen-registry.tsx -> apps/builder/src/features/minigames/components/play/gashapon-play-screen.tsx -> apps/builder/src/features/minigames/actions/play-minigame.action.ts`
+- 3-file cycle: `apps/builder/src/features/minigames/actions/play-minigame.action.ts -> apps/builder/src/features/minigames/components/play/minigame-play-screen-registry.tsx -> apps/builder/src/features/minigames/components/play/draw-lots-play-screen.tsx -> apps/builder/src/features/minigames/actions/play-minigame.action.ts`
+- 3-file cycle: `apps/builder/src/features/minigames/actions/play-minigame.action.ts -> apps/builder/src/features/minigames/components/play/minigame-play-screen-registry.tsx -> apps/builder/src/features/minigames/components/play/jackpot-play-screen.tsx -> apps/builder/src/features/minigames/actions/play-minigame.action.ts`
 - 3-file cycle: `apps/builder/src/features/minigames/actions/play-minigame.action.ts -> apps/builder/src/features/minigames/components/play/minigame-play-screen-registry.tsx -> apps/builder/src/features/minigames/components/play/lucky-wheel-play-screen.tsx -> apps/builder/src/features/minigames/actions/play-minigame.action.ts`
 - 3-file cycle: `apps/builder/src/features/minigames/actions/play-minigame.action.ts -> apps/builder/src/features/minigames/components/play/minigame-play-screen-registry.tsx -> apps/builder/src/features/minigames/components/play/scratch-off-play-screen.tsx -> apps/builder/src/features/minigames/actions/play-minigame.action.ts`
 - 3-file cycle: `packages/business/src/integration-whatsapp/service.ts -> packages/business/src/meta-conversions/service.ts -> packages/business/src/meta-conversions/adapters/whatsapp.ts -> packages/business/src/integration-whatsapp/service.ts`
@@ -1126,80 +1138,86 @@
 - 4-file cycle: `packages/database/src/repositories/message/index.ts -> packages/database/src/repositories/message/message-repository.factory.ts -> packages/database/src/sharding/message/index.ts -> packages/database/src/sharding/message/repository/index.ts -> packages/database/src/repositories/message/index.ts`
 
 ## Hyperedges (group relationships)
+- **Comment automation reply pipeline** — docs_fb_comment_automation_receivecomment, docs_fb_comment_automation_processcommentautomation, docs_fb_comment_automation_processcommentaireply, docs_fb_comment_automation_private_reply_senders [EXTRACTED 0.95]
 - **Documents defining the service/repository data-access chain** — _agents_rules_data_access, _agents_skills_business_data_access_skill, _agents_skills_orpc_api_skill, _agents_skills_feature_scaffold_skill [EXTRACTED 0.95]
+- **MAC counting pipeline** — docs_mac_counting_createnewcontactwithmac, docs_mac_counting_mactrackingservice, docs_mac_counting_contactactivemonthly, docs_mac_counting_workspacemac, docs_mac_counting_syncuserquota [EXTRACTED 0.95]
 - **New channel registration cascade (enum, schema, relations, builder UI)** — _agents_skills_integration_channel_skill_phases, _agents_skills_chatbotx_basecode_skill_channeltype_cascade, _agents_skills_drizzle_database_skill_relations_two_edits, _agents_skills_integration_channel_skill_channel_capabilities [EXTRACTED 0.95]
-- **Verification gate guidance (lint, types, tests, build)** — _agents_skills_testing_workflow_skill_gate_sequence, _agents_skills_turborepo_workflow_skill_build_no_typecheck, _agents_skills_implement_plan_skill, _agents_rules_git [INFERRED 0.75]
+- **Workspace API token resource scopes** — docs_developer_workspace_api_tokens_scope_contacts, docs_developer_workspace_api_tokens_scope_automation, docs_developer_workspace_api_tokens_scope_inbox, docs_developer_workspace_api_tokens_scope_broadcasts, docs_developer_workspace_api_tokens_scope_channels, docs_developer_workspace_api_tokens_scope_ads [EXTRACTED 0.95]
+- **Claude specialist subagents** — claude_agents_incident_responder, claude_agents_invariant_guard, claude_agents_rag_eval [EXTRACTED 1.00]
+- **Growth tools categories** — github_assets_readme_4_growth_tools_social_automation, github_assets_readme_4_growth_tools_lead_capture_links, github_assets_readme_4_growth_tools_engagement_commerce [EXTRACTED 1.00]
+- **AI agent to MCP server to workspace tool-call flow** — github_assets_readme_6_openclaw_hermes_ai_agent, github_assets_readme_6_openclaw_hermes_chatbotx_mcp_server, github_assets_readme_6_openclaw_hermes_chatbotx_workspace [EXTRACTED 1.00]
 - **Agent instruction files mirroring shared invariants** — agents, devin_rules_chatbotx, github_copilot_instructions [EXTRACTED 1.00]
 - **Review, fix, re-review workflow** — omp_commands_review_diff, omp_commands_fix_findings, omp_commands_review_fixes [EXTRACTED 1.00]
-- **Claude specialist subagents** — claude_agents_incident_responder, claude_agents_invariant_guard, claude_agents_rag_eval [EXTRACTED 1.00]
-- **Public OpenAPI spec drives CLI commands and MCP tools** — apps_mcp_server_readme_public_spec, apps_cli_readme_openapi_generated_commands, apps_mcp_server_readme_generated_tools [INFERRED 0.85]
-- **Sequence scheduler stack (client, legacy client, Dragonfly)** — packages_scheduler_readme_schedulerclient, packages_scheduler_readme_dragonflyclient, packages_scheduler_docker_readme_dragonfly [INFERRED 0.85]
-- **Workspace API token resource scopes** — docs_developer_workspace_api_tokens_scope_contacts, docs_developer_workspace_api_tokens_scope_automation, docs_developer_workspace_api_tokens_scope_inbox, docs_developer_workspace_api_tokens_scope_broadcasts, docs_developer_workspace_api_tokens_scope_channels, docs_developer_workspace_api_tokens_scope_ads [EXTRACTED 0.95]
-- **MAC counting pipeline** — docs_mac_counting_createnewcontactwithmac, docs_mac_counting_mactrackingservice, docs_mac_counting_contactactivemonthly, docs_mac_counting_workspacemac, docs_mac_counting_syncuserquota [EXTRACTED 0.95]
-- **Comment automation reply pipeline** — docs_fb_comment_automation_receivecomment, docs_fb_comment_automation_processcommentautomation, docs_fb_comment_automation_processcommentaireply, docs_fb_comment_automation_private_reply_senders [EXTRACTED 0.95]
-- **zh-TW localization review: translation table, UI smoke screenshot, quality issues** — docs_reviews_zh_tw_translation_review, docs_reviews_zh_tw_ui_smoke, docs_reviews_zh_tw_translation_review_quality_issues [INFERRED 0.85]
-- **ChatbotX README feature banners** — github_assets_readme_1_ai_agents_and_flows, github_assets_readme_2_live_chat_and_team, github_assets_readme_3_broadcast_and_sequence [INFERRED 0.85]
-- **AI agent to MCP server to workspace tool-call flow** — github_assets_readme_6_openclaw_hermes_ai_agent, github_assets_readme_6_openclaw_hermes_chatbotx_mcp_server, github_assets_readme_6_openclaw_hermes_chatbotx_workspace [EXTRACTED 1.00]
-- **Growth tools categories** — github_assets_readme_4_growth_tools_social_automation, github_assets_readme_4_growth_tools_lead_capture_links, github_assets_readme_4_growth_tools_engagement_commerce [EXTRACTED 1.00]
-- **README supported channel icons** — _github_assets_readme_email, _github_assets_readme_instagram, _github_assets_readme_messenger, _github_assets_readme_telegram, _github_assets_readme_tiktok_light, _github_assets_readme_website, _github_assets_readme_whatsapp, _github_assets_readme_zalo [INFERRED 0.85]
+- **Verification gate guidance (lint, types, tests, build)** — _agents_skills_testing_workflow_skill_gate_sequence, _agents_skills_turborepo_workflow_skill_build_no_typecheck, _agents_skills_implement_plan_skill, _agents_rules_git [INFERRED 0.75]
 - **Brand icon colorway variants** — apps_builder_public_brand_icon_bg, apps_builder_public_brand_icon_black, apps_builder_public_brand_icon_white [INFERRED 0.85]
 - **Favicon and PWA icon set** — apps_builder_public_brand_favicon_apple_touch_icon, apps_builder_public_brand_favicon_favicon_96x96, apps_builder_public_brand_favicon_favicon, apps_builder_public_brand_favicon_web_app_manifest_192x192, apps_builder_public_brand_favicon_web_app_manifest_512x512 [INFERRED 0.85]
+- **Public OpenAPI spec drives CLI commands and MCP tools** — apps_mcp_server_readme_public_spec, apps_cli_readme_openapi_generated_commands, apps_mcp_server_readme_generated_tools [INFERRED 0.85]
 - **Dynamic image background templates** — apps_builder_public_dynamic_image_template_1, apps_builder_public_dynamic_image_template_2, apps_builder_public_dynamic_image_template_3, apps_builder_public_dynamic_image_template_4 [INFERRED 0.85]
 - **Jackpot slot reel symbols** — apps_builder_public_mini_game_jackpot_symbols_symbol_7_image, apps_builder_public_mini_game_jackpot_symbols_symbol_bar_image, apps_builder_public_mini_game_jackpot_symbols_symbol_cherry_image, apps_builder_public_mini_game_jackpot_symbols_symbol_clover_image, apps_builder_public_mini_game_jackpot_symbols_symbol_grapes_image, apps_builder_public_mini_game_jackpot_symbols_symbol_orange_image [INFERRED 0.85]
+- **README supported channel icons** — _github_assets_readme_email, _github_assets_readme_instagram, _github_assets_readme_messenger, _github_assets_readme_telegram, _github_assets_readme_tiktok_light, _github_assets_readme_website, _github_assets_readme_whatsapp, _github_assets_readme_zalo [INFERRED 0.85]
+- **ChatbotX README feature banners** — github_assets_readme_1_ai_agents_and_flows, github_assets_readme_2_live_chat_and_team, github_assets_readme_3_broadcast_and_sequence [INFERRED 0.85]
+- **Sequence scheduler stack (client, legacy client, Dragonfly)** — packages_scheduler_readme_schedulerclient, packages_scheduler_readme_dragonflyclient, packages_scheduler_docker_readme_dragonfly [INFERRED 0.85]
+- **zh-TW localization review: translation table, UI smoke screenshot, quality issues** — docs_reviews_zh_tw_translation_review, docs_reviews_zh_tw_ui_smoke, docs_reviews_zh_tw_translation_review_quality_issues [INFERRED 0.85]
 
-## Communities (1168 total, 257 thin omitted)
+## Communities (1174 total, 261 thin omitted)
 
-### Community 0 - "Form Fields & Flow Editors"
+### Community 0 - "ref_lucide_react"
 Cohesion: 0.01
-Nodes (430): ChannelsAccordionShellProps, CodeEditorField(), CodeEditorFieldProps, LANGUAGE_EXTENSIONS, DirectUploadOrInsertLink(), isSvgUrl(), RouteAccordionItem, RouteAccordionShell() (+422 more)
+Nodes (400): PlainTextEditorField(), PlainTextEditorFieldProps, TiptapEditorField(), TiptapEditorFieldProps, updateAIAgentAction, CreateAIAgentDialogProps, AIProvider, aiProviderLabelKeyByProvider (+392 more)
 
 ### Community 1 - "Buttons & Dialogs UI"
 Cohesion: 0.02
-Nodes (390): DefaultErrorPage(), SettingIntegrationDripPage(), toChannelType(), TokenRefreshErrorDialog(), UpgradePlanDialog(), AddInboxTeamMemberDialog(), CreateInboxTeamDialog(), DeleteInboxTeamDialog() (+382 more)
+Nodes (403): DefaultErrorPage(), toChannelType(), TokenRefreshErrorDialog(), UpgradePlanDialog(), AddInboxTeamMemberDialog(), CreateInboxTeamDialog(), DeleteInboxTeamDialog(), DeleteInboxTeamMembersDialog() (+395 more)
 
-### Community 2 - "Database Client & Repositories"
+### Community 2 - "createId"
 Cohesion: 0.01
-Nodes (307): buttonElementDefaultFn(), codeElementDefaultFn(), headingElementDefaultFn(), imageElementDefaultFn(), lineElementDefaultFn(), spacingElementDefaultFn(), textElementDefaultFn(), ProfilePicProvider (+299 more)
+Nodes (197): exportCouponsAction, buttonElementDefaultFn(), codeElementDefaultFn(), headingElementDefaultFn(), imageElementDefaultFn(), lineElementDefaultFn(), PAGE_ELEMENTS, spacingElementDefaultFn() (+189 more)
 
 ### Community 3 - "Tooltips & Dropdown Menus"
 Cohesion: 0.02
-Nodes (348): AuthLayout(), EnabledSwitchCell(), EnabledToggleAction, ThemeSwitcher(), AuditLogsTable(), AuditLogsTableProps, AuditUserCell(), getAuditColumns() (+340 more)
+Nodes (365): AuthLayout(), ImportFlowsHistoriesPage(), ImportContactsHistoriesPage(), ProductsPage(), PublicTemplateLayout(), EnabledSwitchCell(), EnabledToggleAction, ThemeSwitcher() (+357 more)
 
 ### Community 4 - "Cards & Input Forms"
-Cohesion: 0.02
-Nodes (313): AdminEmailTemplatesPage(), AdminPlatformChannelsPage(), AdminPlatformCredentialsPage(), ChangePasswordPage(), dynamic, MagicLinkSentPage(), ResetPasswordPage(), DISABLED_REASON_KEY_BY_RANK (+305 more)
+Cohesion: 0.01
+Nodes (416): ChangePasswordPage(), dynamic, ForgotPasswordPage(), dynamic, MagicLinkSentPage(), ResetPasswordPage(), CreateAutomatedResponePage(), EditAutomatedResponePage() (+408 more)
 
 ### Community 5 - "Vitest Test Suites"
 Cohesion: 0.00
-Nodes (207): shouldShowBroadcastsEmptyState(), mocks, { mockDistinctConnectedChannels }, createFlowAction, mockCreateDraft, deleteTagAction, mockSoftDelete, findAnalyticsWorkspaceIdByToken (+199 more)
+Nodes (228): buildWhatsappRetargetHref(), CtwaRetargetSegment, { customFieldList, botFieldList, tagListActive }, mocks, mocks, mocks, NOT_FOUND_SENTINEL, { mockDistinctConnectedChannels } (+220 more)
 
 ### Community 6 - "Public oRPC API Routers"
 Cohesion: 0.01
-Nodes (343): inboxTeamIdPathParam, inboxTeamsPublicRouter, workspaceTokenAuthAPI, aiAgentsPublicRouter, workspaceTokenAuthAPI, aiFilesPublicRouter, workspaceTokenAuthAPI, aiFunctionsPublicRouter (+335 more)
+Nodes (319): adsPublicRouter, aiAgentsPublicRouter, workspaceTokenAuthAPI, listAIAgentsResponse, ListAIAgentsResponse, aiAgentResourceSchema, aiFilesPublicRouter, workspaceTokenAuthAPI (+311 more)
 
 ### Community 7 - "Worker Reply & AI Handlers"
 Cohesion: 0.01
-Nodes (292): handleSummarizeConversation(), removeSummarizedMessages(), handleAIAnalyzeImage(), APPOINTMENT_SCHEDULING_COPY, AppointmentAvailability, appointmentScheduling(), AppointmentSchedulingCopy, AppointmentSchedulingLogContext (+284 more)
+Nodes (299): handleSummarizeConversation(), removeSummarizedMessages(), DefaultReplyTriggerResult, defaultReplyTriggerResults, triggerDefaultReplyFlow(), getFileOnlyPrompt(), getFileOnlySystemFunctionIds(), isSupportedDocumentMimeType() (+291 more)
 
 ### Community 8 - "Conversation Service & Repos"
 Cohesion: 0.01
-Nodes (97): DeleteSpreadsheetsDialogProps, unsubscribeBroadcast(), MacRepository, toIso(), AppointmentExternalCalendarService, buildContactInboxIdentityWhere(), ContactInboxService, ContactInboxTrackingData (+89 more)
+Nodes (81): DeleteSpreadsheetsDialogProps, MacRepository, toIso(), AppointmentExternalCalendarService, AutomatedResponseService, buildContactInboxIdentityWhere(), compactReferral(), ContactInboxService (+73 more)
 
 ### Community 9 - "Flow Step Zod Schemas"
 Cohesion: 0.02
-Nodes (236): createBotFieldRequest, CreateBotFieldRequest, presignImportUploadRequest, PresignImportUploadRequest, presignImportUploadResponse, PresignImportUploadResponse, toggleMessengerTagSyncAction, IntegrationMessengerResource (+228 more)
+Nodes (219): aiExtractDataStep, aiGenerateTextAgentStep, aiGenerateTextStep, aiSpeechToTextStep, AISpeechToTextViewer(), AISpeechToTextViewerProps, aiTextToSpeechStep, getDataFromJsonStep (+211 more)
 
 ### Community 10 - "Messenger Integration APIs"
 Cohesion: 0.01
-Nodes (281): MessengerAdsPage(), enableLeadgenForWorkspacePages(), isTokenLeadEligible(), LeadAdsPage, listEligibleLeadAdsPages(), listPageLeadForms(), FacebookPostsForAutomation, listFacebookPostsForAutomation() (+273 more)
+Nodes (351): FacebookPostsForAutomation, listFacebookPostsForAutomation(), alreadyConnectedPage, connectableAndConnectedPage, connectablePage, {
+  mockFindConnectedMessengerPageIds,
+  mockGetUserPages,
+  mockReadPendingAuth,
+  mockRedirect,
+  mockSelectPage,
+}, notAdminPage, SelectPageElementProps (+343 more)
 
 ### Community 11 - "Flow Step Viewers"
-Cohesion: 0.02
-Nodes (201): PageElementViewer(), activeCampaignSyncContactStep, addContactNotesStep, AddContactNotesStepViewer(), addContactTagStep, AddContactTagStepViewer(), addNotesStep, AddNotesStepViewer() (+193 more)
-
-### Community 12 - "UI Kit & cn Utility"
 Cohesion: 0.01
-Nodes (242): FileDropzone(), FileDropzoneConfigs, FileDropzoneProps, UploadIcon(), FullBleedProps, InputWithEmoji(), UsageBars(), useAttachmentUrl() (+234 more)
+Nodes (227): PageElementViewer(), BaseStateViewer(), activeCampaignSyncContactStep, ActiveCampaignSyncContactViewer(), addContactNotesStep, AddContactNotesStepViewer(), addContactTagStep, AddContactTagStepViewer() (+219 more)
+
+### Community 12 - "webchat-message-input.tsx"
+Cohesion: 0.05
+Nodes (73): FileDropzone(), FileDropzoneConfigs, FileDropzoneProps, UploadIcon(), AttachedImage(), ImageDropzone(), NeedAttachedImage(), SendCarouselStepEditor() (+65 more)
 
 ### Community 13 - "Drizzle Relations"
 Cohesion: 0.02
@@ -1207,574 +1225,571 @@ Nodes (145): adsConversionEventRelations, adsConversionRuleRelations, aiAgentRel
 
 ### Community 14 - "Instagram Integration"
 Cohesion: 0.02
-Nodes (221): collectInstagramMedia(), InstagramAutomationAccount, InstagramAutomationMedia, InstagramMediaListItem, listInstagramFacebookMedia(), listInstagramLoginMedia(), collectInstagramStories(), InstagramAutomationAccount (+213 more)
+Nodes (205): uploadAttachment(), exchangeCodeForToken(), exchangeLongLivedToken(), VALID_ACCOUNT_TYPES, deleteComment(), hideComment(), sendComment(), sendPrivateReply() (+197 more)
 
-### Community 15 - "Ads Analytics & Date Pickers"
-Cohesion: 0.02
-Nodes (232): AdminBrandingPage(), ManageBrandingPage(), AuditLogsToolbar(), AuditLogsToolbarProps, dateKeyToDate(), dateToDateKey(), CodeEditorField, PlatformBrandingSettings() (+224 more)
+### Community 15 - "cn"
+Cohesion: 0.01
+Nodes (495): findPublicTemplate, generateMetadata(), InstallSection(), PublicTemplatePage(), PublicTemplatePageProps, SignInPrompt(), TemplateCategorySummary(), isSvgUrl() (+487 more)
 
 ### Community 16 - "Instagram-Facebook Integration"
 Cohesion: 0.02
-Nodes (220): disconnectInstagramAction, disconnectInstagram(), uploadAttachment(), DebugTokenData, exchangeCodeForToken(), FacebookPageWithIg, FacebookUser, INSTAGRAM_MANAGE_EVENTS_SCOPE (+212 more)
+Nodes (228): collectInstagramMedia(), InstagramAutomationAccount, InstagramAutomationMedia, InstagramMediaListItem, listInstagramFacebookMedia(), listInstagramLoginMedia(), collectInstagramStories(), InstagramAutomationAccount (+220 more)
 
-### Community 17 - "AI Provider Integrations & Encryption"
-Cohesion: 0.01
-Nodes (154): followConversationAction, unfollowConversationAction, unreadConversationAction, disconnectActiveCampaignAction, getActiveCampaignAuth(), getActiveCampaignContext(), UNAUTHORIZED_STATUSES, verifyAiProviderApiKey() (+146 more)
+### Community 17 - "worker/src/lib/logger.ts"
+Cohesion: 0.02
+Nodes (270): getKlaviyoContext(), getSendGridContext(), updateWhatsappIceBreakerAction, syncWhatsappFlowsAction, syncMessageTemplateAction, ACTIVE_CAMPAIGN_LOCK_TIMEOUT_SECONDS, fingerprint(), readOptionalField() (+262 more)
 
 ### Community 18 - "WhatsApp Cloud API Client"
-Cohesion: 0.02
-Nodes (214): GET, handle(), handleGet(), handlePost(), json(), loadManualIntegration(), POST, loadWhatsappAccountHealthData() (+206 more)
+Cohesion: 0.01
+Nodes (271): loadWhatsappAccountHealthData(), WhatsappAccountHealthData, WhatsappEcommercePage(), WhatsappMessageTemplatePage(), runConnectFollowUps(), finishPreparedWhatsappConnect(), persistConnectedWaba(), persistWhatsappNumber() (+263 more)
 
 ### Community 19 - "Inbound Message Queue Workers"
-Cohesion: 0.01
-Nodes (216): processConversationSourceEmbedding(), processPendingEmbedding(), getRawJobType(), jobTypeSchema, processAutomatedResponseWithWebhookContext(), startAIAgentWorker(), shutdown(), CHANNEL_ORIGINATED_JOB_TYPES (+208 more)
+Cohesion: 0.02
+Nodes (167): getConversationFromInput(), getRequestHeaders(), handleCreateWebchatMessage(), main(), readArg(), shutdown(), CHANNEL_ORIGINATED_JOB_TYPES, isChannelOriginatedJob() (+159 more)
 
 ### Community 20 - "Workspace Pages & Safe Actions"
 Cohesion: 0.02
-Nodes (139): ManagePlatformChannelsPage(), ManagePlatformCredentialsPage(), AppointmentCalendarsLayout(), CreateAutomatedResponePage(), CreatePageAutomatedResponePage(), SettingIntegrationActiveCampaignPage(), SettingIntegrationGetResponsePage(), IntegrationsAccordionShell() (+131 more)
+Nodes (170): AdminBrandingPage(), AdminPlatformChannelsPage(), AdminPlatformCredentialsPage(), ManageBrandingPage(), ManagePlatformChannelsPage(), ManagePlatformCredentialsPage(), AppointmentCalendarsLayout(), SpreadsheetsPage() (+162 more)
 
-### Community 21 - "Appointments & Flow Services"
-Cohesion: 0.01
-Nodes (101): installTemplateAction, AiFunctionService, AppointmentCalendarService, AvailabilityContext, AvailabilityFailurePolicy, AvailabilityFingerprint, AvailabilityIntervalInput, AvailableSlot (+93 more)
+### Community 21 - "appointment-calendar/service.ts"
+Cohesion: 0.03
+Nodes (58): AppointmentCalendarService, AvailabilityContext, AvailabilityFailurePolicy, AvailabilityFingerprint, AvailabilityIntervalInput, AvailableSlot, buildAvailabilityFingerprint(), buildDefaultBookingFlowNode() (+50 more)
 
-### Community 22 - "Message Sender & Button Steps"
-Cohesion: 0.01
-Nodes (205): publishFlowAction, updateFlowAction, IButtonConfig, CarouselCardLinkNotice(), CarouselCardLinkNoticeProps, Harness(), linkButton(), replyButton() (+197 more)
+### Community 22 - "message-sender.ts"
+Cohesion: 0.03
+Nodes (99): CarouselCardLinkNotice(), CarouselCardLinkNoticeProps, Harness(), linkButton(), replyButton(), linkButton(), replyButton(), makeCarousel() (+91 more)
 
 ### Community 23 - "Variables & Action Executor"
 Cohesion: 0.02
-Nodes (194): getKlaviyoContext(), getSendGridContext(), updateWhatsappIceBreakerAction, syncMessageTemplateAction, describeCapiInputValidationError(), enqueueCapiEvent(), EnqueueEventInput, reportCapiInputFailure() (+186 more)
+Nodes (134): describeCapiInputValidationError(), enqueueCapiEvent(), EnqueueEventInput, reportCapiInputFailure(), ResolvedCapiFields, compare(), isMatchedRow(), OperatorType (+126 more)
 
-### Community 24 - "Flow Step Editors (i18n)"
-Cohesion: 0.02
-Nodes (149): GifFinder(), GifItemsList(), AIProvider, aiProviderLabelKeyByProvider, getAiProviderLabelKey(), getFlowNodesOptions(), BaseStateViewer(), ActiveCampaignSyncContactViewer() (+141 more)
+### Community 24 - "ai-edit-image.ts"
+Cohesion: 0.05
+Nodes (49): aiAnalyzeImageStep, AIAnalyzeImageViewer(), AIAnalyzeImageViewerProps, aiDeleteMessageHistoryStep, AIDeleteMessageHistoryViewer(), AIDeleteMessageHistoryViewerProps, aiEditImageStep, AIEditImageViewer() (+41 more)
 
 ### Community 25 - "Event Bus & Analytics Events"
 Cohesion: 0.02
-Nodes (165): handleMessageBotReceived(), handleContactBlocked(), handleContactCreated(), handleContactDeleted(), ConversationAnalyticsPayload, handleConversationArchived(), handleConversationAssigned(), handleConversationCreated() (+157 more)
+Nodes (159): handleMessageBotReceived(), handleContactBlocked(), handleContactCreated(), handleContactDeleted(), ConversationAnalyticsPayload, handleConversationArchived(), handleConversationAssigned(), handleConversationCreated() (+151 more)
 
-### Community 26 - "Default Worker & Tag Sync"
-Cohesion: 0.02
-Nodes (174): ChannelProfileRunner, ProfileFetcherFactory, ProfileFetcherFactoryInput, connectTelegramRequest, ConnectTelegramRequest, disconnectTiktokAction, disconnectZaloAction, integrations (+166 more)
+### Community 26 - "send-conversion-event.ts"
+Cohesion: 0.03
+Nodes (107): CheckDispatchError, checkMetaCatalogSync(), getBatchRetailerIds(), pollDelay(), createImportTally(), describeFailures(), finishAfterLastPage(), finishImport() (+99 more)
 
 ### Community 27 - "Builder Package Dependencies"
 Cohesion: 0.01
-Nodes (234): dependencies, @ai-sdk/mcp@^2.0.32, @base-ui/react@^1.6.0, better-auth@^1.6.22, @bull-board/api@^8.1.2, @bull-board/hono@^8.1.2, @bull-board/ui@^8.1.2, @chatbotx.io/ai@workspace:* (+226 more)
+Nodes (220): dependencies, @ai-sdk/mcp@^2.0.32, @base-ui/react@^1.6.0, better-auth@^1.6.22, @bull-board/api@^8.1.2, @bull-board/hono@^8.1.2, @bull-board/ui@^8.1.2, @chatbotx.io/ai@workspace:* (+212 more)
 
-### Community 28 - "Scheduled Jobs & Worker Config"
-Cohesion: 0.02
-Nodes (144): CoexistRecoveryPass, coexistRecoveryPasses, coexistRecoveryStrategies, CoexistRunEnqueuer, coexistWhatsappBuffer(), hashPayload(), enqueueRevivedRuns(), log (+136 more)
-
-### Community 29 - "Workspace Action Client"
+### Community 28 - "logger/src/index.ts"
 Cohesion: 0.03
-Nodes (114): addInboxTeamMemberAction, createInboxTeamAction, deleteInboxTeamAction, deleteTeamMembersAction, updateInboxTeamAction, createAIAgentAction, deleteAIAgentAction, createAIFileAction (+106 more)
+Nodes (70): buildApp(), BullBoardQueueLike, DELETE, dynamic, GET, handler(), isBullBoardQueue(), PATCH (+62 more)
 
-### Community 30 - "BullMQ Queues & Redis"
-Cohesion: 0.02
-Nodes (168): buildApp(), BullBoardQueueLike, DELETE, dynamic, GET, handler(), isBullBoardQueue(), PATCH (+160 more)
+### Community 29 - "business/src/index.ts"
+Cohesion: 0.01
+Nodes (366): GIF, addInboxTeamMemberAction, createInboxTeamAction, deleteInboxTeamAction, deleteTeamMembersAction, updateInboxTeamAction, createAIAgentAction, deleteAIAgentAction (+358 more)
 
-### Community 31 - "Contact & Workspace Services"
-Cohesion: 0.02
-Nodes (116): BaseService, getContact(), acceptInvitationAction, deleteWorkspaceMemberAction, assertWorkspaceNotBlocked(), macAnalyticsService, coexistImportService, collectContactInfoChanges() (+108 more)
+### Community 30 - "worker-config/src/index.ts"
+Cohesion: 0.01
+Nodes (284): getRawJobType(), jobTypeSchema, processAutomatedResponseWithWebhookContext(), startAIAgentWorker(), changeMessageStateOnChannel(), deleteMessageFromChannel(), editMessageFromChannel(), sendTypingToChannel() (+276 more)
 
-### Community 32 - "Flow Execution Handlers"
-Cohesion: 0.02
-Nodes (165): GET(), runChallenge(), handleCondition(), addContactNotes(), addContactSequence(), addContactTag(), attachTagsByNames(), clearContactCustomField() (+157 more)
+### Community 31 - "database/src/repositories/index.ts"
+Cohesion: 0.01
+Nodes (217): AdminEmailTemplatesPage(), fetchInstagramContactProfile(), macAnalyticsService, macTrackingService, AuditRecordDispatcher, AuditRecordDispatcherInput, dispatchAuditRecord(), globalForAudit (+209 more)
 
-### Community 33 - "WhatsApp Message Handlers"
-Cohesion: 0.02
-Nodes (161): getButtonTemplate(), getButtonTemplate(), fetchMedia(), MediaAttachmentSource, parseAudioMessage(), parseDocumentMessage(), parseImageMessage(), parseStickerMessage() (+153 more)
+### Community 32 - "ref.ts"
+Cohesion: 0.04
+Nodes (75): GET(), runChallenge(), FlowActionContext, FlowActionKind, resolvePostbackButtonLabel(), sanitizeFlowAction(), createFlowActionWarningContext(), getFlowJobEntityId() (+67 more)
+
+### Community 33 - "whatsapp/src/handlers/message/outgoing-message/index.ts"
+Cohesion: 0.04
+Nodes (86): WHATSAPP_FLOW_MESSAGE_VERSION, messageHandlers, generateBody(), generateButton(), generateFooter(), generateRow(), clampText(), messageLimits (+78 more)
 
 ### Community 34 - "Database Schema Tables"
-Cohesion: 0.04
-Nodes (94): aiEmbeddingStatuses, bigintAsString, CardLayout, ROOT_TENANT_ID, sharedColumns, timestampConfig, UploadMode, aiConversationEmbeddingStatus (+86 more)
+Cohesion: 0.05
+Nodes (65): publicWebhookResource, aiEmbeddingStatuses, FBCommentIncludeKeywords, bigintAsString, CardLayout, sharedColumns, UploadMode, aiAgentModel (+57 more)
 
 ### Community 35 - "Tables & Toolbar UI"
-Cohesion: 0.04
-Nodes (148): AdminHelpItemsPage(), NotFoundPage(), ProductCategoriesPage(), TokenRefreshErrorIcon(), inboxTeamMemberResource, InboxTeamMemberResource, ListInboxTeamsDetail(), ListInboxTeamsProps (+140 more)
-
-### Community 36 - "Inbox & Contact Detail UI"
 Cohesion: 0.02
-Nodes (151): InvitationsPage(), InvitationsPageProps, AvatarUploadField(), AvatarUploadFieldProps, NavUsage(), WorkspaceSwitcher(), UpgradePlanButton(), contactAppointmentResource (+143 more)
+Nodes (235): AdminHelpItemsPage(), AdminEmailTemplateEditPage(), ManageEmailTemplateEditPage(), NotFoundPage(), ProductCategoriesPage(), WhatsappFlowsPage(), WhatsappMessageTemplatePage(), AvatarUploadField() (+227 more)
+
+### Community 36 - "contact-detail.tsx"
+Cohesion: 0.05
+Nodes (70): contactAppointmentResource, ContactAppointmentResource, MessageThreadPane(), PaneEmptyState(), ChatStoreApi, ChatStoreContext, ChatStoreProviderProps, useChatStore() (+62 more)
 
 ### Community 37 - "Flow Node Type Schemas"
 Cohesion: 0.02
-Nodes (143): conditionNodeConfig(), conditionMenus(), conditionCaseEditorSchema, conditionNodeEditorSchema, conditionStepEditorSchema, followUpNodeConfig(), followUpMenus(), landingPageNodeConfig() (+135 more)
+Nodes (141): conditionNodeConfig(), conditionMenus(), conditionCaseEditorSchema, conditionNodeEditorSchema, conditionStepEditorSchema, followUpNodeConfig(), followUpMenus(), landingPageNodeConfig() (+133 more)
 
-### Community 38 - "Channel Types & Rules"
+### Community 38 - "nodes/send-message.ts"
 Cohesion: 0.02
-Nodes (134): MediaLibraryOrInsertLink(), listChannelAdAccountsRequest, ListChannelAdAccountsRequest, FlowValidationMessageKey, resolveFlowValidationMessageKey(), ButtonGroupEditor(), addButton(), MediaStepNotice() (+126 more)
+Nodes (122): MediaStepNoticeProps, resolveMessageKey(), buttons, Harness(), sendCardStep, sendExternalNodeStep, CHANNELS_WITH_SOURCE_ID_DM_CONVERSATION, refineStepsByChannel() (+114 more)
 
 ### Community 39 - "Chat Worker & Realtime Messages"
-Cohesion: 0.03
-Nodes (149): changeMessageAttributes(), changeMessageAttributesAction, getConversationFromInput(), getRequestHeaders(), handleCreateWebchatMessage(), deleteMessage(), deleteMessageAction, enqueueTemplateSentEvaluation() (+141 more)
-
-### Community 40 - "Heavy Worker & File Storage"
 Cohesion: 0.02
-Nodes (129): LandingPage(), InboxLink, InboxListLandingPage(), QrLandingInboxItem(), editMessage(), editMessageAction, buildMinigameShareUrl(), analyzeImage() (+121 more)
+Nodes (169): enqueueTemplateSentEvaluation(), EnqueueTemplateSentEvaluationInput, CHANNEL_DELIVERABLE_STEP_TYPES, convertButtonsToTemplate(), convertCardsToTemplate(), extractBookingPublicLinkSlug(), findTargetContactInbox(), isBlankTextCarrierStep() (+161 more)
+
+### Community 40 - "resolveTenantSettings"
+Cohesion: 0.02
+Nodes (97): LandingPage(), InboxLink, InboxListLandingPage(), QrLandingInboxItem(), buildMinigameShareUrl(), ConvertButtonParams, BACKGROUND_FILES_PREFIX(), BACKGROUND_PATH() (+89 more)
 
 ### Community 41 - "SDK Integration Base"
 Cohesion: 0.02
-Nodes (107): connectActiveCampaignAction, connectDripAction, connectGetResponseAction, connectKlaviyoAction, connectMailerLiteAction, connectMoosendAction, AttachmentTooLargeError, downloadBearerUrlMedia() (+99 more)
+Nodes (138): agentMarkAsRead(), conversationHandlers, sendTyping(), messageHandlers, fileTypeForStep(), handleMessageStatus(), mapFlowStepToEnvelope(), messageStatusPayloadSchema (+130 more)
 
-### Community 42 - "Database Types & Error Log"
-Cohesion: 0.02
-Nodes (127): AIToolMultiSelectGroup, AIToolMultiSelectGroupOption, AIToolMultiSelectSource, buildAIToolMultiSelectGroups(), useAIToolMultiSelectGroups(), broadcastResource, BroadcastResource, BroadcastTargetResource (+119 more)
+### Community 42 - "database/src/types.ts"
+Cohesion: 0.01
+Nodes (133): broadcastResource, BroadcastResource, BroadcastTargetResource, dispatchAuditRecordSafely(), auditChannelConnected(), CHANNEL_CONNECT_DESCRIPTORS, connectChannelIntegration(), ConnectDescriptorChannel (+125 more)
 
 ### Community 43 - "Zalo Integration"
-Cohesion: 0.03
-Nodes (122): convertCodeToTokens(), getZaloOAProfile(), refreshAccessToken(), ZaloAccessTokenResponse, ZaloOAProfileResponse, getMessageAttachmentEntity(), sendMessageToZaloOA(), uploadAttachment() (+114 more)
+Cohesion: 0.04
+Nodes (104): convertCodeToTokens(), getZaloOAProfile(), refreshAccessToken(), ZaloAccessTokenResponse, ZaloOAProfileResponse, getMessageAttachmentEntity(), sendMessageToZaloOA(), uploadAttachment() (+96 more)
 
-### Community 44 - "oRPC Auth Middleware"
-Cohesion: 0.02
-Nodes (108): aiFilesAPI, aiFileAuthenticatedAPI, aiFunctionsAPI, aiFunctionsAuthenticatedAPI, appointmentCalendarsAPI, appointmentCalendarsAuthenticatedAPI, listAppointmentCalendarsForFlowRequest, appointmentsAPI (+100 more)
+### Community 44 - "ref_zod"
+Cohesion: 0.01
+Nodes (261): adsCampaignAPI, adsCampaignAuthenticatedAPI, listMessagingAdsResponse, ConversionEventsInstagramIntegration, ConversionEventsMessengerIntegration, ConversionEventsWhatsappIntegration, listChannelAdAccountsRequest, ListChannelAdAccountsRequest (+253 more)
 
-### Community 45 - "Ads Conversion & Contact Inbox Repos"
+### Community 45 - "ads-conversion-event/repository.ts"
 Cohesion: 0.02
-Nodes (119): IntegrationService, TokenRefreshErrorChannel, TokenRefreshErrorIntegration, MessengerConversationStarter, messengerPersistentMenuTypes, MessengerPersona, MessengerTemplateParameterFormat, messengerTemplateParameterFormatSchema (+111 more)
+Nodes (80): channelAssetResolvers, ResolveMessagingAdChannelAssetsInput, adConversationPredicate(), adConversationBaseFilters(), AdConversationCountByAd, AdConversationCountByDayAndAd, AdConversationDateRangeInput, adIntegrationScope() (+72 more)
 
 ### Community 46 - "API Rate Limit & Token Auth Tests"
 Cohesion: 0.02
-Nodes (89): findIntegrationApiByTokenHash(), SessionUser, ApiRateLimitInput, ApiRateLimitResult, ApiRateLimitScope, assertApiNotRateLimited(), buildRateLimitKey(), buildWindowSuffix() (+81 more)
+Nodes (81): findOrFailMock, getAllWorkspaceMembersMock, getCurrentUserIdMock, updateTagSync, findOrFailMock, getAllWorkspaceMembersMock, getCurrentUserIdMock, updateTagSync (+73 more)
 
-### Community 47 - "WhatsApp Number Connect"
-Cohesion: 0.03
-Nodes (138): notSelectableOutcome(), assertWorkspaceConnectAccess(), connectWhatsappNumber(), DirectConnectInput, finishPreparedWhatsappConnect(), invalidateWorkspaceMembersCache(), persistConnectedWaba(), PersistedWhatsappNumber (+130 more)
+### Community 47 - "prepare-connect-input.ts"
+Cohesion: 0.14
+Nodes (34): notSelectableOutcome(), logCandidateChoice(), prepareBusinessAppInput(), PrepareBusinessAppInputParams, selectConnectable(), deriveSignupTargets(), OwningWabaPathParams, prepareAutoSelectInput() (+26 more)
 
-### Community 48 - "Channel Connect Services & Errors"
-Cohesion: 0.02
-Nodes (66): { loggerWarnMock, loggerErrorMock }, baseInput, callAction, Handler, {
+### Community 48 - "create-broadcast.action.test.ts"
+Cohesion: 0.20
+Nodes (6): baseInput, callAction, Handler, {
   mockCreate,
   mockReturnValidationErrors,
   mockGetCurrentUserAndTargetWorkspace,
-}, chain, validationError(), {
-  buildContextMock,
-  connectAccountMock,
-  findConnectedIgIdsMock,
-  getInstagramAccountMock,
-  loggerWarnMock,
-  loggerErrorMock,
-  persistIntegrationUserInfoMock,
-  resolveConnectSessionMock,
-  runChannelHandlerMock,
-  subscribePageToInstagramWebhookMock,
-  updateUserInfoMock,
-  updateWorkspaceLogoMock,
-} (+58 more)
+}, chain, validationError()
 
 ### Community 49 - "Template Install & Products"
 Cohesion: 0.02
-Nodes (99): ProductDetailResource, customFieldService, flowVersionService, CreateWebchatRequest, ProductAddonInput, ProductAddonService, productAddonService, ProductFullWriteData (+91 more)
+Nodes (105): ProductDetailResource, productFormOptionsResource, orderedWorkspaceApiTokenScopes, workspaceApiTokenScopeRegistry, NEW_SCOPES, customFieldService, ProductAddonInput, ProductAddonService (+97 more)
 
 ### Community 50 - "Telegram Integration"
 Cohesion: 0.04
-Nodes (121): answerCallbackQuery(), connect(), deleteWebhook(), getMe(), getTelegramFileUrl(), registerWebhook(), sendChatAction(), sendTelegramAudio() (+113 more)
+Nodes (111): answerCallbackQuery(), connect(), deleteWebhook(), getMe(), getTelegramFileUrl(), registerWebhook(), sendChatAction(), sendTelegramAudio() (+103 more)
 
 ### Community 51 - "TikTok Integration & Token Refresh"
-Cohesion: 0.03
-Nodes (116): refreshTiktokToken(), refreshTiktokTokenAction, getAllWorkspaceMembers(), filterRefreshableWorkspaceIds(), refreshAllChannelTokensAction, refreshInstagramFacebookIntegrations(), refreshInstagramIntegrations(), refreshMessengerIntegrations() (+108 more)
+Cohesion: 0.04
+Nodes (91): BusinessTokenData, exchangeCodeForToken(), TIKTOK_SCOPES, TiktokTokenResponse, SendMessageResult, sendTiktokMessage(), UploadMediaResult, uploadTiktokMedia() (+83 more)
 
 ### Community 52 - "Zustand Stores & Client Errors"
 Cohesion: 0.02
-Nodes (112): ConversionEventsInstagramIntegration, ConversionEventsMessengerIntegration, ConversionEventsWhatsappIntegration, BroadcastStatsActions, BroadcastStatsState, BroadcastStatsStore, BroadcastStatsStoreProps, BroadcastStatsStoreApi (+104 more)
+Nodes (106): AnyPageTemplate, EMPTY_LIST, messengerAdapter, MessengerTemplate, noTemplates, PageTemplateAdapter, pageTemplateAdapters, whatsappAdapter (+98 more)
 
-### Community 53 - "Booking & Public Pages"
-Cohesion: 0.02
-Nodes (108): cancelBookingAction, BookingCancelPage(), formatDateTime(), PublicMessage(), runtime, AppointmentSubmissionResult, completeAvailabilitySelection(), submitBooking() (+100 more)
+### Community 53 - "schedule/page.tsx"
+Cohesion: 0.08
+Nodes (34): BookingCancelPage(), formatDateTime(), PublicMessage(), runtime, BookingPickerPage(), PublicMessage(), runtime, BookingSchedulePage() (+26 more)
 
 ### Community 54 - "Custom Fields & JS Execution"
-Cohesion: 0.03
-Nodes (77): ATOMIC_VALUE_EXPRESSIONS, botFieldCacheTags(), BotFieldService, CreateBotFieldData, createWorkspaceSourceTimezoneResolver(), isOperationAllowedForType(), ListBotFieldsInput, OPERATION_ALLOWED_TYPES (+69 more)
+Cohesion: 0.04
+Nodes (46): botFieldCacheTags(), BotFieldService, createWorkspaceSourceTimezoneResolver(), isOperationAllowedForType(), createSourceTimezoneResolver(), invalidNumberException(), NonTemporalCustomFieldType, normalizeCustomFieldValueForStorage() (+38 more)
 
 ### Community 55 - "Ads Conversion Service"
 Cohesion: 0.03
-Nodes (102): CreateAdsConversionRuleRequest, DeleteAdsConversionRuleRequest, listAdsConversionRulesRequest, listAdsConversionRulesResponse, ListAdsConversionRulesResponse, ToggleAdsConversionRuleRequest, UpdateAdsConversionRuleRequest, isAdReferralChannel() (+94 more)
+Nodes (104): CreateAdsConversionRuleRequest, deleteAdsConversionRuleRequest, DeleteAdsConversionRuleRequest, listAdsConversionRulesRequest, listAdsConversionRulesResponse, ListAdsConversionRulesResponse, toggleAdsConversionRuleRequest, ToggleAdsConversionRuleRequest (+96 more)
 
-### Community 56 - "Worker Logger & Comment Automation"
-Cohesion: 0.03
-Nodes (108): aiFileEmbeddingRepository, createDeterministicEmbeddingId(), processAIFile(), splitTextIntoChunks(), TextChunk, documentContextSourceAdapter, embeddingRepo, enqueueConversationSource() (+100 more)
+### Community 56 - "comment-automation/index.ts"
+Cohesion: 0.07
+Nodes (52): abandonAIReply(), generateAndDeliverAIReply(), isTerminalAIReplyFailure(), processCommentAIReply(), settleAIReplyFailed(), settleAIReplySent(), computeDelayMs(), isCommentReply() (+44 more)
 
-### Community 57 - "Redis Cache & Messaging Ads Connection"
-Cohesion: 0.02
-Nodes (78): getPostDetailsCacheKey(), getPostDetailsQuery(), orderedWorkspaceApiTokenScopes, workspaceApiTokenScopeRegistry, NEW_SCOPES, facebookAdsAuthSchema, FacebookAdsAuthValue, InboxTeamService (+70 more)
+### Community 57 - "ref_ioredis"
+Cohesion: 0.20
+Nodes (10): env, mutexLock, env, mutexLock, queueConnections, env, mutexLock, RunExclusiveParams (+2 more)
 
 ### Community 58 - "React Flow Canvas"
 Cohesion: 0.03
-Nodes (95): FlowAnalyticsPageProps, flowVersionResource, FlowVersionResource, updateDraftFlowVersionAction, buildSmartDelayNodeStats(), emptySmartDelayNodeStats(), getFirstStepId(), SMART_DELAY_STATUS_BUCKETS (+87 more)
+Nodes (108): BaseHandle(), BaseHandleProps, flowVersionResource, FlowVersionResource, updateDraftFlowVersionAction, buildSmartDelayNodeStats(), emptySmartDelayNodeStats(), getFirstStepId() (+100 more)
 
-### Community 59 - "Trigger & Webhook Services"
-Cohesion: 0.03
-Nodes (72): ConditionEvaluator, TriggerExecutorService, hasConditionType(), TriggerMatcherService, ConditionEvaluationContext, TriggerEventData, TriggerExecutionInput, TriggerWithConditions (+64 more)
+### Community 59 - "webhook-matcher.service.ts"
+Cohesion: 0.08
+Nodes (28): WebhookExecutor, hasConditionType(), SCANNER_VERIFIED_EVENT_TYPE_SET, WebhookMatcherService, buildWebhookPayload(), EVENT_NAMES, PAYLOAD_BUILDERS, PayloadBuilder (+20 more)
 
-### Community 60 - "Contact Permissions & Scopes"
-Cohesion: 0.03
-Nodes (97): GET(), runtime, withBroadcastValidationErrors(), cloneBroadcastAction, resendBroadcastAction, updateDraftBroadcastAction, UpdateDraftBroadcastResult, BroadcastContactsDialog (+89 more)
+### Community 60 - "contact-tag.ts"
+Cohesion: 0.11
+Nodes (19): addContactTagRequest, AddContactTagRequest, bulkTagNames, bulkTagStatsContactsRequest, BulkTagStatsContactsRequest, excludedContactIds, listContactTagsRequest, ListContactTagsRequest (+11 more)
 
-### Community 61 - "Messenger Send Media"
+### Community 61 - "whatsapp/src/handlers/message/incomming-message.ts"
 Cohesion: 0.03
-Nodes (103): uploadAttachment(), buildMessagePayload(), convertFlowStepToFacebookMessage(), convertMessageToFacebookMessage(), ensuredMessengerExtensionDomains, ensureMessengerExtensionUrlDomain(), getButtonTemplate(), getMessengerExtensionUrl() (+95 more)
+Nodes (73): IncomingApiMessage, incomingApiMessageSchema, receiveMessage(), fetchMedia(), MediaAttachmentSource, parseAudioMessage(), parseDocumentMessage(), parseImageMessage() (+65 more)
 
 ### Community 62 - "WhatsApp Connect Form"
-Cohesion: 0.03
-Nodes (107): SESSION_ERROR_MESSAGE_KEYS, connectActionResultSchema(), connectOutcomeSchema, MAX_CONNECT_SELECTIONS, UniqueIdsMessages, connectWhatsappAction, asWhatsappOutcomes(), buildWhatsappConnectExtraSteps() (+99 more)
+Cohesion: 0.04
+Nodes (70): connectActionResultSchema(), connectOutcomeSchema, MAX_CONNECT_SELECTIONS, UniqueIdsMessages, connectWhatsappAction, asWhatsappOutcomes(), buildWhatsappConnectExtraSteps(), BuildWhatsappConnectExtraStepsParams (+62 more)
 
 ### Community 63 - "Contact Sequences & Scheduler"
 Cohesion: 0.02
-Nodes (89): buildEnrollmentRecords(), ContactSequenceService, DispatchToRemove, DrizzleClient, getExistingEnrollments(), RemoveContactSequencesForContactParams, RemoveContactSequencesForContactsParams, RemovedEnrollment (+81 more)
+Nodes (114): buildEnrollmentRecords(), ContactSequenceService, DispatchToRemove, DrizzleClient, getExistingEnrollments(), RemoveContactSequencesForContactParams, RemoveContactSequencesForContactsParams, RemovedEnrollment (+106 more)
 
 ### Community 64 - "Initial DB Migration"
 Cohesion: 0.03
 Nodes (126): "AIFunction", "Attachment", Attachment_messageId_idx, Attachment_workspaceId_idx, "AutomatedResponse", AutomatedResponse_workspaceId_idx, "BotField", BotField_workspaceId_type_name_key (+118 more)
 
 ### Community 65 - "FB & IG Comment Schemas"
-Cohesion: 0.03
-Nodes (88): EditAutomatedResponePage(), CreateFbCommentPage(), FbCommentAnalyticsPage(), EditFbCommentPage(), CreateIgCommentPage(), IgCommentAnalyticsPage(), EditIgCommentPage(), UpdateMessengerPage() (+80 more)
-
-### Community 66 - "Templates, Coupons & Exceptions"
-Cohesion: 0.03
-Nodes (59): createCustomFieldAction, updateCustomFieldAction, getFieldsToDelete(), syncMessengerPersonas(), updateMessenger(), updateMessengerAction, {
-  checkWorkspaceOwnerAccessMock,
-  findWorkspaceMock,
-  isMemberMock,
-  platformCredentialResolveMock,
-  readPendingAuthMock,
-  resolvePlatformOwnerIdMock,
-  resolveTenantSettingsMock,
-}, pendingAuth (+51 more)
-
-### Community 67 - "Workspace Route Params & Providers"
-Cohesion: 0.05
-Nodes (82): FlowAnalyticsPage(), FlowPage(), FlowPageProps, AutomatedResponsesLayout(), EditBroadcastPage(), CreateBroadcastPage(), ImportContactsPage(), ContactsPage() (+74 more)
-
-### Community 68 - "Super Admin & CAPI Scope Checks"
 Cohesion: 0.04
-Nodes (83): InstagramAdsPage(), deleteAdsConversionRuleAction, toggleAdsConversionRuleAction, updateAdsConversionRuleAction, connectMessagingAdsAction, disconnectMessagingAdsAction, connectMessagingAdsRequest, ConnectMessagingAdsRequest (+75 more)
+Nodes (70): CreateFbCommentPage(), FbCommentAnalyticsPage(), EditFbCommentPage(), CreateIgCommentPage(), IgCommentAnalyticsPage(), EditIgCommentPage(), CreateFbCommentForm(), EditFbCommentForm() (+62 more)
 
-### Community 69 - "Tag Service & Instagram Updates"
-Cohesion: 0.02
-Nodes (49): buildIceBreakersParams(), buildPersistentMenuParams(), getInstagramFieldsToDelete(), parseInstagramButtons(), updateInstagramAction, findIntegrationInstagram(), ConversationStarter, conversationStarterSchema (+41 more)
+### Community 66 - "template/service.ts"
+Cohesion: 0.08
+Nodes (32): collectFolderAncestry(), collectProductCategoryAncestry(), toManifestEntry(), templateInstallService, ListSelectableResourcesResult, listSelectableSettings(), projectSelectableResourceRows(), PublicTemplateProjection (+24 more)
+
+### Community 67 - "require-workspace-permission.ts"
+Cohesion: 0.07
+Nodes (39): ImportContactsPage(), ContactsPage(), ContactScanHistoriesPage(), ContactScanPage(), InboxPage(), InboxPageProps, UpdateTriggerPage(), UpdateWebhookPage() (+31 more)
+
+### Community 68 - "ChatbotXException"
+Cohesion: 0.01
+Nodes (281): GET(), CreateChannelPage(), CreateChannelPageProps, dynamic, InvitationsPage(), InvitationsPageProps, InstagramAdsPage(), WhatsappAdsPage() (+273 more)
+
+### Community 69 - "conversation/service.ts"
+Cohesion: 0.04
+Nodes (44): ContactInboxTrackingData, ContactWithFullRelations, ConversationRelationMap, ConversationWithConfig, ConversationWithContactInboxes, ConversationWithFullRelations, ConversationWithRelations, FindByProps (+36 more)
 
 ### Community 70 - "Business Contact Scan"
-Cohesion: 0.03
-Nodes (76): deriveInboxCoexistPhase(), INBOX_COEXIST_STALE_MS, InboxCoexistPhase, inboxCoexistPhases, InboxCoexistProgress, isInboxCoexistHeartbeatStale(), parseCoexistPageNumber(), toInboxCoexistProgress() (+68 more)
+Cohesion: 0.02
+Nodes (86): deriveInboxCoexistPhase(), INBOX_COEXIST_STALE_MS, InboxCoexistPhase, inboxCoexistPhases, InboxCoexistProgress, isInboxCoexistHeartbeatStale(), parseCoexistPageNumber(), toInboxCoexistProgress() (+78 more)
 
 ### Community 71 - "Facebook Ads Apis"
-Cohesion: 0.04
-Nodes (100): adAccountDetailsResponseSchema, fetchAllPages(), getAdAccountDetails(), getAdAccounts(), getCustomAudiences(), GraphPage, adCreativeSchema, buildObjectStorySpec() (+92 more)
+Cohesion: 0.03
+Nodes (114): adAccountDetailsResponseSchema, fetchAllPages(), getAdAccountDetails(), getAdAccounts(), getCustomAudiences(), GraphPage, adCreativeSchema, buildObjectStorySpec() (+106 more)
 
 ### Community 72 - "Worker Integration"
 Cohesion: 0.04
-Nodes (100): applyCoexistActivityUpdates(), bulkImportContacts, BulkImportContactsResult, bulkImportHistorical(), BulkImportHistoricalResult, bulkImportMessages(), BulkImportMessagesResult, COEXIST_EPOCH_MS (+92 more)
+Nodes (78): applyCoexistActivityUpdates(), bulkImportContacts, BulkImportContactsResult, bulkImportHistorical(), BulkImportHistoricalResult, bulkImportMessages(), BulkImportMessagesResult, COEXIST_EPOCH_MS (+70 more)
 
 ### Community 73 - "Business Integration Whatsapp"
-Cohesion: 0.02
-Nodes (63): whatsappAuthForCapiScopeSchema, SET_COEXIST_FAILURE_CAUSES, setCoexist(), SetCoexistFailureCause, SetCoexistInput, SetCoexistResult, SetCoexistTriggerSync, SetCoexistTriggerSyncResult (+55 more)
+Cohesion: 0.03
+Nodes (53): WHATSAPP_CAPI_SCOPE, WHATSAPP_CAPI_SCOPE_CACHE_TTL_MS, whatsappAuthForCapiScopeSchema, SET_COEXIST_FAILURE_CAUSES, setCoexist(), SetCoexistFailureCause, SetCoexistInput, SetCoexistResult (+45 more)
 
 ### Community 74 - "Business Broadcast"
 Cohesion: 0.03
-Nodes (47): BroadcastAudienceInput, BroadcastAudiencePreviewRow, BroadcastBaseTemplateDetail, BroadcastTemplateDetail, BroadcastAwaitingFinalization, BroadcastDraftRow, BroadcastPayloadRule, BroadcastService (+39 more)
+Nodes (74): CreateSequencePage(), addContactWhere(), buildConversationWhere(), BuildConversationWhereOptions, ConversationCursor, getAndParts(), hasWhereParts(), isQueryWhere() (+66 more)
 
-### Community 75 - "Analytics Repositories"
-Cohesion: 0.05
-Nodes (52): fillBotMessageStatsDaySeries(), fillBotMessageStatsMonthSeries(), fillContactStatsMonthlySeries(), fillDailyContactStats(), fillDailyMessageStats(), fillDailyNewContactsSeries(), fillDailyTotalContactsSeries(), fillMessageStatsMonthlySeries() (+44 more)
+### Community 75 - "TimeRangeQuery"
+Cohesion: 0.12
+Nodes (10): ContactStatsRepository, contactStatsRepository, InsertContactEventRow, TimeRangeQuery, ContactCountsSchema, ContactEventType, ContactsByDimension, ContactStats (+2 more)
 
-### Community 76 - "Builder Lib"
-Cohesion: 0.04
-Nodes (85): GET, getCallbackProvider(), getSignInProvider(), handle(), isSocialSignInPath(), POST, dynamic, SignInPage() (+77 more)
+### Community 76 - "auth-instances.ts"
+Cohesion: 0.08
+Nodes (30): dynamic, SignInPage(), dynamic, SignUpPage(), credentialKey(), FacebookAwareCredential, getAuthForCredential(), getSocialAuthForTenant() (+22 more)
 
 ### Community 77 - "Analytics Schemas"
-Cohesion: 0.03
-Nodes (91): workspaceTokenAuthAPI, botMessagesAIProvidersPublicResponse, botMessagesPublicResponse, broadcastStatsPublicRequest, broadcastStatsPublicResponse, contactCountsPublicResponse, contactsByDimensionPublicRequest, contactsByDimensionPublicResponse (+83 more)
-
-### Community 78 - "Worker  Tests "
-Cohesion: 0.02
-Nodes (81): BASE_PROPS, {
-  mockBulkCreate,
-  mockBulkCreateAttachments,
-  mockCreateMessageRepository,
-  mockDbInsert,
-  mockTxInsert,
-  mockTxExecute,
-  mockDbUpdate,
-  mockDbExecute,
-  mockDbTransaction,
-}, fakeContactInbox, fakeInbox, fakeIncomingContact, inboundTextMessage, mockContactProfileRefresh, mockLoggerDebug (+73 more)
-
-### Community 79 - "Builder App"
 Cohesion: 0.04
-Nodes (67): GET(), runtime, toExportFileName(), WorkspaceNoSidebarLayout(), WorkspaceNoSidebarLayoutProps, AdsChannelAnalyticsPage(), parseChannelParam(), ContactsAnalyticsPage() (+59 more)
+Nodes (81): workspaceTokenAuthAPI, botMessagesAIProvidersPublicResponse, botMessagesPublicResponse, broadcastStatsPublicRequest, broadcastStatsPublicResponse, contactCountsPublicResponse, contactsByDimensionPublicRequest, contactsByDimensionPublicResponse (+73 more)
 
-### Community 80 - "Builder Integration Messenger"
-Cohesion: 0.05
-Nodes (81): PlainTextEditorField(), PlainTextEditorFieldProps, TiptapEditorField(), TiptapEditorFieldProps, AIAgentSelect(), AIAgentSelectProps, useAIAgents(), useAIAgentSelectOptions() (+73 more)
+### Community 78 - "@chatbotx.io/database"
+Cohesion: 0.01
+Nodes (104): ActionContext, callDelete, callUpdate, { removeSpy, resolveScopedUserIdSpy, upsertSpy }, chain, { removeSpy, resolveSpy, upsertSpy }, chain, { removeSpy, resolveSpy, upsertSpy } (+96 more)
+
+### Community 79 - "auth/utils.ts"
+Cohesion: 0.02
+Nodes (150): AdminEnterpriseNonCloudLayout(), AdminLayout(), AdminWorkspacesPage(), POST(), ManageEmailTemplatesPage(), ManageEnterpriseLayout(), ManageHelpItemsPage(), ManageLayoutPage() (+142 more)
+
+### Community 80 - "steps/whatsapp-option-list.ts"
+Cohesion: 0.12
+Nodes (22): ButtonLabelDialog, OptionDialog, OptionRow, OptionRowInner(), OptionRowProps, WhatsappOptionListStepEditor(), WhatsappOptionListStepEditorProps, WHATSAPP_OPTION_LIST_BODY_MAX (+14 more)
 
 ### Community 81 - "Analytics Schemas"
 Cohesion: 0.03
-Nodes (61): FlowStatsRepository, flowStatsRepository, LinkStatColumns, LinkStatsRepository, magicLinkStatsRepository, verifyMagicLinkExists(), refLinkStatsRepository, verifyRefLinkExists() (+53 more)
+Nodes (67): analyticsMagicLinkRoutes, analyticsReflinkRoutes, flowStatsRepository, LinkStatColumns, LinkStatsRepository, magicLinkStatsRepository, verifyMagicLinkExists(), refLinkStatsRepository (+59 more)
 
-### Community 82 - "Business Messaging Ads"
-Cohesion: 0.05
-Nodes (58): getMessagingAdsContextForIntegration(), buildRuleIntegrationFields(), buildPromotedObject(), MESSAGING_AD_CHANNELS, messagingAdConfigByChannel, SpecialAdCategory, enforceSpecialAdCategoryTargeting(), isRestrictedSpecialAdCategory() (+50 more)
+### Community 82 - "messaging-ads/service.ts"
+Cohesion: 0.10
+Nodes (33): getMessagingAdsContextForIntegration(), integration, buildPromotedObject(), messagingAdConfigByChannel, MessagingAdInsight, perChannelIntegrationIdsOrNull(), toPublicErrorMessage(), buildMessagingAdsContext() (+25 more)
 
-### Community 83 - "Builder Flows"
-Cohesion: 0.05
-Nodes (79): SpreadsheetClearRowEditor(), SpreadsheetDialog(), SpreadsheetColumnFilter(), SpreadsheetDialogContext, SpreadsheetDialogContextValue, useSpreadsheetDialogOpen(), SpreadsheetSelect(), SpreadsheetSelectProps (+71 more)
+### Community 83 - "spreadsheet-write-mapping.ts"
+Cohesion: 0.12
+Nodes (29): FlowVersionNodes, isDryRun, main(), TaggableNodeDetails, tagNodes(), convertLegacyMapItem(), CustomFieldLookup, isConvertibleFieldName() (+21 more)
 
 ### Community 84 - "Builder Contact Filter"
 Cohesion: 0.04
-Nodes (76): booleanOperators, BASE_OPERATORS, BOOLEAN_OPERATORS, BotFieldCondition, botFieldConditionSchema, DATE_OPERATORS, isIntervalOperator(), isValuelessOperator() (+68 more)
+Nodes (72): booleanOperators, BASE_OPERATORS, BOOLEAN_OPERATORS, BotFieldCondition, botFieldConditionSchema, DATE_OPERATORS, isIntervalOperator(), isValuelessOperator() (+64 more)
 
-### Community 85 - "Meta Catalog Lib"
-Cohesion: 0.03
-Nodes (78): storeFacebookAdsConnection(), storeMessagingAdsConnection(), storeMetaCatalogConnection(), exchangeCodeForToken(), exchangeLongLivedToken(), generateCatalogAuthUrl(), COMPLETED_BATCH_STATUSES, getBatchErrorMessage() (+70 more)
+### Community 85 - "meta-catalog/src/schemas.ts"
+Cohesion: 0.07
+Nodes (32): createMetaCatalogAction, listMetaCatalogBusinessesAction, createCatalog(), listBusinesses(), COMPLETED_BATCH_STATUSES, getBatchErrorMessage(), parseBatchResults(), RawBatchError (+24 more)
 
 ### Community 86 - "Builder  Tests "
-Cohesion: 0.03
-Nodes (64): FullBleed(), PUBLIC_ROUTE_FILE, row, renderFullBleed(), WORKSPACE_LAYOUT, apiSource, editorSource, apiSource (+56 more)
+Cohesion: 0.05
+Nodes (37): APP_ROOT, collectSourceFiles(), SRC_ROOT, collectPublicApiFiles(), PUBLIC_ROUTER_FILE, SRC_ROOT, BUILDER_SRC, RAW_BASE_ALLOWLIST (+29 more)
 
 ### Community 87 - "Business User Quota"
-Cohesion: 0.05
-Nodes (17): WorkspaceBlockState, { archiveByIds, getAtLimitMap, getForUser, isCloud }, ArchiveInput, { authorizedAPI, handlersByPath }, HandlerContext, ProcedureHandler, RouteConfig, activeQuota (+9 more)
+Cohesion: 0.06
+Nodes (11): WorkspaceBlockState, { archiveByIds, getAtLimitMap, getForUser, isCloud }, ArchiveInput, { authorizedAPI, handlersByPath }, HandlerContext, ProcedureHandler, RouteConfig, LiveCounterStore (+3 more)
 
 ### Community 88 - "Database Queries"
-Cohesion: 0.05
-Nodes (88): anyChannelAdConversationPredicate(), buildBotFieldWhere(), ACTIVE_CONTINENT_CODES, buildContinentWhere(), buildSelectedContinentPredicate(), combineWithOr(), countryCodesByContinent, mappedCountryCodes (+80 more)
-
-### Community 89 - "Builder App"
 Cohesion: 0.04
-Nodes (68): AppointmentsPage(), ExternalCalendarsPage(), EditAppointmentCalendarPage(), CouponsPage(), TopicCouponsPage(), InstagramLayout(), LayoutProps, LayoutProps (+60 more)
+Nodes (105): AD_ATTRIBUTION_FAMILY_BY_CHANNEL, AD_CONVERSATION_PREDICATE_BY_FAMILY, AdAttributionFamily, AdConversationPredicate, anyChannelAdConversationPredicate(), ctwaClickId(), paidAdReferral(), referral() (+97 more)
 
-### Community 90 - "Builder  Tests "
-Cohesion: 0.04
-Nodes (43): deleteGiphySettingsAction, isValidGiphyApiKey(), updateGiphySettingsAction, deleteGoogleSettingsAction, updateGoogleSettingsAction, deleteInstagramSettingsAction, cloneFromMessengerAction, deleteInstagramFacebookSettingsAction (+35 more)
+### Community 89 - "minigames/queries/index.ts"
+Cohesion: 0.23
+Nodes (12): MinigameHistoryPage(), MinigamesPage(), listMinigameHistory(), listMinigames(), ListMinigameHistoryRequest, listMinigameHistorySearchParams, listMinigameHistorySearchParamsCache, ListMinigamesRequest (+4 more)
 
-### Community 91 - "Builder Broadcasts"
-Cohesion: 0.04
-Nodes (70): BroadcastsPage(), BroadcastsCalendar(), Formatter, isCalendarRange(), RANGE_PICKER_CLASS_NAMES, StatusDot(), TIME_FORMAT_OPTIONS, TITLE_FORMATTERS (+62 more)
+### Community 90 - "variables/src/utils.ts"
+Cohesion: 0.06
+Nodes (52): buildAppointmentUrl(), getAppointmentContactName(), resolveGenderLabel(), signAppointmentScheduleToken(), DATE_FORMAT, DATE_TIME_FORMAT, formatWithFallback(), getAssignedTeamName() (+44 more)
+
+### Community 91 - "broadcasts-calendar.tsx"
+Cohesion: 0.10
+Nodes (38): BroadcastsPage(), BroadcastsCalendar(), Formatter, isCalendarRange(), RANGE_PICKER_CLASS_NAMES, StatusDot(), TIME_FORMAT_OPTIONS, TITLE_FORMATTERS (+30 more)
 
 ### Community 92 - "Builder Folders"
 Cohesion: 0.03
-Nodes (67): listContactInboxesPublicResponse, contactInboxResource, ContactInboxResource, listErrorLogsRequest, ListErrorLogsRequest, listErrorLogsResponse, ListErrorLogsResponse, listErrorLogsSearchParamsCache (+59 more)
+Nodes (72): foldersPublicRouter, requireContactsFolder(), workspaceTokenAuthAPI, ContactsFolderType, contactsFolderTypes, createFolderPublicRequest, CreateFolderPublicRequest, listFoldersPublicRequest (+64 more)
 
 ### Community 93 - "Builder Integration Instagram"
-Cohesion: 0.05
-Nodes (76): dynamic, InstagramSelectPage(), connectedOutcome(), duplicatedOutcome(), OutcomeIdentity, runConnectFollowUps(), toConnectActionFailure(), ConnectBrandingMenuEntry (+68 more)
+Cohesion: 0.07
+Nodes (47): connectedOutcome(), duplicatedOutcome(), OutcomeIdentity, toConnectActionFailure(), ConnectSessionRequest, ResolvedConnectSession, ConnectCandidateLookup, ConnectPersistResult (+39 more)
 
-### Community 94 - "Builder Sequences"
-Cohesion: 0.04
-Nodes (77): createSequenceAction, deleteSequenceStepAction, deleteSequenceStepRequest, DeleteSequenceStepRequest, updateSequenceAction, upsertSequenceStepAction, isSameView(), OnSave (+69 more)
+### Community 94 - "delay.ts"
+Cohesion: 0.14
+Nodes (21): CONSISTENCY_PREDICATES, DISPLAY_VALUE_BY_UNIT, IMMEDIATE_RULE, inferDelayView(), INFERENCE_RULES, InferenceRule, isDelayUnit(), isStoredDelayConsistent() (+13 more)
 
 ### Community 95 - "Analytics Services"
-Cohesion: 0.04
-Nodes (56): logger, addMonthsClampedUtc(), anchoredPeriod(), AnchoredPeriodBounds, calcEndOfDayTtl(), secondsUntilEndOfHour(), startOfMinuteUtc(), truncateHourInTimezone() (+48 more)
+Cohesion: 0.03
+Nodes (89): CacheClient, LIVE_KEY_PREFIX, MacReconcileAction, MonthlyBotMessagesResetAction, NO_OP, NO_OP_MONTHLY_RESET, persistMacUsed(), reconcileMac() (+81 more)
 
-### Community 96 - "Builder Ai Mcp Servers"
-Cohesion: 0.04
-Nodes (65): AIAgentsPage(), AIAgentsPageProps, AIFilesPage(), AIFilesPageProps, AIFunctionsPage(), AIFunctionsPageProps, AIMcpServersPage(), AIMcpServersPageProps (+57 more)
+### Community 96 - "ai-tools-store.ts"
+Cohesion: 0.17
+Nodes (13): AILayout(), ListAIFunctionsResponse, AIToolsActions, AIToolsState, AIToolsStore, AIToolsStoreApi, AIToolsStoreContext, AIToolsStoreProvider() (+5 more)
 
-### Community 97 - "Builder Integration Api"
-Cohesion: 0.04
-Nodes (57): INTEGRATION_ID_OF, deleteBroadcastAction, workspaceIdAndIdRequestParams, WorkspaceIdAndIdRequestParams, createEmailTopicAction, updateEmailTopicAction, CreateEmailTopicRequest, updateEmailTopicRequest (+49 more)
+### Community 97 - "[...integration]/callback.ts"
+Cohesion: 0.02
+Nodes (189): handleCallback(), lookupFacebookUser(), messagingAdsIntegrationBelongsToWorkspace(), stateValidationSchema, storeFacebookAdsConnection(), storeMessagingAdsConnection(), storeMetaCatalogConnection(), GET (+181 more)
 
-### Community 98 - "Api Handlers"
-Cohesion: 0.04
-Nodes (70): integrationMailchimpAPI, listInput, workspaceInput, getMailchimpAuth(), agentMarkAsRead(), conversationHandlers, sendTyping(), IncomingApiMessage (+62 more)
+### Community 98 - "mailchimp/src/schemas.ts"
+Cohesion: 0.11
+Nodes (26): connectMailchimpAction, createMailchimpAuth(), extractDataCenter(), getMailchimpClient(), getSubscriberHash(), mailchimpErrorSchema, mailchimpRequest(), MAILCHIMP_API_BASE_URL_PATTERN (+18 more)
 
 ### Community 99 - "Builder Ads Campaign"
 Cohesion: 0.04
-Nodes (77): adsCampaignAPI, adsCampaignAuthenticatedAPI, listMessagingAdsResponse, adsCampaignPublicRouter, messagingAdOperationPublicResource, toPublicOperationResource(), workspaceTokenAuthAPI, wizardDefaultValues (+69 more)
+Nodes (58): adsCampaignPublicRouter, messagingAdOperationPublicResource, toPublicOperationResource(), workspaceTokenAuthAPI, wizardDefaultValues, wizardFormSchema, ADS_CAMPAIGNS_INSIGHTS_PATH, buildCreateMessagingAdRequest() (+50 more)
 
-### Community 100 - "Business Sequence"
-Cohesion: 0.04
-Nodes (44): updateMagicLink(), updateMagicLinkAction, MagicLinkService, MetaCatalogImportService, toProductValues(), getCategoryChildKey(), getProductCategoryPathKey(), normalizeCategoryName() (+36 more)
+### Community 100 - "packages_database_src_client_and"
+Cohesion: 0.01
+Nodes (182): createDynamicImageAction, updateDynamicImageAction, sequenceStatsRepository, contactEventData, ContactEventData, ContactInfo, contactInfoSchema, FROM_FLOOR (+174 more)
 
-### Community 101 - "Builder Contacts"
-Cohesion: 0.03
-Nodes (70): refreshContactProfileAction, contactsAPIs, contactsAuthenticatedAPI, workspaceTokenAuthAPI, profileFetcherFactories, refreshContactProfile(), toClientResult(), mocks (+62 more)
+### Community 101 - "contacts/schema/query.ts"
+Cohesion: 0.02
+Nodes (147): contactsFilterFieldsPublicRouter, workspaceTokenAuthAPI, listContactFilterFieldsForAPI(), contactFilterCustomFieldPublicResource, contactFilterFieldPublicResource, ContactFilterFieldPublicResource, contactFilterTagPublicResource, listContactFilterFieldsPublicResponse (+139 more)
 
-### Community 102 - "Ai Server"
-Cohesion: 0.04
-Nodes (64): mcpConstants, logger, JsonObject, jsonObjectSchema, JsonPrimitive, jsonPrimitiveSchema, jsonRpcErrorSchema, jsonRpcIdSchema (+56 more)
-
-### Community 103 - "Builder  Tests "
+### Community 102 - "schema/ads-conversion-event.ts"
 Cohesion: 0.06
-Nodes (58): CreateChannelPage(), CreateChannelPageProps, dynamic, WhatsappAdsPage(), SettingIntegrationGoogleSheetsPage(), SettingIntegrationMakePage(), buildMessagingAdsConnectRedirect(), MESSAGING_ADS_EXTRA_SCOPES (+50 more)
+Nodes (41): MessengerConversationStarter, messengerPersistentMenuTypes, MessengerPersona, MessengerTemplateParameterFormat, messengerTemplateParameterFormatSchema, MessengerTemplateStatus, messengerTemplateStatusSchema, WhatsappRegistrationError (+33 more)
+
+### Community 103 - "channel-reconnect-actions.test.ts"
+Cohesion: 0.20
+Nodes (6): capturedActionHandlers, mockActionChain, { mockFindActiveByTenantId, mockFindByOwner }, {
+  mockFindMessengerIntegration,
+  mockFindInstagramIntegration,
+  mockFindZaloIntegration,
+  mockResolveForOwner,
+  mockRedirect,
+  mockGenerateMessengerAuthUrl,
+  mockGenerateInstagramAuthUrl,
+  mockGenerateInstagramFacebookAuthUrl,
+  mockGenerateZaloAuthUrl,
+}, ReconnectActionArgs, ReconnectActionHandler
 
 ### Community 104 - "Business Enterprise"
-Cohesion: 0.05
-Nodes (58): AdminEnterpriseLayout(), billingService, ProvisionDefaultPlanInput, LICENSE_ISSUER, LICENSE_PUBLIC_KEYS, LicensePublicKeys, LICENSE_FEATURES, LicenseFeature (+50 more)
+Cohesion: 0.06
+Nodes (38): LICENSE_ISSUER, LICENSE_PUBLIC_KEYS, LicensePublicKeys, LICENSE_FEATURES, LicenseFeature, licenseFeatureSchema, LicenseLimitKey, LicenseLimits (+30 more)
 
 ### Community 105 - "Builder Ads Campaign"
 Cohesion: 0.04
-Nodes (51): MessagingAdsToolChannelPage(), MessagingAdsToolRedirectPage(), MessagingAdsToolEmptyState(), MessagingAdsToolTabs(), ConnectionState, MessagingAdsToolView(), Props, selectMessagingAdsToolIntegration() (+43 more)
+Nodes (56): AdsAnalyticsRedirect(), ConnectAccountsRedirect(), ConversionEventsRedirect(), AdsAnalyticsRedirectPage(), resolveRedirectChannel(), MessagingAdsToolChannelPage(), MessagingAdsToolRedirectPage(), MessagingAdsToolEmptyState() (+48 more)
 
-### Community 106 - "Worker Integration"
-Cohesion: 0.04
-Nodes (71): handleAdsAutomaticEvent(), EvaluateConversionTriggerData, handleEvaluateConversionTrigger(), EvaluateTemplateSentData, handleEvaluateTemplateSent(), AdsConversionHandlers, adsConversionHandlers, capiEventNameByEventType (+63 more)
+### Community 106 - "ChannelError"
+Cohesion: 0.06
+Nodes (30): auth, {
+  claimVerificationCodeSlotMock,
+  findByIdForWorkspaceMock,
+  loggerErrorMock,
+  recordRegistrationOutcomeMock,
+  registerPhoneNumberMock,
+  releaseVerificationCodeSlotMock,
+  requestVerificationCodeMock,
+  revalidatePathMock,
+  verifyCodeMock,
+}, integration, metaRefusedError(), requestCodeAction, RequestCodeActionHandler, chain, VerifyCodeActionHandler (+22 more)
 
-### Community 107 - "Builder App"
-Cohesion: 0.05
-Nodes (49): AdsAnalyticsRedirect(), ConnectAccountsRedirect(), ConversionEventsRedirect(), ConversionEventsPage(), AdsAnalyticsRedirectPage(), resolveRedirectChannel(), getFolderTypeFromFeature(), FoldersDetault() (+41 more)
+### Community 107 - "ref_nuqs"
+Cohesion: 0.07
+Nodes (44): getFolderTypeFromFeature(), FoldersDetault(), folderSearchParams, loadSearchParams, FolderPage(), AutomatedResponesPage(), FolderPage(), FolderPage() (+36 more)
 
-### Community 108 - "Builder Channel Connect"
-Cohesion: 0.05
-Nodes (71): AccountStatusList(), ConnectRowStatus(), ConnectRowStatusProps, NOTE_TONE_CLASS, ConnectingStepBody(), ConnectingStepBodyProps, ConnectingStepFooter(), ConnectingStepFooterProps (+63 more)
+### Community 108 - "use-connect-batch.ts"
+Cohesion: 0.11
+Nodes (33): BatchProgress, BatchRunnerInput, CONNECT_REQUEST_TIMEOUT_MS, ConnectAfterConnect, ConnectedCoexistOutcome, connectWithTimeout(), deriveBatchProgress(), isRowSettled() (+25 more)
 
-### Community 109 - "Builder App"
-Cohesion: 0.05
-Nodes (58): AdminEnterpriseNonCloudLayout(), AdminLayout(), AdminWorkspacesPage(), ManageEnterpriseLayout(), ManageHelpItemsPage(), ManageLayoutPage(), resolvePricingState(), MainPage() (+50 more)
+### Community 109 - "workspace-deletion-tab-sync.tsx"
+Cohesion: 0.27
+Nodes (10): SettingPage(), SettingPageProps, RefreshOnNavigation(), WorkspaceDeletionTabSync(), clearWorkspaceDeletionSync(), parseWorkspaceDeletionPayload(), readWorkspaceDeletionSync(), WorkspaceDeletionSyncPayload (+2 more)
 
-### Community 110 - "Builder Conversations"
-Cohesion: 0.04
-Nodes (63): appendUniqueConversations(), ChatActions, ChatState, ChatStore, ConversationFilters, createChatStore(), hasConversationIdInUrl(), LoadMoreConversationsOptions (+55 more)
+### Community 110 - "list-conversations.query.ts"
+Cohesion: 0.02
+Nodes (148): corsHeaders(), emptyMessagesResponse(), forbiddenResponse(), GET(), getBearerToken(), OPTIONS(), POST(), rateLimitResponse() (+140 more)
 
 ### Community 111 - "Builder Contact Filter"
 Cohesion: 0.04
-Nodes (73): buildConditionDraft(), buildDraftFromCondition(), getConditionOptionsForConfig(), getDefaultConditionValue(), resolveDraftFieldName(), COUPON_TOPIC_OPERATOR_ORDER, getCouponTopicConditionOptions(), getCouponTopicValueInputConfig() (+65 more)
+Nodes (102): BooleanValueField(), buildConditionDraft(), buildDraftFromCondition(), ContactFilterConditionDialog(), ContactFilterConditionDialogProps, ContactFilterConditionEditDialogProps, ContactFilterValueFields(), ContactFilterValueFieldsProps (+94 more)
 
 ### Community 112 - "Builder Contact Scan"
-Cohesion: 0.04
-Nodes (56): ContactScanHistoriesPage(), contactScanAPIs, contactScanAuthenticatedAPI, ContactScanStatusPanelProps, CONTACT_SCAN_ETA_MS, DATE_TIME_FORMAT_OPTIONS, listContactScanHistoryRows(), getContactScanStatus() (+48 more)
-
-### Community 113 - "Builder App"
 Cohesion: 0.05
-Nodes (48): BroadcastsLayout(), CouponsLayout(), CouponsLayoutProps, ProductsPage(), ProductCategoriesLayout(), ProductsLayout(), AuditLogsLayout(), ErrorLogsPage() (+40 more)
+Nodes (51): contactScanPublicRouter, workspaceTokenAuthAPI, ContactScanStatusPanelProps, CONTACT_SCAN_ETA_MS, DATE_TIME_FORMAT_OPTIONS, listContactScanHistoryRows(), getContactScanStatus(), ContactScanStatusCopy (+43 more)
+
+### Community 113 - "getIdFromParams"
+Cohesion: 0.03
+Nodes (122): AIFunctionsPage(), AIFunctionsPageProps, ExternalCalendarsPage(), EditAppointmentCalendarPage(), AutomatedResponsesLayout(), BroadcastsLayout(), CouponsPage(), CouponsLayout() (+114 more)
 
 ### Community 114 - "Worker Trigger"
-Cohesion: 0.05
-Nodes (63): allDateTimeConditionsMatch(), buildContactCustomFieldMap(), DateTimeSweepContactCustomField, DateTimeSweepEntity, extractDateTimeCustomFieldIds(), filterContactsWithAnyCustomField(), findMatchingDateTimeCondition(), forEachSweepPage() (+55 more)
+Cohesion: 0.08
+Nodes (50): allDateTimeConditionsMatch(), buildContactCustomFieldMap(), DateTimeSweepContactCustomField, DateTimeSweepEntity, extractDateTimeCustomFieldIds(), filterContactsWithAnyCustomField(), findMatchingDateTimeCondition(), forEachSweepPage() (+42 more)
 
 ### Community 115 - "Mail Emails"
-Cohesion: 0.07
-Nodes (62): AdminEmailTemplateEditPage(), PageProps, TEMPLATE_CONFIG, TemplateConfig, PageProps, TEMPLATE_CONFIG, TemplateConfig, EmailTemplateType (+54 more)
+Cohesion: 0.11
+Nodes (40): PageProps, TEMPLATE_CONFIG, TemplateConfig, PageProps, TEMPLATE_CONFIG, TemplateConfig, EmailTemplateType, emailTemplateTypes (+32 more)
 
 ### Community 116 - "Builder Contact Filter"
 Cohesion: 0.06
-Nodes (64): ContactFilterConditionEditDialog(), getFirstEnabledOperator(), getResetDraftForField(), ContactFilterConditionForm(), ContactFilterConditionFormProps, ContactFilterConditionRow(), ContactFilterConditionRowProps, ConditionOption (+56 more)
+Nodes (47): BroadcastDetailDialog(), BroadcastDetailDialogProps, DetailField(), resolveBroadcastFlowNames(), resolveBroadcastPageNames(), TemplateDetailBlock(), TemplateSection(), BroadcastStatusBadge() (+39 more)
 
 ### Community 117 - "Utils Datetime"
-Cohesion: 0.06
-Nodes (68): isValidDateTimeConditionValue(), parseSaveableCondition(), mocks, Step, buildBotFieldComparison(), buildCustomFieldComparison(), buildCustomFieldPositivePredicate(), buildLegacyTemporalCustomFieldPredicate() (+60 more)
+Cohesion: 0.08
+Nodes (59): BooleanLabels, formatCustomFieldDisplayValue(), buildBotFieldComparison(), buildCustomFieldComparison(), buildCustomFieldPositivePredicate(), buildLegacyTemporalCustomFieldPredicate(), buildBooleanFieldPredicate(), buildDateFieldPredicate() (+51 more)
 
 ### Community 118 - "Worker Default"
-Cohesion: 0.05
-Nodes (56): duplicateFlowAction, peekImportHeadersAction, request, BatchResult, Counters, failImport(), ImportPrepareResult, ImportRow (+48 more)
+Cohesion: 0.07
+Nodes (35): Counters, failImport(), ImportPrepareResult, ImportRow, ImportTypeHandler, loadImportObject(), runImportPipeline(), readImportedJson() (+27 more)
 
 ### Community 119 - "Database Partials"
 Cohesion: 0.03
-Nodes (70): updateStripeSettingsAction, { removeSpy, upsertSpy }, chain, CredentialEncrypted, credentialPublicSchemas, credentialTypes, GiphyCredential, GiphyCredentialPublic (+62 more)
+Nodes (100): createHelpItemAction, deleteHelpItemAction, updateHelpItemAction, updateHelpItemSchema, helpItemIdSchema, helpItemSchema, HelpItemScope, helpItemScopeSchema (+92 more)
 
 ### Community 120 - "Flow Config Import Export"
-Cohesion: 0.06
-Nodes (68): BOT_FIELD_REFERENCE_PREFIX, CROSS_FLOW_NODE_FIELD, DISCRIMINATED_REFERENCE_FIELDS, DiscriminatedReferenceField, FLOW_REFERENCE_FIELD, isPlainObject(), MAX_WALK_DEPTH, PREFIXED_REFERENCE_ENTITY_KIND (+60 more)
-
-### Community 121 - "Builder Lib"
 Cohesion: 0.05
-Nodes (56): GET(), handleCallback(), lookupFacebookUser(), messagingAdsIntegrationBelongsToWorkspace(), stateValidationSchema, GET(), connectAuditContextMiddleware, exchangeAndVerifyGoogleCalendar() (+48 more)
+Nodes (71): BOT_FIELD_REFERENCE_PREFIX, FieldReferenceKind, CROSS_FLOW_NODE_FIELD, DISCRIMINATED_REFERENCE_FIELDS, DiscriminatedReferenceField, FLOW_REFERENCE_FIELD, isPlainObject(), MAX_WALK_DEPTH (+63 more)
+
+### Community 121 - "instagram-facebook/select/page.tsx"
+Cohesion: 0.05
+Nodes (45): DISABLED_REASON_KEY_BY_RANK, dynamic, InstagramFacebookSelectPage(), toPickerItem(), dynamic, InstagramSelectPage(), DISABLED_REASON_KEY_BY_RANK, dynamic (+37 more)
 
 ### Community 122 - "Active Campaign Schemas"
 Cohesion: 0.05
-Nodes (62): integrationActiveCampaignAPI, workspaceInput, connectActiveCampaignSchema, activeCampaignRequest(), getActiveCampaignClient(), getErrorMessage(), ACTIVE_CAMPAIGN_HTTP_TIMEOUT_MS, activeCampaignAccountsPath() (+54 more)
+Nodes (60): connectActiveCampaignSchema, activeCampaignRequest(), getActiveCampaignClient(), getErrorMessage(), ACTIVE_CAMPAIGN_HTTP_TIMEOUT_MS, activeCampaignAccountsPath(), activeCampaignAutomationsPath(), activeCampaignContactAutomationsForContactPath() (+52 more)
 
 ### Community 123 - "Vitest Config Node"
-Cohesion: 0.03
-Nodes (15): config, config, config, config, config, config, config, config (+7 more)
+Cohesion: 0.04
+Nodes (11): config, config, config, config, config, config, config, config (+3 more)
 
 ### Community 124 - "Builder Spreadsheets"
-Cohesion: 0.05
-Nodes (58): SpreadsheetsPage(), createSpreadsheetAction, messages, messages, updateSpreadsheetAction, spreadsheetsAPI, spreadsheetsAuthenticatedAPI, manageMessages (+50 more)
+Cohesion: 0.04
+Nodes (67): listAIAgentsRequest, ListAIAgentsRequest, CreateAIFunctionRequest, listAIFunctionsRequest, ListAIFunctionsRequest, listAIFunctionsResponse, UpdateAIFunctionRequest, aiFunctionResource (+59 more)
 
 ### Community 125 - "Builder Flows"
 Cohesion: 0.06
-Nodes (59): BroadcastInboxMultiSelect(), BroadcastInboxMultiSelectProps, inboxFieldLabelKeys, channelLabel(), CreateContactForm(), isChannelType(), userIdPlaceholderKey(), DynamicImageLayerPanel() (+51 more)
+Nodes (60): MediaLibraryOrInsertLink(), DynamicImageLayerPanel(), DynamicImageLayerPanelProps, getLayerIcon(), getLayerLabel(), getLayerTypeLabelKey(), moveArrayItem(), ActiveButton() (+52 more)
 
 ### Community 126 - "Builder Components"
-Cohesion: 0.06
-Nodes (52): @tiptap/pm@^3.22.5, Emoji, EmojiListRef, EmojiSelection, EmojiList(), EmojiListProps, suggestion, PromptVariableListRef (+44 more)
+Cohesion: 0.07
+Nodes (51): emoji-picker-react@^4.19.1, @floating-ui/dom@^1.7.6, @tiptap/extension-emoji@^3.22.5, @tiptap/extension-mention@^3.22.5, @tiptap/extension-placeholder@^3.22.5, @tiptap/react@^3.22.5, @tiptap/starter-kit@^3.22.5, suggestion (+43 more)
 
-### Community 127 - "Builder Triggers"
-Cohesion: 0.04
-Nodes (54): createAIFunctionRequest, CreateAIFunctionRequest, listAIFunctionsRequest, ListAIFunctionsRequest, listAIFunctionsResponse, updateAIFunctionRequest, UpdateAIFunctionRequest, aiFunctionResource (+46 more)
+### Community 127 - "actions/schema/index.ts"
+Cohesion: 0.09
+Nodes (24): addTags, AddTags, defaultFn(), clearCustomField, ClearCustomField, defaultFn(), allActions, defaultFn() (+16 more)
 
-### Community 128 - "Business Contact"
-Cohesion: 0.04
-Nodes (64): applyRefreshResult(), ApplyRefreshResultDeps, RefreshTarget, selectOnDemandInbox(), selectRefreshTarget(), SetContactData, useAutoRefreshContactProfile(), UseAutoRefreshContactProfileProps (+56 more)
+### Community 128 - "use-auto-refresh-contact-profile.test.tsx"
+Cohesion: 0.17
+Nodes (13): SetContactData, conversation(), HookHost(), namelessContact(), refreshContactProfileActionMock, render(), renderStrict(), renderWithOnUpdated() (+5 more)
 
 ### Community 129 - "Ui Package"
 Cohesion: 0.04
 Nodes (72): dependencies, @base-ui/react@^1.6.0, @chatbotx.io/logger@workspace:*, class-variance-authority@^0.7.1, clsx@^2.1.1, cmdk-base@^1.0.0, color@^5.0.3, date-fns@^4.1.0 (+64 more)
 
-### Community 130 - "Builder Appointment Calendars"
-Cohesion: 0.05
-Nodes (47): AppointmentCalendarsPage(), QuestionnaireApplicantsPage(), QuestionnairesPage(), UserPersistentMenusPage(), AppointmentCalendarActions, AppointmentCalendarState, AppointmentCalendarStore, AppointmentCalendarStoreApi (+39 more)
+### Community 130 - "assertCurrentUserCanAccessChatbot"
+Cohesion: 0.06
+Nodes (39): AppointmentCalendarsPage(), DynamicImagesPage(), MagicLinksPage(), UserPersistentMenusPage(), useAppointmentCalendarSelectOptions(), AppointmentCalendarActions, AppointmentCalendarState, AppointmentCalendarStore (+31 more)
 
 ### Community 131 - "Builder  Tests "
 Cohesion: 0.05
-Nodes (43): ConnectManyDialog(), ConnectManyDialogProps, CONNECT_DIALOG_WIDTH_CLASS, CONNECT_PICKER_CARD_CLASS, ConnectDialogExtraStep, ConnectPickerItem, capturedOptions, render() (+35 more)
+Nodes (43): ConnectManyDialog(), ConnectManyDialogProps, ConnectDialogExtraStep, ConnectPickerItem, capturedOptions, render(), translations, {
+  mockResolveGuardedWorkspaceId,
+  mockNotFound,
+  mockGetAdsSwitcherData,
+  mockGetAdsAnalyticsData,
+  mockGetCapiDeliveryData,
+  mockGetAdsAnalyticsTimeseries,
+  mockAdsAnalyticsView,
+} (+35 more)
 
-### Community 132 - "Analytics Services"
-Cohesion: 0.05
-Nodes (37): toDate(), SequenceStatsRepository, sequenceStatsRepository, getSequenceStepStatsRequest, GetSequenceStepStatsRequest, GetSequenceStepStatsResponse, listSequenceStepContactsRequest, ListSequenceStepContactsRequest (+29 more)
-
-### Community 133 - "Ui Components"
+### Community 132 - "sequence-stats.ts"
 Cohesion: 0.09
-Nodes (55): AppSidebar(), SidebarNavItem, BrandIcon(), BrandIconProps, NavHelp(), NavItem, NavItemContent(), NavMain() (+47 more)
+Nodes (18): SequenceStatsRepository, GetSequenceStepStatsRequest, GetSequenceStepStatsResponse, listSequenceStepContactsRequest, ListSequenceStepContactsRequest, listSequenceStepContactsResponse, ListSequenceStepContactsResponse, SequenceBulkUpdateItem (+10 more)
 
-### Community 134 - "Messenger  Tests "
+### Community 133 - "app-sidebar.tsx"
+Cohesion: 0.17
+Nodes (21): AppSidebar(), SidebarNavItem, BrandIcon(), BrandIconProps, NavUser(), PortalManageSidebar(), Props, AdminSidebar() (+13 more)
+
+### Community 134 - "edit-image.ts"
 Cohesion: 0.08
-Nodes (23): DEFAULT_API_VERSION, GRAPH_ERROR_CODE_INVALID_TOKEN, MAX_GRAPH_PAGES, API_URL, DEFAULT_API_VERSION, auth, auth, auth (+15 more)
+Nodes (35): assertContentLengthWithinLimit(), assertSafeDownloadUrl(), DownloadedBuffer, downloadWithByteLimit(), DownloadWithByteLimitOptions, parseContentLength(), ALLOWED_IMAGE_EXTENSIONS, editImageOutput() (+27 more)
 
-### Community 135 - "Worker Ai Agent"
-Cohesion: 0.07
-Nodes (62): embeddingRepo, enqueueEmbeddingJobs(), extractReadableText(), fetchHtmlText(), fetchSafe(), processConversationSource(), processDocumentSource(), processUrlSource() (+54 more)
+### Community 135 - "text-extractor.ts"
+Cohesion: 0.03
+Nodes (117): processConversationSourceEmbedding(), embeddingRepo, enqueueEmbeddingJobs(), extractReadableText(), fetchHtmlText(), fetchSafe(), processConversationSource(), processDocumentSource() (+109 more)
 
 ### Community 136 - "Javascript Executor Server"
-Cohesion: 0.06
-Nodes (40): env, logger, main(), ExecutorLogger, ExecutorRuntimeProcess, shutdownSignals, startJavascriptExecutor(), StartJavascriptExecutorOptions (+32 more)
+Cohesion: 0.08
+Nodes (24): env, logger, main(), ExecutorLogger, ExecutorRuntimeProcess, shutdownSignals, startJavascriptExecutor(), StartJavascriptExecutorOptions (+16 more)
 
-### Community 137 - "Meta Conversions Apis"
-Cohesion: 0.05
-Nodes (53): DATASET_NAME_SUFFIX, datasetEndpointByResourceType, datasetIdResponseSchema, EnsureDatasetInput, GetDatasetInput, buildChannelUserData(), buildContentsData(), buildConversionEventPayload() (+45 more)
+### Community 137 - "meta-conversions/src/apis/events.ts"
+Cohesion: 0.09
+Nodes (28): buildChannelUserData(), buildContentsData(), buildConversionEventPayload(), buildCustomData(), buildDataProcessingOptions(), BusinessMessagingIdentity, businessMessagingIdentityPayload(), byMessagingChannel() (+20 more)
 
 ### Community 138 - "Business Package"
 Cohesion: 0.04
-Nodes (67): dependencies, @chatbotx.io/analytics@workspace:*, @chatbotx.io/database@workspace:*, @chatbotx.io/encryption@workspace:*, @chatbotx.io/event-bus@workspace:*, @chatbotx.io/events@workspace:*, @chatbotx.io/filesystem@workspace:*, @chatbotx.io/flow-config@workspace:* (+59 more)
+Nodes (66): dependencies, @chatbotx.io/analytics@workspace:*, @chatbotx.io/database@workspace:*, @chatbotx.io/encryption@workspace:*, @chatbotx.io/event-bus@workspace:*, @chatbotx.io/events@workspace:*, @chatbotx.io/filesystem@workspace:*, @chatbotx.io/flow-config@workspace:* (+58 more)
 
-### Community 139 - "Ui Components"
-Cohesion: 0.11
-Nodes (53): UrlVariablePicker(), items, LangSelector(), onChangeLocale(), ReminderFlowCombobox(), ContactCustomFieldManage(), ContactCustomFieldManageProps, addNewNode() (+45 more)
+### Community 139 - "messaging-ad.ts"
+Cohesion: 0.07
+Nodes (33): SpecialAdCategory, enforceSpecialAdCategoryTargeting(), isRestrictedSpecialAdCategory(), CreativeMedia, MessagingAdGender, MessagingAdTargeting, mapCreativeMedia(), mapTargeting() (+25 more)
 
 ### Community 140 - "Builder I18N"
 Cohesion: 0.05
-Nodes (35): buildContactsImportTemplateCsv(), buildCsvRow(), CONTACTS_IMPORT_TEMPLATE_COLUMNS, CONTACTS_IMPORT_TEMPLATE_FILENAME, ContactsImportTemplateColumn, escapeCsvValue(), FieldLabelMessages, resolveColumnLabel() (+27 more)
+Nodes (28): dynamic, escapeHtml(), GET(), HTML_ESCAPES, RELAY_RESPONSE_HEADERS, relayHtml(), safeJson(), decodeOAuthState() (+20 more)
 
 ### Community 141 - "Analytics Schemas"
-Cohesion: 0.05
-Nodes (41): analyticsCommentAutomationRoutes, CommentAutomationStatsRepository, commentAutomationStatsRepository, ErrorEventRow, PagedInput, RangeInput, TextTotalRow, COMMENT_AUTOMATION_RETENTION_DAYS (+33 more)
+Cohesion: 0.04
+Nodes (50): AnalysisActions, AnalyticsApi, AnalyticsApiContext, AnalyticsApiProvider(), AnalyticsApiProviderProps, analyticsCommentAutomationRoutes, analyticsRoutes, baseSearchParams (+42 more)
 
 ### Community 142 - "Events Base Emitter"
-Cohesion: 0.06
-Nodes (21): ContactInfoType, TriggerEventType, BaseCache, BaseEventEmitter, CONTACT_INBOX_METADATA_KEY, extractContactInboxId(), withContactInboxMetadata(), hasActiveTriggers() (+13 more)
+Cohesion: 0.08
+Nodes (19): ContactInfoType, TriggerEventType, BaseEventEmitter, CONTACT_INBOX_METADATA_KEY, extractContactInboxId(), withContactInboxMetadata(), EMITTED_EVENT_TYPE_SET, hasActiveTriggers() (+11 more)
 
 ### Community 143 - "Builder App"
-Cohesion: 0.07
-Nodes (42): SettingChannelApiPage(), ChannelsAccordionShell(), SettingChannelInstagramPage(), SettingsChannelsLayout(), SettingsChannelsLayoutProps, SettingChannelMessengerPage(), SettingsChannelsIndexPage(), SettingsChannelsPageProps (+34 more)
+Cohesion: 0.09
+Nodes (36): SettingChannelApiPage(), ChannelsAccordionShell(), SettingChannelInstagramPage(), SettingsChannelsLayout(), SettingsChannelsLayoutProps, SettingChannelMessengerPage(), SettingsChannelsIndexPage(), SettingsChannelsPageProps (+28 more)
 
-### Community 144 - "Builder Automated Response"
-Cohesion: 0.05
-Nodes (44): createAIFunctionAction, deleteAIFunctionAction, updateAIFunctionAction, createAIMcpServerAction, updateAIMcpServerAction, createAutomatedResponseAction, enableAutomatedResponse(), enableAutomatedResponseAction (+36 more)
+### Community 144 - "automated-response-type-scope.test.ts"
+Cohesion: 0.29
+Nodes (6): deleteAutomatedResponseAction, mockDeleteMany, mockFindOrFail, mockReturnValidationErrors, mockSetStatus, mockUpdate
 
 ### Community 145 - "Get Response Schemas"
 Cohesion: 0.06
-Nodes (48): getGetResponseContext(), integrationGetResponseAPI, paginatedCampaignsInput, paginatedTagsInput, workspaceInput, getGetResponseAuth(), dataLength(), getGetResponseClient() (+40 more)
+Nodes (43): connectGetResponseSchema, dataLength(), getGetResponseClient(), getResponseRequest(), GetResponseRequestResult, parseIntegerHeader(), parseRetryAfter(), sanitizeProviderMessage() (+35 more)
 
 ### Community 146 - "Builder App"
 Cohesion: 0.05
-Nodes (47): @orpc/openapi@^1.14.0, @orpc/zod@^1.14.0, buildCacheKey(), buildSpecDocument(), CachedSpec, computeEtag(), GET, handleRequest() (+39 more)
+Nodes (49): @orpc/json-schema@^1.14.0, @orpc/openapi@^1.14.0, @orpc/zod@^1.14.0, buildCacheKey(), buildSpecDocument(), CachedSpec, computeEtag(), GET (+41 more)
 
-### Community 147 - "Builder  Tests "
-Cohesion: 0.04
-Nodes (47): moveBroadcastToDraftAction, resumeBroadcastAction, stopBroadcastAction, useBroadcastTransitionActionCallbacks(), CONFIG, MoveBroadcastToDraftDialog(), CONFIG, ResumeBroadcastDialog() (+39 more)
+### Community 147 - "move-broadcast-to-draft-dialog.test.tsx"
+Cohesion: 0.22
+Nodes (9): MoveBroadcastToDraftDialog(), ActionOptions, actionState, bind, BROADCAST, execute, refresh, renderDialog() (+1 more)
 
 ### Community 148 - "Database Drizzle"
 Cohesion: 0.05
@@ -1782,55 +1797,55 @@ Nodes (46): "Account", "AuditLog", "SavedReply", "User", User_email_key, "Worksp
 
 ### Community 149 - "Klaviyo Schemas"
 Cohesion: 0.06
-Nodes (41): createPageInput(), integrationKlaviyoAPI, listPageInput, getKlaviyoClient(), getProviderMessage(), klaviyoRequest(), parseRetryAfter(), KLAVIYO_API_BASE_URL (+33 more)
+Nodes (38): getKlaviyoClient(), getProviderMessage(), klaviyoRequest(), parseRetryAfter(), KLAVIYO_API_BASE_URL, KLAVIYO_API_REVISION, KLAVIYO_HTTP_TIMEOUT_MS, KLAVIYO_LIST_PAGE_SIZE (+30 more)
 
 ### Community 150 - "Automated Response Enqueue Flow Action"
 Cohesion: 0.07
-Nodes (42): smartResponseDelaySecondsSchema, checkOutboundAutomatedResponse(), trackingResponseTypes, FlowActionKeyEntity, getFlowActionKey(), getFlowActionKeyPart(), getKey(), dispatchAutomatedResponseReply() (+34 more)
+Nodes (41): smartResponseDelaySecondsSchema, checkOutboundAutomatedResponse(), FlowActionKeyEntity, getFlowActionKey(), getFlowActionKeyPart(), getKey(), dispatchAutomatedResponseReply(), addFlowActionJob() (+33 more)
 
 ### Community 151 - "Whatsapp Handlers"
 Cohesion: 0.05
 Nodes (48): applyWhatsappFlowResponse, contactInbox, conversation, detectConversationAndContactInbox, detectFlowVersion, findBroadcastByIdForResponse, loggerWarn, buildButtonComponents() (+40 more)
 
 ### Community 152 - "Database Sharding"
-Cohesion: 0.06
-Nodes (35): pool, __dirname, loadMigrations(), main(), migrationsDir, env, keys(), logger (+27 more)
+Cohesion: 0.07
+Nodes (35): pool, env, keys(), logger, messageSharding, ActiveShardsCache, MessageShardConnectionManagerOptions, ShardCountCache (+27 more)
 
 ### Community 153 - "Builder  Tests "
-Cohesion: 0.06
-Nodes (41): CoexistOptionsPanel(), renderConnectFlowOverlay(), useConnectFlow(), connectViaApi(), ConnectViaApiParams, isSessionExpiredError(), transportFailureOutcome(), UNAUTHENTICATED_CODES (+33 more)
+Cohesion: 0.05
+Nodes (55): ConnectPickerScreen(), ConnectPickerScreenChannel, ConnectPickerScreenProps, renderConnectFlowOverlay(), RenderConnectFlowOverlayOptions, ConnectSessionErrorAlert(), useConnectFlow(), connectViaApi() (+47 more)
 
 ### Community 154 - "Builder Coupons"
-Cohesion: 0.06
-Nodes (49): couponsAPI, couponsAuthenticatedAPI, tags, getCouponExportFile(), createCouponTopicRequest, CreateCouponTopicRequest, exportCouponRequest, ExportCouponRequest (+41 more)
+Cohesion: 0.05
+Nodes (66): couponsAPI, couponsAuthenticatedAPI, tags, couponsPublicRouter, tags, workspaceTokenAuthAPI, getCouponExportFile(), createCouponTopicRequest (+58 more)
 
 ### Community 155 - "Sendgrid Schemas"
 Cohesion: 0.07
-Nodes (41): connectSendGridAction, connectSendGridSchema, getSendGridClient(), parseIntegerHeader(), parseRetryAfter(), sendGridRequest(), SENDGRID_API_BASE_URL, SENDGRID_CONTACTS_IMPORTS_PATH (+33 more)
+Nodes (39): getSendGridClient(), parseIntegerHeader(), parseRetryAfter(), sendGridRequest(), SENDGRID_API_BASE_URL, SENDGRID_CONTACTS_IMPORTS_PATH, SENDGRID_CONTACTS_PATH, SENDGRID_FIELD_DEFINITIONS_PATH (+31 more)
 
 ### Community 156 - "Analytics Repositories"
-Cohesion: 0.06
-Nodes (29): InsertMessageEventRow, MessageStatsRepository, messageStatsRepository, HumanAgentStats, MessagesByAdminStats, MessagesBySenderStats, UniqueContactsByAdminStats, CreateMessageEvent (+21 more)
+Cohesion: 0.10
+Nodes (17): InsertMessageEventRow, MessageStatsRepository, messageStatsRepository, HumanAgentStats, MessagesByAdminStats, MessagesBySenderStats, UniqueContactsByAdminStats, CreateMessageEvent (+9 more)
 
 ### Community 157 - "Utils Temporal Input"
 Cohesion: 0.07
-Nodes (44): normalizeTemporalCustomFieldValue(), TemporalCustomFieldType, CANONICAL_INPUT_FORMATS, DATE_ONLY_PATTERNS, DATE_SHAPES, DateShape, NAIVE_OUTPUT_FORMATS, parseWithFormats() (+36 more)
+Nodes (46): normalizeTemporalImportValue(), normalizeTemporalCustomFieldValue(), TemporalCustomFieldType, CANONICAL_INPUT_FORMATS, DATE_ONLY_PATTERNS, DATE_SHAPES, DateShape, NAIVE_OUTPUT_FORMATS (+38 more)
 
 ### Community 158 - "Ui Components"
-Cohesion: 0.07
-Nodes (36): ChatLayout(), ChatLayoutProps, ConversationListPane(), PaneState, InboxCoexistSyncBanner(), useConversationIdParam(), NodeDetailSheet(), NodeDetailSheetContent (+28 more)
+Cohesion: 0.13
+Nodes (23): ChatLayout(), ChatLayoutProps, ContactDetailPane(), ConversationListPane(), PaneState, InboxCoexistSyncBanner(), useConversationIdParam(), NodeDetailSheet() (+15 more)
 
-### Community 159 - "Builder Facebook Lead Ad Automation"
-Cohesion: 0.05
-Nodes (43): createMessages, facebookLeadAdsPublicRouter, workspaceTokenAuthAPI, createFacebookLeadAdPublicRequest, deleteFacebookLeadAdPublicRequest, facebookLeadAdFormQuestion, facebookLeadAdPublicDetailResource, facebookLeadAdPublicItem (+35 more)
+### Community 159 - "facebook-lead-ad-automation/api/public.ts"
+Cohesion: 0.10
+Nodes (28): createFacebookLeadAdAutomationAction, updateFacebookLeadAdAutomationAction, createMessages, facebookLeadAdsPublicRouter, workspaceTokenAuthAPI, createLeadAdAutomation(), createFacebookLeadAdAutomationRequest, CreateFacebookLeadAdAutomationRequest (+20 more)
 
 ### Community 160 - "Business Net"
 Cohesion: 0.06
-Nodes (31): UNAUTHORIZED_STATUSES, ExternalRequestBody, ExternalRequestHeader, ExternalRequestInput, ExternalRequestMapping, ExternalRequestResult, ExternalRequestService, ExternalWebhookService (+23 more)
+Nodes (33): buildDotPropPath(), JsonPathSegment, ParseJsonResult, parseJsonSafely(), formatPrimitive(), isExpandable(), JsonTreeNode(), JsonTreeNodeProps (+25 more)
 
 ### Community 161 - "Builder Integration Whatsapp"
 Cohesion: 0.08
-Nodes (36): HeaderMediaFormat, parseBody(), parseComponents(), parseFooter(), parseHeader(), parseHeaderMedia(), WhatsappMessageTemplateLanguageSelect(), createMessageTemplateRequest (+28 more)
+Nodes (37): HeaderMediaFormat, parseBody(), parseComponents(), parseFooter(), parseHeader(), parseHeaderMedia(), WhatsappMessageTemplateTypeSelect(), WhatsappMessageTemplateTypeSelectProps (+29 more)
 
 ### Community 162 - "Whatsapp Package"
 Cohesion: 0.05
@@ -1841,40 +1856,52 @@ Cohesion: 0.06
 Nodes (42): "Integration", Integration_workspaceId_idx, Integration_workspaceId_integrationType_key, "IntegrationGoogleSheet", IntegrationGoogleSheet_integrationId_key, "IntegrationClaude", IntegrationClaude_integrationId_key, IntegrationClaude_workspaceId_key (+34 more)
 
 ### Community 164 - "Builder Custom Fields"
-Cohesion: 0.07
-Nodes (37): CustomFieldsPage(), ACCOUNT_FIELDS_HARD_CAP, listBotFieldsRSC(), listBotFieldsRequest, ListBotFieldsRequest, listBotFieldsResponse, ListBotFieldsResponse, listBotFieldsSearchParams (+29 more)
+Cohesion: 0.06
+Nodes (45): CustomFieldsPage(), ACCOUNT_FIELDS_HARD_CAP, listBotFieldsRSC(), listBotFieldsRequest, ListBotFieldsRequest, listBotFieldsResponse, ListBotFieldsResponse, listBotFieldsSearchParams (+37 more)
 
 ### Community 165 - "Analytics Schemas"
-Cohesion: 0.06
-Nodes (40): AnalysisActions, AnalysisDashboardType, AnalysisState, AnalysisStore, analyticsConversationRoutes, conversationStatsRepository, InsertConversationEventRow, ConversationArchivedStats (+32 more)
+Cohesion: 0.09
+Nodes (25): analyticsConversationRoutes, conversationArchivedStatsSchema, conversationAssignedByAdminStatsSchema, conversationAssignedStatsSchema, ConversationEvent, conversationEventSchema, conversationEventTypeSchema, conversationFollowUpStatsSchema (+17 more)
 
-### Community 166 - "Business Automation Throttle"
-Cohesion: 0.06
-Nodes (35): assertValidWindowSeconds(), AUTOMATION_THROTTLE_FASTPATH_TTL_SECONDS, AutomationThrottleClaim, AutomationThrottleService, automationThrottleService, fastPathKey(), fastPathTtl(), logFailOpen() (+27 more)
+### Community 166 - "default-reply/throttle.ts"
+Cohesion: 0.16
+Nodes (9): AutomationThrottleClaim, automationThrottleService, DEFAULT_REPLY_FREQUENCY_WINDOW_SECONDS, DefaultReplyThrottleClaimResult, DefaultReplyThrottleService, defaultReplyThrottleService, releaseMock, tryAcquireMock (+1 more)
 
 ### Community 167 - "Builder Channel Connect"
-Cohesion: 0.07
-Nodes (40): CoexistAiRowSwitch(), CoexistOptionsPanelProps, CoexistRowSwitch(), coexistRowTrailing(), CoexistRowTrailingOptions, RowSwitch(), RowSwitchConfig, RowSwitchProps (+32 more)
+Cohesion: 0.08
+Nodes (43): CoexistOptionsPanel(), CoexistSyncScopeFields(), ConnectSelectionForm(), ConnectSelectionFormProps, ConnectSelectionFormValues, ConnectSelectionValues, hasSyncingRow(), SelectionFormFooter() (+35 more)
 
 ### Community 168 - "Mailer Lite Schemas"
-Cohesion: 0.07
-Nodes (37): getMailerLiteClient(), mailerLiteRequest(), parseIntegerHeader(), parseRetryAfter(), MAILER_LITE_API_BASE_URL, MAILER_LITE_EDITOR_PAGE_SIZE, MAILER_LITE_FIELDS_PATH, MAILER_LITE_GROUPS_PATH (+29 more)
+Cohesion: 0.06
+Nodes (39): getMailerLiteClient(), mailerLiteRequest(), parseIntegerHeader(), parseRetryAfter(), MAILER_LITE_API_BASE_URL, MAILER_LITE_EDITOR_PAGE_SIZE, MAILER_LITE_FIELDS_PATH, MAILER_LITE_GROUPS_PATH (+31 more)
 
 ### Community 169 - "Database Drizzle"
 Cohesion: 0.06
 Nodes (40): "ContactInbox", ContactInbox_channel_sourceId_key, "IntegrationWhatsapp", IntegrationWhatsapp_inboxId_key, "WhatsappFlow", "WhatsappMessageTemplate", WhatsappMessageTemplate_integrationWhatsappId_sourceId_key, ContactInbox_inboxId_sourceId_key (+32 more)
 
 ### Community 170 - "Builder Lib"
-Cohesion: 0.07
-Nodes (30): generateMetadata(), Props, RootLayout(), viewport, PUBLIC_ENV_KEYS, PublicEnvScript(), SupportChatScript(), SupportChatScriptProps (+22 more)
+Cohesion: 0.08
+Nodes (26): generateMetadata(), Props, RootLayout(), viewport, PUBLIC_ENV_KEYS, PublicEnvScript(), SupportChatScript(), SupportChatScriptProps (+18 more)
 
-### Community 171 - "Builder  Tests "
-Cohesion: 0.05
-Nodes (36): createAdsConversionRuleAction, retargetAdAction, retargetAdRequest, ConversionEventsData, AdsSwitcherChannelIntegration, AdsSwitcherData, AdsSwitcherIntegration, ExistingWhatsappIntegration (+28 more)
+### Community 171 - "whatsapp-reconnect-action.test.ts"
+Cohesion: 0.22
+Nodes (5): callReconnectWhatsappAction, {
+  exchangeAccessTokenMock,
+  findWabaMock,
+  findWorkspaceIntegrationMock,
+  getCurrentUserAndTargetWorkspaceMock,
+  resolveOwningWabaIdMock,
+  getWhatsappGrantedScopesMock,
+  listPhoneNumbersMock,
+  platformCredentialResolveMock,
+  replaceAuthMock,
+  subscribeWebhookMock,
+  upsertCurrentCredentialMock,
+}, ReconnectWhatsappActionArgs, ReconnectWhatsappActionHandler, chain
 
-### Community 172 - "Builder Contacts"
-Cohesion: 0.05
-Nodes (41): workspaceTokenAuthAPI, findContactCustomField(), listContactCustomFields(), addContactCustomFieldRequest, AddContactCustomFieldRequest, contactCustomFieldResource, deleteBulkContactCustomFieldsRequest, DeleteBulkContactCustomFieldsRequest (+33 more)
+### Community 172 - "contacts-tags-and-fields-public-api.test.ts"
+Cohesion: 0.13
+Nodes (13): addContactTags, applyCustomFieldOperations, CapturedProcedure, contactCustomFieldService, findContactCustomField, listContactCustomFields, listContactTags, resolveContactId (+5 more)
 
 ### Community 173 - "Worker  Tests "
 Cohesion: 0.04
@@ -1888,41 +1915,41 @@ Nodes (48): source, assist, actions, noExcessiveCognitiveComplexity, noExcessive
 Cohesion: 0.05
 Nodes (48): dependencies, @chatbotx.io/business@workspace:*, @chatbotx.io/flow-config@workspace:*, @chatbotx.io/logger@workspace:*, @chatbotx.io/sdk@workspace:*, @chatbotx.io/utils@workspace:*, cross-fetch@^4.1.0, image-size@^2.0.2 (+40 more)
 
-### Community 176 - "Builder Channel Connect"
-Cohesion: 0.11
-Nodes (34): dynamic, ForgotPasswordPage(), ExpiredBanner(), ExpiredBannerProps, ScheduledDeletionBanner(), SupportAccessBanner(), PreflightStep(), Props (+26 more)
-
-### Community 177 - "Database Queries"
-Cohesion: 0.08
-Nodes (35): CreateSequencePage(), ContactFilterCriteria, addContactWhere(), buildConversationWhere(), BuildConversationWhereOptions, ConversationCursor, getAndParts(), hasWhereParts() (+27 more)
-
-### Community 178 - "Database Schema"
+### Community 176 - "whatsapp-phone-verification-panel.tsx"
 Cohesion: 0.06
-Nodes (32): FacebookLeadFieldMappings, facebookLeadFieldMappingSchema, facebookLeadFieldMappingsSchema, qrStyles, QrStyles, questionnaireQuestionImageSchema, QuestionnaireQuestionType, questionnaireQuestionTypes (+24 more)
+Nodes (59): ExpiredBannerProps, ScheduledDeletionBanner(), SupportAccessBanner(), AdSetStep(), Props, CampaignStep(), CreateAdWizardDialog(), extractApiErrorMessage() (+51 more)
+
+### Community 177 - "output-value.ts"
+Cohesion: 0.06
+Nodes (33): CustomFieldValueNormalizer, customFieldValueNormalizers, normalizeBoolean(), normalizeCustomFieldValueByType(), normalizeNumber(), validateCustomFieldValue(), collectJavascriptOutputWrites(), completeJavascriptMapping() (+25 more)
+
+### Community 178 - "schema/reflink.ts"
+Cohesion: 0.39
+Nodes (5): qrStyles, QrStyles, ReflinkType, reflinkTypes, reflinkType
 
 ### Community 179 - "Utils Package"
 Cohesion: 0.05
 Nodes (46): dependencies, date-fns@^4.4.0, date-fns-tz@^3.2.0, @t3-oss/env-core@^0.13.11, uuniq@^1.3.20, zod@^4.3.6, devDependencies, @chatbotx.io/typescript-config@workspace:* (+38 more)
 
-### Community 180 - "Builder Channel Connect"
-Cohesion: 0.07
-Nodes (35): ConnectFlowFinished, ConnectFlowState, UseConnectFlowOptions, UseConnectFlowResult, CoexistCallResult, failureText(), setCoexist(), SetCoexistParams (+27 more)
+### Community 180 - "row-status.ts"
+Cohesion: 0.04
+Nodes (69): CoexistAiRowSwitch(), CoexistOptionsPanelProps, CoexistRowSwitch(), coexistRowTrailing(), CoexistRowTrailingOptions, RowSwitch(), RowSwitchConfig, RowSwitchProps (+61 more)
 
 ### Community 181 - "Ai Models"
-Cohesion: 0.08
-Nodes (35): claudeAnalyzeImageModelOptions, ClaudeModel, claudeModelOptions, claudeModels, DeepSeekModel, deepseekModelOptions, deepseekModels, geminiAnalyzeImageModelOptions (+27 more)
+Cohesion: 0.06
+Nodes (45): authorizedWebSearchDomainSchema, MAX_WEB_SEARCH_AUTHORIZED_DOMAINS, WebSearchAuthorizedDomain, webSearchToolValue, createAIAgentRequest, CreateAIAgentRequest, updateAIAgentRequest, UpdateAIAgentRequest (+37 more)
 
 ### Community 182 - "Moosend Schemas"
 Cohesion: 0.08
 Nodes (36): createSearchParams(), errorKind(), moosendClient, moosendRequest(), parseRetryAfter(), MOOSEND_API_BASE_URL, MOOSEND_EDITOR_PAGE_SIZE, MOOSEND_HTTP_TIMEOUT_MS (+28 more)
 
 ### Community 183 - "Database Sharding"
-Cohesion: 0.13
-Nodes (9): MessageShardUnavailableError, CreateMessageInput, MessageWithAttachments, MessageShardDatabaseClient, PoolEntry, compareMessageDesc(), ShardedMessageRepository, withShardRetry() (+1 more)
+Cohesion: 0.12
+Nodes (10): MessageShardUnavailableError, CreateAttachmentInput, CreateMessageInput, MessageWithAttachments, MessageShardDatabaseClient, PoolEntry, compareMessageDesc(), ShardedMessageRepository (+2 more)
 
 ### Community 184 - "Realtime Parties"
-Cohesion: 0.07
-Nodes (24): env, getAuthSession(), isSessionValid(), originAllowlistCache, OriginAllowlistEntry, resolveAllowlistedOrigin(), resolveVerificationOrigin(), Session (+16 more)
+Cohesion: 0.09
+Nodes (23): env, getAuthSession(), isSessionValid(), originAllowlistCache, OriginAllowlistEntry, resolveAllowlistedOrigin(), resolveVerificationOrigin(), Session (+15 more)
 
 ### Community 185 - "Instagram Facebook Package"
 Cohesion: 0.06
@@ -1936,13 +1963,13 @@ Nodes (44): dependencies, @chatbotx.io/business@workspace:*, @chatbotx.io/flow-c
 Cohesion: 0.06
 Nodes (44): author, dependencies, @chatbotx.io/business@workspace:*, @chatbotx.io/database@workspace:*, @chatbotx.io/encryption@workspace:*, @chatbotx.io/flow-config@workspace:*, @chatbotx.io/integration-instagram@workspace:*, @chatbotx.io/integration-messenger@workspace:* (+36 more)
 
-### Community 188 - "Builder Integration Webchat"
-Cohesion: 0.11
-Nodes (32): dynamic, isFirstPartyRequest(), WebchatPage(), WebchatPageProps, getClientEmbeddingOrigin(), getHostFromOrigin(), getParentOriginFromUrl(), isOriginAuthorized() (+24 more)
+### Community 188 - "guest-sesssion-store.ts"
+Cohesion: 0.07
+Nodes (46): getQueryParentUrl(), getWebchatParentUrl(), getWebchatProfileFields(), WebchatRef(), WebchatRefProps, getClientEmbeddingOrigin(), getHostFromOrigin(), getParentOriginFromUrl() (+38 more)
 
 ### Community 189 - "Worker Integration"
 Cohesion: 0.07
-Nodes (36): messengerChannel, zaloChannel, zaloTagEventSchema, CHANNELS, handleChannelLabelWebhook(), applyEvent(), assignLabel(), emitForContacts() (+28 more)
+Nodes (36): messengerChannel, zaloChannel, zaloTagEventSchema, CHANNELS, applyEvent(), assignLabel(), emitForContacts(), ensureTagChannel() (+28 more)
 
 ### Community 190 - "Zalo Package"
 Cohesion: 0.06
@@ -1953,8 +1980,8 @@ Cohesion: 0.06
 Nodes (43): dependencies, @chatbotx.io/database@workspace:*, @chatbotx.io/flow-config@workspace:*, @chatbotx.io/logger@workspace:*, @chatbotx.io/redis@workspace:*, @chatbotx.io/sdk@workspace:*, @chatbotx.io/utils@workspace:*, date-fns@^4.1.0 (+35 more)
 
 ### Community 192 - "Analytics Schemas"
-Cohesion: 0.07
-Nodes (27): BroadcastStatsRepository, broadcastStatsRepository, BroadcastBulkUpdateItem, broadcastBulkUpdateItemSchema, broadcastContactData, BroadcastContactData, broadcastContactResource, BroadcastContactResource (+19 more)
+Cohesion: 0.04
+Nodes (42): toDate(), BroadcastStatsRepository, broadcastStatsRepository, BroadcastBulkUpdateItem, broadcastBulkUpdateItemSchema, broadcastContactData, BroadcastContactData, broadcastContactResource (+34 more)
 
 ### Community 193 - "Auth Package"
 Cohesion: 0.06
@@ -1972,21 +1999,21 @@ Nodes (43): dependencies, bullmq@^5.76.4, @chatbotx.io/analytics@workspace:*, @c
 Cohesion: 0.05
 Nodes (43): devDependencies, @aws-sdk/client-s3@^3.1039.0, babel-plugin-react-compiler@^1.0.0, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, dotenv-cli@^11.0.0, @lingual/i18n-check@^0.9.4, pg@^8.20.0 (+35 more)
 
-### Community 197 - "Builder Ig Stories"
-Cohesion: 0.09
-Nodes (32): CreateIgStoryPage(), EditIgStoryPage(), igStoriesAPI, igStoriesPrivateAPI, CreateIgStoryForm(), EditIgStoryForm(), IgStoryPostsStoreApi, IgStoryPostsStoreContext (+24 more)
+### Community 197 - "ig-stories/schema/action.ts"
+Cohesion: 0.11
+Nodes (27): igStoriesAPI, igStoriesPrivateAPI, igStoriesPublicRouter, workspaceTokenAuthAPI, createIgStoryRequest, listIgStoriesRequest, ListIgStoriesRequest, listIgStoriesResponse (+19 more)
 
 ### Community 198 - "Builder Ads"
-Cohesion: 0.08
-Nodes (40): adsAnalyticsPublicRouter, adsConversionRulesPublicRouter, adsPublicRouter, workspaceTokenAuthAPI, createAdsConversionRuleRequest, adsAnalyticsOverviewPublicResponse, adsAnalyticsPublicRequest, adsAnalyticsRowPublicResource (+32 more)
+Cohesion: 0.06
+Nodes (48): adsAnalyticsPublicRouter, adsConversionRulesPublicRouter, workspaceTokenAuthAPI, createAdsConversionRuleRequest, adsAnalyticsOverviewPublicResponse, adsAnalyticsPublicRequest, adsAnalyticsRowPublicResource, adsAnalyticsTimeseriesPublicResponse (+40 more)
 
 ### Community 199 - "Automated Response Package"
 Cohesion: 0.06
 Nodes (42): author, dependencies, @chatbotx.io/analytics@workspace:*, @chatbotx.io/business@workspace:*, @chatbotx.io/database@workspace:*, @chatbotx.io/events@workspace:*, @chatbotx.io/logger@workspace:*, @chatbotx.io/redis@workspace:* (+34 more)
 
-### Community 200 - "Business Ads Analytics"
-Cohesion: 0.09
-Nodes (29): AccountEntry, AdAccountSource, ChannelAdAccount, connectionIntegrationId(), dedupeById(), listMessagingAccountsForIntegration(), listWorkspaceWideAccounts(), resolveChannelAdAccountSources() (+21 more)
+### Community 200 - "ads-analytics/service.ts"
+Cohesion: 0.04
+Nodes (64): defaultRange, baseRange, deliverySummary, emptyTotals, listAdAccounts, listCustomAudiences, mockExecute, mockPush (+56 more)
 
 ### Community 201 - "Database Drizzle"
 Cohesion: 0.06
@@ -1996,25 +2023,25 @@ Nodes (33): "AIAgent", "AIAssistant", "AIEmbedding", AIEmbedding_workspaceId_idx
 Cohesion: 0.07
 Nodes (40): createStore(), dispatch(), reducer(), Direction, DirectionContext, FileState, FileUploadClear(), FileUploadClearProps (+32 more)
 
-### Community 203 - "Analytics Nextjs Components"
-Cohesion: 0.09
-Nodes (29): defaultFn(), CustomFieldValueChanged, defaultFn(), defaultFn(), createDefaultFn(), createDefaultFnWithSourceId(), defaultFn(), DefaultFn (+21 more)
+### Community 203 - "auth/src/server.ts"
+Cohesion: 0.10
+Nodes (29): { ensureBootstrapPlan, isCloud, loggerWarn, quotaQueueAdd }, env, getBrokerUrl(), logger, AdapterFactory, Auth, AuthAdapter, AuthConfig (+21 more)
 
 ### Community 204 - "Javascript Executor Package"
-Cohesion: 0.06
-Nodes (41): dependencies, @chatbotx.io/javascript-sandbox@workspace:*, @chatbotx.io/logger@workspace:*, dotenv@^17.4.2, isolated-vm@^7.0.0, @t3-oss/env-core@^0.13.11, zod@^4.3.6, devDependencies (+33 more)
+Cohesion: 0.08
+Nodes (34): dependencies, @chatbotx.io/javascript-sandbox@workspace:*, @chatbotx.io/logger@workspace:*, dotenv@^17.4.2, isolated-vm@^7.0.0, @t3-oss/env-core@^0.13.11, zod@^4.3.6, devDependencies (+26 more)
 
 ### Community 205 - "Whatsapp Handlers"
-Cohesion: 0.07
-Nodes (32): AutomaticEventFieldExtractor, automaticEventFieldExtractors, AutomaticEventPayload, automaticEventsEnvelopeSchema, capturePostResult(), COEXIST_FIELD_KEY, CoexistPayload, dispatchWebhookResult() (+24 more)
+Cohesion: 0.08
+Nodes (30): AutomaticEventFieldExtractor, automaticEventFieldExtractors, AutomaticEventPayload, automaticEventsEnvelopeSchema, capturePostResult(), COEXIST_FIELD_KEY, CoexistPayload, dispatchWebhookResult() (+22 more)
 
-### Community 206 - "Business Media Library"
-Cohesion: 0.06
-Nodes (22): ContactExportService, CreatePendingInput, FileService, fileService, CreateFileInput, FolderWithFileCount, MediaLibraryFileWithUrl, MediaLibraryService (+14 more)
+### Community 206 - "platform-credential/service.ts"
+Cohesion: 0.11
+Nodes (12): CredentialRow, DecryptedCredential, PlatformCredentialService, { repositoryMock, encryptTextMock, decryptTextMock, loggerWarnMock }, isDryRun, CredentialByType, credentialEncryptedSchema, CredentialPublicByType (+4 more)
 
 ### Community 207 - "Analytics Nextjs Components"
-Cohesion: 0.11
-Nodes (26): MagicLinkAnalyticsClient(), MagicLinkAnalyticsPage(), paramsSchema, Props, paramsSchema, Props, ReflinkAnalyticsPage(), ReflinkAnalyticsClient() (+18 more)
+Cohesion: 0.13
+Nodes (22): ReflinkAnalyticsClient(), CommentAutomationBotRepliesTable(), CommentAutomationRepliesChart(), CommentAutomationUserCommentsTable(), MagicLinkStatsChart(), ReflinkStatsChart(), CommentAutomationAnalytics(), AnalysisFilterForm() (+14 more)
 
 ### Community 208 - "Tiktok Package"
 Cohesion: 0.06
@@ -2024,13 +2051,13 @@ Nodes (40): dependencies, @chatbotx.io/flow-config@workspace:*, @chatbotx.io/log
 Cohesion: 0.06
 Nodes (40): dependencies, @chatbotx.io/database@workspace:*, @chatbotx.io/utils@workspace:*, csv-parse@^6.2.1, exceljs@^4.4.0, unzipper@^0.12.5, zod@^4.3.6, devDependencies (+32 more)
 
-### Community 210 - "Cli Index"
-Cohesion: 0.10
-Nodes (32): yargs@^18.0.0, ConfigSetArgs, setConfig(), CliCommand, CommandArg, parseBooleanEnv(), printResult(), CliConfig (+24 more)
+### Community 210 - "src/config.ts"
+Cohesion: 0.31
+Nodes (11): ConfigSetArgs, setConfig(), CliConfig, ConfigOptions, getConfigFilePath(), readStoredConfig(), setAllowSelfSignedCert(), setApiKey() (+3 more)
 
 ### Community 211 - "Drip Schemas"
-Cohesion: 0.10
-Nodes (29): dripRequest(), getDripClient(), parseRateLimitHeader(), DRIP_ACCOUNTS_PATH, DRIP_API_BASE_URL, DRIP_HTTP_TIMEOUT_MS, dripCustomFieldIdentifiersPath(), dripSubscribersPath() (+21 more)
+Cohesion: 0.09
+Nodes (30): dripRequest(), getDripClient(), parseRateLimitHeader(), DRIP_ACCOUNTS_PATH, DRIP_API_BASE_URL, DRIP_HTTP_TIMEOUT_MS, dripCustomFieldIdentifiersPath(), dripSubscribersPath() (+22 more)
 
 ### Community 212 - "Telegram Package"
 Cohesion: 0.07
@@ -2040,85 +2067,85 @@ Nodes (39): author, dependencies, @chatbotx.io/flow-config@workspace:*, @chatbot
 Cohesion: 0.08
 Nodes (33): "Contact", "ContactNote", "ErrorLog", idx_contact_broadcast_subscribed_at, "WebhookExecution", WebhookExecution_webhookId_contactId_key, WebhookExecution_workspaceId_idx, Contact_email_trgm_idx (+25 more)
 
-### Community 214 - "Database Partials"
-Cohesion: 0.08
-Nodes (32): appointmentBufferMinutes, AppointmentBufferMinutes, AppointmentDurationMinutes, AppointmentExternalProviderType, appointmentExternalProviderTypes, AppointmentExternalSyncOperation, appointmentExternalSyncOperations, AppointmentExternalSyncStatus (+24 more)
+### Community 214 - "contactModel"
+Cohesion: 0.03
+Nodes (76): AppointmentBufferMinutes, AppointmentDurationMinutes, AppointmentExternalProviderType, appointmentExternalProviderTypes, AppointmentExternalSyncOperation, appointmentExternalSyncOperations, AppointmentExternalSyncStatus, appointmentExternalSyncStatuses (+68 more)
 
-### Community 215 - "Builder Dynamic Images"
-Cohesion: 0.08
-Nodes (23): appUrl, nextConfig, withNextIntl, EditDynamicImagePage(), DynamicImagesPage(), editionRule, env, extractDynamicImageId() (+15 more)
+### Community 215 - "oauth-referer.ts"
+Cohesion: 0.10
+Nodes (17): appUrl, nextConfig, withNextIntl, GET(), env, isRedirect(), rewriteAuthRedirectToPublicHost(), FALLBACK_REDIRECT (+9 more)
 
-### Community 216 - "Builder Workspace Members"
-Cohesion: 0.09
-Nodes (27): AgentsPage(), InboxTeamsPage(), findOrFailMock, getAllWorkspaceMembersMock, getCurrentUserIdMock, updateTagSync, findOrFailMock, getAllWorkspaceMembersMock (+19 more)
+### Community 216 - "inbox-teams/api/public.ts"
+Cohesion: 0.07
+Nodes (40): AgentsPage(), InboxTeamsPage(), inboxTeamsAPI, inboxTeamsAuthenticatedAPI, inboxTeamIdPathParam, inboxTeamsPublicRouter, workspaceTokenAuthAPI, listInboxTeams() (+32 more)
 
-### Community 217 - "Builder Messages"
-Cohesion: 0.09
-Nodes (27): automationScopedTokenAuthAPI, contactsMessagesPublicRouter, inboxScopedTokenAuthAPI, messagesAPI, messagesAuthenticatedAPI, workspaceIdAndConversationIdRequest, findMessage(), listMessages() (+19 more)
+### Community 217 - "get-user-data.test.ts"
+Cohesion: 0.07
+Nodes (26): submitDateTime(), submitDateTimeAction, SubmitDateTimeInput, submitDateTimeRequestSchema, mocks, VALID_PAYLOAD, autoSkipProps(), challengeSetCalls() (+18 more)
 
 ### Community 218 - "Meta Catalog Package"
 Cohesion: 0.07
 Nodes (38): dependencies, @chatbotx.io/integration-facebook-ads@workspace:*, @chatbotx.io/integration-messenger@workspace:*, @chatbotx.io/logger@workspace:*, @chatbotx.io/sdk@workspace:*, @chatbotx.io/utils@workspace:*, ky@^2.0.2, zod@^4.3.6 (+30 more)
 
 ### Community 219 - "Business Ai Agent"
-Cohesion: 0.09
-Nodes (20): AIAgentChangeGroup, AiAgentService, buildChangeGroupMessage(), CreateAIAgentRequest, filterTools(), FindByProps, hasOtherFieldChanges(), isSameStringSet() (+12 more)
+Cohesion: 0.15
+Nodes (11): AiAgentService, buildChangeGroupMessage(), filterTools(), hasOtherFieldChanges(), isSameStringSet(), normalizeWebSearchDomains(), aiAgent, createRequest (+3 more)
 
-### Community 220 - "Database Partials"
-Cohesion: 0.07
-Nodes (32): commentAutomationEventStatuses, commentAutomationReplyChannels, FBCommentAutomationType, fbCommentAutomationTypes, FBCommentIncludeKeywords, FBCommentOptions, FBCommentPost, FBCommentReplyAfter (+24 more)
+### Community 220 - "timestampConfig"
+Cohesion: 0.04
+Nodes (59): devicePlatformTypes, timestampConfig, templateCategories, TemplateCategoryCounts, templateCategoryCountsSchema, TemplateInstallationStatus, templateInstallationStatuses, templateManifestOnlyCategories (+51 more)
 
 ### Community 221 - "Builder Minigames"
-Cohesion: 0.10
-Nodes (28): MinigamePlayLayoutProps, MinigameShareButton(), DrawLotsPreview(), DrawLotsPreviewProps, GashaponPreview(), GashaponPreviewProps, JackpotPreview(), JackpotPreviewProps (+20 more)
+Cohesion: 0.09
+Nodes (30): DrawLotsPreview(), DrawLotsPreviewProps, GashaponPreview(), GashaponPreviewProps, JackpotPreview(), JackpotPreviewProps, MinigamePreviewLayout(), MinigamePreviewLayoutProps (+22 more)
 
 ### Community 222 - "Mail Package"
 Cohesion: 0.07
-Nodes (37): dependencies, mjml@^5.2.0, nodemailer@^8.0.7, @t3-oss/env-core@^0.13.11, zod@^4.3.6, devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:* (+29 more)
+Nodes (38): dependencies, mjml@^5.2.0, nodemailer@^8.0.7, @t3-oss/env-core@^0.13.11, zod@^4.3.6, devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:* (+30 more)
 
 ### Community 223 - "Vitest Config Package"
 Cohesion: 0.07
 Nodes (37): dependencies, jsdom@^25.0.1, msw@^2.7.3, vite-tsconfig-paths@^5.1.4, @vitejs/plugin-react@^4.7.0, vitest@^4.1.8, @vitest/coverage-v8@^4.1.8, devDependencies (+29 more)
 
-### Community 224 - "Builder Import"
-Cohesion: 0.12
-Nodes (25): ImportFlowsHistoriesPage(), ImportContactsHistoriesPage(), ProductsPage(), ImportHistoryList(), ImportHistoryListProps, ImportHistoryRow(), isRunning(), STATUS_STYLES (+17 more)
+### Community 224 - "category-sidebar.tsx"
+Cohesion: 0.30
+Nodes (10): CategorySidebar(), CategoryNode, CategoryTableRow, flattenTree(), groupByParent(), rootsOf(), toTableRows(), toOption() (+2 more)
 
-### Community 225 - "Builder Enterprise"
+### Community 225 - "messenger-helpers.ts"
 Cohesion: 0.09
-Nodes (27): AuditLogsPage(), AuditLogAdminOption, listAuditLogAdmins(), listAuditLogs(), AuditLogResource, defaultRange, getDefaultAuditLogsRange(), isValidDateKey() (+19 more)
+Nodes (29): extractAttachments(), extractButtonTemplate(), fetchConvMessages(), FetchConvMessagesResult, MAX_DISCOVERY_PAGES, MAX_INLINE_RETRIES, OnMessagePageFn, parseApiDate() (+21 more)
 
-### Community 226 - "Builder Tags"
+### Community 226 - "tags/schema/query.ts"
 Cohesion: 0.08
-Nodes (27): TagsPage(), listFacebookLeadAdItem, ListFacebookLeadAdItem, ListFacebookLeadAdsRequest, listFacebookLeadAdsResponse, ListFacebookLeadAdsResponse, listFacebookLeadAdsSearchParams, listFacebookLeadAdsSearchParamsCache (+19 more)
+Nodes (31): AdsChannelAnalyticsPage(), parseChannelParam(), ConversionEventsPage(), TagsPage(), resolveChannelIntegrations(), resolveSelectedIntegration(), getConversionEventsData(), AdsSwitcherChannelIntegration (+23 more)
 
-### Community 227 - "Builder Integration Messenger"
-Cohesion: 0.11
-Nodes (31): seedMessengerTemplate(), SendMessengerTemplateMessageStepEditor(), SendMessengerTemplateMessageStepEditorProps, useMessengerInboxOptions(), ButtonParamField(), getFieldName(), MessengerTemplateParamsForm(), MessengerTemplateParamsFormProps (+23 more)
-
-### Community 228 - "Builder User Persistent Menus"
+### Community 227 - "ai-mcp-servers-create.tsx"
 Cohesion: 0.09
-Nodes (27): selectPageRequest, updateMessengerRequest, UpdateMessengerRequest, createUserPersistentMenuAction, updateUserPersistentMenuAction, userPersistentMenusAPI, userPersistentMenusAuthenticatedAPI, UserPersistentMenuActions (+19 more)
+Nodes (26): AIMcpServersCreateProps, ToolInfo, AIMcpServersTableToolbarActionsProps, aiMcpServerResource, AIMcpServerResource, TemplateCatalogPartial, TemplateCatalogPartialComponent(), VariableInput (+18 more)
+
+### Community 228 - "routable-handle.ts"
+Cohesion: 0.07
+Nodes (30): startAnotherNodeStep, SendNodeStepViewer(), SendNodeStepViewerProps, CardBearingStep, cardButtonsAccessor, createRouteFields(), findButtonInNodes(), FlowCard (+22 more)
 
 ### Community 229 - "Mcp Server Package"
-Cohesion: 0.07
-Nodes (36): bin, chatbotx-mcp-server, dependencies, dotenv@^17.4.2, @modelcontextprotocol/sdk@^1.29.0, @t3-oss/env-core@^0.13.11, zod@^4.3.6, description (+28 more)
+Cohesion: 0.06
+Nodes (38): bin, chatbotx-mcp-server, dependencies, dotenv@^17.4.2, @modelcontextprotocol/sdk@^1.29.0, @t3-oss/env-core@^0.13.11, zod@^4.3.6, description (+30 more)
 
 ### Community 230 - "Realtime Package"
 Cohesion: 0.07
 Nodes (36): dependencies, @chatbotx.io/logger@workspace:*, @chatbotx.io/partysocket-config@workspace:*, jose@^6.2.3, ky@^2.0.2, partykit@0.0.115, @t3-oss/env-core@^0.13.11, zod@^4.3.6 (+28 more)
 
-### Community 231 - "Worker Package"
+### Community 231 - "dependencies"
 Cohesion: 0.05
-Nodes (37): dependencies, ai@^6.0.170, @ai-sdk/google@^3.0.65, @chatbotx.io/integration-api@workspace:*, @chatbotx.io/integration-chatbotx@workspace:*, @chatbotx.io/integration-get-response@workspace:*, @chatbotx.io/integration-meta-catalog@workspace:*, @chatbotx.io/integration-meta-conversions@workspace:* (+29 more)
+Nodes (38): dependencies, ai@^6.0.170, @chatbotx.io/ai@workspace:*, @chatbotx.io/business@workspace:*, @chatbotx.io/integration-get-response@workspace:*, @chatbotx.io/integration-instagram-facebook@workspace:*, @chatbotx.io/integration-mailer-lite@workspace:*, @chatbotx.io/integration-messenger@workspace:* (+30 more)
 
 ### Community 232 - "Worker Integration"
 Cohesion: 0.09
 Nodes (35): buildCoexistIncomingContact(), buildContactLookups(), buildWaIncomingAttachment(), collectEchoes(), collectEdit(), collectHistory(), collectPatches(), collectStateSync() (+27 more)
 
-### Community 233 - "Worker Schedule"
-Cohesion: 0.08
-Nodes (28): CacheClient, LIVE_KEY_PREFIX, MacReconcileAction, MonthlyBotMessagesResetAction, NO_OP, NO_OP_MONTHLY_RESET, persistMacUsed(), reconcileMac() (+20 more)
+### Community 233 - "sync-user-quota-reconcile.test.ts"
+Cohesion: 0.22
+Nodes (6): countActiveContactsForOwner, { logger }, { mockCountDistinct }, redisClient, state, { tenantService, userQuotaService }
 
 ### Community 234 - "Facebook Ads Package"
 Cohesion: 0.07
@@ -2132,33 +2159,33 @@ Nodes (37): exports, ./ads-analytics/date-range, ./ads-conversion/channel-fields
 Cohesion: 0.09
 Nodes (10): RichSystemContactField, QuestionnaireService, QuestionnaireSubmissionService, QuestionnaireAnswerInput, QuestionnaireQuestionInput, UpdateQuestionnaireInput, QuestionnaireQuestionImage, QuestionnaireAnswerValue (+2 more)
 
-### Community 237 - "Business Meta Conversions"
-Cohesion: 0.07
-Nodes (29): WHATSAPP_CAPI_SCOPE, WHATSAPP_CAPI_SCOPE_CACHE_TTL_MS, instagramAuthForCapiSchema, instagramCapiReadinessAdapter, messengerAuthForCapiSchema, messengerCapiReadinessAdapter, CapiAccessTokenUpdate, CapiCustomConnect (+21 more)
+### Community 237 - "mapper.ts"
+Cohesion: 0.12
+Nodes (24): generateCatalogAuthUrl(), DEFAULT_API_VERSION, MAX_CUSTOM_LABEL_LENGTH, MAX_CUSTOM_LABELS, MAX_DESCRIPTION_LENGTH, MAX_IMAGES_PER_ITEM, MAX_TITLE_LENGTH, META_CATALOG_SCOPES (+16 more)
 
 ### Community 238 - "Agents"
 Cohesion: 0.10
 Nodes (33): AGENTS.md (canonical AI context), CodeGraph optional code index, Flow node type registration cascade, Shared key invariants (20 items), Platform support access as synthetic membership, White-label tenancy and single-pool quota model, CLAUDE.md (Claude Code guidance), incident-responder agent (+25 more)
 
 ### Community 239 - "Builder Broadcasts"
-Cohesion: 0.08
-Nodes (26): BroadcastTargetCardProps, MessengerTargetTemplateFields(), messengerTemplateInboxId(), seedWhatsappTemplate(), targetTemplateFieldsByChannel, TargetTemplateFieldsProps, TargetTemplatePicker(), TargetTemplatePreviewSection() (+18 more)
+Cohesion: 0.11
+Nodes (24): BroadcastTargetCardProps, MessengerTargetTemplateFields(), messengerTemplateInboxId(), seedMessengerTemplate(), seedWhatsappTemplate(), targetTemplateFieldsByChannel, TargetTemplateFieldsProps, TargetTemplatePicker() (+16 more)
 
 ### Community 240 - "Cli Package"
-Cohesion: 0.07
-Nodes (35): bin, chatbotx, dependencies, @t3-oss/env-core@^0.13.11, zod@^4.3.6, description, devDependencies, tsdown@0.22.3 (+27 more)
+Cohesion: 0.09
+Nodes (28): bin, chatbotx, dependencies, @t3-oss/env-core@^0.13.11, yargs@^18.0.0, zod@^4.3.6, description, devDependencies (+20 more)
 
 ### Community 241 - "Api Package"
 Cohesion: 0.07
 Nodes (35): dependencies, @chatbotx.io/business@workspace:*, @chatbotx.io/flow-config@workspace:*, @chatbotx.io/logger@workspace:*, @chatbotx.io/sdk@workspace:*, @chatbotx.io/utils@workspace:*, ky@^2.0.2, zod@^4.3.6 (+27 more)
 
-### Community 242 - "Analytics Nextjs Components"
-Cohesion: 0.16
-Nodes (20): ArchivedConversationChart(), AssignedConversationsChart(), AvgConversationDurationChart(), AvgResponseMinutesChart(), BotMessagesByResultChart(), BotMessagesNoResponseChart(), BotMessagesWithResponseChart(), ConversationsMovedChart() (+12 more)
+### Community 242 - "useAnalysisStore"
+Cohesion: 0.25
+Nodes (13): ArchivedConversationChart(), AssignedConversationsByAdminChart(), AssignedConversationsChart(), BotMessagesAIProvidersTable(), BotMessagesByResultChart(), ConversationsMovedChart(), FollowUpConversations(), MessagesBySenderChart() (+5 more)
 
 ### Community 243 - "Business Meta Conversions"
-Cohesion: 0.10
-Nodes (21): ClearCapiAccessTokenInput, EnqueueEventInput, EnqueueTestEventInput, EnsureDatasetIdInput, ProvisionDatasetNowInput, RefreshCapiScopeCacheInput, SaveCapiAccessTokenInput, SaveCapiTestEventCodeInput (+13 more)
+Cohesion: 0.06
+Nodes (40): instagramAuthForCapiSchema, instagramCapiReadinessAdapter, messengerAuthForCapiSchema, messengerCapiReadinessAdapter, CapiReadinessAdapter, whatsappCapiReadinessAdapter, ClearCapiAccessTokenInput, EnqueueEventInput (+32 more)
 
 ### Community 244 - "Ui Components"
 Cohesion: 0.08
@@ -2168,49 +2195,49 @@ Nodes (33): Direction, DirectionContext, EditableArea, EditableAreaProps, Editab
 Cohesion: 0.06
 Nodes (33): PURGE_BROADCAST_CONCURRENCY, PURGE_BROADCASTS_INTERVAL_MINUTES, PURGE_WORKSPACES_INTERVAL_MINUTES, ScheduleJobBroadcast, ScheduleJobCleanupTriggers, ScheduleJobCleanupWebhookExecutions, ScheduleJobClearExpiredSupportAccess, ScheduleJobData (+25 more)
 
-### Community 246 - "Worker Default"
-Cohesion: 0.10
-Nodes (29): addAssignedContactScope(), buildBaseWhere(), buildCsvChunk(), buildHeaderLine(), buildSelectedFields(), ContactRow, escapeCsvValue(), ExportData (+21 more)
+### Community 246 - "sync-tag.ts"
+Cohesion: 0.04
+Nodes (76): addAssignedContactScope(), buildBaseWhere(), buildCsvChunk(), buildHeaderLine(), buildSelectedFields(), ContactRow, escapeCsvValue(), ExportData (+68 more)
 
 ### Community 247 - "Worker Integration"
 Cohesion: 0.11
-Nodes (31): BatchOutcome, coexistWhatsappFlush(), abandon(), belongsToSameWorkspace(), FlushContext, FlushState, loadEnabledIntegration(), loadFlushContext() (+23 more)
+Nodes (33): applyBatchPatches(), BatchOutcome, coexistWhatsappFlush(), abandon(), belongsToSameWorkspace(), FlushContext, FlushState, loadEnabledIntegration() (+25 more)
 
-### Community 248 - "Worker Config Message Queue"
-Cohesion: 0.11
-Nodes (19): BullMQConsumer, BullMQProducer, createConsumer(), createProducer(), getProviderType(), ConsumerConfig, ConsumerConfigSchema, DEFAULT_CONSUMER_CONFIG (+11 more)
+### Community 248 - "worker-consumer.ts"
+Cohesion: 0.02
+Nodes (86): sendFlowDirect(), SendFlowDirectParams, fetchDispatch(), getSchedulerClient(), handleSendSequenceFlow(), markDispatchCanceled(), markDispatchCompleted(), markDispatchFailed() (+78 more)
 
 ### Community 249 - "Worker  Tests "
 Cohesion: 0.06
-Nodes (23): createUpload, ExportData, findFirstWorkspace, findManyContacts, findManyCustomFields, findManyTags, recordAuditLog, updateSet (+15 more)
+Nodes (21): createUpload, ExportData, findFirstWorkspace, findManyContacts, findManyCustomFields, findManyTags, recordAuditLog, updateSet (+13 more)
 
 ### Community 250 - "Database Repositories"
-Cohesion: 0.15
-Nodes (26): AttachmentLookupRow, BulkCreateAttachmentInput, BulkPatchContentAttributesParams, CreateAttachmentInput, CreateMessageResult, FindAIContextMessagesOptions, FindAttachmentByIdParams, FindLastByConversationOptions (+18 more)
+Cohesion: 0.14
+Nodes (25): AttachmentLookupRow, BulkCreateAttachmentInput, BulkPatchContentAttributesParams, CreateMessageResult, FindAIContextMessagesOptions, FindAttachmentByIdParams, FindLastByConversationOptions, FindManyByConversationOptions (+17 more)
 
 ### Community 251 - "Encryption Encryption"
 Cohesion: 0.11
 Nodes (22): bytesToHex(), concatBytes(), hexToBytes(), ALGORITHM, buildAlgorithm(), encode(), getKey(), importKey() (+14 more)
 
 ### Community 252 - "Redis Package"
-Cohesion: 0.08
-Nodes (33): dependencies, async-mutex@^0.5.0, @chatbotx.io/logger@workspace:*, ioredis@5.10.1, redlock-universal@^0.8.4, superjson@^2.2.6, @t3-oss/env-core@^0.13.11, zod@^4.3.6 (+25 more)
-
-### Community 253 - "Builder Integration Whatsapp"
 Cohesion: 0.09
-Nodes (27): dynamic, escapeHtml(), GET(), HTML_ESCAPES, RELAY_RESPONSE_HEADERS, relayHtml(), safeJson(), buildFacebookOAuthDialogUrl() (+19 more)
+Nodes (29): dependencies, async-mutex@^0.5.0, @chatbotx.io/logger@workspace:*, ioredis@5.10.1, redlock-universal@^0.8.4, superjson@^2.2.6, @t3-oss/env-core@^0.13.11, zod@^4.3.6 (+21 more)
+
+### Community 253 - "whatsapp-connect-sections.tsx"
+Cohesion: 0.07
+Nodes (42): ManualConnectSection(), ManualConnectSectionProps, ManualCredentialsStep(), ManualPhoneNumberStep(), phoneNumberLabel(), PhoneNumberSelectionSectionProps, SWITCH_FIELD_CLASS, useManualPhoneNumbers() (+34 more)
 
 ### Community 254 - "Builder Integration Openai Compatible"
 Cohesion: 0.10
-Nodes (22): connectOpenaiCompatibleAction, isBaseUrlValidationError(), isBaseUrlValidationError(), updateOpenaiCompatibleAction, updateOpenaiCompatibleEnabledAction, verifyOpenaiCompatibleProvider(), baseURLSchema, connectOpenaiCompatibleSchema (+14 more)
+Nodes (23): connectOpenaiCompatibleAction, isBaseUrlValidationError(), isBaseUrlValidationError(), updateOpenaiCompatibleAction, updateOpenaiCompatibleEnabledAction, UNAUTHORIZED_STATUSES, verifyOpenaiCompatibleProvider(), baseURLSchema (+15 more)
 
 ### Community 255 - "Database Partials"
-Cohesion: 0.09
-Nodes (29): originalPrizeQuantitiesSchema, updateMinigameAction, CreateMinigameRequest, findContactConversationRequest, FindContactConversationRequest, getMinigamePlaysRequest, GetMinigamePlaysRequest, playMinigameRequest (+21 more)
+Cohesion: 0.13
+Nodes (17): DEFAULT_MINIGAME_OUTCOME_MESSAGE, minigameAppearanceSchema, MinigameGeneralSettings, minigameGeneralSettingsSchema, MinigameImage, minigameImageSchema, MinigameNonWinningMessageSettings, minigameNonWinningMessageSettingsSchema (+9 more)
 
-### Community 256 - "Builder Questionnaires"
+### Community 256 - "questionnaires/schema/query.ts"
 Cohesion: 0.09
-Nodes (23): createQuestionnaireAction, deleteQuestionnaireSubmissionsAction, duplicateQuestionnaireAction, getQuestionnaireSubmissionDetailAction, renameQuestionnaireAction, updateQuestionnaireAction, createQuestionnaireRequest, CreateQuestionnaireRequest (+15 more)
+Nodes (22): QuestionnairesPage(), QuestionnaireStoreApi, QuestionnaireStoreContext, QuestionnaireStoreProvider(), QuestionnaireStoreProviderProps, createQuestionnaireStore(), QuestionnaireActions, QuestionnaireState (+14 more)
 
 ### Community 257 - " Github Workflows"
 Cohesion: 0.08
@@ -2238,33 +2265,37 @@ Nodes (32): dependsOn, inputs, outputs, passThroughEnv, cache, persistent, cache
 
 ### Community 263 - "Ui Components"
 Cohesion: 0.13
-Nodes (22): AdsPerformanceChart(), AdsPerformanceChartProps, AvgFirstResponseMinutesByAdminChart(), AvgResponseMinutesByAdminChart(), AdsAnalyticsTimeseriesRow, AreaChartProps, ChartHeader(), COLORS (+14 more)
+Nodes (21): AdsPerformanceChartProps, AvgFirstResponseMinutesByAdminChart(), AvgResponseMinutesByAdminChart(), ContactCountsChart(), AdsAnalyticsTimeseriesRow, AreaChart(), AreaChartProps, ChartHeader() (+13 more)
 
-### Community 264 - "Builder Broadcasts"
+### Community 264 - "broadcasts/schema/action.ts"
 Cohesion: 0.13
-Nodes (24): scheduleBroadcastAction, updateBroadcastAction, broadcastTargetSchema, createBroadcastRequest, isFutureScheduleTime(), normalizeScheduleTime(), resolveScheduleTime(), scheduleBroadcastSchema (+16 more)
+Nodes (14): scheduleBroadcastAction, BroadcastTemplateTargetsProps, BroadcastTargetRequest, broadcastTargetSchema, broadcastTemplateDataSchema, isFutureScheduleTime(), normalizeScheduleTime(), resolveScheduleTime() (+6 more)
 
 ### Community 265 - "Builder Media Library"
 Cohesion: 0.08
-Nodes (29): mediaLibraryAPI, mediaLibraryAuthenticatedAPI, CreateFileInput, createFileInputSchema, createFileRequest, CreateFileRequest, createFolderRequest, CreateFolderRequest (+21 more)
+Nodes (32): mediaLibraryAPI, mediaLibraryAuthenticatedAPI, CreateFileInput, createFileInputSchema, createFileRequest, CreateFileRequest, createFolderRequest, CreateFolderRequest (+24 more)
 
 ### Community 266 - "Builder Questionnaires"
 Cohesion: 0.09
-Nodes (28): questionnairesPublicRouter, workspaceTokenAuthAPI, createQuestionnairePublicRequest, duplicateQuestionnairePublicRequest, getQuestionnairePublicRequest, getQuestionnaireSubmissionPublicRequest, getQuestionnaireSubmissionStatsPublicResponse, listQuestionnairesPublicRequest (+20 more)
+Nodes (32): questionnairesPublicRouter, workspaceTokenAuthAPI, createQuestionnaireRequest, CreateQuestionnaireRequest, deleteQuestionnaireSubmissionsRequest, noQuestionnaireTriggerFlowValue, questionnaireNameSchema, questionnaireOptionRequest (+24 more)
 
 ### Community 267 - "Worker  Tests "
-Cohesion: 0.11
-Nodes (25): fakeInbox, fakeIntegration, harness, {
-  mockBulkImport,
+Cohesion: 0.17
+Nodes (20): harness, {
   mockClaimRun,
-  mockEq,
   mockFindLiveRun,
-  mockFindInboxById,
-  mockQueueAdd,
   mockRunWrite,
+  mockFindInboxById,
   mockSelect,
   mockUpdate,
-  mockWarn,
+  mockTransaction,
+  mockAndFn,
+  mockEqFn,
+  mockIsNullFn,
+  mockInArrayFn,
+  mockOrderByFn,
+  mockBulkImport,
+  mockQueueAdd,
 }, RunWriteGuard, harness, {
   mockClaimRun,
   mockFindLiveRun,
@@ -2280,7 +2311,7 @@ Nodes (25): fakeInbox, fakeIntegration, harness, {
   mockOrderByFn,
   mockBulkImport,
   mockQueueAdd,
-}, RunWriteGuard (+17 more)
+}, RunWriteGuard, CLAIM_TOKEN, createFlushHarness() (+12 more)
 
 ### Community 268 - "Active Campaign Package"
 Cohesion: 0.08
@@ -2295,40 +2326,40 @@ Cohesion: 0.08
 Nodes (31): dependencies, @chatbotx.io/logger@workspace:*, @chatbotx.io/sdk@workspace:*, google-auth-library@^10.6.2, googleapis@^171.4.0, universal-error-normalizer@^1.0.0, devDependencies, @chatbotx.io/typescript-config@workspace:* (+23 more)
 
 ### Community 271 - "Business Get User Data"
-Cohesion: 0.17
-Nodes (26): replyFormatValidators, validateReplyInput(), accepted(), asCoordinatePair(), asEmail, asIs(), asIsoDate(), asNumber() (+18 more)
+Cohesion: 0.18
+Nodes (25): replyFormatValidators, accepted(), asCoordinatePair(), asEmail, asIs(), asIsoDate(), asNumber(), asPhone (+17 more)
 
 ### Community 272 - "Database Partials"
 Cohesion: 0.08
 Nodes (26): AnalyticsBotResponseType, analyticsBotResponseTypes, AnalyticsBotResult, analyticsBotResults, AnalyticsBotRouteType, analyticsBotRouteTypes, AnalyticsBroadcastEventType, analyticsBroadcastEventTypes (+18 more)
 
 ### Community 273 - "Imports Modules"
-Cohesion: 0.14
-Nodes (21): ImportFormat, ImportType, getFileExtension(), resolveImportFileFormat(), handler, handler, handler, handler (+13 more)
+Cohesion: 0.09
+Nodes (30): peekImportHeadersAction, importHandler(), PRIVILEGED_PATH_SEGMENTS, UploadHandler, UploadHandlerInput, UploadHandlerResult, uploadHandlers, ContactImportMeta (+22 more)
 
 ### Community 274 - "Kafka Package"
 Cohesion: 0.08
 Nodes (31): dependencies, async-mutex@^0.5.0, @chatbotx.io/logger@workspace:*, @platformatic/kafka@^1.34.0, @t3-oss/env-core@^0.13.11, zod@^4.3.6, devDependencies, @chatbotx.io/typescript-config@workspace:* (+23 more)
 
-### Community 275 - "Builder App"
-Cohesion: 0.11
-Nodes (23): GET, handleRequest(), POST, CredentialType, handleTelegramWebhook(), handleTiktokWebhook(), handleWebhook(), resolveWebhookFreezeReason() (+15 more)
+### Community 275 - "[integrationId]/route.ts"
+Cohesion: 0.15
+Nodes (20): GET, handle(), handleGet(), handlePost(), json(), loadManualIntegration(), POST, findIntegrationWhatsappById() (+12 more)
 
-### Community 276 - "Builder Broadcasts"
-Cohesion: 0.13
-Nodes (26): BroadcastAudiencePreviewDialog, BroadcastAudiencePreviewDialogProps, BroadcastFlowTargets(), BroadcastFlowTypeSelector(), BroadcastTemplateTargets(), BroadcastConfig, CreateBroadcastChooseFlow(), CreateBroadcastChooseFlowProps (+18 more)
+### Community 276 - "broadcast-flow-type-selector.tsx"
+Cohesion: 0.14
+Nodes (17): BroadcastFlowTypeSelector(), buildTargetTemplateOptions(), clearTargetFlows(), clearTargetTemplates(), resolveAudienceInboxIds(), syncTargetsWithInboxIds(), TargetTemplateOption, TargetTemplateSource (+9 more)
 
 ### Community 277 - "Business Inbox"
-Cohesion: 0.11
-Nodes (27): AssertExtends, connectActionResultSchemaDefault, _PinBusinessTypeAssignableToWire, _PinWireAssignableToBusinessType, baseConnectItemFailure(), ConnectFailureOutcome, GRAPH_BODY_KEYS, GRAPH_DETAIL_KEYS (+19 more)
+Cohesion: 0.08
+Nodes (37): ConnectFlowFinished, ConnectFlowState, UseConnectFlowOptions, UseConnectFlowResult, AssertExtends, _PinBusinessTypeAssignableToWire, _PinWireAssignableToBusinessType, holder (+29 more)
 
-### Community 278 - "Builder Integration Webchat"
-Cohesion: 0.07
-Nodes (26): CreateWebchatRequest, simpleCreateWebchatRequest, SimpleCreateWebchatRequest, updateWebchatRequest, UpdateWebchatRequest, createWebchatPublicRequest, CreateWebchatPublicRequest, updateWebchatPublicRequest (+18 more)
+### Community 278 - "update-instagram-action.ts"
+Cohesion: 0.05
+Nodes (62): dynamic, isFirstPartyRequest(), WebchatPage(), WebchatPageProps, buildIceBreakersParams(), buildPersistentMenuParams(), getInstagramFieldsToDelete(), parseInstagramButtons() (+54 more)
 
 ### Community 279 - "Worker Integration"
 Cohesion: 0.11
-Nodes (28): applyBatchPatches(), applyPostBatchPatches(), capPendingPatches(), ContactInboxRow, fromPendingAttachment(), loadMessageRows(), MessageRepository, MessageRow (+20 more)
+Nodes (24): applyPostBatchPatches(), ContactInboxRow, fromPendingAttachment(), loadMessageRows(), MessageRepository, MessageRow, PatchCandidate, PatchPlan (+16 more)
 
 ### Community 280 - "Meta Conversions Package"
 Cohesion: 0.08
@@ -2342,9 +2373,9 @@ Nodes (30): dependencies, ai@^6.0.170, @ai-sdk/openai@^3.0.54, @chatbotx.io/sdk@
 Cohesion: 0.08
 Nodes (30): dependencies, @chatbotx.io/sdk@workspace:*, nodemailer@^8.0.7, zod@^4.3.6, devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, @types/node@^24.10.4 (+22 more)
 
-### Community 283 - "Business Platform"
+### Community 283 - "provisioning.ts"
 Cohesion: 0.11
-Nodes (21): provisionResellerAccount(), ProvisionResellerAccountInput, ProvisionResellerAccountResult, {
+Nodes (13): provisionResellerAccountAction, provisionResellerAccountRequest, createClient(), provisionResellerAccount(), ProvisionResellerAccountInput, ProvisionResellerAccountResult, { betterAuthMock }, {
   findDecryptedForUser,
   resolveTenantForOwner,
   resolveTenantSettingsByOwner,
@@ -2352,15 +2383,15 @@ Nodes (21): provisionResellerAccount(), ProvisionResellerAccountInput, Provision
   userFindFirst,
   insertValues,
   insertReturning,
-}, SMTP_CONFIG, integrationContextEnv(), deriveUrls(), DeriveUrlsOptions (+13 more)
+} (+5 more)
 
 ### Community 284 - "Database Drizzle"
 Cohesion: 0.11
 Nodes (28): "ContactOnSmartDelay", ContactOnSmartDelay_status_triggerAt_idx, ContactOnSmartDelay_workspaceId_flowId_contactInboxId_stepId_idx, ContactOnSmartDelay_followUp_active_key, ContactOnSmartDelay_conversationId_idx, "Appointment", Appointment_calendarId_status_startAt_idx, Appointment_contactId_calendarId_status_idx (+20 more)
 
 ### Community 285 - "Database Partials"
-Cohesion: 0.11
-Nodes (24): MetaCatalogAuthMode, metaCatalogAuthModes, MetaCatalogConnectionStatus, metaCatalogConnectionStatuses, MetaCatalogImportStatus, metaCatalogImportStatuses, metaCatalogItemDirections, MetaCatalogSkipReason (+16 more)
+Cohesion: 0.09
+Nodes (28): MetaCatalogAuthMode, metaCatalogAuthModes, MetaCatalogBatchHandle, MetaCatalogConnectionStatus, metaCatalogConnectionStatuses, MetaCatalogImportStatus, metaCatalogImportStatuses, metaCatalogItemDirections (+20 more)
 
 ### Community 286 - "Flow Config Package"
 Cohesion: 0.09
@@ -2372,31 +2403,31 @@ Nodes (30): dependencies, @chatbotx.io/database@workspace:*, @chatbotx.io/redis@
 
 ### Community 288 - "Builder Lib"
 Cohesion: 0.11
-Nodes (23): QuotaSummary, UsageRing(), UsageRingProps, buildQuotaMetrics(), buildTrialInfo(), buildWorkspaceQuotaMetrics(), DISPLAY_KEYS, isBlockedFromPlan() (+15 more)
+Nodes (28): NavUsage(), QuotaSummary, UsageRing(), UsageRingProps, buildPlanNotice(), buildQuotaMetrics(), buildTrialInfo(), buildUsageLabels() (+20 more)
 
 ### Community 289 - "Builder Appointment Calendars"
-Cohesion: 0.08
-Nodes (23): createAppointmentCalendarAction, duplicateAppointmentCalendarAction, renameAppointmentCalendarAction, updateAppointmentCalendarAction, updateAppointmentCalendarActiveAction, appointmentAvailabilityIntervalRequest, appointmentCalendarNameSchema, appointmentReminderRequest (+15 more)
+Cohesion: 0.10
+Nodes (18): appointmentAvailabilityIntervalRequest, appointmentCalendarNameSchema, appointmentReminderRequest, BUFFER_MINUTE_VALUES, createAppointmentCalendarRequest, CreateAppointmentCalendarRequest, DURATION_MINUTE_VALUES, noAppointmentCalendarSelectionValue (+10 more)
 
 ### Community 290 - "Builder Conditions"
-Cohesion: 0.11
-Nodes (25): contactInfoUpdated, ContactInfoUpdated, DefaultFn, customFieldValueChanged, dateTimeBasedTrigger, DateTimeBasedTrigger, ConditionInput, archived (+17 more)
+Cohesion: 0.08
+Nodes (45): contactInfoUpdated, ContactInfoUpdated, defaultFn(), DefaultFn, customFieldValueChanged, CustomFieldValueChanged, defaultFn(), dateTimeBasedTrigger (+37 more)
 
-### Community 291 - "Builder Flows"
-Cohesion: 0.13
-Nodes (23): JsonSourceContext, JsonSourceContextValue, JsonSourceProvider(), JsonSourceTab, TestResult, useJsonSourceContext(), JsonSourcePanel(), JsonSourcePanelProps (+15 more)
+### Community 291 - "contact-scan/adapters/messenger.ts"
+Cohesion: 0.10
+Nodes (22): messengerAuthSchema, ContactScanAdapter, contactScanAdapters, ContactScanErrorClassification, ContactScanPage, ContactScanUsageSignal, messengerContactScanAdapter, MessengerContactScanContext (+14 more)
 
 ### Community 292 - "Builder Workspaces"
 Cohesion: 0.10
-Nodes (23): toggleSupportAccessAction, updateSmartResponseDelayAction, updateWorkspaceAdvancedAction, allContinentOptions, allCountryCodes, allCountryOptions, allLanguageCodes, allSupportedLanguages (+15 more)
+Nodes (23): updateSmartResponseDelayAction, updateWorkspaceAdvancedAction, allContinentOptions, allCountryCodes, allCountryOptions, allLanguageCodes, allSupportedLanguages, allTimezoneCodes (+15 more)
 
-### Community 293 - "Worker Package"
+### Community 293 - "worker/package.json"
 Cohesion: 0.07
-Nodes (29): @ai-sdk/deepseek@^2.0.30, @chatbotx.io/analytics@workspace:*, @chatbotx.io/encryption@workspace:*, @chatbotx.io/events@workspace:*, @chatbotx.io/integration-google-calendar@workspace:*, @chatbotx.io/integration-smtp@workspace:*, @chatbotx.io/integration-zalo@workspace:*, @chatbotx.io/mail@workspace:* (+21 more)
+Nodes (29): @ai-sdk/deepseek@^2.0.30, @ai-sdk/google@^3.0.65, @chatbotx.io/analytics@workspace:*, @chatbotx.io/event-bus@workspace:*, @chatbotx.io/integration-active-campaign@workspace:*, @chatbotx.io/integration-facebook-ads@workspace:*, @chatbotx.io/integration-mailchimp@workspace:*, @chatbotx.io/integration-telegram@workspace:* (+21 more)
 
 ### Community 294 - "Database Repositories"
-Cohesion: 0.12
-Nodes (21): ErrorLogPayload, insertRow(), isPermanentFailure(), messageIdsOf(), toRow(), writeErrorLogs(), isForeignKeyViolationError(), chunkedPurge() (+13 more)
+Cohesion: 0.11
+Nodes (22): ErrorLogPayload, insertRow(), isPermanentFailure(), messageIdsOf(), toRow(), writeErrorLogs(), isForeignKeyViolationError(), chunkedPurge() (+14 more)
 
 ### Community 295 - "Worker  Tests "
 Cohesion: 0.07
@@ -2419,28 +2450,28 @@ Cohesion: 0.09
 Nodes (29): dependencies, @chatbotx.io/flow-config@workspace:*, @chatbotx.io/logger@workspace:*, @chatbotx.io/redis@workspace:*, @chatbotx.io/worker-config@workspace:*, zod@^4.3.6, devDependencies, @chatbotx.io/typescript-config@workspace:* (+21 more)
 
 ### Community 301 - "Business Ads Conversion"
-Cohesion: 0.08
-Nodes (22): AD_BADGE_LABEL_KEY_BY_CHANNEL, AdBadge, AdBadgeInput, Inbox, AD_REFERRAL_CHANNEL_SET, AdReferralChannel, AdReferralInfo, ADS_ELIGIBLE_CHANNEL_SET (+14 more)
+Cohesion: 0.09
+Nodes (22): AD_BADGE_LABEL_KEY_BY_CHANNEL, AdBadge, AdBadgeInput, adBadgeLabelKey(), Inbox, AD_REFERRAL_CHANNEL_SET, AdReferralChannel, AdReferralInfo (+14 more)
 
 ### Community 302 - "Builder Get User Data Webview"
-Cohesion: 0.14
-Nodes (23): closeWebview(), DateTimePickerForm(), DateTimePickerFormProps, LIGHT_SURFACE_TOKENS, PublicShell(), WindowWithMessengerExtensions, clampDayInto(), HOUR_OPTIONS (+15 more)
+Cohesion: 0.22
+Nodes (15): clampDayInto(), HOUR_OPTIONS, InlineDateTimePicker(), InlineDateTimePickerProps, MINUTE_OPTIONS, MONTH_INDEXES, pad2(), buildCalendarGrid() (+7 more)
 
 ### Community 303 - "Builder Minigames"
-Cohesion: 0.19
-Nodes (22): playMinigameAction, DrawLotsPlayScreen(), DrawLotsPlayScreenProps, GashaponPlayScreen(), GashaponPlayScreenProps, JackpotPlayScreen(), JackpotPlayScreenProps, pickMismatchedSymbols() (+14 more)
+Cohesion: 0.12
+Nodes (33): playMinigameAction, DrawLotsPlayScreenProps, GashaponPlayScreen(), GashaponPlayScreenProps, JackpotPlayScreen(), JackpotPlayScreenProps, pickMismatchedSymbols(), randomSymbol() (+25 more)
 
 ### Community 304 - "Database Partials"
-Cohesion: 0.10
-Nodes (26): broadcastContactSendJobId(), downstreamJobOptions(), enqueueBroadcastContact(), BROADCAST_FAILED_RATE_THRESHOLD, BROADCAST_OUTCOME_GRACE_MS, BroadcastAudienceRule, broadcastChannelCapabilities, BroadcastChannelCapability (+18 more)
+Cohesion: 0.11
+Nodes (34): createBroadcastRequest, broadcastContactSendJobId(), downstreamJobOptions(), enqueueBroadcastContact(), BROADCAST_FAILED_RATE_THRESHOLD, BROADCAST_OUTCOME_GRACE_MS, BroadcastAudienceRule, broadcastChannelCapabilities (+26 more)
 
 ### Community 305 - "Imports Parsers"
-Cohesion: 0.14
-Nodes (19): RFC-4180, createImportCsvParser(), IMPORT_CSV_PARSE_OPTIONS, ImportCsvRow, extractCsvHeaders(), parseCsvLine(), ImportRowIterable, assertXlsxArchiveWithinLimits() (+11 more)
+Cohesion: 0.11
+Nodes (22): data, mocks, RFC-4180, createImportCsvParser(), IMPORT_CSV_PARSE_OPTIONS, ImportCsvRow, extractCsvHeaders(), parseCsvLine() (+14 more)
 
 ### Community 306 - "Facebook Ads Messaging Ads"
-Cohesion: 0.08
-Nodes (23): CAMPAIGN_BUYING_TYPE_AUCTION, COUNTRY_REQUIRED_SPECIAL_AD_CATEGORIES, MAX_MESSAGING_AD_IMAGE_BYTES, MESSAGING_AD_CREATIVE_UPLOAD_KIND, MESSAGING_AD_CTA_TYPE_BY_CHANNEL, MESSAGING_AD_DESTINATION_TYPE_BY_CHANNEL, MESSAGING_AD_IMAGE_MIME_ALLOWLIST, MESSAGING_AD_SET_BID_STRATEGY (+15 more)
+Cohesion: 0.15
+Nodes (11): buildMessagingAdCreativeStoragePrefix(), MAX_MESSAGING_AD_IMAGE_BYTES, MESSAGING_AD_CREATIVE_UPLOAD_KIND, MessagingAdImageMimeType, ObjectBodyStream, readStreamBounded(), rejectPreflight(), resolveStoredImageBytes() (+3 more)
 
 ### Community 307 - "Database Drizzle"
 Cohesion: 0.09
@@ -2475,8 +2506,8 @@ Cohesion: 0.09
 Nodes (27): dependencies, @chatbotx.io/sdk@workspace:*, ky@^2.0.2, zod@^4.3.6, devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, @types/node@^24.10.4 (+19 more)
 
 ### Community 315 - "Analytics Nextjs Components"
-Cohesion: 0.21
-Nodes (16): AllContactsByChannelChart(), AssignedConversationsByAdminChart(), BlockedContactsChart(), BotMessagesAIProvidersTable(), ContactCountsChart(), ContactsByChannelChart(), ContactsByCountryChart(), ContactsBySourceChart() (+8 more)
+Cohesion: 0.27
+Nodes (10): AllContactsByChannelChart(), BlockedContactsChart(), ContactsByChannelChart(), ContactsByCountryChart(), ContactsBySourceChart(), NewContactCountsChart(), ContactsDashboard(), InboxStatsList() (+2 more)
 
 ### Community 316 - "Events Package"
 Cohesion: 0.09
@@ -2487,28 +2518,28 @@ Cohesion: 0.07
 Nodes (27): container_name, depends_on, entrypoint, environment, image, networks, ports, restart (+19 more)
 
 ### Community 318 - "Database Partials"
-Cohesion: 0.10
-Nodes (22): GET(), bigintAsStringSchema, contactImportColumnMapSchema, contactImportFieldMappingSchema, contactImportFields, contactImportFieldTargetSchema, contactImportMetaSchema, countryCodeSchema (+14 more)
+Cohesion: 0.08
+Nodes (27): GET(), bigintAsStringSchema, contactImportColumnMapSchema, ContactImportField, contactImportFieldMappingSchema, contactImportFields, contactImportFieldTargetSchema, contactImportMetaSchema (+19 more)
 
 ### Community 319 - "Builder System Fields"
-Cohesion: 0.13
-Nodes (19): GET(), runtime, MePage(), MePageProps, metadata, runtime, deleteMeDataAction, handleDeleteMeData() (+11 more)
+Cohesion: 0.10
+Nodes (27): GET(), GET(), runtime, MePage(), MePageProps, metadata, runtime, metadata (+19 more)
 
 ### Community 320 - "Builder Integration Smtp"
-Cohesion: 0.12
-Nodes (16): createSmtpAction, deleteSmtpAction, updateSmtpAction, prepareSmtpAuth(), SmtpConnectionInput, resolveSmtpHostAndPort(), verifySmtpConnection(), createSmtpRequest (+8 more)
+Cohesion: 0.11
+Nodes (20): createSmtpAction, updateSmtpAction, prepareSmtpAuth(), SmtpConnectionInput, resolveSmtpHostAndPort(), verifySmtpConnection(), createSmtpRequest, CreateSmtpRequest (+12 more)
 
-### Community 321 - "Minigame Ui Components"
-Cohesion: 0.14
-Nodes (21): LuckyWheelPlayScreen(), LuckyWheelPlayScreenProps, LuckyWheelPreview(), LuckyWheelPreviewProps, buildLuckyWheelSegments(), getLuckyWheelTargetSegmentIndex(), DEFAULT_SIZING_TIER, describeWedgePath() (+13 more)
+### Community 321 - "lucky-wheel-art.tsx"
+Cohesion: 0.21
+Nodes (13): DEFAULT_SIZING_TIER, describeWedgePath(), FALLBACK_RGB, LUCKY_WHEEL_NONWINNING_COLOR, LUCKY_WHEEL_SEGMENT_PALETTE, LuckyWheelArt(), LuckyWheelArtProps, LuckyWheelSegment (+5 more)
 
 ### Community 322 - "Builder  Tests "
 Cohesion: 0.10
 Nodes (22): APP_ROOT, collectSourceFiles(), DENYLISTED_BARREL_SPECIFIERS, findModuleSpecifierRefs(), hasValueBinding(), hasValueExportBinding(), isFirstPartySpecifier(), isServerFile() (+14 more)
 
 ### Community 323 - "Worker Default"
-Cohesion: 0.16
-Nodes (23): collectCustomFields(), ContactIdentity, ContactRow, extractRowData(), MapRowOptions, normalizePhone(), pick(), readMappedColumnValue() (+15 more)
+Cohesion: 0.11
+Nodes (32): collectCustomFields(), ContactIdentity, ContactRow, extractRowData(), MapRowOptions, normalizePhone(), pick(), readMappedColumnValue() (+24 more)
 
 ### Community 324 - "Database Drizzle"
 Cohesion: 0.12
@@ -2518,43 +2549,43 @@ Nodes (24): "Product", Product_workspaceId_idx, "ProductAddon", ProductAddon_pro
 Cohesion: 0.10
 Nodes (26): dependencies, @chatbotx.io/flow-config@workspace:*, @chatbotx.io/logger@workspace:*, zod@^4.3.6, devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, @types/node@24.x (+18 more)
 
-### Community 326 - "Builder App"
-Cohesion: 0.16
-Nodes (20): corsHeaders(), emptyMessagesResponse(), forbiddenResponse(), GET(), getBearerToken(), OPTIONS(), POST(), rateLimitResponse() (+12 more)
+### Community 326 - "ConditionEvaluator"
+Cohesion: 0.13
+Nodes (10): ConditionEvaluator, hasConditionType(), TriggerMatcherService, ActionExecutionContext, ConditionEvaluationContext, TriggerEventData, TriggerWithConditions, { contactCustomFieldFindFirst, customFieldFindFirst } (+2 more)
 
-### Community 327 - "Builder Broadcasts"
-Cohesion: 0.12
-Nodes (19): BroadcastFlowTargetCardProps, templateStepTypeByChannel, AnyPageTemplate, EMPTY_LIST, messengerAdapter, MessengerTemplate, noTemplates, PageTemplateAdapter (+11 more)
+### Community 327 - "template-start-step.ts"
+Cohesion: 0.15
+Nodes (15): buildTargetFlowOptions(), findFlowStartTemplateId(), FlowForTargets, TargetFlowOption, BroadcastPage, PageTemplateSummary, asString(), findTemplateStartStep() (+7 more)
 
-### Community 328 - "Builder Integration Webchat"
-Cohesion: 0.16
-Nodes (18): getQueryParentUrl(), getWebchatParentUrl(), getWebchatProfileFields(), WebchatRef(), WebchatRefProps, getRelativeLuminance(), readableForeground(), toLinearChannel() (+10 more)
+### Community 328 - "isCloud"
+Cohesion: 0.14
+Nodes (19): AdminEnterpriseLayout(), billingService, ProvisionDefaultPlanInput, getLicenseStatus, assertLicenseAtStartup(), logLicenseError(), logLicenseExpiredWarning(), env (+11 more)
 
 ### Community 329 - "Builder  Tests "
 Cohesion: 0.14
 Nodes (15): callConnectWhatsappAction, chain, callConnectWhatsappAction, chain, ActionHandler, BASE_INPUT, connectedPhoneNumber, defaultSession (+7 more)
 
-### Community 330 - "Utils Meta Capi"
-Cohesion: 0.14
-Nodes (22): businessMessagingEventGroups, CUSTOM_EVENT_OPTION, EventGroupKey, eventGroupsByCatalog, eventNameAllowedForActionSourceSchema, groupLabelKeys, groupOrderByCatalog, MetaCapiTranslator (+14 more)
+### Community 330 - "meta-conversions/schema.ts"
+Cohesion: 0.06
+Nodes (47): businessMessagingEventGroups, CUSTOM_EVENT_OPTION, EventGroupKey, eventGroupsByCatalog, eventNameAllowedForActionSourceSchema, groupLabelKeys, groupOrderByCatalog, MetaCapiTranslator (+39 more)
 
 ### Community 331 - "Business Minigame"
-Cohesion: 0.13
-Nodes (10): buildPlayerSettingsForResetPolicy(), PlayerSettingsFormValue, configured, deriveRemaining(), MinigameContactService, MinigamePlayResult, {
+Cohesion: 0.12
+Nodes (13): buildPlayerSettingsForResetPolicy(), PlayerSettingsFormValue, configured, deriveRemaining(), MinigameContactService, isMinigameWithinPlayWindow(), MinigamePlayResult, {
   dbTransactionSpy,
   mockInsertValues,
   mockUpdateReturning,
   mockUpdateSet,
   mockUpdateWhere,
-}, { mockAttachToContact } (+2 more)
+} (+5 more)
 
 ### Community 332 - "Webchat Package"
 Cohesion: 0.10
 Nodes (25): dependencies, @chatbotx.io/sdk@workspace:*, ky@^2.0.2, devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, @types/node@^24.10.4, typescript@^5 (+17 more)
 
 ### Community 333 - "Analytics Schemas"
-Cohesion: 0.10
-Nodes (23): botMessageAIProviderStatsSchema, BotMessageEvent, botMessageEventSchema, BotMessageFallbackReason, botMessageFallbackReasons, BotMessageMetadata, botMessageMetadataSchema, botMessageResults (+15 more)
+Cohesion: 0.07
+Nodes (29): botMessageStatsRepository, InsertBotMessageEventRow, BotMessageAIProviderStats, botMessageAIProviderStatsSchema, BotMessageEvent, botMessageEventSchema, BotMessageFallbackReason, botMessageFallbackReasons (+21 more)
 
 ### Community 334 - "Filesystem Lib"
 Cohesion: 0.09
@@ -2569,44 +2600,40 @@ Cohesion: 0.10
 Nodes (25): dependencies, @chatbotx.io/logger@workspace:*, @chatbotx.io/redis@workspace:*, ioredis@5.10.1, devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, typescript@^5 (+17 more)
 
 ### Community 337 - "Builder Enterprise"
-Cohesion: 0.12
-Nodes (20): logoField, themeOptions, updatePlatformBrandingSchema, UpdatePlatformBrandingSchema, toTenantBrandingData(), updatePlatformBrandingAction, updateRootPlatformBrandingAction, updateEmailTemplateSchema (+12 more)
-
-### Community 338 - "Builder Messages"
 Cohesion: 0.09
-Nodes (19): zodGuestConversationId(), ChangeMessageAttributesRequest, createMessageRequest, CreateMessageRequest, createWebchatMessageRequest, CreateWebchatMessageRequest, DeleteMessageRequest, developerAccessTokenCreateMessageRequest (+11 more)
+Nodes (31): AuditLogsPage(), AuditLogAdminOption, listAuditLogAdmins(), listAuditLogs(), AuditLogResource, defaultRange, getDefaultAuditLogsRange(), isValidDateKey() (+23 more)
 
-### Community 339 - "Builder  Tests "
-Cohesion: 0.10
-Nodes (19): baseRange, deliverySummary, emptyTotals, listAdAccounts, listCustomAudiences, mockExecute, mockPush, singleChannelRow (+11 more)
+### Community 338 - "create-message-action.test.ts"
+Cohesion: 0.29
+Nodes (6): contactInbox, conversation, createMessageAction, mockCreateOutgoing, mockFindByOrFail, mockResolveContactInboxForConversation
+
+### Community 339 - "pricing-nav-item.tsx"
+Cohesion: 0.19
+Nodes (23): NavHelp(), NavItem, NavItemContent(), NavMain(), WorkspaceSwitcher(), NavMain(), Props, ActivePricingButton() (+15 more)
 
 ### Community 340 - "Worker Package"
 Cohesion: 0.08
 Nodes (25): devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, concurrently@^10.0.3, dotenv-cli@^11.0.0, pino-pretty@^13.1.3, tsdown@0.22.3, tsx@4.23.0 (+17 more)
 
-### Community 341 - "Worker Sequence Scheduler"
-Cohesion: 0.11
-Nodes (12): cleanupIntervalMs, handleShutdownSignal(), intervalMs, reconcile, ReconcileJob, ReconcileJobOptions, retentionBatchSize, retentionIntervalMs (+4 more)
-
 ### Community 342 - "Worker  Tests "
 Cohesion: 0.08
 Nodes (13): contactsToTagsBuilder, contactToTagChannelBuilder, findManySpy, InsertBuilder, insertCalls, logProviderError, runActionMock, runChannelHandlerMock (+5 more)
 
-### Community 343 - "Business Workspace Lifecycle"
-Cohesion: 0.11
-Nodes (8): byInboxSourceKey(), MessageCleanupService, inboxToAuth(), WorkspaceLifecycleService, InboxDisconnectReason, liftDecompressionLimit(), InboxWithIntegrations, MessageCleanupModel
+### Community 343 - "WorkspaceLifecycleService"
+Cohesion: 0.31
+Nodes (3): inboxToAuth(), WorkspaceLifecycleService, InboxDisconnectReason
 
 ### Community 344 - "Database Sharding"
-Cohesion: 0.11
-Nodes (8): MessageShardInfo, MessageShardRecord, MessageShardRegistry, RegisterMessageShardInput, toShardConfig(), toShardRecord(), SslMode, workspaceShardIndex()
+Cohesion: 0.10
+Nodes (9): __dirname, loadMigrations(), main(), migrationsDir, MessageShardRegistry, toShardConfig(), toShardRecord(), ShardMigration (+1 more)
 
 ### Community 345 - "Database Sharding"
 Cohesion: 0.16
 Nodes (6): MessageShardTimeRangeInfo, dedupeShardsByPhysicalId(), endOfHour(), rehydrateTimeRangeDates(), startOfHour(), TimeRangeRow
 
 ### Community 346 - "Minigame Ui Components"
-Cohesion: 0.12
-Nodes (22): DrawLotsArt(), DrawLotsArtProps, DrawLotsPhase, FALLBACK_RGB, jiggleStyle(), shade(), Stick, STICK_JIGGLE_VARIANTS (+14 more)
+Cohesion: 0.08
+Nodes (30): DrawLotsPlayScreen(), DrawLotsArt(), DrawLotsArtProps, DrawLotsPhase, FALLBACK_RGB, jiggleStyle(), shade(), Stick (+22 more)
 
 ### Community 347 - "Typescript Config Library"
 Cohesion: 0.08
@@ -2617,32 +2644,27 @@ Cohesion: 0.12
 Nodes (18): runtime, allChannelExportRequestSchema, channelCells(), CsvExportRow, exportRequestSchema, GET(), runtime, streamCsvResponse() (+10 more)
 
 ### Community 349 - "Builder  Tests "
-Cohesion: 0.09
-Nodes (14): CoexistRowResult, CoexistRunSummary, summarizeCoexistRun(), done, error(), { mockLoggerError, mockLoggerWarn }, SlotUnavailableException, buildFailingAction() (+6 more)
+Cohesion: 0.18
+Nodes (7): CoexistRowResult, CoexistRunSummary, summarizeCoexistRun(), done, error(), { mockLoggerError, mockLoggerWarn }, SlotUnavailableException
 
-### Community 350 - "Builder Contact Filter"
-Cohesion: 0.12
-Nodes (21): BooleanValueField(), ContactFilterConditionDialog(), ContactFilterConditionDialogProps, ContactFilterConditionEditDialogProps, ContactFilterValueFields(), ContactFilterValueFieldsProps, FILTER_VALUE_INPUT_CONFIG, FilterValueInput() (+13 more)
-
-### Community 351 - "Builder Flows"
-Cohesion: 0.09
-Nodes (21): AnalyticsVariant, analyticsVariantByNodeType, analyticsVariantStatBuilders, buildMessageStatItems(), buildStatItems(), emptySmartDelayStats, FlowAnalyticsStatKey, getMessageStats() (+13 more)
-
-### Community 352 - "Builder Integration Whatsapp"
-Cohesion: 0.13
-Nodes (17): WhatsappFlowActions, WhatsappFlowState, whatsappFlowAPIs, whatsappFlowInternalAPIs, getWhatsappFlowScreensRequest, GetWhatsappFlowScreensRequest, getWhatsappFlowScreensResponse, GetWhatsappFlowScreensResponse (+9 more)
-
-### Community 353 - "Instagram Facebook Apis"
+### Community 350 - "meta-conversions/src/exception.ts"
 Cohesion: 0.11
-Nodes (19): instagramFacebookAuthSchema, instagramFacebookCoexistAdapter, InstagramFacebookCoexistContext, context, facebookIntegration, {
-  mockExtractContactInfo,
-  mockFindIntegration,
-  mockInboxFind,
-  mockWorkspaceFind,
-}, fetchInstagramFacebookConversationMessages(), InstagramFacebookAppUsage (+11 more)
+Nodes (19): asObject(), ErrorBody, ExplicitShape, isKyHttpError(), isMetaError(), isRetryableMetaConversionsStatus(), KyHttpErrorShape, MetaConversionsErrorSource (+11 more)
+
+### Community 351 - "QuotaMetric"
+Cohesion: 0.22
+Nodes (3): minRemaining(), QuotaEnforcementService, QuotaMetric
+
+### Community 352 - "invalidateCacheByTags"
+Cohesion: 0.17
+Nodes (19): BaseService, cloneMessengerMessageTemplateAction, getStoredHeaderImageUrl(), isHttpUrl(), isMetaImageUrl(), prepareComponentsForClone(), stripLegacyInternalHeaderImageUrl(), withHeaderHandle() (+11 more)
+
+### Community 353 - "time-series.ts"
+Cohesion: 0.18
+Nodes (21): fillBotMessageStatsDaySeries(), fillBotMessageStatsMonthSeries(), fillContactStatsMonthlySeries(), fillDailyContactStats(), fillDailyMessageStats(), fillDailyNewContactsSeries(), fillDailyTotalContactsSeries(), fillMessageStatsMonthlySeries() (+13 more)
 
 ### Community 354 - "Scheduler Scheduler Client"
-Cohesion: 0.16
+Cohesion: 0.15
 Nodes (3): distributedLockFactory(), SchedulerClient, AdvanceEnrollmentParams
 
 ### Community 355 - "Worker  Tests "
@@ -2654,44 +2676,44 @@ Cohesion: 0.08
 Nodes (22): anchoredPeriod, countWorkspaces, db, dispatchAuditRecord, findFirstUser, findFirstWorkspace, insert, invalidateCacheByTags (+14 more)
 
 ### Community 357 - "Database Sharding"
-Cohesion: 0.15
+Cohesion: 0.16
 Nodes (6): createMessageShardClient(), MessageShardConnectionManager, ShardConfig, makeManager(), shardMocks, shardRecord
 
 ### Community 358 - "Ui Components"
 Cohesion: 0.08
-Nodes (23): @dnd-kit/core@^6.3.1, @dnd-kit/modifiers@^9.0.0, @dnd-kit/sortable@^10.0.0, @dnd-kit/utilities@^3.2.2, dropAnimation, GetItemValue, orientationConfig, SortableContentContext (+15 more)
+Nodes (25): @dnd-kit/core@^6.3.1, @dnd-kit/modifiers@^9.0.0, @dnd-kit/sortable@^10.0.0, @dnd-kit/utilities@^3.2.2, dropAnimation, GetItemValue, orientationConfig, SortableContentContext (+17 more)
 
 ### Community 359 - "Ui Components"
 Cohesion: 0.13
 Nodes (23): @stepperize/react@^6.1.0, AsChildProps, CircleStepIndicator(), CircleStepIndicatorProps, classForNavigationList, classForSeparator, ConfigProps, DefineProps (+15 more)
 
 ### Community 360 - "Builder  Tests "
-Cohesion: 0.10
-Nodes (13): reservedCustomFieldIds, defaultRetryMessageKeyByType, getQuestionnaireDefaultRetryMessage(), getQuestionnaireDefaultRetryMessageKey(), QuestionnaireTranslator, mockSetCoexist, mockTriggerSmbAppDataSync, stubContext (+5 more)
+Cohesion: 0.12
+Nodes (12): reservedCustomFieldIds, defaultRetryMessageKeyByType, getQuestionnaireDefaultRetryMessage(), getQuestionnaireDefaultRetryMessageKey(), QuestionnaireTranslator, mockSetCoexist, mockTriggerSmbAppDataSync, stubContext (+4 more)
 
 ### Community 361 - "Database Repositories"
-Cohesion: 0.13
-Nodes (18): isLockAcquisitionFailure(), isPurgeBroadcastsLockHeld(), log, purgeBroadcasts(), purgeOne(), PurgeOneResult, runPurge(), DEFAULT_PURGE_MAX_CHUNKS (+10 more)
+Cohesion: 0.08
+Nodes (28): isLockAcquisitionFailure(), isPurgeBroadcastsLockHeld(), log, purgeBroadcasts(), purgeOne(), PurgeOneResult, runPurge(), error (+20 more)
 
-### Community 362 - "Analytics  Tests "
-Cohesion: 0.09
-Nodes (17): and, CHAIN_METHODS, countDistinct, dbExecute, dbInsert, dbSelect, dbUpdate, eq (+9 more)
+### Community 362 - "error-log/service.ts"
+Cohesion: 0.13
+Nodes (21): SORTABLE_COLUMNS, WITHHELD_ERROR_LOG_COLUMNS, WithheldErrorLogColumn, withheldErrorLogColumns(), ErrorLogWithContactRow, ListErrorLogsInput, ListErrorLogsResult, logProviderErrors() (+13 more)
 
 ### Community 363 - "Business Contact Locale"
 Cohesion: 0.17
-Nodes (18): ContactLocaleProfile, languageFromLocale(), normalizeLocale(), normalizeOffsetKey(), offsetFromStoredTimezone(), profileFromPhoneNumber(), timezoneFromLocaleRegion(), ContactLanguageOption (+10 more)
+Nodes (19): ContactLocaleProfile, finalizeContactProfile(), languageFromLocale(), normalizeLocale(), normalizeOffsetKey(), offsetFromStoredTimezone(), profileFromPhoneNumber(), timezoneFromLocaleRegion() (+11 more)
 
-### Community 364 - "Business Dynamic Image"
-Cohesion: 0.18
-Nodes (9): BACKGROUND_FILES_PREFIX(), BACKGROUND_PATH(), CONTACT_IMAGE_PATH(), CONTACT_IMAGES_FOLDER(), deleteObjectsByPrefix(), DynamicImageService, getBackgroundVersion(), DynamicImageDocument (+1 more)
+### Community 364 - "sidebar.tsx"
+Cohesion: 0.15
+Nodes (20): ManageLayout(), ManageLayoutProps, SIDEBAR_COLLAPSED_ROUTES, ITEMS, SidebarState, SidebarStateProbe(), SidebarContext, SidebarContextProps (+12 more)
 
-### Community 365 - "Database Scripts"
-Cohesion: 0.17
-Nodes (22): buildComposeYaml(), composeFile, deleteShard(), __dirname, ensureDirectory(), getActiveMessageShardId(), getDatabaseUrlDefaults(), getDefaultShardPassword() (+14 more)
+### Community 365 - "bootstrap-message-shard.ts"
+Cohesion: 0.05
+Nodes (43): SCRIPT, STANDARD_WORKERS, buildComposeYaml(), composeFile, deleteShard(), __dirname, ensureDirectory(), getActiveMessageShardId() (+35 more)
 
 ### Community 366 - "Database Repositories"
-Cohesion: 0.11
-Nodes (11): DistributedLock, buildRepository(), getShardManager(), repositoryCache, RepositoryCacheEntry, shardManagerCache, ShardManagerLike, messageSharding (+3 more)
+Cohesion: 0.13
+Nodes (9): DistributedLock, buildRepository(), getShardManager(), repositoryCache, RepositoryCacheEntry, shardManagerCache, ShardManagerLike, createShardRepository() (+1 more)
 
 ### Community 367 - "Javascript Sandbox Package"
 Cohesion: 0.11
@@ -2701,21 +2723,29 @@ Nodes (22): dependencies, zod@^4.3.6, devDependencies, @chatbotx.io/typescript-c
 Cohesion: 0.11
 Nodes (22): dependencies, pino@^10.3.1, @types/node@^24.10.4, devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, typescript@^5, vitest@^4.1.0 (+14 more)
 
-### Community 369 - "Builder Products"
-Cohesion: 0.13
-Nodes (20): createCatalogRequest, createMetaCatalogAction, disconnectMetaCatalogAction, getMetaCatalogStateAction, isSyncScopeComplete(), listMetaCatalogBusinessesAction, selectCatalogRequest, selectMetaCatalogAction (+12 more)
+### Community 369 - "[...all]/route.ts"
+Cohesion: 0.17
+Nodes (18): GET, getCallbackProvider(), getSignInProvider(), handle(), isSocialSignInPath(), POST, loadRoute(), {
+  mockResolveTenantByDomain,
+  mockResolveTenantFromOAuthState,
+  mockResolveOAuthStateCallbackURL,
+  mockResolveRelayTarget,
+  mockGetSocialAuthForTenant,
+  defaultHandler,
+  socialHandler,
+} (+10 more)
 
-### Community 370 - "Builder Reflinks"
+### Community 370 - "dynamic-image-editor.tsx"
 Cohesion: 0.16
-Nodes (17): refLinksAPI, listReflinkOptionsRequest, listReflinkOptionsResponse, refLinkAuthenticatedAPI, findReflink(), getReflinkRequest, GetReflinkRequest, ListReflinksRequest (+9 more)
+Nodes (18): CANVAS_RESIZE_HANDLE_STYLE, DynamicImageCanvas(), DynamicImageCanvasProps, DynamicImageElementPreview(), DynamicImageEditorProps, getStaggeredPosition(), createDefaultDynamicImageElement(), createDefaultImageElement() (+10 more)
 
 ### Community 371 - "Worker Package"
 Cohesion: 0.09
 Nodes (22): scripts, build, check-types, dev, https, purge:workspace, test, test:domains (+14 more)
 
-### Community 372 - "Instagram Apis"
-Cohesion: 0.12
-Nodes (18): instagramAuthSchema, instagramCoexistAdapter, InstagramCoexistContext, toAppUsageSignal(), context, { mockExtractContactInfo }, GraphSyncConversation, GraphSyncParticipant (+10 more)
+### Community 372 - "contact-scan/adapters/instagram.ts"
+Cohesion: 0.05
+Nodes (49): instagramAuthSchema, instagramCoexistAdapter, InstagramCoexistContext, instagramFacebookAuthSchema, instagramFacebookCoexistAdapter, InstagramFacebookCoexistContext, buildHistoricalMessage(), extractAttachments() (+41 more)
 
 ### Community 373 - "Docs Push Notifications"
 Cohesion: 0.11
@@ -2733,21 +2763,21 @@ Nodes (21): compilerOptions, allowJs, esModuleInterop, isolatedModules, jsx, lib
 Cohesion: 0.16
 Nodes (17): PricingTableFourDemo(), motion@^12.38.0, buttonVariants, cardVariants, defaultIcons, descriptionVariants, featureIconVariants, priceTextVariants (+9 more)
 
-### Community 377 - "Business Ads Analytics"
-Cohesion: 0.18
-Nodes (16): AdsAnalyticsSearchParams, defaultRange, flushMicrotasks(), listChannelAdAccounts, navigation, range, renderFilter(), baseRange (+8 more)
+### Community 377 - "setup-dom.ts"
+Cohesion: 0.13
+Nodes (14): mockRouterReplace, storeState, MOBILE_BREAKPOINT, useIsMobile(), useIsMobileState(), Probe(), ChangeListener, createMediaQueryList() (+6 more)
 
-### Community 378 - "Builder Contact Filter"
-Cohesion: 0.12
-Nodes (15): workspaceTokenAuthAPI, listContactFilterFieldsForAPI(), { customFieldList, botFieldList, tagListActive }, CONTACT_FILTER_FIELD_DEFINITIONS, contactFilterCustomFieldPublicResource, contactFilterFieldPublicResource, ContactFilterFieldPublicResource, contactFilterTagPublicResource (+7 more)
+### Community 378 - "contacts-filter-fields-public-api.test.ts"
+Cohesion: 0.33
+Nodes (4): CapturedProcedure, listContactFilterFieldsForAPI, RouteConfig, { workspaceTokenAuthAPIForScope, capturedProcedures }
 
-### Community 379 - "Builder Minigames"
-Cohesion: 0.15
-Nodes (19): minigamesPublicRouter, tags, workspaceTokenAuthAPI, createMinigameRequest, createMinigamePublicRequest, listMinigamePlayersPublicRequest, listMinigamePlayersPublicResponse, listMinigamePlaysPublicRequest (+11 more)
+### Community 379 - "minigames/api/public.ts"
+Cohesion: 0.07
+Nodes (37): originalPrizeQuantitiesSchema, updateMinigameAction, minigamesPublicRouter, tags, workspaceTokenAuthAPI, createMinigameRequest, CreateMinigameRequest, findContactConversationRequest (+29 more)
 
 ### Community 380 - "Builder Templates"
-Cohesion: 0.14
-Nodes (14): deleteTemplateAction, saveTemplateAction, templateActionClient, updateInstallationAutoUpdateAction, installTemplateRequest, optionalPath, optionalUrl, optionalYoutubeVideoId (+6 more)
+Cohesion: 0.15
+Nodes (13): saveTemplateAction, templateActionClient, updateInstallationAutoUpdateAction, installTemplateRequest, optionalPath, optionalUrl, optionalYoutubeVideoId, saveTemplateRequest (+5 more)
 
 ### Community 381 - "Utils Request"
 Cohesion: 0.20
@@ -2788,8 +2818,8 @@ Cohesion: 0.13
 Nodes (20): devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, react-dom@19.2.5, tsx@^4.23.0, @types/node@^24.10.1, @types/react@19.2.14, @types/react-dom@19.2.3 (+12 more)
 
 ### Community 386 - "Business Dynamic Image"
-Cohesion: 0.20
-Nodes (19): ensureDynamicImageFontsRegistered(), resolveDynamicImageFontFamily(), renderQrCodeBuffer(), buildFont(), createRenderCanvas(), drawElement(), drawImageElement(), drawQrCodeElement() (+11 more)
+Cohesion: 0.18
+Nodes (21): GET(), @napi-rs/canvas@^1.0.6, ensureDynamicImageFontsRegistered(), resolveDynamicImageFontFamily(), renderQrCodeBuffer(), buildFont(), createRenderCanvas(), drawElement() (+13 more)
 
 ### Community 387 - "Business  Tests "
 Cohesion: 0.10
@@ -2799,21 +2829,21 @@ Nodes (20): countByWorkspaceId, db, decryptText, deleteByIdForWorkspace, dispatc
 Cohesion: 0.10
 Nodes (20): command, container_name, environment, healthcheck, image, networks, ports, restart (+12 more)
 
-### Community 389 - "Builder  Tests "
-Cohesion: 0.15
-Nodes (11): PublicTemplateLayout(), createWebchatAction, updateWebchatAction, applyWebchatBranding(), getTenantSettings, mockFindByIdForWorkspace, mockHasWorkspacePermission, mockIsCommunity (+3 more)
+### Community 389 - "update-webchat-action-permission.test.ts"
+Cohesion: 0.20
+Nodes (5): mockFindByIdForWorkspace, mockHasWorkspacePermission, mockIsCommunity, mockUpdate, chain
 
-### Community 390 - "Builder Enterprise"
-Cohesion: 0.15
-Nodes (15): inboxTeamsAPI, inboxTeamsAuthenticatedAPI, listInboxTeams(), addInboxTeamMemberRequest, AddInboxTeamMemberRequest, createInboxTeamRequest, CreateInboxTeamRequest, listInboxTeamsRequest (+7 more)
+### Community 390 - "javascript-sandbox/src/client.ts"
+Cohesion: 0.20
+Nodes (14): executeJavascript(), JavascriptExecutorClient, readResponsePayload(), responseTooLargeError(), executeErrorResponseSchema, ExecuteJavascriptRequest, ExecuteJavascriptSuccessResponse, executeRequestSchema (+6 more)
 
 ### Community 391 - "Builder Contact Filter"
 Cohesion: 0.13
-Nodes (15): BroadcastSearchParams, buildOptionCacheKey(), buildSearchParamKey(), getCachedOptionItems(), loadOptionItems(), optionFetchers, OptionItem, optionItemsCache (+7 more)
+Nodes (17): BroadcastSearchParams, buildOptionCacheKey(), buildSearchParamKey(), getCachedOptionItems(), loadOptionItems(), optionFetchers, OptionItem, optionItemsCache (+9 more)
 
-### Community 392 - "Builder Facebook Lead Ad Automation"
-Cohesion: 0.16
-Nodes (15): createFacebookLeadAdAutomationAction, updateFacebookLeadAdAutomationAction, createLeadAdAutomation(), subscribePageLeadgen(), createFacebookLeadAdAutomationRequest, CreateFacebookLeadAdAutomationRequest, nullableFlowId, updateFacebookLeadAdAutomationRequest (+7 more)
+### Community 392 - "facebook-lead-ad-automation-create-lib.test.ts"
+Cohesion: 0.33
+Nodes (5): data, messages, mockCreate, mockLoggerError, mockSubscribePageLeadgen
 
 ### Community 393 - "Builder Integration Messenger"
 Cohesion: 0.18
@@ -2821,7 +2851,7 @@ Nodes (17): buildBodyExampleParam(), buildButton(), buildHeaderTextExample(), bu
 
 ### Community 394 - "Builder Meta Conversions"
 Cohesion: 0.15
-Nodes (16): actionSourceLabelKeys, contentTypeLabelKeys, EventLabelKey, eventNameLabelKeys, getMetaCapiActionSourceLabel(), getMetaCapiEventLabel(), KnownMetaCapiEventName, META_CAPI_ACTION_SOURCE_DOCS_URL (+8 more)
+Nodes (17): actionSourceLabelKeys, contentTypeLabelKeys, EventLabelKey, eventNameLabelKeys, getMetaCapiActionSourceLabel(), getMetaCapiContentTypeLabel(), getMetaCapiEventLabel(), KnownMetaCapiEventName (+9 more)
 
 ### Community 395 - "Builder  Tests "
 Cohesion: 0.10
@@ -2853,24 +2883,24 @@ Nodes (14): contact, contactInbox, conversation, {
 }, input(), callOrder, CapturedProcedure, context (+6 more)
 
 ### Community 396 - "Mcp Server Openapi Loader"
-Cohesion: 0.18
-Nodes (16): buildInputSchema(), buildToolDescription(), extractPathParamNames(), fetchAndParseSpec(), HTTP_METHODS, isWorkspaceTokenOperation(), loadOpenApiSpec(), OpenAPIOperation (+8 more)
+Cohesion: 0.12
+Nodes (27): env, main(), buildInputSchema(), buildToolDescription(), DynamicTool, extractPathParamNames(), fetchAndParseSpec(), getCachedTools() (+19 more)
 
-### Community 397 - "Worker Sequence Scheduler"
-Cohesion: 0.14
-Nodes (8): RetrySchedulerService, StepExecutorService, StepQueryResult, StepValidationResult, StepWithConfiguredFlow, StepWithFlow, DispatchConsumer, findFirstSpy
+### Community 397 - "sync-external-calendar-event.ts"
+Cohesion: 0.16
+Nodes (19): isTemplateValidationError(), markFailed(), resolveDestination(), syncExternalCalendarEvent(), syncWithLock(), AppointmentEventTemplateInput, defaultAttendees(), emailSchema (+11 more)
 
-### Community 398 - "Worker  Tests "
-Cohesion: 0.10
-Nodes (14): buildContext, ChainBuilder, createId, deleteChain, fakeCtx, insertChain, insertReturning, messengerRunChannelHandler (+6 more)
+### Community 398 - "sync-tag-create-attach.test.ts"
+Cohesion: 0.09
+Nodes (21): findManyContactInboxes, findManyMessengerIntegrations, findManyZaloIntegrations, findMessengerIntegrationFirst, findTagChannelFirst, findTagFirst, findZaloIntegrationFirst, insertReturning (+13 more)
 
 ### Community 399 - "Instagram Apis"
-Cohesion: 0.12
-Nodes (16): appUsageSchema, attachmentSchema, contactProfileSchema, conversationMessagesSchema, conversationSchema, createGraphConversationSync(), GraphConversationSync, GraphConversationSyncConfig (+8 more)
+Cohesion: 0.08
+Nodes (28): InstagramFacebookAppUsage, InstagramFacebookHistoryAttachment, InstagramFacebookParticipant, sync, instagramFacebookCoexistGraphClient, { mockGet, mockGetWithHeaders }, appUsageSchema, attachmentSchema (+20 more)
 
 ### Community 400 - "Business Meta Conversions"
-Cohesion: 0.18
-Nodes (3): CapiConnectAdapter, CapiSendAdapter, MetaConversionsIntegrationByChannel
+Cohesion: 0.09
+Nodes (16): CapiAccessTokenUpdate, CapiConnectAdapter, CapiCustomConnect, CapiDisconnect, CapiScopeCacheClaim, CapiScopeCacheClaimResult, CapiScopeCacheRestore, CapiScopeCacheUpdate (+8 more)
 
 ### Community 401 - "Database Package"
 Cohesion: 0.10
@@ -2881,24 +2911,24 @@ Cohesion: 0.10
 Nodes (19): aliases, components, hooks, lib, ui, utils, iconLibrary, registries (+11 more)
 
 ### Community 403 - "Builder Broadcasts"
-Cohesion: 0.14
-Nodes (17): BroadcastTemplateButtons, BroadcastTemplateData, buildEditBroadcastDefaultValues(), CreateBroadcastDefaultValues, EditableBroadcastDraft, EditBroadcastDefaultValues, EditBroadcastDraft, EMPTY_CONTACT_FILTER (+9 more)
+Cohesion: 0.15
+Nodes (16): BroadcastTemplateButtons, BroadcastTemplateData, buildEditBroadcastDefaultValues(), CreateBroadcastDefaultValues, EditableBroadcastDraft, EditBroadcastDefaultValues, EditBroadcastDraft, EMPTY_CONTACT_FILTER (+8 more)
 
 ### Community 404 - "Cli Tsconfig"
 Cohesion: 0.11
 Nodes (18): compilerOptions, allowJs, esModuleInterop, isolatedModules, lib, module, moduleDetection, moduleResolution (+10 more)
 
-### Community 405 - "Ai Core"
-Cohesion: 0.17
-Nodes (16): cleanText(), getMeaningfulParts(), isAudioUrl(), isFileUrl(), isMeaningfulPart(), isMediaUrl(), isVideoUrl(), processTextForImagesAndLinks() (+8 more)
+### Community 405 - "ig-story-posts-store-context.tsx"
+Cohesion: 0.15
+Nodes (17): CreateIgStoryPage(), EditIgStoryPage(), CreateIgStoryForm(), EditIgStoryForm(), IgStoryPostsStoreApi, IgStoryPostsStoreContext, IgStoryPostsStoreProvider(), IgStoryPostsStoreProviderProps (+9 more)
 
-### Community 406 - "Business Meta Conversions"
-Cohesion: 0.13
-Nodes (13): splitContentIds(), capiAccessTokenSchema, capiDatasetIdSchema, DatasetValidationInput, enqueueEventInput, FindWorkspaceEventInput, saveCapiAccessTokenInput, saveCapiTestEventCodeInput (+5 more)
+### Community 406 - "broadcasts-calendar.test.tsx"
+Cohesion: 0.10
+Nodes (10): AUG_31, CalendarRangeValue, fourRowsOnAug31, PopoverContextValue, RANGE_PICK_FROM, RANGE_PICK_TO, RANGE_PICK_TO_FAR_FUTURE, rowOnSep2 (+2 more)
 
-### Community 407 - "Business User Persistent Menu"
-Cohesion: 0.25
-Nodes (9): UserPersistentMenuService, MessengerPersistentMenu, createUserPersistentMenu(), deleteUserPersistentMenus(), findUserPersistentMenuById(), listUserPersistentMenusByWorkspace(), updateUserPersistentMenu(), UserPersistentMenuModel (+1 more)
+### Community 407 - "notFoundException"
+Cohesion: 0.02
+Nodes (40): getContact(), CouponImportBatchResult, CouponIssueResult, CouponMarkUsedResult, CouponService, endOfSelectedDayInTimezone(), normalizeName(), throwIfInvalidTopicInput() (+32 more)
 
 ### Community 408 - "Business  Tests "
 Cohesion: 0.11
@@ -2925,28 +2955,28 @@ Cohesion: 0.18
 Nodes (14): BookingRangePickerPage(), PublicMessage(), runtime, calendarDateToKey(), closeWebview(), dateKeyToCalendarDate(), DateRangePicker(), DateRangePickerProps (+6 more)
 
 ### Community 414 - "Builder Integration Facebook Ads"
-Cohesion: 0.20
-Nodes (13): SettingIntegrationFacebookAdsPage(), AdAccountsSection(), ConnectFacebookAdsButton(), FacebookAdsManage(), needsFacebookAdsReconnect(), baseIntegration, integrationFacebookAdsResource, IntegrationFacebookAdsResource (+5 more)
+Cohesion: 0.40
+Nodes (7): SettingIntegrationFacebookAdsPage(), FacebookAdsManage(), needsFacebookAdsReconnect(), baseIntegration, integrationFacebookAdsResource, IntegrationFacebookAdsResource, integrationFacebookAdsModel
 
-### Community 415 - "Builder Device Tokens"
+### Community 415 - "meta-catalog/src/lib/http-client.ts"
 Cohesion: 0.14
-Nodes (10): successResponse, deviceTokensAPI, deviceTokensAuthenticatedAPI, registerDeviceTokenRequest, unregisterDeviceTokenRequest, DeviceTokenService, deviceTokenService, DevicePlatformType (+2 more)
+Nodes (10): mocks, GRAPH_API_URL, isDefiniteMetaRequestRejection(), MetaCatalogException, GraphErrorBody, GraphResponse, isRecord(), MetaCatalogHttpClient (+2 more)
 
 ### Community 416 - "Builder Coupons"
-Cohesion: 0.17
-Nodes (13): CouponTopicStoreApi, CouponTopicStoreContext, CouponTopicStoreProviderProps, CouponTopicActions, CouponTopicOption, CouponTopicState, CouponTopicStore, createCouponTopicStore() (+5 more)
+Cohesion: 0.12
+Nodes (18): replaceBotFieldVariableTokensWithLabels(), replaceCouponVariableTokensWithLabels(), useBotFieldTokenLabels(), CouponTopicStoreApi, CouponTopicStoreContext, CouponTopicStoreProviderProps, CouponTopicActions, CouponTopicOption (+10 more)
 
-### Community 417 - "Builder Flows"
-Cohesion: 0.18
-Nodes (10): buildDotPropPath(), JsonPathSegment, ParseJsonResult, parseJsonSafely(), formatPrimitive(), isExpandable(), JsonTreeNode(), JsonTreeNodeProps (+2 more)
+### Community 417 - "FbCommentAutomationService"
+Cohesion: 0.15
+Nodes (4): FbCommentAutomationService, FBCommentAutomationType, IgCommentAutomationType, FBCommentAutomationModel
 
 ### Community 418 - "Builder  Tests "
-Cohesion: 0.14
-Nodes (12): clickCancel(), clickConfirm(), defaultFields, DialogCtx, DialogCtxValue, findByText(), GroupedOption, Harness() (+4 more)
+Cohesion: 0.15
+Nodes (11): clickCancel(), clickConfirm(), defaultFields, DialogCtx, DialogCtxValue, findByText(), GroupedOption, Harness() (+3 more)
 
-### Community 419 - "Mcp Server Server"
-Cohesion: 0.20
-Nodes (13): name, version, env, main(), DynamicTool, getCachedTools(), buildQueryString(), createMcpServer() (+5 more)
+### Community 419 - "verification/actions.ts"
+Cohesion: 0.18
+Nodes (17): buildActionErrorMessage(), buildWhatsappApiActionErrorMessage(), getIntegrationAuth(), getWorkspaceIntegration(), requestWhatsappVerificationCodeAction, retryRegistration(), throwWhatsappApiActionError(), verifyWhatsappPhoneCodeAction (+9 more)
 
 ### Community 420 - "Mcp Server Server"
 Cohesion: 0.22
@@ -2957,8 +2987,8 @@ Cohesion: 0.11
 Nodes (17): compilerOptions, allowJs, esModuleInterop, isolatedModules, lib, module, moduleDetection, moduleResolution (+9 more)
 
 ### Community 422 - "Worker Integration"
-Cohesion: 0.16
-Nodes (15): HistoricalContactMessages, EditPatch, MediaFollowUp, RevokePatch, mergeContact(), ReducedBatch, reduceStagedRows(), toHistoricalBatch() (+7 more)
+Cohesion: 0.18
+Nodes (14): HistoricalContactMessages, EditPatch, MediaFollowUp, RevokePatch, mergeContact(), ReducedBatch, reduceStagedRows(), toHistoricalBatch() (+6 more)
 
 ### Community 423 - "Worker  Tests "
 Cohesion: 0.12
@@ -2976,16 +3006,16 @@ Nodes (17): description, label, options, placeholder, value, body, attributes, i
 Cohesion: 0.11
 Nodes (17): concurrency, cancel-in-progress, group, jobs, label, runs-on, steps, name (+9 more)
 
-### Community 427 - "Business Messaging Ads Connection"
-Cohesion: 0.22
-Nodes (16): getGraphErrorCode(), AdAccountDetails, MessagingAdInsight, MetaAd, FacebookAdAccount, getOrRevalidate(), messagingAdsCacheTag(), getCachedMessagingAdAccountDetails() (+8 more)
+### Community 427 - "dynamic-email.ts"
+Cohesion: 0.17
+Nodes (14): sendDynamicEmail(), buildMjmlTemplate(), DynamicEmailProps, elements, elementToMjml(), mailElementSchema, MailElementSchema, MailElementType (+6 more)
 
-### Community 428 - "Ui Components"
-Cohesion: 0.29
-Nodes (15): getFullName(), getInitial(), MagicLinkContactsTable(), getFullName(), getInitial(), ReflinkContactsTable(), FlowNodeContactData, Pagination() (+7 more)
+### Community 428 - "submit-booking.action.ts"
+Cohesion: 0.15
+Nodes (12): cancelBookingAction, AppointmentSubmissionResult, completeAvailabilitySelection(), submitBooking(), submitBookingAction, SubmitBookingInput, cancelBookingRequestSchema, submitBookingRequestSchema (+4 more)
 
 ### Community 429 - "Analytics Repositories"
-Cohesion: 0.16
+Cohesion: 0.15
 Nodes (4): CreateEmailRecipientInput, EmailTopicStatsRepository, emailTopicStatsRepository, EmailTopicAnalyticsService
 
 ### Community 430 - "Business Dynamic Image"
@@ -3009,24 +3039,24 @@ Cohesion: 0.11
 Nodes (17): devDependencies, @chatbotx.io/vitest-config@workspace:*, dotenv-cli@^11.0.0, drizzle-kit@1.0.0-beta.22, esbuild@^0.28.1, tsx@4.23.0, @types/node@^24.10.4, @types/pg@^8.20.0 (+9 more)
 
 ### Community 435 - "Database Sharding"
-Cohesion: 0.19
-Nodes (12): MessageType, messageTypes, SenderType, contentType, messageKind, messageType, senderType, contentType (+4 more)
+Cohesion: 0.11
+Nodes (20): LastUserInputAttachment, LastUserInputSource, LastUserInputTracking, resolveLastUserInput(), contentTypes, LastUserInputType, lastUserInputTypes, MessageType (+12 more)
 
-### Community 436 - "Flow Config Template Structure"
-Cohesion: 0.22
-Nodes (15): asRecordArray(), asString(), asUpperString(), buildTemplateStructure(), canonicalJson(), isRecord(), normalizeButton(), normalizeComponent() (+7 more)
+### Community 436 - "send-wa-message-template.ts"
+Cohesion: 0.03
+Nodes (85): FlowValidationMessageKey, resolveFlowValidationMessageKey(), ButtonPreview(), ButtonPreviewProps, buttonPreviewRenderers, findButtonParam(), LimitedTimeOfferPreview(), MpmButtonPreview() (+77 more)
 
 ### Community 437 - "Scripts Normalize Field Values Mts"
 Cohesion: 0.16
 Nodes (14): applyFixes(), ClassifyOutcome, ClassifyResult, classifyValue(), cliArgs, contactFieldTotal, FieldReport, fix (+6 more)
 
-### Community 438 - "Builder  Tests "
-Cohesion: 0.15
-Nodes (12): POST(), ManageEmailTemplatesPage(), ManageEmailTemplateEditPage(), getCurrentUserId(), safeJsonParse(), getUploadHandler(), assertCurrentUserCanAccessChatbot, assertWorkspaceSuperAdmin (+4 more)
+### Community 438 - "presigned-upload-route.test.ts"
+Cohesion: 0.25
+Nodes (6): assertCurrentUserCanAccessChatbot, assertWorkspaceSuperAdmin, createFile, getPresignedUpload, loadServableWorkspace, validBody
 
-### Community 439 - "Builder  Tests "
-Cohesion: 0.16
-Nodes (15): DISABLED_REASON_KEY_BY_RANK, dynamic, MessengerSelectPage(), toPickerItem(), markAlreadyConnected(), rankPickerItem(), alreadyConnectedPage, connectableAndConnectedPage (+7 more)
+### Community 439 - "send-text/index.ts"
+Cohesion: 0.18
+Nodes (9): SendTextStepEditor(), SendTextStepEditorProps, sendTextStep, Harness(), TiktokTitleNotice(), TiktokTitleNoticeProps, Harness(), render() (+1 more)
 
 ### Community 440 - "Builder  Tests "
 Cohesion: 0.12
@@ -3040,12 +3070,17 @@ Nodes (15): blockAndRecord, CapturedProcedure, contactImportService, countContac
 Cohesion: 0.13
 Nodes (12): auditRecord, createId, invalidateCacheByTags, resetMocks(), selectBuilder, updateBuilder, updateReturning, uploadFileFromUrl (+4 more)
 
-### Community 443 - "Worker Integration"
-Cohesion: 0.12
-Nodes (14): buildContextByProviderType, FacebookInstagramContactScanContext, instagramContactScanAdapter, instagramContactScanAuthSchema, InstagramContactScanContext, InstagramIntegrationType, listConversationsByProviderType, NativeInstagramContactScanContext (+6 more)
+### Community 443 - "contact-scan-instagram-adapter.test.ts"
+Cohesion: 0.29
+Nodes (5): instagramContactScanAdapter, fakeFacebookIntegration, fakeInbox, fakeNativeIntegration, {
+  mockFindByIdForWorkspace,
+  mockFindInbox,
+  mockListInstagramConversations,
+  mockListInstagramFacebookConversations,
+}
 
 ### Community 444 - "Worker Sequence Scheduler"
-Cohesion: 0.14
+Cohesion: 0.16
 Nodes (4): SchedulerWorker, {
   getDueSpy,
   getScheduleKeySpy,
@@ -3064,9 +3099,9 @@ Nodes (4): SchedulerWorker, {
   useExistingSpy,
 }, makeReadyWorker(), WorkerInternal
 
-### Community 445 - "Worker  Tests "
-Cohesion: 0.12
-Nodes (16): deleteObjectMock, existsMock, fakeContactInbox, fakeInbox, fakeIncomingContact, findByIdMock, findByIdOrFailMock, logProviderErrorForChannelMock (+8 more)
+### Community 445 - "remote-product.ts"
+Cohesion: 0.24
+Nodes (14): collectStrings(), hasOwn(), HTTP_PROTOCOLS, ImportedMetaProduct, MetaProductImportMapping, normalizeHttpUrl(), normalizeOptionalText(), parseNonNegativeNumber() (+6 more)
 
 ### Community 446 - "Worker  Tests "
 Cohesion: 0.12
@@ -3084,13 +3119,13 @@ Nodes (16): compilerOptions, allowJs, esModuleInterop, isolatedModules, lib, mod
 Cohesion: 0.12
 Nodes (17): dependencies, @chatbotx.io/analytics@workspace:*, @chatbotx.io/database@workspace:*, @chatbotx.io/logger@workspace:*, @chatbotx.io/ui@workspace:*, date-fns@^4.1.0, @orpc/client@^1.14.0, @t3-oss/env-nextjs@^0.13.11 (+9 more)
 
-### Community 450 - "Business Automated Response"
-Cohesion: 0.21
-Nodes (8): AutomatedResponseService, automatedResponseFolderTypeByType, AutomatedResponseType, automatedResponseTypeByFolderType, replyMessage, ReplyType, replyTypes, AutomatedResponseModel
+### Community 450 - "webhook/service.ts"
+Cohesion: 0.05
+Nodes (36): FolderService, invalidateAfterCommit(), ConditionInput, toConditionColumnsShared(), MAX_TRIGGERS_PER_WORKSPACE, TriggerService, MAX_WEBHOOKS_PER_WORKSPACE, WebhookConditionInput (+28 more)
 
 ### Community 451 - "Business Meta Conversions"
-Cohesion: 0.15
-Nodes (11): capiEventDedupsPerUtcDay(), capiEventRequiresCtwaClid(), ChannelIdentityRules, channelIdentityRules, usesMessagingIdentity(), instagramBusinessLoginIntegration, instagramFacebookIntegration, messengerIntegration (+3 more)
+Cohesion: 0.14
+Nodes (12): capiEventDedupsPerUtcDay(), capiEventRequiresCtwaClid(), ChannelIdentityRules, channelIdentityRules, usesMessagingIdentity(), MetaConversionsChannel, instagramBusinessLoginIntegration, instagramFacebookIntegration (+4 more)
 
 ### Community 452 - "Database Drizzle"
 Cohesion: 0.21
@@ -3104,9 +3139,9 @@ Nodes (14): "CoexistSyncRun", CoexistSyncRun_active_idx, CoexistSyncRun_integrat
 Cohesion: 0.13
 Nodes (16): Jackpot background: royal navy vignette with golden sunburst rays, floating coins, stardust, Jackpot button: ruby and gold 'PLAY NOW' button, Jackpot symbol: red number 7 with gold rim, Jackpot symbol: gold BAR plate, Jackpot symbol: pair of red cherries, Jackpot symbol: green four-leaf clover, Jackpot symbol: gold star medal (file named crown), Jackpot symbol: green octagonal emerald gem (+8 more)
 
-### Community 455 - "Builder Lib"
-Cohesion: 0.17
-Nodes (12): ADS_CAMPAIGNS_INSIGHTS_PATH, assertWorkspaceOwnerAccessForMethod(), checkWorkspaceOwnerAccess(), DENIAL_MESSAGES, getWorkspaceOwnerAccessState(), isWorkspaceMutationMethod(), READ_ONLY_TOKEN_ALLOWED_METHODS, READ_ONLY_TOKEN_ALLOWED_POST_PATHS (+4 more)
+### Community 455 - "BaseCache"
+Cohesion: 0.23
+Nodes (3): BaseCache, TriggerCache, WebhookCache
 
 ### Community 456 - "Builder  Tests "
 Cohesion: 0.14
@@ -3129,12 +3164,12 @@ Cohesion: 0.12
 Nodes (15): driver, name, networks, chatbotx-network, volumes, cache-data, db-data, filesystem-data (+7 more)
 
 ### Community 460 - "Docs Mac Counting"
-Cohesion: 0.13
-Nodes (15): MAC counting doc, ContactActiveHourly analytics table, ContactActiveMonthly presence ledger, quotaEnforcementService.createNewContactWithMac (hard gate), Four MAC dedup layers (Bloom, batch, PK conflict, RETURNING), MacTrackingService (track, claimNewActiveContact), maintainMacPartitions cron, message:sent / message:received event listeners (+7 more)
+Cohesion: 0.10
+Nodes (20): contactScanAdapters / contactScanIntegrationRefs registries, contactScanService, runContactScan engine, scanContactScans cron sweeper, Contact scan state machine, Contact export scope propagation (canExportEmailAndPhone, stripContactPIIFields), ContactPermissionScope (resolve/requireContactPermissionScope), ContactActiveHourly analytics table (+12 more)
 
 ### Community 461 - "Facebook Ads Apis"
-Cohesion: 0.21
-Nodes (15): AUDIENCE_USERS_BATCH_SIZE, AudienceUsersPayload, buildBulkHashedAudiencePayload(), buildHashedAudienceIdentity(), buildHashedPayload(), buildPageUidPayload(), HashedAudienceIdentity, hashField() (+7 more)
+Cohesion: 0.18
+Nodes (18): AUDIENCE_USERS_BATCH_SIZE, AudienceUsersPayload, buildBulkHashedAudiencePayload(), buildHashedAudienceIdentity(), buildHashedPayload(), buildPageUidPayload(), bulkSyncHashedAudienceUsers(), getAudienceMarketingMessagesPage() (+10 more)
 
 ### Community 462 - "Ai Package"
 Cohesion: 0.17
@@ -3152,29 +3187,29 @@ Nodes (15): "Attachment", Attachment_conversationId_idx, Attachment_message_idx,
 Cohesion: 0.23
 Nodes (15): "Attachment", Attachment_conversationId_idx, Attachment_message_idx, "Attachment_updated_at_trigger", Attachment_workspaceId_createdAt_idx, "Message", Message_contactInboxId_sourceId_createdAt_idx, Message_conversation_history_idx (+7 more)
 
-### Community 466 - "Builder Magic Links"
-Cohesion: 0.22
-Nodes (11): MagicLinksPage(), MagicLinksTableToolbarActionsProps, listMagicLinks(), listMagicLinkItem, ListMagicLinkItem, ListMagicLinksRequest, listMagicLinksResponse, ListMagicLinksResponse (+3 more)
+### Community 466 - "app/minigames/page.tsx"
+Cohesion: 0.19
+Nodes (11): dynamic, getParam(), MinigameNotice(), MinigamePage(), MinigamePageProps, MINIGAME_PLAY_SCREENS, minigameContactService, MinigamePlayPayload (+3 more)
 
-### Community 467 - "Builder  Tests "
-Cohesion: 0.20
-Nodes (8): attachmentResource, AttachmentResource, TenantProvider(), TenantSettingsContext, TenantSettingsProviderProps, renderComponent(), tenantSettings, TenantSettings
-
-### Community 468 - "Builder Help Items"
-Cohesion: 0.30
-Nodes (10): createHelpItemAction, deleteHelpItemAction, updateHelpItemAction, updateHelpItemSchema, helpItemIdSchema, helpItemSchema, HelpItemScope, helpItemScopeSchema (+2 more)
-
-### Community 469 - "Builder Personas"
-Cohesion: 0.25
-Nodes (10): personasAPIs, personasAuthenticatedAPI, messengerPersonasPublicRouter, workspaceTokenAuthAPI, listMessengerPersonaOptions(), listMessengerPersonasRequest, ListMessengerPersonasRequest, listMessengerPersonasResponse (+2 more)
-
-### Community 470 - "Builder Webhooks"
+### Community 467 - "use-ai-tool-multi-select-groups.ts"
 Cohesion: 0.18
-Nodes (10): createWebhookAction, updateWebhookAction, updateWebhookSettingsAction, createWebhookSchema, CreateWebhookSchema, updateWebhookRequest, UpdateWebhookSchema, updateWebhookSettingsRequest (+2 more)
+Nodes (7): AIToolMultiSelectGroup, AIToolMultiSelectGroupOption, AIToolMultiSelectSource, buildAIToolMultiSelectGroups(), useAIToolMultiSelectGroups(), AiFileService, AIFileModel
+
+### Community 468 - "contacts-import-template.ts"
+Cohesion: 0.20
+Nodes (13): buildContactsImportTemplateCsv(), buildCsvRow(), CONTACTS_IMPORT_TEMPLATE_COLUMNS, CONTACTS_IMPORT_TEMPLATE_FILENAME, ContactsImportTemplateColumn, escapeCsvValue(), FieldLabelMessages, resolveColumnLabel() (+5 more)
+
+### Community 469 - "rich-response.test.ts"
+Cohesion: 0.13
+Nodes (14): attachTagsByNamesMock, chatQueueAddBulk, ctx, deleteByKeyMock, detachTagsByNamesMock, findByWorkspaceIdAndUserIdMock, flowExistsMock, handoffExecuteMock (+6 more)
+
+### Community 470 - "contact-analytics.service.test.ts"
+Cohesion: 0.13
+Nodes (11): blockManyIfNotBlocked, insertEvents, invalidateCacheByTagsMock, transitionResult, USER_BLOCKED_ERROR, cacheConnections, dbRow, { distributedStore } (+3 more)
 
 ### Community 471 - "Builder Workspaces"
-Cohesion: 0.13
-Nodes (12): WorkspaceApiTokenDto, baseToken, capturedCreateProps, capturedDeleteProps, CreateActionProps, DeleteActionProps, deleteExecute, PointerEventPolyfill (+4 more)
+Cohesion: 0.12
+Nodes (13): toWorkspaceApiTokenDto(), WorkspaceApiTokenDto, baseToken, capturedCreateProps, capturedDeleteProps, CreateActionProps, DeleteActionProps, deleteExecute (+5 more)
 
 ### Community 472 - "Builder  Tests "
 Cohesion: 0.14
@@ -3192,9 +3227,9 @@ Nodes (12): ChatbotX CLI, Contact identifier formats (id/email/phone), OpenAPI s
 Cohesion: 0.13
 Nodes (7): attachByNamesToContacts, detachByNamesFromContacts, emitContactUnsubscribed, enrollFromFlow, order, removeContactSequencesForContact, setBroadcastSubscription
 
-### Community 476 - "Worker  Tests "
+### Community 476 - "business/__tests__/contact-profile-refresh.test.ts"
 Cohesion: 0.13
-Nodes (11): applyWhatsappFlowResponse, dbInsert, dbInsertOnConflict, dbInsertValues, dbQueryContactCustomFieldFindFirst, dbQueryIntegrationFindFirst, dbUpdate, dbUpdateSet (+3 more)
+Nodes (13): CONTACT_INBOX, deleteObjectMock, errorMock, existsMock, findByIdMock, findByIdOrFailMock, logProviderErrorForChannelMock, NAMELESS_CONTACT (+5 more)
 
 ### Community 477 - "Worker  Tests "
 Cohesion: 0.16
@@ -3228,37 +3263,37 @@ Nodes (14): "Coupon", Coupon_issuedAt_idx, Coupon_issuedContactId_idx, Coupon_us
 Cohesion: 0.13
 Nodes (15): exports, ./client, ./enums, ./errors, ./keys, ./partials, ./queries, ./queries/contact-filter (+7 more)
 
-### Community 485 - "Builder Ai Agents"
-Cohesion: 0.19
-Nodes (9): authorizedWebSearchDomainSchema, MAX_WEB_SEARCH_AUTHORIZED_DOMAINS, WebSearchAuthorizedDomain, webSearchToolValue, createAIAgentRequest, CreateAIAgentRequest, updateAIAgentRequest, UpdateAIAgentRequest (+1 more)
+### Community 485 - "drawer.tsx"
+Cohesion: 0.17
+Nodes (11): DrawerContent(), DrawerContext, DrawerContextProps, DrawerDescription(), DrawerFooter(), DrawerHeader(), DrawerOverlay(), DrawerPortal() (+3 more)
 
-### Community 486 - "Analytics Nextjs Provider"
-Cohesion: 0.20
-Nodes (9): createAnalysisStore(), AnalyticsApi, AnalyticsApiContext, AnalyticsApiProvider(), AnalyticsApiProviderProps, useAnalyticsApi(), baseSearchParams, from (+1 more)
+### Community 486 - "use-sequence-step.ts"
+Cohesion: 0.21
+Nodes (12): deleteSequenceStepAction, ChangedFields, isSpecificDateTimeAllowed(), PassthroughFields, resolveSpecificDateTime(), SavePayload, Step, StepOrderContext (+4 more)
 
-### Community 487 - "Builder Broadcasts"
-Cohesion: 0.15
-Nodes (12): broadcastAPIs, broadcastPrivateAPIs, broadcastTemplateDetailResource, getBatchBroadcastStatsRequest, getBatchBroadcastStatsResponse, getBroadcastTemplateDetailRequest, listBroadcastOptionsRequest, listBroadcastOptionsResponse (+4 more)
+### Community 487 - "received-message.test.ts"
+Cohesion: 0.14
+Nodes (11): baseIncomingMessage, baseProps, CONTACT_PROFILE_NAME_CAPABILITIES, CreateNewContactWithMacArgs, fakeContact, fakeContactInbox, fakeConversation, fakeCreatedMessage (+3 more)
 
-### Community 488 - "Builder Broadcasts"
-Cohesion: 0.22
-Nodes (11): CHANNEL_SCOPED_EXCLUDED_FIELDS, getBroadcastExcludedFilterFields(), isTemplateMessageSubaction(), RECENT_INTERACTION_WINDOW_EXCLUDED_FIELDS, TEMPLATE_MESSAGE_EXCLUDED_FIELDS, TEMPLATE_MESSAGE_SUBACTIONS, EMAIL_PHONE_RESTRICTED_FILTER_FIELDS, requiresRecentInteractionWindow() (+3 more)
+### Community 488 - "contact-list-filter.tsx"
+Cohesion: 0.08
+Nodes (39): CHANNEL_SCOPED_EXCLUDED_FIELDS, getBroadcastExcludedFilterFields(), isTemplateMessageSubaction(), RECENT_INTERACTION_WINDOW_EXCLUDED_FIELDS, TEMPLATE_MESSAGE_EXCLUDED_FIELDS, TEMPLATE_MESSAGE_SUBACTIONS, ContactFilterConditionEditDialog(), ContactFilterConditionForm() (+31 more)
 
-### Community 489 - "Builder Contact Notes"
-Cohesion: 0.20
-Nodes (11): contactsNotesPublicRouter, workspaceTokenAuthAPI, addContactNoteRequest, addContactNotePublicRequest, AddContactNotePublicRequest, listContactNotesPublicResponse, updateContactNotePublicRequest, UpdateContactNotePublicRequest (+3 more)
+### Community 489 - "ai-agents/page.tsx"
+Cohesion: 0.26
+Nodes (9): AIAgentsPage(), AIAgentsPageProps, AIFilesPage(), AIFilesPageProps, AIMcpServersPage(), AIMcpServersPageProps, listAIFiles(), AITab() (+1 more)
 
 ### Community 490 - "Flow Config Steps"
-Cohesion: 0.16
-Nodes (9): Harness(), invalidStep, conditionCaseDefaultFn(), conditionCaseSchema, ConditionCaseSchema, conditionFilterConditionSchema, conditionStepDefaultFn(), setCustomFieldStepSchema (+1 more)
+Cohesion: 0.18
+Nodes (8): setCustomFieldStep, Harness(), invalidStep, SetCustomFieldStepViewer(), conditionFilterConditionSchema, setCustomFieldStepDefaultFn(), setCustomFieldStepSchema, SetCustomFieldStepSchema
 
-### Community 491 - "Builder Saved Replies"
+### Community 491 - "broadcast-row-actions.ts"
 Cohesion: 0.24
-Nodes (11): SavedReplyStoreApi, SavedReplyStoreContext, SavedReplyStoreProvider(), SavedReplyStoreProviderProps, useSavedReplyStore(), createSavedReplyStore(), SavedReplyStore, QuickRepliesPopover() (+3 more)
+Nodes (11): BROADCAST_ROW_ACTION_VARIANTS, BroadcastRowActionGuardRow, BroadcastRowActionItem, BroadcastRowActionVariant, DEFAULT_ROW_ACTIONS, filterBroadcastRowActions(), getBroadcastRowActions(), ROW_ACTION_GUARDS (+3 more)
 
-### Community 492 - "Builder Lib"
-Cohesion: 0.21
-Nodes (11): buildRateLimitKey(), buildWindowSuffix(), checkGuestRateLimit(), GuestRateLimitInput, GuestRateLimitResult, incrementMemoryWindowCounter(), incrementWindowCounter(), memoryCounters (+3 more)
+### Community 492 - "create-message-template-dialog.tsx"
+Cohesion: 0.18
+Nodes (11): messengerTemplateLanguageOptions, ButtonType, buttonTypeIcons, buttonTypes, CreateMessageTemplateDialogProps, defaultValues, extractVariableKeys(), headerTypeOptions (+3 more)
 
 ### Community 493 - "Builder  Tests "
 Cohesion: 0.14
@@ -3295,13 +3330,13 @@ Nodes (7): customerParticipant(), defaultContactLink, fakeInbox, fakeIntegration
   mockApplyCoexistActivityUpdates,
 }, RECENT_TS
 
-### Community 496 - "Worker  Tests "
-Cohesion: 0.14
-Nodes (9): advanceEnrollmentSpy, { fetchStepSpy, validateStepSpy }, findRunningSpy, loggerErrorSpy, markCanceledSpy, markCompletedSpy, markFailedSpy, removeFromScheduleSpy (+1 more)
+### Community 496 - "use-sequence-step.test.tsx"
+Cohesion: 0.17
+Nodes (11): BASE_PROPS, BASE_STEP, deleteSequenceStepAction, holder, HookApi, HookProps, Probe(), refresh (+3 more)
 
-### Community 497 - "Business Ads Analytics"
-Cohesion: 0.23
-Nodes (12): adKey(), AdsAnalyticsRow, divideCost(), divideCpm(), divideRate(), divideRoas(), emptyAdsAnalyticsRow, FunnelAdRow (+4 more)
+### Community 497 - "cli/src/index.ts"
+Cohesion: 0.27
+Nodes (12): getConfig(), ActionEntry, buildActionCommandString(), buildActionHandler(), GroupEntry, main(), registerActionArgs(), registerActionsOnCli() (+4 more)
 
 ### Community 498 - "Business  Tests "
 Cohesion: 0.22
@@ -3312,8 +3347,8 @@ Cohesion: 0.24
 Nodes (13): "ContactToTag", "Tag", Tag_folderId_idx, Tag_workspaceId_name_key, "ContactToTagChannel", ContactToTagChannel_contactInboxId_idx, ContactToTagChannel_tagId_idx, Tag_workspaceId_name_key (+5 more)
 
 ### Community 500 - "Database Partials"
-Cohesion: 0.14
-Nodes (13): dynamicImageElement, dynamicImageFontFamilies, DynamicImageFontFamily, dynamicImageImageElement, DynamicImageImageType, dynamicImageImageTypes, dynamicImageQrCodeElement, DynamicImageStyle (+5 more)
+Cohesion: 0.13
+Nodes (14): dynamicImageDocument, dynamicImageElement, dynamicImageFontFamilies, DynamicImageFontFamily, dynamicImageImageElement, DynamicImageImageType, dynamicImageImageTypes, dynamicImageQrCodeElement (+6 more)
 
 ### Community 501 - "Database Repositories"
 Cohesion: 0.22
@@ -3323,50 +3358,33 @@ Nodes (8): createAiWorkspaceScopeRepository(), AI_WORKSPACE_SCOPES, AiWorkspaceS
 Cohesion: 0.35
 Nodes (7): createAdmin(), ensureTopicExists(), createConsumer(), keys(), createProducer(), KafkaEnv, kafkaEnvSchema
 
-### Community 503 - "Ui Components"
-Cohesion: 0.34
-Nodes (12): hexToRgb(), hexToRgba(), hslaToRgba(), hslToRgb(), rgbaToHex(), rgbaToHsla(), rgbToHex(), rgbToHsl() (+4 more)
+### Community 503 - "filters.ts"
+Cohesion: 0.26
+Nodes (10): filterFlowsByStartStepType(), filterFlowsByTemplateIds(), FlowNodeLike, FlowWithNodeVersions, hasStartNode(), isFlowNode(), LEGACY_STEP_TYPE_ALIASES, resolveStepTypeMatches() (+2 more)
 
 ### Community 504 - " Agents Skills"
 Cohesion: 0.15
 Nodes (11): Dynamic Imports Rule, Dynamic imports allowed in apps/builder (Next.js), contactService.list shared by public and private paths, TanStack Query for server data, zustand for client-only state, oRPC API Development skill, Declared errors (commonApiErrors + possibleErrorsOn*Resource), Lazy router branches in routers/index.ts, summary becomes MCP tool description (+3 more)
 
-### Community 505 - "Builder Appointment Management"
-Cohesion: 0.21
-Nodes (8): cancelAppointmentAction, deleteAppointmentAction, appointmentIdRequest, AppointmentIdRequest, AppointmentActionHandler, callCancelAction, callDeleteAction, mocks
+### Community 505 - "appointment-management-actions.test.ts"
+Cohesion: 0.40
+Nodes (4): AppointmentActionHandler, callCancelAction, callDeleteAction, mocks
 
 ### Community 506 - "Builder Coexist"
 Cohesion: 0.23
 Nodes (9): buildInboxCoexistDiagnostic(), inboxCoexistPhase, InboxCoexistPhase, inboxCoexistRunResource, InboxCoexistRunResource, listInboxCoexistProgressRequest, ListInboxCoexistProgressRequest, listInboxCoexistProgressResponse (+1 more)
 
-### Community 507 - "Builder Saved Replies"
-Cohesion: 0.18
-Nodes (11): createSavedReplyRequest, CreateSavedReplyRequest, deleteSavedReplyRequest, DeleteSavedReplyRequest, editSavedReplyRequest, EditSavedReplyRequest, listSavedRepliesRequest, ListSavedRepliesRequest (+3 more)
-
-### Community 508 - "Builder Workspaces"
+### Community 507 - "appointments/page.tsx"
 Cohesion: 0.27
-Nodes (9): createWorkspaceTokenAction, deleteWorkspaceTokenAction, requireWorkspaceTokenSuperAdmin(), createWorkspaceTokenRequest, CreateWorkspaceTokenRequest, deleteWorkspaceTokenRequest, DeleteWorkspaceTokenRequest, workspaceApiTokenService (+1 more)
+Nodes (8): AppointmentsPage(), listAppointments(), AppointmentManagementTab, appointmentManagementTabs, ListAppointmentsRequest, listAppointmentsSearchParams, listAppointmentsSearchParamsCache, normalizeAppointmentManagementTab()
 
-### Community 509 - "Worker  Tests "
-Cohesion: 0.15
-Nodes (7): MAX_ATTACHMENT_BYTES, BASE_DATA, FAKE_INTEGRATION_ROW, fakeCtx, IG_DATA, {
-  mockDbSelect,
-  mockDbUpdate,
-  mockDbExecute,
-  mockCreateMessageRepository,
-  mockFindAttachmentById,
-  mockUpdateAttachment,
-  mockEqFn,
-  mockAndFn,
-  mockBuildContext,
-  mockFindIntegrationForCoexist,
-  mockGetWhatsappClient,
-  mockPutObject,
-  mockRetrieveMedia,
-  mockCreateId,
-  mockLoggerWarn,
-  mockLoggerError,
-}, WA_DATA
+### Community 508 - "typing/index.ts"
+Cohesion: 0.24
+Nodes (8): TypingStepEditor(), TypingStepEditorProps, typingStep, TypingStepViewer(), TypingStepViewerProps, typingStepDefaultFn(), typingStepSchema, TypingStepSchema
+
+### Community 509 - "attachment-download.ts"
+Cohesion: 0.09
+Nodes (21): AttachmentChannel, AttachmentDownloadContext, AttachmentTooLargeError, BearerTokenAuth, coexistAttachmentDownload(), downloadBearerUrlMedia(), DownloadedMedia, downloadWhatsappMedia() (+13 more)
 
 ### Community 510 - " Github Assets"
 Cohesion: 0.17
@@ -3380,9 +3398,9 @@ Nodes (13): if, name, permissions, runs-on, timeout-minutes, check, output-image
 Cohesion: 0.15
 Nodes (6): testHandlers, testHandlers, testHandlers, testHandlers, testHandlers, testHandlers
 
-### Community 513 - "Flow Config Steps"
-Cohesion: 0.19
-Nodes (11): WHATSAPP_OPTION_LIST_BODY_MAX, WHATSAPP_OPTION_LIST_BUTTON_MAX, WHATSAPP_OPTION_LIST_DESCRIPTION_MAX, WHATSAPP_OPTION_LIST_MAX_OPTIONS, WHATSAPP_OPTION_LIST_MIN_OPTIONS, WHATSAPP_OPTION_LIST_TITLE_MAX, whatsappOptionListButtonLabelFormSchema, whatsappOptionListItemSchema (+3 more)
+### Community 513 - "broadcast-status-actions.test.ts"
+Cohesion: 0.20
+Nodes (6): CapturedAction, capturedActions, Handler, { moveToDraft, stopSending, resumeSending, softDeleteBroadcasts }, workspaceActionClientAllowExpiredChain, workspaceActionClientChain
 
 ### Community 514 - "Whatsapp  Tests "
 Cohesion: 0.15
@@ -3405,12 +3423,12 @@ Cohesion: 0.15
 Nodes (13): dependencies, ai@^6.0.170, @ai-sdk/openai-compatible@^2.0.56, @chatbotx.io/database@workspace:*, @chatbotx.io/logger@workspace:*, @chatbotx.io/redis@workspace:*, universal-error-normalizer@^1.0.0, ai (+5 more)
 
 ### Community 519 - "Business Package"
-Cohesion: 0.15
-Nodes (13): devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, @types/node@^24.10.4, @types/qrcode@^1.5.6, typescript@^5, vitest@^4.1.0, @chatbotx.io/typescript-config (+5 more)
+Cohesion: 0.11
+Nodes (17): devDependencies, @chatbotx.io/typescript-config@workspace:*, @chatbotx.io/vitest-config@workspace:*, @types/node@^24.10.4, @types/qrcode@^1.5.6, typescript@^5, vitest@^4.1.0, @chatbotx.io/typescript-config (+9 more)
 
-### Community 520 - "Business Minigame"
-Cohesion: 0.31
-Nodes (3): MinigameService, reconcilePrizeQuantities(), MinigameModel
+### Community 520 - "commands/utils.ts"
+Cohesion: 0.21
+Nodes (8): CliCommand, CommandArg, parseBooleanEnv(), printResult(), buildQueryString(), executeDynamicCommand(), NO_BODY_METHODS, DynamicTool
 
 ### Community 521 - "Database Drizzle"
 Cohesion: 0.29
@@ -3420,57 +3438,70 @@ Nodes (12): "Attachment", Attachment_conversationId_idx, Attachment_message_idx,
 Cohesion: 0.26
 Nodes (11): "FBCommentAutomation", FBCommentAutomation_folderId_idx, FBCommentAutomation_workspaceId_idx, "FBCommentAutomationReply", FBCommentAutomationReply_dedup_idx, FBCommentAutomationReply_contactId_idx, "FBCommentAutomationEvent", FBCommentAutomationEvent_automation_occurredAt_idx (+3 more)
 
-### Community 523 - "Database Repositories"
-Cohesion: 0.21
-Nodes (7): AiConversationEmbeddingModel, ConversationEmbeddingRepository, EmbeddingChunkInput, nullableNumberSchema, VectorSearchRow, vectorSearchRowSchema, aiConversationEmbeddingModel
+### Community 523 - "submit-availability-range.action.ts"
+Cohesion: 0.25
+Nodes (8): submitAvailabilityRange(), submitAvailabilityRangeAction, localDateTimeSchema, SubmitAvailabilityRangeInput, submitAvailabilityRangeRequestSchema, mocks, APPOINTMENT_AVAILABILITY_RANGE_SELECTION_PAYLOAD_TYPE, APPOINTMENT_AVAILABILITY_RANGE_SKIPPED_PAYLOAD_TYPE
 
-### Community 524 - "Database Repositories"
-Cohesion: 0.31
-Nodes (9): contactCustomFieldRepository, DateTimeContactCustomFieldRow, DateTimeSweepCursor, listContactCustomFieldsForDateTimeSweep(), ActiveDateTimeWebhookRow, DateTimeWebhookConditionRow, listActiveDateTimeWebhooks(), listWebhooksPaginated() (+1 more)
+### Community 524 - "webhook/repository.ts"
+Cohesion: 0.10
+Nodes (17): {
+  actionExecute,
+  insertTriggerExecution,
+  listContactCustomFieldsForDateTimeSweep,
+  listContactCustomFieldsForDateTimeSweepContacts,
+  triggerExecutionFindMany,
+  triggerFindMany,
+}, redis, {
+  cleanupOldWebhookExecutions,
+  listActiveDateTimeWebhooks,
+  listContactCustomFieldsForDateTimeSweep,
+  listExecutedWebhookPairs,
+  markWebhookExecuted,
+}, DateTimeWebhookCondition, redis, webhookQueueAdd, DateTimeContactCustomFieldRow, DateTimeSweepCursor (+9 more)
 
 ### Community 525 - "Kafka Docker Compose"
 Cohesion: 0.15
 Nodes (13): KAFKA_ADVERTISED_LISTENERS, KAFKA_CONTROLLER_LISTENER_NAMES, KAFKA_CONTROLLER_QUORUM_VOTERS, KAFKA_LISTENER_SECURITY_PROTOCOL_MAP, KAFKA_LISTENERS, KAFKA_LOG_RETENTION_HOURS, KAFKA_NODE_ID, KAFKA_NUM_PARTITIONS (+5 more)
 
 ### Community 526 - "Minigame Ui Components"
-Cohesion: 0.18
-Nodes (11): bandCenterX(), bandSegmentPath(), DOLLAR_MARKS, FALLBACK_RGB, RAKE_LENGTH, SCALLOP_CENTERS_Y, SCRATCH_BANDS, SCRATCH_OFF_ANIMATION_DURATION_MS (+3 more)
+Cohesion: 0.22
+Nodes (9): bandCenterX(), bandSegmentPath(), DOLLAR_MARKS, FALLBACK_RGB, RAKE_LENGTH, SCALLOP_CENTERS_Y, SCRATCH_BANDS, SCRATCH_OFF_CARD_PATH (+1 more)
 
 ### Community 527 - "Typescript Config Nextjs"
 Cohesion: 0.15
 Nodes (12): compilerOptions, allowJs, incremental, jsx, module, moduleResolution, noEmit, plugins (+4 more)
 
-### Community 528 - " Agents Skills"
+### Community 528 - "ads-campaign-public-api.test.ts"
 Cohesion: 0.18
-Nodes (12): i18n rule: all strings via useTranslations, 20 locale parity, Facebook & Instagram Comment Automation skill, Flow Step Development skill, BaseStateViewer renders states.map, ExecuteStepResult status types, flowStepHandlers exhaustive Record<StepType, StepHandler>, seekConnectedNode edge-based routing, Step states (success/error/skip) with Handle id (+4 more)
+Nodes (9): buildMessagingAdsContext, CapturedProcedure, getCachedMessagingAdAccountDetails, listCachedMessagingAdAccounts, messagingAdCampaignService, messagingAdsConnectionService, OPERATION_RECORD, RouteConfig (+1 more)
 
 ### Community 529 - " Agents Skills"
-Cohesion: 0.18
-Nodes (12): ChatbotX Basecode skill, ChannelType cascade (Record<ChannelType,...>), Non-negotiable invariants (db import, i18n, triple-d middleware, ChannelType), workspaceAuthorizedMidddleware / workspaceTokenAuthMidddleware (triple-d), Multi-account picker (channel-connect feature, CONNECT_CHANNEL_REGISTRY), MINIGAME_PLAY_SCREENS single playability registry, Auth stacks (authorizedAPI, workspaceTokenAuthAPIForScope, channelApiTokenAPI), Security Review skill (+4 more)
+Cohesion: 0.12
+Nodes (17): Git Conventions, Conventional commit format (lefthook enforced), Staging rules (no git add -A, no secrets, no --no-verify), Never commit directly to main, ChatbotX Basecode skill, ChannelType cascade (Record<ChannelType,...>), Non-negotiable invariants (db import, i18n, triple-d middleware, ChannelType), workspaceAuthorizedMidddleware / workspaceTokenAuthMidddleware (triple-d) (+9 more)
 
 ### Community 530 - " Agents Skills"
-Cohesion: 0.18
-Nodes (9): Minigame (Jackpot) skill, minigameContactService (play state, draw, dispatch), minigameService (CRUD, prize-quantity reconciliation), resolveMinigamePrize draw math, Reliability & Concurrency skill, Advisory lock for DDL / migration runners, Idempotent job consumers (guarded status transition), Atomic and race-safe replace-writes (+1 more)
+Cohesion: 0.14
+Nodes (13): Minigame (Jackpot) skill, minigameContactService (play state, draw, dispatch), minigameService (CRUD, prize-quantity reconciliation), resolveMinigamePrize draw math, Reliability & Concurrency skill, Advisory lock for DDL / migration runners, Idempotent job consumers (guarded status transition), Atomic and race-safe replace-writes (+5 more)
 
 ### Community 531 - "Builder  Tests "
-Cohesion: 0.17
-Nodes (9): createAIFilePublicRequest, CreateAIFilePublicRequest, publicAIFileResource, aiFileService, CapturedProcedure, ProcedureHandler, RouteConfig, { workspaceTokenAuthAPIForScope, capturedProcedures } (+1 more)
+Cohesion: 0.29
+Nodes (5): aiFileService, CapturedProcedure, ProcedureHandler, RouteConfig, { workspaceTokenAuthAPIForScope, capturedProcedures }
 
-### Community 532 - "Builder Contacts"
-Cohesion: 0.23
-Nodes (10): contactsBulkPublicRouter, workspaceTokenAuthAPI, bulkAddTagsPublicRequest, BulkAddTagsPublicRequest, bulkContactIdsPublicRequest, BulkContactIdsPublicRequest, bulkResultPublicResponse, BulkResultPublicResponse (+2 more)
+### Community 532 - "integration-webhook-freeze.test.ts"
+Cohesion: 0.18
+Nodes (9): findIntegrationTelegramByBotId, findIntegrationTiktokByOpenId, getAccessState, isCloud, liveWorkspace, loggerInfo, telegramHandleRequest, tiktokHandleRequest (+1 more)
 
-### Community 533 - "Builder External Calendars"
-Cohesion: 0.23
-Nodes (8): updateGoogleCalendarIdAction, buildGoogleCalendarContext(), verifyGoogleCalendarId(), connectExternalCalendarRequest, ConnectExternalCalendarRequest, updateExternalCalendarIdRequest, UpdateExternalCalendarIdRequest, GoogleCredential
+### Community 533 - "use-delay-state.test.tsx"
+Cohesion: 0.22
+Nodes (8): historyRef, holder, HookApi, OnSave, Probe(), renderProbe(), rerenderProbe(), ViewSnapshot
 
-### Community 534 - "Builder Flows"
-Cohesion: 0.17
-Nodes (7): couponParentResolver, Harness(), invalidCouponStep, useCouponTopicOptionsMock, ValidityHarness(), useCouponTopicOptionsMock, CouponStepSchema
+### Community 534 - "webchats-public-api.test.ts"
+Cohesion: 0.18
+Nodes (9): CapturedProcedure, context, integrationWebchatService, isCommunity, ProcedureHandler, resolveTenantSettings, RouteConfig, { webchatSelectSchema } (+1 more)
 
-### Community 535 - "Builder Integration Openrouter"
-Cohesion: 0.26
-Nodes (9): connectOpenRouterAction, updateIntegrationOpenRouterAction, verifyOpenRouterApiKey(), connectOpenRouterSchema, ConnectOpenRouterSchema, updateOpenRouterRequest, UpdateOpenRouterRequest, openrouterModels (+1 more)
+### Community 535 - "bar-chart.tsx"
+Cohesion: 0.20
+Nodes (7): AvgConversationDurationChart(), AvgResponseMinutesChart(), BarChartProps, BarValue, DataItem, COLORS, OPACITY
 
 ### Community 536 - "Builder  Tests "
 Cohesion: 0.17
@@ -3484,51 +3515,21 @@ Nodes (10): CapturedProcedure, changeMessageAttributes, context, conversationSer
 Cohesion: 0.17
 Nodes (11): compilerOptions, allowArbitraryExtensions, incremental, paths, plugins, strictNullChecks, exclude, extends (+3 more)
 
-### Community 539 - "Worker Integration"
-Cohesion: 0.21
-Nodes (11): buildHistoricalMessage(), extractAttachments(), findCustomerParticipant(), GraphAppUsage, GraphAttachment, GraphConversation, GraphHistoryMessage, GraphParticipant (+3 more)
-
-### Community 540 - "Worker Sequence Scheduler"
-Cohesion: 0.26
-Nodes (6): DispatchProcessorService, ConsumerConfig, DispatchMessage, DispatchQueryResult, DispatchWithRelations, ValidationResult
-
-### Community 541 - "Worker  Tests "
+### Community 539 - "distributed-store.ts"
 Cohesion: 0.20
-Nodes (10): AutomationOverrides, buildAutomation(), buildJobData(), mockDiscardEvent, {
-  mockFindContactInboxBy,
-  mockFindActiveAutomations,
-  mockIsWithinSchedule,
-  mockFindDedup,
-  mockInsertDedup,
-  mockDeleteDedup,
-  mockIncrementRepliesCount,
-  mockGetPriorContactInboxCount,
-  mockHasRepliedOnOtherPost,
-  mockWorkspaceFindById,
-  mockIsActiveNow,
-  mockAiAgentFindBy,
-  mockConversationFindBy,
-  mockConversationFindDMByContact,
-  mockConversationFindOrCreate,
-  mockIdentifyInboxAndIntegrationAuth,
-  mockCreateMessageRepository,
-  mockMessageCreate,
-  mockAiAgentQueueAdd,
-  mockIntegrationQueueAdd,
-  mockChatQueueAdd,
-  mockSendPrivateReply,
-  mockSendInstagramPrivateReply,
-  mockSendInstagramFacebookPrivateReply,
-  mockGenerateAIReplyText,
-  mockLoggerInfo,
-  mockLoggerWarn,
-  mockContactVariableGetAll,
-  mockContactVariableReplaceAll,
-}, mockFlowFindBy, mockLogProviderError, mockRecordEvent (+2 more)
+Nodes (6): clientsWithIncrIfExists, clientsWithIncrWithWindow, DistributedStore, distributedStoreFactory(), IncrIfExistsClient, IncrWithWindowClient
 
-### Community 542 - "Worker  Tests "
-Cohesion: 0.17
-Nodes (10): CapturedWorker, CONTACT_PROFILE_NAME_CAPABILITIES, fakeContact, fakeContactInbox, fakeConversation, fakeCreatedMessage, fakeInbox, fakeIntegrationRow (+2 more)
+### Community 540 - "facebook-custom-audience.ts"
+Cohesion: 0.27
+Nodes (7): facebookCustomAudienceStep, FacebookCustomAudienceViewer(), facebookCustomAudienceDefaultFn(), FacebookCustomAudienceOperation, facebookCustomAudienceOperations, facebookCustomAudienceSchema, FacebookCustomAudienceSchema
+
+### Community 541 - "steps/questionnaires.ts"
+Cohesion: 0.29
+Nodes (7): questionnairesStep, QuestionnairesActionViewer(), QuestionnaireActionMode, questionnaireActionModes, questionnairesStepDefaultFn(), questionnairesStepSchema, QuestionnairesStepSchema
+
+### Community 542 - "date-format.ts"
+Cohesion: 0.38
+Nodes (6): BotMessagesNoResponseChart(), BotMessagesWithResponseChart(), DateInput, formatShortDate(), formatTimeRangeDate(), toValidDate()
 
 ### Community 543 - "Docker Compose Dev"
 Cohesion: 0.17
@@ -3542,9 +3543,9 @@ Nodes (11): zh-TW Translation Review (2820 keys, en to zh-TW), Billing, trial ex
 Cohesion: 0.17
 Nodes (12): default, description, options, required, type, environment, on, push (+4 more)
 
-### Community 546 - "Whatsapp  Tests "
-Cohesion: 0.21
-Nodes (8): contact, ctx, makeButton(), makeButtons(), { mockGetWhatsappClient, mockSendMessage, mockLogger }, sendImageStep(), sendStep(), sendTextStep()
+### Community 546 - "src/index.tsx"
+Cohesion: 0.36
+Nodes (5): Toaster(), DEFAULT_TOAST_DURATION_MS, UiProvider(), UiProviderProperties, ThemeProvider()
 
 ### Community 547 - "Business  Tests "
 Cohesion: 0.17
@@ -3562,13 +3563,13 @@ Nodes (11): cache, cache, cache, cache, extends, //, tasks, db:migrate (+3 more)
 Cohesion: 0.40
 Nodes (9): createAllSelection(), getHeaderCheckboxState(), getSelectedCount(), HeaderCheckboxState, isContactSelected(), StatsSelection, toggleContactSelection(), toggleHeaderSelection() (+1 more)
 
-### Community 551 - "Builder Folders"
-Cohesion: 0.24
-Nodes (8): createFolderAction, editFolderAction, changeFolderRequest, ChangeFolderRequest, createFolderSchema, CreateFolderSchema, editFolderSchema, EditFolderSchema
-
-### Community 552 - "Builder Platform Channels"
+### Community 551 - "conversations-public-api.test.ts"
 Cohesion: 0.22
-Nodes (8): updatePlatformChannelsSchema, UpdatePlatformChannelsSchema, updatePlatformChannelsAction, updateRootPlatformChannelsAction, provisionResellerAccountAction, provisionResellerAccountRequest, platformAdminActionClient, superAdminActionClient
+Nodes (7): CapturedProcedure, context, conversationService, findConversation, listConversations, RouteConfig, { workspaceTokenAuthAPIForScope, capturedProcedures }
+
+### Community 552 - "questionnaires-public-api.test.ts"
+Cohesion: 0.22
+Nodes (7): CapturedHandler, CapturedProcedure, context, questionnaireService, questionnaireSubmissionService, RouteConfig, { workspaceTokenAuthAPIForScope, capturedProcedures }
 
 ### Community 553 - "Builder  Tests "
 Cohesion: 0.18
@@ -3587,8 +3588,8 @@ Cohesion: 0.33
 Nodes (8): all_worker_names(), discover_workers(), NODE_OPTIONS, print_usage(), require_script(), resolve_worker_script(), run_all_workers(), docker-entrypoint.sh script
 
 ### Community 557 - "Worker  Tests "
-Cohesion: 0.18
-Nodes (6): completeSending, countRecipientOutcomes, listAwaitingFinalization, loggerInfoSpy, recordAuditLog, runExclusiveSpy
+Cohesion: 0.12
+Nodes (11): finalizeBroadcasts(), TERMINAL_AUDIT, completeSending, countRecipientOutcomes, listAwaitingFinalization, loggerInfoSpy, recordAuditLog, runExclusiveSpy (+3 more)
 
 ### Community 558 - "Worker  Tests "
 Cohesion: 0.18
@@ -3614,9 +3615,9 @@ Nodes (10): commit-msg, jobs, glob, name, run, stage_fixed, post-checkout, jobs 
 Cohesion: 0.18
 Nodes (10): cancelInFlightBroadcastsForWorkspaceMock, cancelPendingDispatchesForWorkspaceMock, cancelSmartDelaysForWorkspaceMock, completeActiveSequenceEnrollmentsForWorkspaceMock, listWithIntegrationsByWorkspaceMock, loggerWarnMock, order, removeDispatchesFromScheduleMock (+2 more)
 
-### Community 565 - "Minigame Ui Components"
+### Community 565 - "resume-broadcast-dialog.test.tsx"
 Cohesion: 0.22
-Nodes (10): DEFAULT_REEL_SYMBOLS, DEFAULT_SPINNING_REELS, FALLBACK_RGB, JACKPOT_REEL_SYMBOLS, JACKPOT_WIN_SYMBOL, JackpotMachineArt(), JackpotMachineArtProps, REEL_WINDOWS (+2 more)
+Nodes (8): ActionOptions, actionState, bind, BROADCAST, execute, refresh, renderDialog(), toast
 
 ### Community 566 - "Scheduler Docker"
 Cohesion: 0.18
@@ -3638,29 +3639,29 @@ Nodes (6): useAdsRangeUrl(), pad(), parseLocalDateKey(), toLocalDateKey(), HookH
 Cohesion: 0.20
 Nodes (5): FileToolId, FncToolId, McpToolId, SysToolId, ToolId
 
-### Community 571 - "Builder Broadcasts"
-Cohesion: 0.22
-Nodes (8): broadcastAudienceContactResource, broadcastAudienceItemResource, getBroadcastsSearchParamsCache, listBroadcastAudienceResponse, ListBroadcastAudienceResponse, ParsedBroadcastsSearchParams, publicListBroadcastsResponse, publicBroadcastResource
+### Community 571 - "broadcasts/schema/query.ts"
+Cohesion: 0.10
+Nodes (24): BroadcastStatusPanel(), PANEL_ITEMS, PanelItem, BROADCAST_FILTER_STATUSES, BROADCAST_VIEWS, BroadcastFilterStatus, BROADCASTS_PANEL_COOKIE, BROADCASTS_PANEL_COOKIE_MAX_AGE (+16 more)
 
-### Community 572 - "Builder Contacts"
-Cohesion: 0.40
-Nodes (7): importContactsAction, buildContactImportMeta(), importContactsRequest, ImportContactsRequest, importContactsResponse, ImportContactsResponse, getAuditActor()
+### Community 572 - "stop-broadcast-dialog.test.tsx"
+Cohesion: 0.22
+Nodes (8): ActionOptions, actionState, bind, BROADCAST, execute, refresh, renderDialog(), toast
 
 ### Community 573 - "Builder Custom Fields"
 Cohesion: 0.22
 Nodes (3): FormHarness(), FormWatcher(), PopoverContextValue
 
 ### Community 574 - "Builder  Tests "
-Cohesion: 0.22
-Nodes (6): workspacesAPI, workspacesAuthenticatedAPI, { authorizedAPI, capturedProcedures }, CapturedProcedure, listByUserId, RouteConfig
+Cohesion: 0.33
+Nodes (4): { authorizedAPI, capturedProcedures }, CapturedProcedure, listByUserId, RouteConfig
 
 ### Community 575 - "Builder Lib"
 Cohesion: 0.47
 Nodes (9): deleteKey(), deleteProperty(), getProperty(), getValueAtKey(), hasKey(), hasProperty(), isValidArrayIndex(), setProperty() (+1 more)
 
-### Community 576 - "Builder Lib"
-Cohesion: 0.20
-Nodes (6): importHandler(), PRIVILEGED_PATH_SEGMENTS, UploadHandler, UploadHandlerInput, UploadHandlerResult, uploadHandlers
+### Community 576 - "maintain-mac-partitions.ts"
+Cohesion: 0.44
+Nodes (8): addUtcMonths(), CONFIG, createHourlyMonthlyPartition(), createYearlyPartition(), formatMonthlyPartitionName(), formatUtcDate(), maintainMacPartitions(), partitionExists()
 
 ### Community 577 - "Builder  Tests "
 Cohesion: 0.22
@@ -3707,9 +3708,20 @@ Nodes (6): INBOX, INTEGRATION_ROW, JOB, {
   mockRunFlowNode,
 }, mockLogProviderError, RICH_FIELDS
 
-### Community 584 - "Worker  Tests "
-Cohesion: 0.20
-Nodes (9): error, hardDeleteBroadcast, hasBroadcastRecipients, info, listPurgeableBroadcasts, lockExists, purgeBroadcastRecipients, runExclusive (+1 more)
+### Community 584 - "coexist-whatsapp-flush-lifecycle.test.ts"
+Cohesion: 0.22
+Nodes (5): fakeInbox, fakeIntegration, harness, {
+  mockBulkImport,
+  mockClaimRun,
+  mockEq,
+  mockFindLiveRun,
+  mockFindInboxById,
+  mockQueueAdd,
+  mockRunWrite,
+  mockSelect,
+  mockUpdate,
+  mockWarn,
+}, RunWriteGuard
 
 ### Community 585 - "Docker Compose Dev"
 Cohesion: 0.24
@@ -3719,9 +3731,9 @@ Nodes (10): depends_on, filesystem, javascript-executor, postgres, redis, condit
 Cohesion: 0.20
 Nodes (10): image, networks, ports, image, networks, ports, volumes, services (+2 more)
 
-### Community 587 - "Docs Contact Scan"
-Cohesion: 0.20
-Nodes (10): Automatic Customer Scan doc, contactScanAdapters / contactScanIntegrationRefs registries, CoexistSyncRun shared table (type discriminator), contactScanService, runContactScan engine, scanContactScans cron sweeper, Contact scan state machine, Contacts scope (messages split to inbox/automation) (+2 more)
+### Community 587 - "purge-error-logs.test.ts"
+Cohesion: 0.22
+Nodes (7): execute, info, load(), rows(), warn, contactFilter, mocks
 
 ### Community 588 - "Docs Support Access"
 Cohesion: 0.20
@@ -3743,13 +3755,9 @@ Nodes (9): "File", File_path_key, File_workspaceId_contextType_idx, File_workspa
 Cohesion: 0.38
 Nodes (6): backfill(), pool, buildHistoricalIdMaker(), decodeLegacyTimestampMs(), DRIFT_THRESHOLD_MS, EPOCH_MS
 
-### Community 593 - "Database  Tests "
-Cohesion: 0.27
-Nodes (5): zonedDateKey(), databaseUrl, render(), CANONICAL_BY_LEGACY_TIMEZONE, timezoneCandidates()
-
-### Community 594 - "Flow Config Steps"
-Cohesion: 0.33
-Nodes (9): asString(), findTemplateStartStep(), isRecord(), isStartNode(), nodeSteps(), resolveStepTypeMatches(), StepRecord, TEMPLATE_STEP_TYPE_ALIASES (+1 more)
+### Community 593 - "message-stats.repository.ts"
+Cohesion: 0.07
+Nodes (32): shouldUseCagg(), shouldUseMonthlyGranularity(), BaseRepository, MessageEventType, BotMessageStatsRepository, mapBotMessageRows(), RawBotMessageRow, ConversationStatsRepository (+24 more)
 
 ### Community 595 - "Kafka Docker Compose"
 Cohesion: 0.20
@@ -3771,37 +3779,37 @@ Nodes (9): dependencies, @types/node@^24.10.4, @types/node, license, name, priva
 Cohesion: 0.22
 Nodes (8): Contact Filter skill, contactInboxInteractedWithin24hSQL shared 24h predicate, buildConditionWhere (per-field SQL dispatch), excludeFields per-context hiding, CONTACT_FILTER_FIELD_DEFINITIONS single source, NULL / negation three-valued logic, STATIC_OPERATOR_RULES and staticFieldRules (two sources in sync), Relation fields as correlated RAW EXISTS subqueries
 
-### Community 600 - " Agents Skills"
-Cohesion: 0.28
-Nodes (8): Drizzle Database skill, Fixed-set columns must use pgEnum with Zod partials, relations/index.ts requires TWO edits, Schema registration (schema/index, types, relations), Soft-delete convention (scheduledDeletionAt), CHANNEL_CAPABILITIES and requireVisibleChannel gate, IntegrationDefinition contract (@chatbotx.io/sdk), Four-phase new channel plan (package, database, registration, builder)
+### Community 600 - "Data Access Layer Rule"
+Cohesion: 0.12
+Nodes (18): Data Access Layer Rule, Pure-read repository-from-app-layer exception, Business Data Access skill, Repository pattern (raw only, no cache/events/validation), Service pattern (BaseService, tx passthrough, cache tags), Drizzle Database skill, Fixed-set columns must use pgEnum with Zod partials, relations/index.ts requires TWO edits (+10 more)
 
-### Community 601 - " Agents Skills"
-Cohesion: 0.22
-Nodes (7): AIAgent reply via generateAIReplyText / processCommentAIReply, Async reply analytics settled in two places (settleEvent), fbCommentAutomationReplyModel dedup ledger, isCommentReply / normalizePostId (trailing-id compare), PRIVATE_REPLY_TEXT_SENDERS per-channel DM dispatch, processCommentAutomation loop, Comment handler pattern (sendComment, hide, like, delete)
+### Community 601 - "processCommentAutomation loop"
+Cohesion: 0.11
+Nodes (16): Facebook & Instagram Comment Automation skill, AIAgent reply via generateAIReplyText / processCommentAIReply, Async reply analytics settled in two places (settleEvent), fbCommentAutomationReplyModel dedup ledger, isCommentReply / normalizePostId (trailing-id compare), PRIVATE_REPLY_TEXT_SENDERS per-channel DM dispatch, processCommentAutomation loop, Comment handler pattern (sendComment, hide, like, delete) (+8 more)
 
 ### Community 602 - " Agents Skills"
 Cohesion: 0.22
 Nodes (8): Implement Approved Plan skill, Execution-first mode, no replanning or scope expansion, Plan mismatch stop-and-report protocol, Testing Workflow skill, Verification gate sequence lint, types, test, coverage, Test placement (__tests__ vs colocated), Turborepo Workflow skill, Adding a workspace package requires CI=true pnpm install
 
 ### Community 603 - "Builder Contact Scan"
-Cohesion: 0.36
-Nodes (7): buildContactScanErrorTables(), ContactScanFieldName, scheduleContactScanAction, scheduleContactScanRequest, ScheduleContactScanRequest, scheduleContactScanResponse, ScheduleContactScanResponse
+Cohesion: 0.23
+Nodes (10): buildContactScanErrorTables(), ContactScanFieldName, scheduleContactScanAction, requireUnrestrictedContactsScope(), scheduleContactScanRequest, ScheduleContactScanRequest, scheduleContactScanResponse, ScheduleContactScanResponse (+2 more)
 
 ### Community 604 - "Builder Flows"
 Cohesion: 0.28
 Nodes (5): ExecuteJavascriptStepEditor(), emptyStep, Harness(), ParentHarness(), tiptapEditorFieldMock
 
-### Community 605 - "Builder Flows"
-Cohesion: 0.28
-Nodes (6): makeStep(), mocks, sendMultipleImagesItemDefaultFn(), sendMultipleImagesStepDefaultFn(), sendMultipleImagesStepSchema, baseStep
+### Community 605 - "steps/send-multiple-images.ts"
+Cohesion: 0.08
+Nodes (28): DynamicImagePreviewPlaceholder(), useDynamicImagePreview(), ButtonGroupViewer(), SendAudioStepViewer(), SendAudioStepViewerProps, SendCardStepViewer(), SendCardStepViewerProps, sendCarouselStep (+20 more)
 
 ### Community 606 - "Builder Flows"
 Cohesion: 0.22
 Nodes (8): FlowNode, FlowNodeData, flowNodeDataSchema, FlowNodeDetails, flowNodeDetailsSchema, flowNodeSchema, FlowNodeStep, flowNodeStepSchema
 
-### Community 607 - "Builder Minigames"
-Cohesion: 0.33
-Nodes (7): GenericMinigamePreview(), GenericMinigamePreviewProps, PhoneFrame(), StartButton(), MinigamePreview(), MINIGAME_PREVIEW_COMPONENTS, MinigamePreviewProps
+### Community 607 - "automation-throttle.test.ts"
+Cohesion: 0.22
+Nodes (8): claimAutomationThrottleMock, deleteMock, errorMock, existsMock, releaseAutomationThrottleMock, setNumberMock, SUBJECT, warnMock
 
 ### Community 608 - "Builder  Tests "
 Cohesion: 0.22
@@ -3848,9 +3856,9 @@ Nodes (6): CEILING, context, emptyImportResult, EXPECT_GUARD, FRONTIER, {
   mockQueueAdd,
 }
 
-### Community 615 - "Worker  Tests "
-Cohesion: 0.22
-Nodes (6): errorLog, GetResponseApiError, LockProps, runAction, runExclusive, state
+### Community 615 - "click-url.ts"
+Cohesion: 0.32
+Nodes (5): GET(), EmailClickPayload, encryptedClickPayloadSchema, signEmailClickUrl(), verifyEmailClickToken()
 
 ### Community 616 - "Docs Ads Conversion Tracking"
 Cohesion: 0.22
@@ -3904,9 +3912,9 @@ Nodes (8): contact, contactInbox, conversation, firstInteractionAt, mocks, param
 Cohesion: 0.36
 Nodes (7): "EmailTopic", EmailTopic_folderId_idx, EmailTopic_workspaceId_name_key, "AnalyticsEmailTopic", AnalyticsEmailTopic_token_key, AnalyticsEmailTopic_topicId_idx, AnalyticsEmailTopic_workspaceId_topicId_idx
 
-### Community 629 - "Database Partials"
-Cohesion: 0.22
-Nodes (8): defaultReplyFrequencies, SmartResponseDelayOption, WorkspaceMemberNotificationChannels, workspaceMemberNotificationChannelsSchema, WorkspaceMemberNotificationTypes, workspaceMemberNotificationTypesSchema, workspaceMemberPermissionsSchema, WorkspaceMemberRole
+### Community 629 - "integration-llm-connect-actions.test.ts"
+Cohesion: 0.29
+Nodes (4): ActionHandler, baseInput, mocks, chain
 
 ### Community 630 - "Database Sharding"
 Cohesion: 0.33
@@ -3916,25 +3924,25 @@ Nodes (5): messageShardRelations, shardSchema, messageShardModel, sslModes, mess
 Cohesion: 0.22
 Nodes (9): KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS, KAFKA_CLUSTERS_0_NAME, depends_on, environment, image, networks, ports, restart (+1 more)
 
-### Community 632 - " Agents Rules"
-Cohesion: 0.32
-Nodes (6): Data Access Layer Rule, Pure-read repository-from-app-layer exception, Business Data Access skill, Repository pattern (raw only, no cache/events/validation), Service pattern (BaseService, tx passthrough, cache tags), db.transaction with tx passed to every service
+### Community 632 - "publish-flow-action.test.ts"
+Cohesion: 0.25
+Nodes (4): ActionHandler, callAction, { mockPublish }, chain
 
 ### Community 633 - " Agents Skills"
-Cohesion: 0.25
-Nodes (8): Builder UI and i18n skill, Dynamic translation keys via exhaustive literal map, Form field component priority ladder, RTL logical Tailwind properties, Feature Scaffold skill, Safe action clients (workspaceActionClient and variants), .bind(null, workspaceId) for bindArgsSchemas actions, Feature directory structure (no server/ dir)
+Cohesion: 0.13
+Nodes (15): Builder UI and i18n skill, Dynamic translation keys via exhaustive literal map, Form field component priority ladder, i18n rule: all strings via useTranslations, 20 locale parity, RTL logical Tailwind properties, Feature Scaffold skill, Safe action clients (workspaceActionClient and variants), .bind(null, workspaceId) for bindArgsSchemas actions (+7 more)
 
 ### Community 634 - "Builder Flows"
 Cohesion: 0.29
 Nodes (5): Harness(), invalidStep, Step, StepConsumer(), stepSchema
 
-### Community 635 - "Builder Product Categories"
-Cohesion: 0.36
-Nodes (5): createProductCategoryAction, updateProductCategoryAction, ProductCategoryForm, productCategoryFormSchema, productCategoryService
+### Community 635 - "scripts"
+Cohesion: 0.25
+Nodes (8): scripts, build, check-types, dev:cli, release, start, test, test:watch
 
-### Community 636 - "Builder Products"
-Cohesion: 0.29
-Nodes (6): listProductsAuthorizedRequest, productsAuthorizedAPI, productsAPI, listProductsRequest, listProductsResponse, productFormOptionsResource
+### Community 636 - "sequences/schema/action.ts"
+Cohesion: 0.03
+Nodes (72): EmailTopicsPage(), SequenceDetailPage(), listEmailTopicsRSC(), listEmailTopicsRequest, ListEmailTopicsRequest, listEmailTopicsResponse, ListEmailTopicsResponse, listEmailTopicsSearchParams (+64 more)
 
 ### Community 637 - "Builder Tags"
 Cohesion: 0.25
@@ -4036,17 +4044,17 @@ Nodes (7): compatibilityDate, main, name, parties, guests, workspaces, $schema
 Cohesion: 0.25
 Nodes (5): createRecipient, markDelivered, markFailed, renderDynamicEmailHtmlMock, runAction
 
-### Community 661 - "Worker Default"
-Cohesion: 0.39
-Nodes (6): extractProductDraft(), parseOptionalHttpUrl(), parseOptionalNumber(), ProductDraftResult, read(), columnMap
+### Community 661 - "products/handler.ts"
+Cohesion: 0.13
+Nodes (17): BatchResult, extractProductDraft(), parseOptionalHttpUrl(), parseOptionalNumber(), ProductDraftResult, ProductImportDraft, read(), normalizeCategoryName() (+9 more)
 
 ### Community 662 - "Worker  Tests "
 Cohesion: 0.25
 Nodes (7): decodeRef, emit, emitContactReferredANewContact, emitContactReferredExistingContact, encodeRef, findOrFail, integrationQueueAdd
 
-### Community 663 - "Worker  Tests "
-Cohesion: 0.25
-Nodes (6): findFirstSpy, { loggerErrorSpy }, returningSpy, setSpy, updateSpy, whereSpy
+### Community 663 - "gif-finder.tsx"
+Cohesion: 0.33
+Nodes (6): @giphy/js-types@^5.1.0, @giphy/react-components@^10.1.2, GifFinder(), GifItemsList(), @giphy/js-types, @giphy/react-components
 
 ### Community 664 - "Worker  Tests "
 Cohesion: 0.25
@@ -4075,17 +4083,17 @@ Nodes (8): env_file, environment, extra_hosts, networks, platform, ports, restar
 Cohesion: 0.50
 Nodes (8): healthcheck, interval, retries, start_period, test, timeout, healthcheck, healthcheck
 
-### Community 669 - "Docs Developer"
-Cohesion: 0.25
-Nodes (7): Workspace API tokens doc, workspaceTokenAuthAPIForScope, business workspace-api-token credentials module (generate/hash), Default token and {{api_key}}, workspaceTokenAuthMidddleware, WorkspaceApiToken table (hash-only storage), Workspace permission guards doc
+### Community 669 - "Token scopes allow-list (workspaceApiTokenScopes)"
+Cohesion: 0.12
+Nodes (16): Automatic Customer Scan doc, CoexistSyncRun shared table (type discriminator), Workspace API tokens doc, workspaceTokenAuthAPIForScope, business workspace-api-token credentials module (generate/hash), Default token and {{api_key}}, Appointments scope, Broadcasts scope (broadcasts, sequences, email topics, templates) (+8 more)
 
-### Community 670 - "Docs Flows"
-Cohesion: 0.25
-Nodes (8): Automation scope (flows, triggers, keywords, comments, questionnaires), FB & IG comment automation doc, Comment automation analytics (FBCommentAutomationEvent), FBCommentAutomation / Reply / Event tables, Flow versions doc, flowModel / flowVersionModel tables, flowVersionService (restore, revertDraftToPublished), Flow draft/publish/restore/revert lifecycle
+### Community 670 - "emoji-list.tsx"
+Cohesion: 0.38
+Nodes (5): Emoji, EmojiListRef, EmojiSelection, EmojiList(), EmojiListProps
 
 ### Community 671 - "Docs Tenancy"
-Cohesion: 0.25
-Nodes (8): Channels scope, Channel-visibility policy (Tenant.hiddenChannels), OAuth broker host and callback relay, Per-tenant social OAuth auth instances, tenantService.provisionForOwner (unwired), tenantService.resolveVisibleChannels, Tenant table (root / reseller / sub-account), withTenant / getTenantId / tenant-scoped adapter
+Cohesion: 0.20
+Nodes (10): Channels scope, MAC counting doc, White-label tenancy doc, Channel-visibility policy (Tenant.hiddenChannels), OAuth broker host and callback relay, Per-tenant social OAuth auth instances, tenantService.provisionForOwner (unwired), tenantService.resolveVisibleChannels (+2 more)
 
 ### Community 672 - "Docs Fb Comment Automation"
 Cohesion: 0.25
@@ -4136,9 +4144,9 @@ Nodes (6): dbUpdate, enqueueDelete, invalidateCacheByTags, updateReturning, upda
 Cohesion: 0.25
 Nodes (6): cacheConnections, distributedStore, findFirstQuota, findFirstUser, snapshot, storeGet
 
-### Community 682 - "Imports Modules"
-Cohesion: 0.43
-Nodes (6): ContactImportField, HEADER_CANDIDATES, matchContactImportHeaders(), normalizeContactHeader(), normalizedCandidates, SOURCE_USER_ID_EXPORT_HEADER
+### Community 682 - "use-delay-state.ts"
+Cohesion: 0.33
+Nodes (6): isSameView(), OnSave, useDelayState(), DelayChange, DelayUnit, DelayView
 
 ### Community 683 - "Events Tsconfig"
 Cohesion: 0.25
@@ -4188,25 +4196,25 @@ Nodes (4): SettingsIntegrationOpenRouterPage(), findIntegrationOpenRouter(), Int
 Cohesion: 0.29
 Nodes (6): adsAPI, { authorizedAPI, mocks, workspaceAuthorizedMidddleware }, EndpointState, ProcedureHandler, RouteConfig, WorkspaceMapper
 
-### Community 695 - "Builder  Tests "
-Cohesion: 0.33
-Nodes (4): CreateBroadcastRequest, baseForm, Harness(), render()
+### Community 695 - "ads-campaign-insights-api.test.ts"
+Cohesion: 0.29
+Nodes (6): { authorizedAPI, mocks, workspaceAuthorizedMidddleware }, baseInput, InsightsInput, ProcedureHandler, RouteConfig, WorkspaceMapper
 
-### Community 696 - "Builder Dynamic Images"
-Cohesion: 0.38
-Nodes (5): updateDynamicImageAction, CreateDynamicImageRequest, updateDynamicImageRequest, UpdateDynamicImageRequest, dynamicImageDocument
+### Community 696 - "broadcast-template-targets.test.tsx"
+Cohesion: 0.33
+Nodes (4): FormValues, Harness(), inboxes, render()
 
 ### Community 697 - "Builder Dynamic Images"
 Cohesion: 0.29
 Nodes (6): DEFAULT_DYNAMIC_IMAGE_DOCUMENT, DEFAULT_DYNAMIC_IMAGE_HEIGHT, DEFAULT_DYNAMIC_IMAGE_WIDTH, DYNAMIC_IMAGE_TEMPLATE_HEIGHT, DYNAMIC_IMAGE_TEMPLATE_WIDTH, DYNAMIC_IMAGE_TEMPLATES
 
-### Community 698 - "Builder Integration Gemini"
-Cohesion: 0.38
-Nodes (5): updateGeminiAction, connectGeminiRequest, ConnectGeminiRequest, updateGeminiRequest, UpdateGeminiRequest
+### Community 698 - "qr-codes-public-api.test.ts"
+Cohesion: 0.29
+Nodes (5): CapturedProcedure, qrCodeService, RouteConfig, tokenContext, { workspaceTokenAuthAPIForScope, capturedProcedures }
 
-### Community 699 - "Builder Magic Links"
-Cohesion: 0.38
-Nodes (5): createMagicLinkAction, createMagicLinkRequest, CreateMagicLinkRequest, updateMagicLinkRequest, UpdateMagicLinkRequest
+### Community 699 - "scripts"
+Cohesion: 0.29
+Nodes (7): scripts, build, check-types, dev, start, test, test:watch
 
 ### Community 700 - "Builder  Tests "
 Cohesion: 0.29
@@ -4256,9 +4264,9 @@ Nodes (6): { authorizedAPI, mocks, workspaceAuthorizedMidddleware }, ListContact
 Cohesion: 0.29
 Nodes (6): { authorizedAPI, mocks, workspaceAuthorizedMidddleware }, ListForFlowInput, ListForFlowResult, ProcedureHandler, RouteConfig, WorkspaceMapper
 
-### Community 712 - "Builder  Tests "
-Cohesion: 0.29
-Nodes (6): createMinigameAction, minigameInput, mockCreate, mockReturnValidationErrors, mockUpdate, updateMinigameAction
+### Community 712 - "flow-edit-toolbar-keyboard.ts"
+Cohesion: 0.67
+Nodes (4): isEditableTarget(), isMacModifierKey(), isRedoShortcut(), isUndoShortcut()
 
 ### Community 713 - "Builder  Tests "
 Cohesion: 0.38
@@ -4284,9 +4292,9 @@ Nodes (5): allowlistAllows(), allowlistRejects(), okResponse(), { postMock, getM
 Cohesion: 0.29
 Nodes (6): compilerOptions, lib, types, extends, include, @chatbotx.io/typescript-config/base.json
 
-### Community 719 - "Worker Integration"
-Cohesion: 0.29
-Nodes (6): AppUsageSignal, BusinessUseCaseUsageSignal, ContactEnrichment, PullCoexistAdapter, PullConversationPage, PullMessagePage
+### Community 719 - "carousel-image/partial.tsx"
+Cohesion: 0.53
+Nodes (5): CardVariables, TemplateCarouselImagePartial, TemplateCarouselImagePartialComponent(), TemplateCarouselImagePartialComponentProps, VariableInput
 
 ### Community 720 - "Worker  Tests "
 Cohesion: 0.29
@@ -4296,26 +4304,17 @@ Nodes (4): MESSENGER_INBOX, mocks, WHATSAPP_INBOX, mocks
 Cohesion: 0.29
 Nodes (5): errorLog, LockProps, runAction, runExclusive, state
 
-### Community 722 - "Worker  Tests "
-Cohesion: 0.29
-Nodes (3): ContactStub, inbox, {
-  mockEmitContactCreated,
-  mockEmit,
-  mockBulkCreate,
-  mockBulkUpdateTracking,
-  mockCreateMessageRepository,
-  mockBulkImportChannelContacts,
-  mockEnrichIfNull,
-  mockBulkAdvanceActivityAndAiContextMarker,
-}
+### Community 722 - "contact-scan-status-api.test.ts"
+Cohesion: 0.33
+Nodes (5): { authorizedAPI, mocks, workspaceAuthorizedMidddleware }, ProcedureHandler, RouteConfig, StatusInput, WorkspaceMapper
 
 ### Community 723 - "Worker  Tests "
 Cohesion: 0.29
 Nodes (5): errorLog, findByInboxId, markInvalid, runAction, state
 
-### Community 724 - "Worker  Tests "
-Cohesion: 0.29
-Nodes (4): error, load(), logProviderErrors, warn
+### Community 724 - "export-contacts-fields.test.ts"
+Cohesion: 0.33
+Nodes (5): findManyContacts, findManyCustomFields, findManyTags, updateSet, updateWhere
 
 ### Community 725 - "Worker  Tests "
 Cohesion: 0.29
@@ -4453,13 +4452,13 @@ Nodes (6): compilerOptions, lib, exclude, extends, include, @chatbotx.io/typescr
 Cohesion: 0.38
 Nodes (5): auditFlowVersions(), auditTriggers(), [envFile = ".env.prod"], JsonFinding, walkForMalformedTokens()
 
-### Community 760 - "Builder Ai Mcp Servers"
-Cohesion: 0.40
-Nodes (4): publicAIMcpServerAuth, publicAIMcpServerResource, baseRow, aiMcpServerAuthTypes
+### Community 760 - "instagram-facebook/__tests__/send-flow-step-comment-anchor.test.ts"
+Cohesion: 0.33
+Nodes (5): contact, ctx, { mockSendInstagramMessage, mockSendPrivateReplyMessage }, recentlyRepliedContact, textStep
 
-### Community 761 - "Builder Broadcasts"
-Cohesion: 0.40
-Nodes (3): CreateBroadcastPrefill, createBroadcastPrefillSchema, parseCreateBroadcastPrefill()
+### Community 761 - "flow-detail.tsx"
+Cohesion: 0.04
+Nodes (57): FlowAnalyticsPage(), FlowAnalyticsPageProps, FlowPage(), FlowPageProps, EditBroadcastPage(), CreateBroadcastPage(), SettingsIntegrationOpenaiCompatiblePage(), buildOpenaiCompatibleAgentModels() (+49 more)
 
 ### Community 762 - "Builder  Tests "
 Cohesion: 0.33
@@ -4476,6 +4475,25 @@ Nodes (4): appointmentReminderService, CapturedProcedure, RouteConfig, { workspa
 ### Community 765 - "Builder  Tests "
 Cohesion: 0.33
 Nodes (4): broadcastService, CapturedProcedure, RouteConfig, { workspaceTokenAuthAPIForScope, capturedProcedures }
+
+### Community 766 - "ai-file.service.test.ts"
+Cohesion: 0.33
+Nodes (3): dispatchAuditRecord, {
+  mockAssertPublicUrl,
+  mockDeleteObject,
+  mockFindByWorkspaceIdGemini,
+  mockFindByWorkspaceIdOpenAI,
+  mockFindOrFail,
+  mockGetPresignedDownload,
+  mockInsert,
+  mockInsertReturning,
+  mockLoggerWarn,
+  mockQueueAdd,
+  mockTxDeleteWhere,
+  mockUploadFile,
+  mockUploadFileFromUrl,
+  mockFindManyAiFile,
+}, MockUploadValidationError
 
 ### Community 767 - "Builder  Tests "
 Cohesion: 0.33
@@ -4509,9 +4527,9 @@ Nodes (4): createTriggerAction, FakeChatbotXException, mockCreate, mockGetTransl
 Cohesion: 0.33
 Nodes (4): createWebhookAction, FakeChatbotXException, mockCreate, mockGetTranslations
 
-### Community 776 - "Builder  Tests "
-Cohesion: 0.40
-Nodes (5): findFormElementProps(), isReactElementLike(), mocks, ReactElementLike, VALID_PAYLOAD
+### Community 776 - "datetime-picker/page.tsx"
+Cohesion: 0.13
+Nodes (18): DateTimePickerPage(), DateTimePickerPageProps, PublicMessage(), runtime, closeWebview(), DateTimePickerForm(), DateTimePickerFormProps, LIGHT_SURFACE_TOKENS (+10 more)
 
 ### Community 777 - "Builder  Tests "
 Cohesion: 0.33
@@ -4565,9 +4583,9 @@ Nodes (3): CLOUD_ONLY, FakeQueue, { mockUpsertJobScheduler, mockRemoveJobSchedul
 Cohesion: 0.33
 Nodes (5): findBy, findWorkspaceId, identify, importFindWorkspaceId, smartDelayFindById
 
-### Community 791 - "Worker  Tests "
-Cohesion: 0.33
-Nodes (5): loggerErrorSpy, setSpy, updateSpy, whereResolveSpy, whereSpy
+### Community 791 - "messaging-ads-scopes.ts"
+Cohesion: 0.50
+Nodes (3): MESSAGING_ADS_EXTRA_SCOPES, messagingAdsScopesForChannel(), FACEBOOK_ADS_SCOPES
 
 ### Community 792 - "Worker Tsconfig"
 Cohesion: 0.33
@@ -4589,9 +4607,9 @@ Nodes (6): x-service-common, env_file, extra_hosts, networks, platform, restart
 Cohesion: 0.33
 Nodes (6): x-worker-common, env_file, extra_hosts, networks, platform, restart
 
-### Community 797 - "Docs Developer"
-Cohesion: 0.33
-Nodes (6): Appointments scope, Broadcasts scope (broadcasts, sequences, email topics, templates), Inbox scope, Media scope (presigned upload handshake), Minigames scope, Token scopes allow-list (workspaceApiTokenScopes)
+### Community 797 - "fb-comments-facebook-posts-api.test.ts"
+Cohesion: 0.40
+Nodes (3): { authorizedAPI, mocks, workspaceAuthorizedMidddleware }, ProcedureHandler, RouteConfig
 
 ### Community 798 - " Github Assets"
 Cohesion: 0.40
@@ -4749,9 +4767,9 @@ Nodes (4): AnalyticsStatus, analyticsStatuses, analyticsManifestStatusModel, ana
 Cohesion: 0.40
 Nodes (4): MessageCleanupStatus, messageCleanupStatuses, messageCleanupModel, messageCleanupStatus
 
-### Community 831 - "Database Schema"
-Cohesion: 0.33
-Nodes (5): coexistMessengerSyncPhase, coexistRunStatus, coexistRunType, PendingCoexistPatchBase, PendingCoexistPatches
+### Community 831 - "safe-action-error-logging.test.ts"
+Cohesion: 0.50
+Nodes (3): buildFailingAction(), mocks, runFailingAction()
 
 ### Community 833 - "Filesystem Tsconfig"
 Cohesion: 0.33
@@ -4797,14 +4815,6 @@ Nodes (5): compilerOptions, strictNullChecks, extends, include, @chatbotx.io/typ
 Cohesion: 0.33
 Nodes (5): compilerOptions, strictNullChecks, extends, include, @chatbotx.io/typescript-config/base.json
 
-### Community 844 - " Agents Rules"
-Cohesion: 0.40
-Nodes (5): Git Conventions, Conventional commit format (lefthook enforced), Staging rules (no git add -A, no secrets, no --no-verify), Never commit directly to main, Tool permission allowlist hygiene (.claude/settings.local.json)
-
-### Community 845 - " Agents Skills"
-Cohesion: 0.40
-Nodes (4): Integration Channel Development skill, Pre-creation confirmation (name, auth fields, platform credentials), Webhook flow (platform -> builder route -> BullMQ -> worker), queueNames zod enum in worker-config
-
 ### Community 846 - "Builder Docker"
 Cohesion: 0.90
 Nodes (4): run_migrate(), run_seed(), docker-entrypoint.sh script, start_server()
@@ -4820,10 +4830,6 @@ Nodes (3): SettingIntegrationOpenAIPage(), findIntegrationOpenAI(), IntegrationO
 ### Community 849 - "Builder Broadcasts"
 Cohesion: 0.50
 Nodes (3): EstimatedContactsDisplayState, ESTIMATING_BROADCAST_STATUSES, getEstimatedContactsDisplayState()
-
-### Community 850 - "Builder Integration Whatsapp"
-Cohesion: 0.50
-Nodes (3): updateWhatsappProfileAction, updateWhatsappProfileRequest, UpdateWhatsappProfileRequest
 
 ### Community 851 - "Builder  Tests "
 Cohesion: 0.40
@@ -4847,13 +4853,13 @@ Nodes (3): {
   mockWorkspaceFind,
 }, searchParams, targetWebchat
 
-### Community 857 - "Worker  Tests "
-Cohesion: 0.40
-Nodes (3): revertDispatchToPending(), setSpy, whereSpy
-
 ### Community 858 - "Worker  Tests "
 Cohesion: 0.40
 Nodes (3): addBulkSpy, findManyBroadcast, FIXED_START
+
+### Community 859 - "presets.ts"
+Cohesion: 0.50
+Nodes (3): OpenaiCompatiblePresetConfig, OpenaiCompatibleProviderPreset, openaiCompatibleProviderPresets
 
 ### Community 860 - "Worker  Tests "
 Cohesion: 0.40
@@ -4942,9 +4948,9 @@ Nodes (3): buildFlowNode(), buildStep(), {
 Cohesion: 0.40
 Nodes (4): baseQuota, cacheConnections, findFirstQuota, redisClient
 
-### Community 874 - "Business  Tests "
+### Community 874 - "with-blocked-owner-guard.test.ts"
 Cohesion: 0.40
-Nodes (3): cancelActiveForWorkspace, loggerWarn, queueRemove
+Nodes (4): allowedAccessState, blockedAccessState, { mockLoggerInfo, mockGetAccessState, mockWorkspaceFind, mockIsCloud }, workspace
 
 ### Community 875 - "Database Drizzle"
 Cohesion: 0.70
@@ -4962,6 +4968,14 @@ Nodes (4): "IntegrationTiktok", IntegrationTiktok_inboxId_key, IntegrationTiktok
 Cohesion: 0.70
 Nodes (4): "IntegrationApi", IntegrationApi_inboxId_key, IntegrationApi_tokenHash_key, IntegrationApi_workspaceId_idx
 
+### Community 879 - "deep-replace-contact-variables.test.ts"
+Cohesion: 0.40
+Nodes (4): contact, contactInbox, {
+  mockBotFieldFindMany,
+  mockContactCustomFieldFindMany,
+  mockContactFindFirst,
+}, workspace
+
 ### Community 880 - "Event Bus Tsconfig"
 Cohesion: 0.40
 Nodes (4): exclude, extends, include, @chatbotx.io/typescript-config/base.json
@@ -4974,9 +4988,13 @@ Nodes (5): image, networks, ports, volumes, kafka
 Cohesion: 0.40
 Nodes (4): include, networks, scheduler-network, driver
 
-### Community 883 - "Sequence Scheduler  Tests "
-Cohesion: 0.40
-Nodes (4): findManyDispatchMock, mockDbClient, returningUpdateMock, whereUpdateMock
+### Community 887 - "email-topic-open-route.test.ts"
+Cohesion: 0.50
+Nodes (3): findAnalyticsWorkspaceIdByToken, loadServableWorkspace, recordOpen
+
+### Community 889 - "list-conversations-ad-referral.test.ts"
+Cohesion: 0.50
+Nodes (3): adAttributedContactInbox, mocks, organicContactInbox
 
 ### Community 892 - "Builder  Tests "
 Cohesion: 0.50
@@ -5006,17 +5024,25 @@ Nodes (3): contactLink, {
   mockUpdateProgress,
 }, syncData
 
+### Community 894 - "bulk-tag-contacts-handler.test.ts"
+Cohesion: 0.50
+Nodes (3): bulkAttachToContacts, getBroadcastContactIdsPage, getSequenceContactIdsPage
+
 ### Community 895 - "Worker  Tests "
 Cohesion: 0.50
 Nodes (3): dbExecute, logger, sql
 
-### Community 896 - "Worker  Tests "
+### Community 896 - "instagram-facebook/__tests__/send-message-multiple-images.test.ts"
 Cohesion: 0.50
-Nodes (3): importRow, mocks, productRow
+Nodes (3): contact, ctx, { mockSendInstagramMessage }
 
-### Community 898 - "Worker  Tests "
+### Community 897 - "instagram/__tests__/send-multiple-images.test.ts"
 Cohesion: 0.50
-Nodes (3): findManyBroadcast, runExclusiveSpy, scheduleAddSpy
+Nodes (3): contact, ctx, { mockSendInstagramMessage }
+
+### Community 898 - "telegram/__tests__/send-message-multiple-images.test.ts"
+Cohesion: 0.50
+Nodes (3): contact, ctx, { mockSendTelegramMediaGroup, mockSendTelegramPhoto }
 
 ### Community 899 - "Worker  Tests "
 Cohesion: 0.67
@@ -5050,9 +5076,9 @@ Nodes (3): contact, ctx, { mockSendPageMessage }
 Cohesion: 0.50
 Nodes (3): contact, ctx, { mockSendPageMessage }
 
-### Community 908 - "Messenger  Tests "
+### Community 908 - "tiktok/__tests__/send-multiple-images.test.ts"
 Cohesion: 0.50
-Nodes (3): contact, ctx, { mockSendPageMessage }
+Nodes (3): contact, ctx, { mockSendTiktokMessage, mockUploadTiktokMedia }
 
 ### Community 909 - "Ai Package"
 Cohesion: 0.50
@@ -5070,9 +5096,13 @@ Nodes (4): next-intl@^4.11.0, zustand@^5.0.12, next-intl, zustand
 Cohesion: 0.50
 Nodes (4): scripts, check-types, test, test:watch
 
-### Community 915 - "Business Package"
+### Community 913 - "whatsapp/__tests__/outgoing-message-ids.test.ts"
 Cohesion: 0.50
-Nodes (4): scripts, check-types, test, test:watch
+Nodes (3): contact, ctx, { mockSendMessage, mockGetWhatsappClient }
+
+### Community 915 - "zalo/__tests__/outgoing-message-ids.test.ts"
+Cohesion: 0.50
+Nodes (3): contact, ctx, { mockSendMessageToZaloOA }
 
 ### Community 917 - "Business  Tests "
 Cohesion: 0.50
@@ -5085,10 +5115,6 @@ Nodes (3): CHANNELS, ConnectDescriptorChannel, mocks
 ### Community 920 - "Business  Tests "
 Cohesion: 0.50
 Nodes (3): callLog, mocks, txHandle
-
-### Community 922 - "Business  Tests "
-Cohesion: 0.50
-Nodes (3): BASE_INPUT, mocks, txHandle
 
 ### Community 926 - "Business  Tests "
 Cohesion: 0.50
@@ -5146,6 +5172,10 @@ Nodes (3): Gashapon background: pink gradient sky with floating pastel capsules,
 Cohesion: 0.67
 Nodes (3): Scratch-off background: blue gradient with dot grid and confetti, Scratch-off button: blue 'SCRATCH ALL' button with yellow rim, Scratch-off minigame
 
+### Community 944 - "scripts"
+Cohesion: 0.50
+Nodes (4): scripts, check-types, test, test:watch
+
 ### Community 953 - " Claude Commands"
 Cohesion: 1.00
 Nodes (3): /commit command, /commit-pr command, Devin rule: Git conventions mirror
@@ -5158,33 +5188,37 @@ Nodes (3): Code Style Preference (codex), Devin rule: Next.js conventions, Devin
 Cohesion: 0.67
 Nodes (3): pnpm, updateConfig, ignoreDependencies
 
+### Community 969 - "Database Schema"
+Cohesion: 0.30
+Nodes (3): publicIntegrationResource, systemFieldModel, systemFieldType
+
 ## Ambiguous Edges - Review These
-- `instagramFacebook integration` → `Per-integration ./test-handlers exports`  [AMBIGUOUS]
+- `Per-integration ./test-handlers exports` → `instagramFacebook integration`  [AMBIGUOUS]
   packages/vitest-config/README.md · relation: conceptually_related_to
 
 ## Knowledge Gaps
-- **248 isolated node(s):** `codegraph`, `codegraph`, `RFC-6265`, `RFC-6265`, `@chatbotx.io/typescript-config/nextjs.json` (+243 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 12095 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **257 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **247 isolated node(s):** `codegraph`, `codegraph`, `RFC-6265`, `RFC-6265`, `@chatbotx.io/typescript-config/nextjs.json` (+242 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 12100 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **261 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `createId()` connect `Database Client & Repositories` to `Form Fields & Flow Editors`, `Flow Config Steps`, `Tooltips & Dropdown Menus`, `Worker Reply & AI Handlers`, `Conversation Service & Repos`, `Flow Step Zod Schemas`, `Messenger Integration APIs`, `Flow Step Viewers`, `Instagram Integration`, `Instagram-Facebook Integration`, `Inbound Message Queue Workers`, `Workspace Pages & Safe Actions`, `Appointments & Flow Services`, `Message Sender & Button Steps`, `Variables & Action Executor`, `Default Worker & Tag Sync`, `Scheduled Jobs & Worker Config`, `Workspace Action Client`, `BullMQ Queues & Redis`, `Contact & Workspace Services`, `Flow Execution Handlers`, `WhatsApp Message Handlers`, `Database Schema Tables`, `Inbox & Contact Detail UI`, `Flow Node Type Schemas`, `Channel Types & Rules`, `Chat Worker & Realtime Messages`, `Heavy Worker & File Storage`, `Database Types & Error Log`, `Zalo Integration`, `WhatsApp Number Connect`, `Channel Connect Services & Errors`, `Template Install & Products`, `Telegram Integration`, `Custom Fields & JS Execution`, `Worker Logger & Comment Automation`, `Redis Cache & Messaging Ads Connection`, `React Flow Canvas`, `Trigger & Webhook Services`, `Contact Sequences & Scheduler`, `Templates, Coupons & Exceptions`, `Tag Service & Instagram Updates`, `Worker Integration`, `Business Broadcast`, `Analytics Repositories`, `Builder Lib`, `Builder App`, `Database Scripts`, `Builder Integration Messenger`, `Business Messaging Ads`, `Builder Flows`, `Builder Integration Instagram`, `Builder Flows`, `Business Sequence`, `Worker Trigger`, `Worker Default`, `Builder Lib`, `Builder Flows`, `Builder Triggers`, `Worker Ai Agent`, `Analytics Schemas`, `Analytics Repositories`, `Business Net`, `Analytics Schemas`, `Builder Integration Webchat`, `Business Media Library`, `Database Partials`, `Business Ai Agent`, `Builder Integration Messenger`, `Business Questionnaire`, `Business Meta Conversions`, `Database Repositories`, `Imports Modules`, `Worker Integration`, `Business Integration Facebook Ads`, `Builder Integration Webchat`, `Business Dynamic Image`, `Database Scripts`, `Analytics Repositories`, `Database Sharding`, `Business Automated Response`, `Business Meta Conversions`, `Flow Config Steps`?**
+- **Why does `createId()` connect `createId` to `Tooltips & Dropdown Menus`, `Cards & Input Forms`, `Worker Reply & AI Handlers`, `Conversation Service & Repos`, `Flow Step Zod Schemas`, `Messenger Integration APIs`, `Flow Step Viewers`, `webchat-message-input.tsx`, `webhook/repository.ts`, `Instagram Integration`, `Drizzle Relations`, `Instagram-Facebook Integration`, `worker/src/lib/logger.ts`, `WhatsApp Cloud API Client`, `Inbound Message Queue Workers`, `appointment-calendar/service.ts`, `message-sender.ts`, `Variables & Action Executor`, `ai-edit-image.ts`, `facebook-custom-audience.ts`, `business/src/index.ts`, `worker-config/src/index.ts`, `database/src/repositories/index.ts`, `ref.ts`, `steps/questionnaires.ts`, `Database Schema Tables`, `contact-detail.tsx`, `Flow Node Type Schemas`, `nodes/send-message.ts`, `Chat Worker & Realtime Messages`, `resolveTenantSettings`, `database/src/types.ts`, `Zalo Integration`, `Template Install & Products`, `Telegram Integration`, `Custom Fields & JS Execution`, `React Flow Canvas`, `whatsapp/src/handlers/message/incomming-message.ts`, `Contact Sequences & Scheduler`, `template/service.ts`, `ChatbotXException`, `conversation/service.ts`, `Worker Integration`, `Business Broadcast`, `TimeRangeQuery`, `auth/utils.ts`, `Database Scripts`, `message-stats.repository.ts`, `messaging-ads/service.ts`, `steps/whatsapp-option-list.ts`, `Builder Integration Instagram`, `steps/send-multiple-images.ts`, `[...integration]/callback.ts`, `packages_database_src_client_and`, `list-conversations.query.ts`, `Worker Trigger`, `Flow Config Import Export`, `Builder Flows`, `text-extractor.ts`, `Analytics Schemas`, `Analytics Repositories`, `guest-sesssion-store.ts`, `auth/src/server.ts`, `contactModel`, `Business Ai Agent`, `timestampConfig`, `routable-handle.ts`, `Business Questionnaire`, `Business Meta Conversions`, `sync-tag.ts`, `Database Repositories`, `Imports Modules`, `update-instagram-action.ts`, `Worker Integration`, `Worker Default`, `meta-conversions/schema.ts`, `error-log/service.ts`, `bootstrap-message-shard.ts`, `notFoundException`, `FbCommentAutomationService`, `Analytics Repositories`, `Database Sharding`, `send-wa-message-template.ts`, `webhook/service.ts`, `Business Meta Conversions`, `use-ai-tool-multi-select-groups.ts`, `Flow Config Steps`, `typing/index.ts`, `attachment-download.ts`?**
   _High betweenness centrality (0.023) - this node is a cross-community bridge._
 - **What connects `codegraph`, `codegraph`, `RFC-6265` to the rest of the system?**
-  _248 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Form Fields & Flow Editors` be split into smaller, more focused modules?**
-  _Cohesion score 0.011502045451911599 - nodes in this community are weakly interconnected._
-- **Why does `CoexistService` connect `Business Contact Scan` to `Conversation Service & Repos`, `Business Integration Whatsapp`, `Database Client & Repositories`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+  _247 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `ref_lucide_react` be split into smaller, more focused modules?**
+  _Cohesion score 0.011462989270411051 - nodes in this community are weakly interconnected._
+- **Why does `cn()` connect `cn` to `ref_lucide_react`, `Buttons & Dialogs UI`, `Builder  Tests `, `Tooltips & Dropdown Menus`, `app-sidebar.tsx`, `Cards & Input Forms`, `Ui Components`, `Flow Step Viewers`, `webchat-message-input.tsx`, `Workspace Pages & Safe Actions`, `ai-edit-image.ts`, `Ui Components`, `Builder Lib`, `Business Net`, `Builder Conditions`, `Tables & Toolbar UI`, `Builder Channel Connect`, `Builder Get User Data Webview`, `Builder Minigames`, `whatsapp-phone-verification-panel.tsx`, `row-status.ts`, `React Flow Canvas`, `broadcasts/schema/query.ts`, `require-workspace-permission.ts`, `ChatbotXException`, `Ui Components`, `auth/utils.ts`, `pricing-nav-item.tsx`, `broadcasts-calendar.tsx`, `steps/send-multiple-images.ts`, `Builder Minigames`, `category-sidebar.tsx`, `drawer.tsx`, `Ui Components`, `Ui Components`, `contact-list-filter.tsx`, `sidebar.tsx`, `Builder Contact Scan`, `getIdFromParams`, `dynamic-image-editor.tsx`, `Builder Contact Filter`, `Ui Components`, `Ui Components`, `Builder Flows`, `Builder Components`?**
+  _High betweenness centrality (0.017) - this node is a cross-community bridge._
 - **Should `Buttons & Dialogs UI` be split into smaller, more focused modules?**
-  _Cohesion score 0.023629126225077037 - nodes in this community are weakly interconnected._
-- **Why does `Button()` connect `Buttons & Dialogs UI` to `Form Fields & Flow Editors`, `Tooltips & Dropdown Menus`, `Cards & Input Forms`, `Ui Components`, `Ui Components`, `UI Kit & cn Utility`, `Ads Analytics & Date Pickers`, `WhatsApp Cloud API Client`, `Workspace Pages & Safe Actions`, `Builder Broadcasts`, `Flow Step Editors (i18n)`, `Builder  Tests `, `Builder Booking Webview`, `Builder Integration Facebook Ads`, `Tables & Toolbar UI`, `Inbox & Contact Detail UI`, `Builder Flows`, `Channel Types & Rules`, `Builder Channel Connect`, `Heavy Worker & File Storage`, `Ui Components`, `Builder Minigames`, `Builder Channel Connect`, `Booking & Public Pages`, `React Flow Canvas`, `WhatsApp Connect Form`, `Builder Integration Webchat`, `Analytics Nextjs Components`, `Builder Integration Messenger`, `Builder Flows`, `Builder App`, `Builder Broadcasts`, `Builder Contact Filter`, `Builder Minigames`, `Builder Import`, `Ui Components`, `Builder App`, `Builder Channel Connect`, `Builder Saved Replies`, `Builder App`, `Builder Broadcasts`, `Builder Contact Filter`, `Ui Components`, `Ui Components`, `Builder Flows`, `Builder Components`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+  _Cohesion score 0.021275085614919177 - nodes in this community are weakly interconnected._
+- **Why does `@napi-rs/canvas` connect `Business Dynamic Image` to `Business Package`, `Business Dynamic Image`?**
+  _High betweenness centrality (0.012) - this node is a cross-community bridge._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
 
-- **What is the exact relationship between `instagramFacebook integration` and `Per-integration ./test-handlers exports`?**
+- **What is the exact relationship between `Per-integration ./test-handlers exports` and `instagramFacebook integration`?**
   _Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low._

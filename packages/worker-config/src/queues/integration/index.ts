@@ -50,6 +50,7 @@ export const IntegrationJobAction = {
   coexistWhatsappFlush: "coexistWhatsappFlush",
   coexistMessengerSync: "coexistMessengerSync",
   coexistInstagramSync: "coexistInstagramSync",
+  coexistMessengerConversationSync: "coexistMessengerConversationSync",
   coexistAttachmentDownload: "coexistAttachmentDownload",
   adsAutomaticEvent: "adsAutomaticEvent",
   updateContactAvatar: "updateContactAvatar",
@@ -382,6 +383,20 @@ export type IntegrationJobCoexistMessengerSync = {
   }
 }
 
+/**
+ * Loads ONE Messenger conversation's history on demand (the inbox's "Load
+ * conversation history" button). No `CoexistSyncRun` row — the caller polls
+ * the job's own state by id.
+ */
+export type IntegrationJobCoexistMessengerConversationSync = {
+  type: typeof IntegrationJobAction.coexistMessengerConversationSync
+  data: {
+    workspaceId: string
+    /** ChatbotX `Conversation.id`, not the Graph thread id. */
+    conversationId: string
+  }
+}
+
 /** Pulls historical native Instagram conversations/messages via the Graph API. */
 export type IntegrationJobCoexistInstagramSync = {
   type: typeof IntegrationJobAction.coexistInstagramSync
@@ -656,6 +671,7 @@ export type IntegrationJobData =
   | IntegrationJobCoexistWhatsappFlush
   | IntegrationJobCoexistMessengerSync
   | IntegrationJobCoexistInstagramSync
+  | IntegrationJobCoexistMessengerConversationSync
   | IntegrationJobCoexistAttachmentDownload
   | IntegrationJobAdsAutomaticEvent
   | IntegrationJobUpdateContactAvatar

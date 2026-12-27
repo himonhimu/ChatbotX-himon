@@ -1962,7 +1962,8 @@
       "label": "Ads",
       "ctwa": "CTWA",
       "ctm": "CTM",
-      "ctid": "CTID"
+      "ctid": "CTID",
+      "openAd": "Advertentie openen"
     },
     "adSource": {
       "label": "Ad source"
@@ -3101,6 +3102,14 @@
     "disconnectFeatureDescription": "Weet je zeker dat je {feature} wilt loskoppelen?",
     "disconnectSuccess": "{feature} losgekoppeld",
     "reply": "Beantwoorden",
+    "recordVoice": "Spraakbericht opnemen",
+    "discardRecording": "Opname verwijderen",
+    "sendRecording": "Spraakbericht verzenden",
+    "microphoneBlocked": "Toegang tot de microfoon is geblokkeerd. Sta dit toe in je browser om op te nemen.",
+    "voiceUnsupported": "Deze browser kan geen spraakberichten opnemen.",
+    "react": "Reageren",
+    "removeReaction": "Reactie verwijderen",
+    "reactFailed": "Kon de reactie niet verzenden. Probeer het opnieuw.",
     "privateReply": "Privé antwoord",
     "viewMessage": "Bericht bekijken",
     "changeLikeState": "Vind-ik-leukstatus wijzigen",
@@ -3246,7 +3255,8 @@
       "windowExpired": "Het synchronisatievenster van 24 uur is verlopen. Koppel dit nummer los en opnieuw om nogmaals te synchroniseren.",
       "notEligible": "Dit nummer komt niet in aanmerking voor historische synchronisatie.",
       "triggerFailed": "De synchronisatie kon niet worden gestart. Probeer het later opnieuw.",
-      "unknown": "Synchronisatie kon niet worden ingeschakeld. Probeer het later opnieuw."
+      "unknown": "Synchronisatie kon niet worden ingeschakeld. Probeer het later opnieuw.",
+      "alreadyRunning": "Er loopt al een synchronisatie voor dit account. Wacht tot deze klaar is en probeer het opnieuw."
     },
     "inbox": {
       "phase": {
@@ -3269,7 +3279,42 @@
       "stalledHint": "Dit is geen Facebook-gesprekslimiet. Grote inboxen worden in blokken van 4 minuten geïmporteerd, en Meta kan de job pauzeren bij een rate limit.",
       "stalledUnknown": "Er is geen fout vastgelegd. De worker stopte met het rapporteren van voortgang.",
       "copyDetails": "Details kopiëren",
-      "diagnosticHeader": "ChatbotX coexist-sync"
+      "diagnosticHeader": "ChatbotX coexist-sync",
+      "syncHistory": "Geschiedenis synchroniseren",
+      "syncDialogTitle": "Messenger-geschiedenis synchroniseren",
+      "syncDialogDescription": "Importeer bestaande contacten en gesprekken van een gekoppelde pagina naar de inbox.",
+      "syncPage": "Pagina",
+      "startSync": "Synchronisatie starten",
+      "loadConversationHistory": "Gespreksgeschiedenis laden",
+      "loadingConversationHistory": "Gespreksgeschiedenis laden…",
+      "conversationHistoryLoaded": "Gespreksgeschiedenis geladen.",
+      "conversationHistoryFailed": "De gespreksgeschiedenis kon niet worden geladen. Probeer het opnieuw.",
+      "getContactName": "Contactnaam ophalen",
+      "gettingContactName": "Contactnaam ophalen…",
+      "contactNameUpdated": "Contactnaam bijgewerkt.",
+      "contactNameUnavailable": "Het kanaal gaf geen naam terug voor dit contact.",
+      "contactNameCoolingDown": "Er is zojuist al een naam opgezocht voor dit contact. Probeer het over een paar minuten opnieuw.",
+      "contactNameFailed": "De contactnaam kon niet worden opgehaald. Probeer het opnieuw.",
+      "viewFacebookProfile": "Bekijken op Facebook",
+      "facebookProfileUnavailable": "Facebook heeft geen gesprek voor dit contact.",
+      "facebookProfileFailed": "Kon dit contact niet openen op Facebook. Probeer het opnieuw."
+    },
+    "syncScope": {
+      "title": "Hoeveel geschiedenis synchroniseren",
+      "appliesToAll": "Geldt voor elk account dat je in deze stap synchroniseert.",
+      "all": "Alle beschikbare geschiedenis",
+      "allDescription": "Importeer elk gesprek dat het kanaal nog beschikbaar stelt.",
+      "recent": "Meest recente gesprekken",
+      "recentDescription": "Importeer alleen de laatste gesprekken, nieuwste eerst.",
+      "since": "Vanaf een specifieke datum",
+      "sinceDescription": "Importeer alleen gesprekken en berichten vanaf die datum.",
+      "limitLabel": "Aantal gesprekken",
+      "limitHelper": "Tussen {min} en {max}.",
+      "sinceLabel": "Synchroniseren vanaf",
+      "validation": {
+        "limit": "Voer een geheel getal in tussen {min} en {max}.",
+        "since": "Kies een datum die niet in de toekomst ligt."
+      }
     }
   },
   "messenger": {

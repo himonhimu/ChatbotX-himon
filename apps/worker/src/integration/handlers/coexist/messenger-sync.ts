@@ -75,6 +75,7 @@ function filterConversations(
   frontier: Date | null,
   ceiling: Date | null,
   currentOldest: Date | null,
+  remaining?: number,
 ): ConvFilter {
   const result = filterConversationWindow({
     items: conversations,
@@ -83,12 +84,29 @@ function filterConversations(
     frontier,
     ceiling,
     currentOldest,
+    remaining,
   })
   return {
     convsToProcess: result.itemsToProcess,
     stopAll: result.stopAll,
     oldestConvProcessed: result.oldestProcessed,
   }
+}
+
+/** The later (more restrictive) of two older-bound instants. */
+function laterOf(a: Date | null, b: Date | null): Date | null {
+  if (!(a && b)) {
+    return a ?? b
+  }
+  return a > b ? a : b
+}
+
+/**
+ * Walk boundary for a "last N conversations" run: 1 ms below the oldest
+ * conversation kept (the ceiling is exclusive, so that one is still walked).
+ */
+function scopeBoundaryFor(oldestKept: Date | null): Date {
+  return oldestKept ? new Date(oldestKept.getTime() - 1) : new Date()
 }
 
 type SyncContext = {
@@ -100,7 +118,17 @@ type SyncContext = {
   version: string | undefined
   inbox: Awaited<ReturnType<typeof findOrFail<typeof inboxModel>>>
   defaultCountry: string | null
+  /** Where the `/conversations` walk stops: the later of the prior-run
+   *  boundary and this run's own sync scope. Mutable — a "last N
+   *  conversations" run only learns its boundary when the contacts phase ends. */
   ceiling: Date | null
+  /** Per-conversation message floor. Equals `ceiling` except for a "last N
+   *  conversations" run, whose kept chats still get their normal history. */
+  messageCeiling: Date | null
+  /** "Last N conversations" scope (`CoexistSyncRun.totalScan`); 0 = no cap. */
+  conversationLimit: number
+  /** Conversations the contacts phase had already taken when this job began. */
+  conversationsScanned: number
   applyBucThrottle: (usage: BucUsage | null | undefined) => void
   respectPause: () => Promise<void>
   getLimit: () => ReturnType<typeof pLimit>
@@ -145,6 +173,8 @@ async function walkConversationsPages(
     frontier: Date | null
     resumeCursor: string | null
     currentPageNumber: number
+    /** Conversations the walk may still take; omitted = no cap. */
+    remaining?: number
   },
   onPage: PageHandler,
 ): Promise<PhaseResult> {
@@ -154,6 +184,7 @@ async function walkConversationsPages(
   let pageCursor = resume.resumeCursor ?? undefined
   let pageNumber = pageCursor ? resume.currentPageNumber : 0
   let firstPageCursorRecoveryAvailable = Boolean(pageCursor)
+  let remaining = resume.remaining
 
   while (true) {
     if (Date.now() - jobStart >= CHUNK_BUDGET_MS) {
@@ -209,7 +240,11 @@ async function walkConversationsPages(
       frontier,
       ctx.ceiling,
       oldestConvProcessed,
+      remaining,
     )
+    if (remaining !== undefined) {
+      remaining -= filtered.convsToProcess.length
+    }
 
     oldestConvProcessed = await onPage({
       conversations,
@@ -239,6 +274,21 @@ async function runContactsPhase(ctx: SyncContext): Promise<PhaseResult> {
     return { done: true, oldestConvProcessed: null, pageNumber: 0 }
   }
 
+  // "Last N conversations" scope: only this phase counts conversations, so the
+  // budget is the cap minus what earlier chunks of this run already took.
+  const remaining =
+    ctx.conversationLimit > 0
+      ? ctx.conversationLimit - ctx.conversationsScanned
+      : undefined
+  if (remaining !== undefined && remaining <= 0) {
+    // A retry landed after the cap was reached but before the phase flipped.
+    return {
+      done: true,
+      oldestConvProcessed: runRow.lastSyncedAt,
+      pageNumber: runRow.currentPageNumber,
+    }
+  }
+
   return walkConversationsPages(
     ctx,
     "contacts",
@@ -246,6 +296,7 @@ async function runContactsPhase(ctx: SyncContext): Promise<PhaseResult> {
       frontier: runRow.lastSyncedAt,
       resumeCursor: runRow.resumeCursor,
       currentPageNumber: runRow.currentPageNumber,
+      remaining,
     },
     async ({ conversations, filtered, pageNumber }) => {
       const contactBatch: IncomingContact[] = []
@@ -418,7 +469,7 @@ async function runMessagesPhase(ctx: SyncContext): Promise<PhaseResult> {
                 accessToken: ctx.accessToken,
                 version: ctx.version,
                 cutoff,
-                ceiling: ctx.ceiling,
+                ceiling: ctx.messageCeiling,
                 pageId,
                 defaultCountry: ctx.defaultCountry,
                 applyBucThrottle: ctx.applyBucThrottle,
@@ -642,11 +693,17 @@ export const coexistMessengerSync = async (
     return
   }
 
-  const ceiling = await coexistService.findResumeCeiling({
+  const resumeCeiling = await coexistService.findResumeCeiling({
     integrationId,
     channel: "messenger",
     currentRunId: runId,
   })
+  // Sync scope picked at connect time. `scanFromAt` is the "from a date" floor,
+  // or — for a "last N conversations" run — the boundary its contacts phase
+  // resolved. `?? 0`/`?? null` keep a pre-scope row shape reading as unscoped.
+  const conversationLimit = initRow.totalScan ?? 0
+  const ceiling = laterOf(resumeCeiling, initRow.scanFromAt ?? null)
+  const messageCeiling = conversationLimit > 0 ? resumeCeiling : ceiling
   const attempts = initRow.attempts
 
   // Optimistic claim: only one worker may flip status→running at a time.
@@ -734,6 +791,9 @@ export const coexistMessengerSync = async (
     inbox,
     defaultCountry,
     ceiling,
+    messageCeiling,
+    conversationLimit,
+    conversationsScanned: initRow.currentScan ?? 0,
     applyBucThrottle,
     respectPause,
     getLimit: () => currentLimit,
@@ -763,10 +823,22 @@ export const coexistMessengerSync = async (
           continueLater = true
           break
         }
+        // "Last N conversations": the contacts phase just decided which
+        // conversations the run keeps. Persist the boundary just below the
+        // oldest one so the messages walk (this job or a continuation) stops
+        // there; nothing kept = nothing to fetch, so the boundary is "now".
+        const recentBoundary =
+          ctx.conversationLimit > 0
+            ? scopeBoundaryFor(result.oldestConvProcessed)
+            : null
+        if (recentBoundary) {
+          ctx.ceiling = laterOf(ctx.ceiling, recentBoundary)
+        }
         // Transition to phase 2 — reset frontier so messages walks from newest.
         await coexistService.updateProgress({
           runId,
           fields: {
+            ...(recentBoundary ? { scanFromAt: recentBoundary } : {}),
             messengerSyncPhase: "messages",
             lastSyncedAt: null,
             resumeCursor: null,

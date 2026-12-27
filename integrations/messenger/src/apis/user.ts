@@ -99,50 +99,115 @@ export const deleteUserPersistentMenu = (props: {
   )
 }
 
-export const getUserProfile: ContactHandlers<MessengerAuthValue>["getProfile"] =
-  (props) => {
-    const {
-      data: { sourceId },
-      ctx,
-    } = props
-    const endpoint = `${API_URL}/${ctx.auth.metadata.version}/${sourceId}`
+const WHITESPACE_REGEX = /\s+/
 
-    return rescue(endpoint, async () => {
-      const response = await facebookGraphClient.get<FacebookUserProfile>(
-        `${ctx.auth.metadata.version}/${sourceId}`,
-        {
-          headers: {
-            Authorization: `Bearer ${ctx.auth.tokens.accessToken}`,
-          },
-          searchParams: {
-            fields: "first_name,last_name,profile_pic,locale,timezone,gender",
-          },
-        },
-      )
-
-      const result: IncomingContact = {
-        sourceId,
-        firstName: response.first_name,
-        lastName: response.last_name,
-        locale: response.locale,
-        timezone: normalizeUtcOffset(response.timezone),
-        gender: normalizeGender(response.gender),
-      }
-
-      if (response.profile_pic) {
-        try {
-          result.avatar = await getContactProfilePicture({
-            ctx,
-            pictureUrl: response.profile_pic,
-          })
-        } catch (error) {
-          logger.error(error, "getContactProfilePicture error")
-        }
-      }
-
-      return result
-    })
+/**
+ * The customer's display name as the Page's own conversation thread reports
+ * it (`/me/conversations?user_id=<psid>`). Needs only `pages_messaging`, so
+ * it still answers for an app without the "Business Asset User Profile
+ * Access" feature, where the User Profile API rejects every customer PSID
+ * with `(#100 - 33)`. `null` when the thread is missing or carries no name.
+ */
+const getNameFromConversation = async (props: {
+  ctx: Context<MessengerAuthValue>
+  psid: string
+}): Promise<{ firstName: string; lastName?: string } | null> => {
+  const { ctx, psid } = props
+  const response = await facebookGraphClient.get<{
+    data?: Array<{
+      participants?: { data?: Array<{ id?: string; name?: string }> }
+    }>
+  }>(`${ctx.auth.metadata.version}/me/conversations`, {
+    headers: { Authorization: `Bearer ${ctx.auth.tokens.accessToken}` },
+    searchParams: {
+      fields: "participants",
+      platform: "MESSENGER",
+      user_id: psid,
+    },
+  })
+  const name = response.data?.[0]?.participants?.data
+    ?.find((participant) => participant.id === psid)
+    ?.name?.trim()
+  if (!name) {
+    return null
   }
+  const [firstName, ...rest] = name.split(WHITESPACE_REGEX)
+  return { firstName, lastName: rest.join(" ") || undefined }
+}
+
+export const getUserProfile: ContactHandlers<MessengerAuthValue>["getProfile"] =
+  async (props) => {
+    try {
+      return await getFullUserProfile(props)
+    } catch (profileError) {
+      // The User Profile API is gated behind an app-review feature; without
+      // it every customer would stay nameless in the inbox. Fall back to the
+      // name on the conversation thread, and surface the ORIGINAL error when
+      // that yields nothing so the failure is still reported as before.
+      const {
+        data: { sourceId },
+        ctx,
+      } = props
+      try {
+        const name = await getNameFromConversation({ ctx, psid: sourceId })
+        if (name) {
+          return { sourceId, ...name }
+        }
+      } catch (fallbackError) {
+        logger.warn(
+          { err: fallbackError, sourceId },
+          "Messenger conversation-name fallback failed",
+        )
+      }
+      throw profileError
+    }
+  }
+
+const getFullUserProfile: ContactHandlers<MessengerAuthValue>["getProfile"] = (
+  props,
+) => {
+  const {
+    data: { sourceId },
+    ctx,
+  } = props
+  const endpoint = `${API_URL}/${ctx.auth.metadata.version}/${sourceId}`
+
+  return rescue(endpoint, async () => {
+    const response = await facebookGraphClient.get<FacebookUserProfile>(
+      `${ctx.auth.metadata.version}/${sourceId}`,
+      {
+        headers: {
+          Authorization: `Bearer ${ctx.auth.tokens.accessToken}`,
+        },
+        searchParams: {
+          fields: "first_name,last_name,profile_pic,locale,timezone,gender",
+        },
+      },
+    )
+
+    const result: IncomingContact = {
+      sourceId,
+      firstName: response.first_name,
+      lastName: response.last_name,
+      locale: response.locale,
+      timezone: normalizeUtcOffset(response.timezone),
+      gender: normalizeGender(response.gender),
+    }
+
+    if (response.profile_pic) {
+      try {
+        result.avatar = await getContactProfilePicture({
+          ctx,
+          pictureUrl: response.profile_pic,
+        })
+      } catch (error) {
+        logger.error(error, "getContactProfilePicture error")
+      }
+    }
+
+    return result
+  })
+}
 
 const getContactProfilePicture = async ({
   ctx,

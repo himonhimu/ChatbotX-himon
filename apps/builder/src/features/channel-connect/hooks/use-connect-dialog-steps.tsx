@@ -150,6 +150,8 @@ function useCoexistAfterConnect<TItem extends ConnectPickerItem>({
         enabled: true,
         // Per row, from that row's own switch.
         aiReadsSyncedHistory: item.aiReadsSyncedHistory ?? false,
+        // One scope for the whole step, carried on each syncing row.
+        syncScope: item.syncScope,
         t: translate,
       })
     },
