@@ -5,6 +5,15 @@ import { ChatbotXException } from "../errors"
 import { logger } from "../logger"
 import { assertPublicUrl } from "../net/ssrf-guard"
 import {
+  normalizePanelEndpoint,
+  PANEL_ENDPOINT_DEFAULTS,
+  PANEL_ENDPOINT_KEYS,
+  PANEL_ENDPOINT_MAX,
+  type PanelEndpoints,
+  panelBaseUrl,
+  panelEndpointUrl,
+} from "./catalog"
+import {
   type PanelOrder,
   type PanelState,
   parsePanelResponse,
@@ -13,14 +22,23 @@ import {
 
 /** Where a workspace's order panel is, and which of its databases to read. */
 export type OrderPanelSettings = {
-  // The panel's "get orders" link; the phone number is added as
-  // `?customer_phone=`.
-  apiUrl: string
+  // The panel's main API link, e.g. `https://api.example.com`.
+  baseUrl: string
+  // Paths under the main link that differ from `PANEL_ENDPOINT_DEFAULTS`.
+  endpoints?: PanelEndpoints
   // Sent as the `x-db-name` header.
   dbName: string
+  // Orders placed from a chat: whether the panel texts the customer a
+  // confirmation, and whether it does so through the Alpha SMS gateway.
+  sendSms?: boolean
+  alphaSms?: boolean
 }
 
-export const ORDER_PANEL_LIMITS = { apiUrl: 500, dbName: 64 } as const
+export const ORDER_PANEL_LIMITS = {
+  baseUrl: 300,
+  dbName: 64,
+  endpoint: PANEL_ENDPOINT_MAX,
+} as const
 
 /** What the last panel check found for one order confirmation. */
 export type OrderPanelCheck = {
@@ -35,6 +53,8 @@ export type OrderPanelCheck = {
   // True when a person entered the order number themselves. Such a result is
   // kept as it is: later panel checks never overwrite it.
   manual?: boolean
+  // True when the order was placed from this chat with "Place order".
+  placed?: boolean
 }
 
 export type OrderPanelCheckInput = {
@@ -46,6 +66,7 @@ export type OrderPanelCheckInput = {
 }
 
 const DB_NAME_RE = /^[A-Za-z0-9_.-]+$/
+const TRAILING_SLASHES_RE = /\/+$/
 const REQUEST_TIMEOUT_MS = 15_000
 // Orders are checked a few at a time so one click cannot flood the panel.
 const CHECK_CONCURRENCY = 5
@@ -57,7 +78,8 @@ const CHECK_TTL_SECONDS = 30 * 24 * 60 * 60
 const settingsKey = (workspaceId: string) =>
   `workspaces/${workspaceId}/order-panel/settings.json`
 const settingsCacheKey = (workspaceId: string) =>
-  `order-panel:settings:${workspaceId}`
+  // v2: the cached shape changed from one link to a main link + endpoints.
+  `order-panel:settings:v2:${workspaceId}`
 const checkKey = (messageId: string) => `order-panel:check:${messageId}`
 
 const isMissingObject = (error: unknown): boolean => {
@@ -65,39 +87,97 @@ const isMissingObject = (error: unknown): boolean => {
   return name === "NoSuchKey" || name === "NotFound"
 }
 
-/** A well-formed value, or null when either field is missing or malformed. */
+/**
+ * The main link and endpoint overrides of a saved value. Settings saved before
+ * the main link existed hold one full "get orders" link instead: its part
+ * before `/website-sales/` becomes the main link and the rest the check path.
+ */
+function readLinks(
+  source: Record<string, unknown>,
+): { baseUrl: string; endpoints: Record<string, unknown> } | null {
+  if (typeof source.baseUrl === "string" && source.baseUrl.trim()) {
+    const endpoints =
+      typeof source.endpoints === "object" && source.endpoints !== null
+        ? (source.endpoints as Record<string, unknown>)
+        : {}
+    return { baseUrl: source.baseUrl.trim(), endpoints }
+  }
+  if (typeof source.apiUrl === "string" && source.apiUrl.trim()) {
+    try {
+      const legacy = source.apiUrl.trim()
+      const baseUrl = panelBaseUrl(legacy)
+      const url = new URL(legacy)
+      return {
+        baseUrl,
+        endpoints: {
+          checkOrders: `${url.origin}${url.pathname}`.slice(baseUrl.length),
+        },
+      }
+    } catch {
+      return null
+    }
+  }
+  return null
+}
+
+/** A well-formed value, or null when a field is missing or malformed. */
 export function normalizeOrderPanelSettings(
   input: unknown,
 ): OrderPanelSettings | null {
   const source = (input ?? {}) as Record<string, unknown>
-  const apiUrl = typeof source.apiUrl === "string" ? source.apiUrl.trim() : ""
+  const links = readLinks(source)
   const dbName = typeof source.dbName === "string" ? source.dbName.trim() : ""
   if (
-    !(apiUrl && dbName) ||
-    apiUrl.length > ORDER_PANEL_LIMITS.apiUrl ||
+    !(links && dbName) ||
+    links.baseUrl.length > ORDER_PANEL_LIMITS.baseUrl ||
     dbName.length > ORDER_PANEL_LIMITS.dbName ||
     !DB_NAME_RE.test(dbName)
   ) {
     return null
   }
+  let baseUrl: string
   try {
-    const url = new URL(apiUrl)
-    if (url.protocol !== "https:" && url.protocol !== "http:") {
+    const url = new URL(links.baseUrl)
+    if (
+      (url.protocol !== "https:" && url.protocol !== "http:") ||
+      url.search ||
+      url.hash
+    ) {
       return null
     }
+    baseUrl = `${url.origin}${url.pathname}`.replace(TRAILING_SLASHES_RE, "")
   } catch {
     return null
   }
-  return { apiUrl, dbName }
+  // Only what differs from the defaults is kept.
+  const endpoints: PanelEndpoints = {}
+  for (const key of PANEL_ENDPOINT_KEYS) {
+    const path = normalizePanelEndpoint(links.endpoints[key])
+    if (path === null) {
+      return null
+    }
+    if (path && path !== PANEL_ENDPOINT_DEFAULTS[key]) {
+      endpoints[key] = path
+    }
+  }
+  return {
+    baseUrl,
+    dbName,
+    ...(Object.keys(endpoints).length > 0 ? { endpoints } : {}),
+    ...(source.sendSms === true ? { sendSms: true } : {}),
+    ...(source.sendSms === true && source.alphaSms === true
+      ? { alphaSms: true }
+      : {}),
+  }
 }
 
 /** The panel's orders for one phone number, or the one with an order number. */
-async function fetchPanelOrders(
+export async function fetchPanelOrders(
   settings: OrderPanelSettings,
   param: "customer_phone" | "order_id",
   value: string,
 ): Promise<PanelOrder[]> {
-  const url = new URL(settings.apiUrl)
+  const url = panelEndpointUrl(settings, "checkOrders")
   url.searchParams.set(param, value)
   // The link is typed in by a workspace admin: never let it reach this
   // server's own network.
@@ -134,9 +214,15 @@ class OrderPanelService extends BaseService {
    */
   async saveSettings(
     workspaceId: string,
-    input: { apiUrl: string; dbName: string },
+    input: {
+      baseUrl: string
+      endpoints?: PanelEndpoints
+      dbName: string
+      sendSms?: boolean
+      alphaSms?: boolean
+    },
   ): Promise<OrderPanelSettings | null> {
-    const isEmpty = !(input.apiUrl.trim() || input.dbName.trim())
+    const isEmpty = !(input.baseUrl.trim() || input.dbName.trim())
     const settings = normalizeOrderPanelSettings(input)
     if (!(settings || isEmpty)) {
       throw new ChatbotXException(

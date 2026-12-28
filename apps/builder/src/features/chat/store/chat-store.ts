@@ -62,6 +62,8 @@ export type ChatState = {
 
   // message reply selection
   replyToMessage: MessageResourceWithRelations | null
+  // A message the list should scroll to once it is loaded (search result).
+  focusMessage: FocusMessage | null
   // true when replyToMessage should be sent as a private-reply DM instead of
   // a public comment reply
   isPrivateReply: boolean
@@ -74,6 +76,11 @@ export type ChatActions = {
   // Conversation actions
   prependConversation: (newConversation: ListConversationItemResource) => void
   initActiveConversationFromUrl: (workspaceId: string) => Promise<void>
+  openConversationAtMessage: (
+    workspaceId: string,
+    target: FocusMessage,
+  ) => Promise<void>
+  clearFocusMessage: () => void
   loadMoreConversations: (
     workspaceId: string,
     options?: LoadMoreConversationsOptions,
@@ -168,6 +175,12 @@ const shouldAutoSelectConversation = ({
 }) =>
   !(activeConversationId || hasUrlConversationId) && conversations.length > 0
 
+export type FocusMessage = {
+  conversationId: string
+  id: string
+  createdAt: Date
+}
+
 export const createChatStore = () => {
   return createStore<ChatStore>((set, get, store) => ({
     // default conversation state
@@ -186,8 +199,26 @@ export const createChatStore = () => {
     isLoadMoreMessage: false,
     hasNextMessagePage: true,
     replyToMessage: null,
+    focusMessage: null,
     isPrivateReply: false,
     activePost: null,
+
+    openConversationAtMessage: async (workspaceId, target) => {
+      const { conversations, prependConversation, setActiveConversationId } =
+        get()
+      if (!conversations.some((c) => c.id === target.conversationId)) {
+        const response =
+          await client.conversationsAPI.findConversationAuthenticatedAPI({
+            workspaceId,
+            id: target.conversationId,
+          })
+        prependConversation(response.data)
+      }
+      setActiveConversationId(target.conversationId)
+      set({ focusMessage: target })
+    },
+
+    clearFocusMessage: () => set({ focusMessage: null }),
 
     prependConversation: (newConversation: ListConversationItemResource) =>
       set((state) => ({

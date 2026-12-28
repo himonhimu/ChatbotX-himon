@@ -1,4 +1,6 @@
 import {
+  agentReportService,
+  panelUserService,
   quotaEnforcementService,
   teamUserService,
   workspaceService,
@@ -24,8 +26,10 @@ export async function TeamUsersScreen({
   }
   const actorPermissions = current.targetWorkspaceMember.permissions
 
-  const [users, workspace] = await Promise.all([
+  const [users, liveUserIds, panelUserIds, workspace] = await Promise.all([
     teamUserService.list({ workspaceId, actorUserId: current.user.id }),
+    agentReportService.listWorkingUserIds({ workspaceId }),
+    panelUserService.list(workspaceId),
     workspaceService.findById({ id: workspaceId }),
   ])
   const atLimit = await quotaEnforcementService.hasReachedLimit({
@@ -40,6 +44,8 @@ export async function TeamUsersScreen({
       canCreate={canManageTeamUsers(actorPermissions, "create")}
       canUpdate={canManageTeamUsers(actorPermissions, "update")}
       currentUserId={current.user.id}
+      liveUserIds={liveUserIds}
+      panelUserIds={panelUserIds}
       users={users}
       workspaceId={workspaceId}
     />

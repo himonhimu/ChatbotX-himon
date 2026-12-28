@@ -15,8 +15,17 @@ const password = z
   .min(TEAM_USER_PASSWORD_MIN)
   .max(TEAM_USER_PASSWORD_MAX)
 
+// The person's user id in the order panel, typed as digits; empty for none.
+// Left out entirely, an edit keeps whatever is saved.
+const panelUserId = z
+  .string()
+  .trim()
+  .regex(/^\d{0,9}$/)
+  .optional()
+
 export const createTeamUserRequest = z.object({
   name,
+  panelUserId,
   email: z.email().trim().max(254),
   password,
   permissions,
@@ -25,6 +34,7 @@ export type CreateTeamUserRequest = z.infer<typeof createTeamUserRequest>
 
 export const updateTeamUserRequest = z.object({
   name,
+  panelUserId,
   // Empty keeps the current password.
   password: z.union([z.literal(""), password]),
   permissions,

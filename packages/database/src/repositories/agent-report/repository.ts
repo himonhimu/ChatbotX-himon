@@ -144,6 +144,52 @@ export const agentReportRepository = {
     return rows.map((row) => ({ ...row, text: row.text ?? "" }))
   },
 
+  /** Users who sent a message by hand in the workspace since `since`. */
+  async listActiveSenderIds(
+    input: { workspaceId: string; since: Date },
+    tx: DatabaseClient = db,
+  ): Promise<string[]> {
+    const rows = await tx
+      .selectDistinct({ senderId: messageModel.senderId })
+      .from(messageModel)
+      .where(
+        and(
+          gte(messageModel.createdAt, input.since),
+          eq(messageModel.workspaceId, input.workspaceId),
+          eq(messageModel.messageType, "outgoing"),
+          eq(messageModel.senderType, "user"),
+          eq(messageModel.type, "message"),
+          isNull(messageModel.deletedAt),
+        ),
+      )
+    return rows.flatMap((row) => (row.senderId ? [row.senderId] : []))
+  },
+
+  /**
+   * The contact's phone number of one conversation, or null when the
+   * conversation is not in this workspace.
+   */
+  async findConversationContactPhone(
+    input: { workspaceId: string; conversationId: string },
+    tx: DatabaseClient = db,
+  ): Promise<{ contactId: string; phoneNumber: string | null } | null> {
+    const [row] = await tx
+      .select({
+        contactId: conversationModel.contactId,
+        phoneNumber: contactModel.phoneNumber,
+      })
+      .from(conversationModel)
+      .innerJoin(contactModel, eq(contactModel.id, conversationModel.contactId))
+      .where(
+        and(
+          eq(conversationModel.id, input.conversationId),
+          eq(conversationModel.workspaceId, input.workspaceId),
+        ),
+      )
+      .limit(1)
+    return row ?? null
+  },
+
   /** The contact's own phone number per conversation (missing when unset). */
   async listConversationContactPhones(
     conversationIds: string[],
@@ -175,7 +221,7 @@ export const agentReportRepository = {
       limit: number
     },
     tx: DatabaseClient = db,
-  ): Promise<{ conversationId: string; text: string }[]> {
+  ): Promise<{ conversationId: string; text: string; incoming: boolean }[]> {
     if (input.conversationIds.length === 0) {
       return []
     }
@@ -183,6 +229,7 @@ export const agentReportRepository = {
       .select({
         conversationId: messageModel.conversationId,
         text: messageModel.text,
+        messageType: messageModel.messageType,
       })
       .from(messageModel)
       .where(
@@ -201,7 +248,11 @@ export const agentReportRepository = {
       )
       .limit(input.limit)
 
-    return rows.map((row) => ({ ...row, text: row.text ?? "" }))
+    return rows.map((row) => ({
+      conversationId: row.conversationId,
+      text: row.text ?? "",
+      incoming: row.messageType === "incoming",
+    }))
   },
 
   async listUserNames(

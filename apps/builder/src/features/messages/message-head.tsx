@@ -17,6 +17,7 @@ import { LeadStageSelect } from "../conversations/components/lead-stage-select"
 import { UpdateConversationAssignee } from "../conversations/components/update-conversation-assignee"
 import { ConversationAction } from "../conversations/conversation-action"
 import { isConversationActive } from "../conversations/utils/bot-state"
+import { PlaceOrderButton } from "../order-panel/components/place-order-button"
 
 /**
  * `onBack` and `onOpenContact` are supplied only by the mobile inbox layout,
@@ -88,6 +89,23 @@ export default function MessageHead({
         </div>
         <LeadStageSelect
           conversation={activeConversation}
+          workspaceId={workspaceId}
+        />
+        <PlaceOrderButton
+          channel={activeConversation.contactInboxes?.[0]?.channel}
+          contactName={activeConversation.contact?.fullName}
+          conversationId={activeConversation.id}
+          onConverted={() =>
+            updateConversation(activeConversation.id, {
+              additionalAttributes: {
+                ...((activeConversation.additionalAttributes ?? {}) as Record<
+                  string,
+                  unknown
+                >),
+                leadStage: "converted",
+              },
+            })
+          }
           workspaceId={workspaceId}
         />
         {!isConversationActive(activeConversation) && (

@@ -16,6 +16,7 @@ import {
   UserCheckIcon,
 } from "lucide-react"
 import { getFormatter, getTranslations } from "next-intl/server"
+import { LiveDot } from "@/components/live-dot"
 import { splitDuration } from "../lib/params"
 import { ACTIVITY_SEGMENT_CLASS, ActivityTimeline } from "./activity-timeline"
 import { ReportEmpty, ReportSection, StatTile } from "./report-parts"
@@ -158,6 +159,7 @@ export async function ActivityReport({
                   <TableRow key={`${row.userKey}-${row.date}`}>
                     <TableCell className="ps-5 font-medium">
                       <span className="flex items-center gap-2">
+                        {row.isLive && <LiveDot label={t("activity.live")} />}
                         {name}
                         {row.isLive && (
                           <span className="rounded bg-emerald-500/15 px-1.5 py-0.5 font-semibold text-[10px] text-emerald-600 dark:text-emerald-400">

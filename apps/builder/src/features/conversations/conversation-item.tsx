@@ -33,6 +33,7 @@ import { useUserAvatarUrl } from "@/lib/auth/avatar"
 import { useChatStore } from "../chat/store/chat-store-provider"
 import { useAvatarUrl } from "../contacts/utils"
 import { InboxIcon } from "../inboxes/components/inbox-icon"
+import { useSenderLabel } from "../messages/lib/use-sender-label"
 import { readConversationAction } from "./actions/read-conversation.action"
 import { LeadStageBadge } from "./components/lead-stage-select"
 import { resolveLastMessagePreview } from "./queries/resolve-last-message-preview"
@@ -187,7 +188,11 @@ export default function ConversationItem({
   const isComment = conversation.messages?.[0]?.type === "comment"
   const avatarUrl = useAvatarUrl(conversation.contact)
   const assignedAvatarUrl = useUserAvatarUrl(conversation.assignedUser?.image)
-  const previewText = resolveLastMessagePreview(conversation.messages?.[0], t)
+  const lastMessage = conversation.messages?.[0]
+  const previewText = resolveLastMessagePreview(lastMessage, t)
+  const senderLabel = useSenderLabel()
+  // Who wrote the last message: the customer, a team member, MBI or the bot.
+  const lastSender = lastMessage ? senderLabel(lastMessage) : null
   const isUnread = Boolean(
     conversation.agentLastReadAt &&
       conversation.contactLastReadAt &&
@@ -326,6 +331,11 @@ export default function ConversationItem({
               isUnread ? "font-semibold" : "text-gray-500",
             )}
           >
+            {lastSender && (
+              <span className="font-medium text-muted-foreground">
+                {lastSender}:{" "}
+              </span>
+            )}
             {previewText}
           </div>
           <div className="flex items-center justify-between gap-1 text-xs">

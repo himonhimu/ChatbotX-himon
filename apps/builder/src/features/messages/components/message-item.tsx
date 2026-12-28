@@ -62,6 +62,13 @@ type MessageItemProps = {
    * from `webchat-message-list.tsx` keeps inbox rendering unchanged.
    */
   avatarUrl?: string
+  /**
+   * Who sent an outgoing message — a team member's name, "MBI" or the bot.
+   * Inbox-only: the webchat widget never passes it.
+   */
+  senderLabel?: string | null
+  /** Marks the message a search result jumped to. */
+  highlighted?: boolean
   onChangeHide?: () => void
   onChangeLike?: () => void
   /** Reactions pinned on the bubble's corner (contact's and the Page's). */
@@ -91,6 +98,8 @@ export const MessageItem = (props: MessageItemProps) => {
     message,
     guestDisplay = false,
     avatarUrl,
+    senderLabel,
+    highlighted = false,
     reaction,
     onReact,
     isReactPending,
@@ -153,8 +162,20 @@ export const MessageItem = (props: MessageItemProps) => {
         className={cn(
           "relative flex min-h-11 max-w-[70%] flex-col gap-1",
           hasReaction && "mb-3",
+          highlighted &&
+            "rounded-xl ring-2 ring-amber-400 ring-offset-2 ring-offset-background",
         )}
       >
+        {senderLabel && variant !== "full" && (
+          <span
+            className={cn(
+              "px-1 text-[11px] text-muted-foreground leading-none",
+              variant === "right" ? "self-end" : "self-start",
+            )}
+          >
+            {senderLabel}
+          </span>
+        )}
         {storyReply && <StoryReplyContext story={storyReply.story} />}
         {isComment ? (
           (message.text ||

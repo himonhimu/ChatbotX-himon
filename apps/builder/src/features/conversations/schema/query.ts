@@ -2,6 +2,8 @@ import {
   channelTypes,
   conversationBotCategories,
   conversationStatuses,
+  messageTypes,
+  senderTypes,
 } from "@chatbotx.io/database/partials"
 import { zodBigintAsString } from "@chatbotx.io/utils"
 import { z } from "zod"
@@ -28,6 +30,29 @@ export const listConversationsRequest = z.object({
   ...cursorPaginationRequest.shape,
 })
 export type ListConversationsRequest = z.infer<typeof listConversationsRequest>
+
+export const searchMessagesRequest = z.object({
+  workspaceId: zodBigintAsString(),
+  keyword: z.string().max(200),
+  inboxId: z.union([z.literal("all"), zodBigintAsString()]).optional(),
+})
+
+export const messageSearchHit = z.object({
+  id: z.string(),
+  createdAt: z.date(),
+  conversationId: z.string(),
+  // The part of the message around the match.
+  excerpt: z.string(),
+  messageType: messageTypes,
+  senderType: senderTypes,
+  senderId: z.string().nullable(),
+  contactName: z.string().nullable(),
+})
+export type MessageSearchHit = z.infer<typeof messageSearchHit>
+
+export const searchMessagesResponse = z.object({
+  data: z.array(messageSearchHit),
+})
 
 export type PostDetails = {
   text?: string

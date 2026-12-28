@@ -11,6 +11,7 @@
     "./audit": "./src/audit/index.ts",
     "./backup": "./src/backup/index.ts",
     "./branding": "./src/platform/branding.ts",
+    "./order-panel-catalog": "./src/order-panel/catalog.ts",
     "./coexist": "./src/coexist/index.ts",
     "./coexist/history": "./src/coexist/history-window.ts",
     "./contact-custom-field": "./src/contact-custom-field/index.ts",

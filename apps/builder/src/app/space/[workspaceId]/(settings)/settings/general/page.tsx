@@ -1,4 +1,8 @@
-import { orderPanelService } from "@chatbotx.io/business"
+import {
+  orderPanelService,
+  panelUserService,
+  teamUserService,
+} from "@chatbotx.io/business"
 import { getIdFromParams } from "@chatbotx.io/utils"
 import { notFound } from "next/navigation"
 import { FlowStoreProvider } from "@/features/flows/provider/flow-store-context"
@@ -24,9 +28,16 @@ export default async function GeneralPage(props: {
     userAndWorkspace.targetWorkspaceMember.permissions,
     "superAdmin",
   )
-  const orderPanelSettings = isWorkspaceSuperAdmin
-    ? await orderPanelService.getSettings(workspaceId)
-    : null
+  const [orderPanelSettings, teamUsers, panelUserIds] = isWorkspaceSuperAdmin
+    ? await Promise.all([
+        orderPanelService.getSettings(workspaceId),
+        teamUserService.list({
+          workspaceId,
+          actorUserId: userAndWorkspace.user.id,
+        }),
+        panelUserService.list(workspaceId),
+      ])
+    : [null, [], {}]
 
   return (
     <FlowStoreProvider workspaceId={workspaceId}>
@@ -39,7 +50,12 @@ export default async function GeneralPage(props: {
         />
         {isWorkspaceSuperAdmin && (
           <OrderPanelSettingsCard
+            panelUserIds={panelUserIds}
             settings={orderPanelSettings}
+            users={teamUsers.map((user) => ({
+              userId: user.userId,
+              name: user.name?.trim() || user.email,
+            }))}
             workspaceId={workspaceId}
           />
         )}

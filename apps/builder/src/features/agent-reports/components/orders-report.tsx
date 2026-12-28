@@ -178,6 +178,11 @@ export async function OrdersReport({
             })}
           </span>
         )}
+        {check?.placed && (
+          <span className="text-muted-foreground text-xs italic">
+            {t("orders.panel.placedHere")}
+          </span>
+        )}
         {check?.manual && (
           <span className="text-muted-foreground text-xs italic">
             {t("orders.panel.manual.badge")}

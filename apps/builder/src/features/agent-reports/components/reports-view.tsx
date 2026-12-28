@@ -1,7 +1,9 @@
 import {
   AGENT_REPORT_MAX_DAYS,
   agentReportService,
+  linkPlacedOrders,
   orderPanelService,
+  placedOrderService,
 } from "@chatbotx.io/business"
 import { cn } from "@chatbotx.io/ui/lib/utils"
 import Link from "next/link"
@@ -54,7 +56,7 @@ export async function ReportsView({
 
   // What the last "Check in order panel" run found, and whether any of the
   // workspaces on screen has a panel to check against.
-  const [panelChecks, panelSettings] = orders
+  const [storedChecks, panelSettings, placedOrders] = orders
     ? await Promise.all([
         orderPanelService.getChecks(
           orders.recent.map((order) => order.messageId),
@@ -68,8 +70,16 @@ export async function ReportsView({
             ),
           ].map((id) => orderPanelService.getSettings(id)),
         ),
+        placedOrderService.listForConversations(
+          orders.recent.map((order) => order.conversationId),
+        ),
       ])
-    : [{}, []]
+    : [{}, [], {}]
+  // An order placed from a chat with "Place order" counts as placed for that
+  // chat's confirmation, without anyone running a check.
+  const panelChecks = orders
+    ? linkPlacedOrders(orders.recent, placedOrders, storedChecks)
+    : storedChecks
   const panelConfigured = panelSettings.some(Boolean)
 
   const truncated = activity?.truncated || orders?.truncated

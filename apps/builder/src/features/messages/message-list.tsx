@@ -4,7 +4,11 @@ import { Skeleton } from "@chatbotx.io/ui/components/ui/skeleton"
 import { useTranslations } from "next-intl"
 import { useAction } from "next-safe-action/hooks"
 import { useEffect, useMemo, useRef, useState } from "react"
-import { type GridComponents, Virtuoso } from "react-virtuoso"
+import {
+  type GridComponents,
+  Virtuoso,
+  type VirtuosoHandle,
+} from "react-virtuoso"
 import { toast } from "sonner"
 import { useWorkspaceId } from "@/hooks/routing"
 import { useChatStore } from "../chat/store/chat-store-provider"
@@ -15,10 +19,16 @@ import { editMessageAction } from "./actions/edit-message.action"
 import { reactToMessageAction } from "./actions/react-to-message.action"
 import { MessageItem } from "./components/message-item"
 import { resolveMessageReactions } from "./lib/reactions"
+import { useSenderLabel } from "./lib/use-sender-label"
 import type { MessageResourceWithRelations } from "./schema/resource"
 
 const MESSAGE_LIST_PER_PAGE = 20
 const START_INDEX = 100_000
+// Jumping to a search result pages back through the chat until the message is
+// loaded: bigger pages, and a cap so a very old message cannot load forever.
+const SEEK_PER_PAGE = 50
+const SEEK_MAX_PAGES = 40
+const HIGHLIGHT_MS = 4000
 
 export function MessageList() {
   const workspaceId = useWorkspaceId()
@@ -37,7 +47,13 @@ export function MessageList() {
     updateMessageAttributes,
     appendMessage,
     conversations,
+    focusMessage,
+    clearFocusMessage,
   } = useChatStore((state) => state)
+  const senderLabel = useSenderLabel()
+  const virtuosoRef = useRef<VirtuosoHandle>(null)
+  const seekPagesRef = useRef(0)
+  const [highlightedId, setHighlightedId] = useState<string | null>(null)
   const activeConversation = conversations.find(
     (conversation) => conversation.id === activeConversationId,
   )
@@ -285,6 +301,57 @@ export function MessageList() {
     prevLengthRef.current = visibleMessages.length
   }, [visibleMessages.length])
 
+  // Jump to a search result: page back until the message is loaded, then
+  // scroll to it and mark it for a moment.
+  // biome-ignore lint/correctness/useExhaustiveDependencies: driven by the target and by each loaded page
+  useEffect(() => {
+    if (!focusMessage || focusMessage.conversationId !== activeConversationId) {
+      seekPagesRef.current = 0
+      return
+    }
+    if (messages.length === 0 || isLoadMoreMessage) {
+      return
+    }
+    const index = visibleMessages.findIndex(
+      (message) => message.id === focusMessage.id,
+    )
+    if (index >= 0) {
+      const id = focusMessage.id
+      seekPagesRef.current = 0
+      clearFocusMessage()
+      setHighlightedId(id)
+      // Not cleaned up by this effect: clearing the target re-runs it, which
+      // would cancel the scroll. After the prepend's index shift has applied.
+      setTimeout(() => {
+        virtuosoRef.current?.scrollToIndex({ index, align: "center" })
+      }, 150)
+      setTimeout(() => {
+        setHighlightedId((current) => (current === id ? null : current))
+      }, HIGHLIGHT_MS)
+      return
+    }
+    const oldest = messages[0]
+    const passedIt =
+      new Date(oldest.createdAt).getTime() <
+      new Date(focusMessage.createdAt).getTime()
+    if (
+      passedIt ||
+      !hasNextMessagePage ||
+      seekPagesRef.current >= SEEK_MAX_PAGES
+    ) {
+      seekPagesRef.current = 0
+      clearFocusMessage()
+      toast.error(t("messages.search.notReachable"))
+      return
+    }
+    seekPagesRef.current += 1
+    prependPendingRef.current = true
+    loadMoreMessages(workspaceId, SEEK_PER_PAGE).catch(() => {
+      clearFocusMessage()
+      toast.error(t("messages.errorLoadingData"))
+    })
+  }, [focusMessage, messages, isLoadMoreMessage, activeConversationId])
+
   const loadMoreItems = () => {
     if (isLoadMoreMessage || !hasNextMessagePage || messages.length === 0) {
       return
@@ -310,6 +377,7 @@ export function MessageList() {
         initialTopMostItemIndex={{ index: "LAST" }}
         itemContent={(_, message) => (
           <MessageItem
+            highlighted={message.id === highlightedId}
             isReactPending={
               isReactPending && reactInput?.messageId === message.id
             }
@@ -337,8 +405,12 @@ export function MessageList() {
             }
             onReply={handleReplyComment}
             reaction={reactions.get(message.id)}
+            senderLabel={
+              message.messageType === "outgoing" ? senderLabel(message) : null
+            }
           />
         )}
+        ref={virtuosoRef}
         startReached={loadMoreItems}
       />
     </div>

@@ -21,6 +21,7 @@ import type { ConversationFilters } from "../chat/store/chat-store"
 import { useChatStore } from "../chat/store/chat-store-provider"
 import { CreateContactDialog } from "../contacts/create-contact-dialog"
 import { useInboxOptionsByChannel } from "../inboxes/provider/inbox-hook"
+import { MessageSearchResults } from "./components/message-search-results"
 import { ConversationFilter } from "./conversation-filter"
 import ConversationItem from "./conversation-item"
 import { useConversationIdParam } from "./hooks/use-conversation-id-param"
@@ -184,6 +185,14 @@ export default function ConversationList({
                 }
               },
             }}
+          />
+        )}
+
+        {showSearchInput && (
+          <MessageSearchResults
+            inboxId={filters.inboxId}
+            keyword={filters.keyword ?? ""}
+            workspaceId={workspaceId}
           />
         )}
 

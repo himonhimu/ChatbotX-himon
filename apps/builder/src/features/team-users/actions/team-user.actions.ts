@@ -1,6 +1,7 @@
 "use server"
 
 import {
+  panelUserService,
   quotaEnforcementService,
   type TeamUserErrorCode,
   teamUserErrorCodes,
@@ -143,15 +144,22 @@ export const createTeamUserAction = workspaceActionClient
       }
 
       const passwordHash = await hashPassword(parsedInput.password)
-      return await run(workspaceId, () =>
-        teamUserService.create({
+      return await run(workspaceId, async () => {
+        const { userId } = await teamUserService.create({
           workspaceId,
           name: parsedInput.name,
           email: parsedInput.email,
           passwordHash,
           permissions,
-        }),
-      )
+        })
+        if (parsedInput.panelUserId) {
+          await panelUserService.set({
+            workspaceId,
+            userId,
+            panelUserId: Number(parsedInput.panelUserId),
+          })
+        }
+      })
     },
   )
 
@@ -173,16 +181,30 @@ export const updateTeamUserAction = workspaceActionClient
       const passwordHash = parsedInput.password
         ? await hashPassword(parsedInput.password)
         : undefined
-      return await run(workspaceId, () =>
-        teamUserService.update({
+      return await run(workspaceId, async () => {
+        await teamUserService.update({
           workspaceId,
           memberId,
           actorUserId: ctx.user.id,
           name: parsedInput.name,
           permissions,
           passwordHash,
-        }),
-      )
+        })
+        if (parsedInput.panelUserId === undefined) {
+          return
+        }
+        const member = await workspaceMemberService.findByIdOrFail({
+          id: memberId,
+          workspaceId,
+        })
+        await panelUserService.set({
+          workspaceId,
+          userId: member.userId,
+          panelUserId: parsedInput.panelUserId
+            ? Number(parsedInput.panelUserId)
+            : null,
+        })
+      })
     },
   )
 

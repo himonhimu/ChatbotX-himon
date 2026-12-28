@@ -11,6 +11,7 @@ import {
   computeActivity,
   createDayResolver,
   EXTERNAL_AGENT_KEY,
+  LIVE_WINDOW_MS,
 } from "./activity"
 import { type OrderExclusion, orderExclusionService } from "./exclusions"
 import {
@@ -84,6 +85,17 @@ const userKeyOf = (senderId: string | null): string =>
   senderId ?? EXTERNAL_AGENT_KEY
 
 class AgentReportService extends BaseService {
+  /**
+   * Users working in the workspace right now: they sent a message by hand
+   * within the same window the activity report calls "live".
+   */
+  async listWorkingUserIds(input: { workspaceId: string }): Promise<string[]> {
+    return await agentReportRepository.listActiveSenderIds({
+      workspaceId: input.workspaceId,
+      since: new Date(Date.now() - LIVE_WINDOW_MS),
+    })
+  }
+
   /** Work time, breaks, messages sent and slow replies per user per day. */
   async getActivity(
     input: AgentReportRange & { userKey?: string; alertMinutes?: number },

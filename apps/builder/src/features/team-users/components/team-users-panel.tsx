@@ -22,6 +22,13 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@chatbotx.io/ui/components/ui/dialog"
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@chatbotx.io/ui/components/ui/select"
 import { Switch } from "@chatbotx.io/ui/components/ui/switch"
 import {
   Table,
@@ -32,10 +39,12 @@ import {
   TableRow,
 } from "@chatbotx.io/ui/components/ui/table"
 import { CopyIcon, PencilIcon, PlusIcon } from "lucide-react"
+import { useRouter } from "next/navigation"
 import { useTranslations } from "next-intl"
 import { useAction } from "next-safe-action/hooks"
-import { useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { toast } from "sonner"
+import { LiveDot } from "@/components/live-dot"
 import {
   createTeamUserAction,
   setTeamUserActiveAction,
@@ -46,6 +55,7 @@ import {
   canManageTarget,
   type TeamUserPermissionKey,
 } from "../lib/grants"
+import { sortTeamUsers, TEAM_USER_SORTS, type TeamUserSort } from "../lib/sort"
 import {
   type CreateTeamUserRequest,
   DEFAULT_TEAM_USER_PERMISSIONS,
@@ -70,6 +80,9 @@ const LISTED_PERMISSIONS = [
   "teamUserCreate",
   "teamUserUpdate",
 ] as const
+
+// How often the list re-reads who is working, while the tab is in view.
+const LIVE_REFRESH_MS = 30_000
 
 const TEAM_USER_ERRORS = [
   "emailInUse",
@@ -107,6 +120,10 @@ type TeamUsersPanelProps = {
   workspaceId: string
   users: TeamUserRow[]
   currentUserId: string
+  // Users who sent a message in the last couple of minutes.
+  liveUserIds: string[]
+  // Each person's user id in the order panel, by their user id here.
+  panelUserIds: Record<string, number>
   // What the person looking may do; without either they see the list only.
   canCreate: boolean
   canUpdate: boolean
@@ -122,6 +139,8 @@ export function TeamUsersPanel({
   workspaceId,
   users,
   currentUserId,
+  liveUserIds,
+  panelUserIds,
   canCreate,
   canUpdate,
   actorPermissions,
@@ -133,6 +152,24 @@ export function TeamUsersPanel({
   const [editing, setEditing] = useState<TeamUserRow | null>(null)
   // The row whose Active switch was just flipped, until the server answers.
   const [toggling, setToggling] = useState<string | null>(null)
+  const [sort, setSort] = useState<TeamUserSort>("default")
+  const router = useRouter()
+
+  const live = useMemo(() => new Set(liveUserIds), [liveUserIds])
+  const sortedUsers = useMemo(
+    () => sortTeamUsers(users, sort, live),
+    [users, sort, live],
+  )
+
+  // Keep the "working now" dots current without a manual reload.
+  useEffect(() => {
+    const timer = setInterval(() => {
+      if (document.visibilityState === "visible") {
+        router.refresh()
+      }
+    }, LIVE_REFRESH_MS)
+    return () => clearInterval(timer)
+  }, [router])
 
   const fail = (code?: string) => {
     const known = TEAM_USER_ERRORS.find((value) => value === code)
@@ -229,6 +266,40 @@ export function TeamUsersPanel({
           </p>
         )}
 
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <p className="flex items-center gap-2 text-muted-foreground text-sm">
+            <LiveDot label={t("teamUsers.workingNow")} />
+            {t("teamUsers.workingNowCount", { count: live.size })}
+          </p>
+          <div className="flex items-center gap-2">
+            <span className="text-muted-foreground text-sm">
+              {t("teamUsers.sort.label")}
+            </span>
+            <Select
+              items={TEAM_USER_SORTS.map((option) => ({
+                value: option,
+                label: t(`teamUsers.sort.${option}`),
+              }))}
+              onValueChange={(value) => setSort(value as TeamUserSort)}
+              value={sort}
+            >
+              <SelectTrigger
+                aria-label={t("teamUsers.sort.label")}
+                className="w-48"
+              >
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                {TEAM_USER_SORTS.map((option) => (
+                  <SelectItem key={option} value={option}>
+                    {t(`teamUsers.sort.${option}`)}
+                  </SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+          </div>
+        </div>
+
         <Table>
           <TableHeader>
             <TableRow>
@@ -239,7 +310,7 @@ export function TeamUsersPanel({
             </TableRow>
           </TableHeader>
           <TableBody>
-            {users.map((user) => {
+            {sortedUsers.map((user) => {
               const isOwner = user.role === "owner"
               // Nobody manages the owner or themselves from this list, and a
               // non-Super-Admin only manages people within their own reach.
@@ -252,6 +323,9 @@ export function TeamUsersPanel({
                 <TableRow key={user.memberId}>
                   <TableCell>
                     <div className="flex flex-wrap items-center gap-2 font-medium">
+                      {live.has(user.userId) && (
+                        <LiveDot label={t("teamUsers.workingNow")} />
+                      )}
                       {user.name || user.email}
                       {isOwner && (
                         <Badge variant="secondary">
@@ -264,6 +338,10 @@ export function TeamUsersPanel({
                     </div>
                     <p className="text-muted-foreground text-xs">
                       {user.email}
+                      {panelUserIds[user.userId] &&
+                        ` · ${t("teamUsers.panelUserIdValue", {
+                          id: panelUserIds[user.userId],
+                        })}`}
                     </p>
                   </TableCell>
                   <TableCell>
@@ -326,7 +404,7 @@ export function TeamUsersPanel({
 
       {/* Create */}
       <Dialog onOpenChange={setCreating} open={creating}>
-        <DialogContent className="max-h-screen max-w-lg overflow-y-auto">
+        <DialogContent className="max-h-[92vh] overflow-y-auto sm:max-w-2xl">
           <DialogHeader>
             <DialogTitle>{t("teamUsers.create")}</DialogTitle>
             <DialogDescription>{t("teamUsers.description")}</DialogDescription>
@@ -336,6 +414,7 @@ export function TeamUsersPanel({
               actorPermissions={actorPermissions}
               defaultValues={{
                 name: "",
+                panelUserId: "",
                 email: "",
                 password: "",
                 permissions: defaultPermissions,
@@ -392,7 +471,7 @@ export function TeamUsersPanel({
         onOpenChange={(open) => !open && setEditing(null)}
         open={!!editing}
       >
-        <DialogContent className="max-h-screen max-w-lg overflow-y-auto">
+        <DialogContent className="max-h-[92vh] overflow-y-auto sm:max-w-2xl">
           <DialogHeader>
             <DialogTitle>{t("teamUsers.edit")}</DialogTitle>
             <DialogDescription />
@@ -402,6 +481,9 @@ export function TeamUsersPanel({
               actorPermissions={actorPermissions}
               defaultValues={{
                 name: editing.name ?? "",
+                panelUserId: panelUserIds[editing.userId]
+                  ? String(panelUserIds[editing.userId])
+                  : "",
                 password: "",
                 permissions: {
                   ...editing.permissions,

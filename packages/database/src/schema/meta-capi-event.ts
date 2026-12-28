@@ -45,6 +45,9 @@ export const metaCapiEventSourceValues = [
   // "Send test event" from the CAPI settings tab — only ever sent with a
   // test_event_code, never as a production event.
   "manualTest",
+  // An order placed in the shop's order panel from a chat — sent as a
+  // Purchase so Meta learns which conversations ended in a sale.
+  "orderPanel",
 ] as const
 export const metaCapiStatusValues = [
   "pending",

@@ -1486,6 +1486,20 @@
     }
   },
   "messages": {
+    "sender": {
+      "customer": "客戶",
+      "mbi": "MBI",
+      "bot": "機器人",
+      "unknownUser": "團隊成員"
+    },
+    "search": {
+      "title": "訊息",
+      "empty": "沒有訊息包含此文字。",
+      "failed": "無法搜尋訊息。",
+      "openFailed": "無法開啟此聊天。",
+      "unknownContact": "未知聯絡人",
+      "notReachable": "無法在聊天中找到此訊息，它可能太舊了。"
+    },
     "sentAttachments": "已傳送 {count, plural, one {1 個附件} other {# 個附件}}",
     "moveFeature": "移動 {feature}",
     "poweredBy": "由 {name} 提供技術支援",
@@ -6174,7 +6188,81 @@
     "dbName": "資料庫名稱",
     "saved": "訂單面板設定已儲存。",
     "saveFailed": "無法儲存訂單面板設定。",
-    "invalid": "請輸入完整連結（https://…）以及由字母、數字、點、連字號或底線組成的資料庫名稱。"
+    "invalid": "請輸入主要連結 (https://…)、由字母、數字、點、連字號或底線組成的資料庫名稱，以及簡單的端點路徑。",
+    "placing": "從聊天建立的訂單",
+    "sendSms": "傳送確認簡訊給客戶",
+    "sendSmsHint": "關閉：面板建立訂單但不傳簡訊給客戶。",
+    "alphaSms": "透過 Alpha SMS 閘道傳送",
+    "panelUsers": "每位團隊成員的面板使用者",
+    "panelUsersHint": "填入每個人在訂單面板中的使用者 ID，面板即可顯示建立訂單的人。留空則以無使用者方式建立。",
+    "panelUserId": "面板使用者 ID",
+    "baseUrl": "主要 API 連結",
+    "endpointsTitle": "端點路徑",
+    "endpointsHint": "主要連結下每個呼叫的路徑。留空則使用框內顯示的預設值。",
+    "endpoints": {
+      "checkOrders": "核對訂單",
+      "placeOrder": "建立訂單",
+      "products": "取得商品",
+      "variants": "取得規格",
+      "orderItems": "取得訂單商品",
+      "districts": "取得地區"
+    },
+    "place": {
+      "prefilled": "姓名、地址、地區與運費已根據此聊天填入。建立訂單前請核對。",
+      "requested": "聊天中提到的訂購內容",
+      "placedOrders": "建立訂單 — 此聊天已建立的訂單：{ids}",
+      "alreadyPlaced": "此聊天已建立的訂單",
+      "button": "建立訂單",
+      "title": "建立訂單",
+      "description": "將在您的訂單面板中為此客戶建立訂單。",
+      "notConfigured": "訂單面板尚未設定。超級管理員可在 設定 → 一般 中新增面板連結與資料庫名稱。",
+      "loadFailed": "無法載入訂單表單。",
+      "name": "姓名",
+      "phone": "電話",
+      "address": "地址",
+      "district": "地區",
+      "selectDistrict": "選擇地區",
+      "source": "訂單來源",
+      "products": "商品",
+      "searchPlaceholder": "依名稱或代碼搜尋商品",
+      "noProducts": "找不到商品。",
+      "stockOut": "缺貨",
+      "chooseVariant": "選擇 {name} 的規格",
+      "noVariants": "此商品沒有可用規格。",
+      "quantity": "數量",
+      "unitPrice": "單價",
+      "remove": "移除",
+      "emptyCart": "搜尋並加入客戶訂購的商品。",
+      "deliveryCharge": "運費",
+      "discount": "折扣",
+      "advance": "已付訂金",
+      "note": "訂單備註",
+      "subtotal": "小計",
+      "payable": "客戶應付",
+      "previous": "此號碼的過往訂單",
+      "noPrevious": "此號碼沒有過往訂單。",
+      "viewItems": "查看商品",
+      "submit": "建立訂單",
+      "placing": "建立中…",
+      "placedTitle": "訂單已建立",
+      "placed": "訂單 #{id} 已在訂單面板中建立。",
+      "converted": "此聊天已標記為已轉換。",
+      "convertedFacebook": "此聊天已標記為已轉換，購買事件已傳送到 Facebook。",
+      "copyNumber": "複製訂單編號",
+      "copied": "已複製",
+      "sources": {
+        "messenger": "Messenger",
+        "whatsapp": "WhatsApp",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "phone_call": "電話"
+      },
+      "errors": {
+        "invalid": "請檢查電話、地址、地區與商品後再試一次。",
+        "rejected": "訂單面板拒絕了此訂單：{message}",
+        "failed": "無法建立訂單。請先在訂單面板中查看再重試，以免重複建立。"
+      }
+    }
   },
   "agentReports": {
     "title": "報表",
@@ -6268,6 +6356,7 @@
         "notConfigured": "請在 設定 → 一般 中設定訂單面板連結與資料庫名稱，以檢查訂單是否已成立。",
         "check": "在訂單面板中檢查",
         "checking": "檢查中…",
+        "placedHere": "從聊天建立",
         "manual": {
           "add": "新增訂單編號",
           "change": "變更訂單編號",
@@ -6383,6 +6472,32 @@
     "owner": "擁有者",
     "you": "你",
     "fullAccess": "完整存取",
+    "superAdminHint": "可完整存取此工作區的所有內容，包括設定與團隊使用者。",
+    "sections": {
+      "account": "帳戶",
+      "orderPanel": "訂單面板"
+    },
+    "groups": {
+      "inbox": "收件匣與聯絡人",
+      "automation": "自動化與銷售",
+      "media": "媒體庫",
+      "reports": "報告",
+      "admin": "管理"
+    },
+    "panelUserId": "面板使用者 ID",
+    "panelUserIdHint": "此人在您訂單面板中的使用者 ID。其從聊天建立的訂單會記在該 ID 下。沒有則留空。",
+    "panelUserIdValue": "面板使用者 ID：{id}",
+    "workingNow": "正在工作",
+    "workingNowCount": "正在工作：{count}",
+    "sort": {
+      "label": "排序方式",
+      "default": "預設順序",
+      "workingFirst": "正在工作的優先",
+      "nameAsc": "姓名 (A–Z)",
+      "nameDesc": "姓名 (Z–A)",
+      "activeFirst": "啟用的優先",
+      "inactiveFirst": "停用的優先"
+    },
     "limitReached": "你已達到此工作區的團隊成員數量上限。",
     "createWorkspaceNotAllowed": "您的帳號無權建立工作區。",
     "columns": {

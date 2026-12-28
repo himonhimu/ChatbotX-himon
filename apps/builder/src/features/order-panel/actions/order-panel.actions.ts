@@ -4,6 +4,8 @@ import {
   agentReportService,
   isSuperAdmin,
   orderPanelService,
+  panelUserService,
+  teamUserService,
 } from "@chatbotx.io/business"
 import { ChatbotXException } from "@chatbotx.io/business/errors"
 import { revalidatePath } from "next/cache"
@@ -41,7 +43,23 @@ export const saveOrderPanelSettingsAction = workspaceActionClient
         return { error: "notAllowed" }
       }
       try {
-        await orderPanelService.saveSettings(workspaceId, parsedInput)
+        const { panelUserIds, ...settings } = parsedInput
+        await orderPanelService.saveSettings(workspaceId, settings)
+        // Only this workspace's own members can be given a panel user; an
+        // emptied box removes that person's id.
+        const members = await teamUserService.list({
+          workspaceId,
+          actorUserId: ctx.user.id,
+        })
+        await panelUserService.setMany(
+          workspaceId,
+          Object.fromEntries(
+            members.map((member) => [
+              member.userId,
+              panelUserIds[member.userId] ?? null,
+            ]),
+          ),
+        )
       } catch (error) {
         if (error instanceof ChatbotXException) {
           return { error: "invalid" }
@@ -49,6 +67,8 @@ export const saveOrderPanelSettingsAction = workspaceActionClient
         throw error
       }
       revalidatePath(`/space/${workspaceId}/settings/general`)
+      revalidatePath(`/space/${workspaceId}/team-users`)
+      revalidatePath(`/space/${workspaceId}/settings/inbox-teams`)
       revalidatePath(`/space/${workspaceId}/reports`)
       return {}
     },

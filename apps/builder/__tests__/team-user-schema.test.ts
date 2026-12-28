@@ -57,3 +57,24 @@ describe("generateTeamUserPassword", () => {
     expect(generateTeamUserPassword()).not.toBe(password)
   })
 })
+
+describe("team user panel user id", () => {
+  const base = {
+    name: "Rahim",
+    password: "",
+    permissions: { ...DEFAULT_TEAM_USER_PERMISSIONS },
+  }
+
+  it("takes digits or nothing", () => {
+    for (const panelUserId of ["", "7", "123456789"]) {
+      expect(
+        updateTeamUserRequest.safeParse({ ...base, panelUserId }).success,
+      ).toBe(true)
+    }
+    for (const panelUserId of ["7a", "-1", "1.5", "1234567890"]) {
+      expect(
+        updateTeamUserRequest.safeParse({ ...base, panelUserId }).success,
+      ).toBe(false)
+    }
+  })
+})

@@ -1,4 +1,7 @@
-import { conversationService } from "@chatbotx.io/business"
+import {
+  conversationService,
+  messageSearchService,
+} from "@chatbotx.io/business"
 import { channelTypes } from "@chatbotx.io/database/partials"
 import { zodBigintAsString } from "@chatbotx.io/utils"
 import z from "zod"
@@ -14,7 +17,11 @@ import {
   listConversations,
 } from "../queries/list-conversations.query"
 import { assignConversationSchema } from "../schema/action"
-import { listConversationsRequest } from "../schema/query"
+import {
+  listConversationsRequest,
+  searchMessagesRequest,
+  searchMessagesResponse,
+} from "../schema/query"
 import {
   findConversationRequest,
   findConversationResponse,
@@ -81,6 +88,25 @@ export const conversationsAuthenticatedAPI = {
           ),
         }),
     ),
+
+  searchMessagesAuthenticatedAPI: authorizedAPI
+    .route({
+      method: "POST",
+      path: "/workspaces/{workspaceId}/conversations/search-messages",
+      summary: "Search message text across the workspace's conversations",
+      tags: ["Conversations"],
+    })
+    .input(searchMessagesRequest)
+    .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
+    .output(searchMessagesResponse)
+    .handler(async ({ input }) => ({
+      data: await messageSearchService.search({
+        workspaceId: input.workspaceId,
+        keyword: input.keyword,
+        inboxId:
+          input.inboxId && input.inboxId !== "all" ? input.inboxId : undefined,
+      }),
+    })),
 
   findConversationAuthenticatedAPI: authorizedAPI
     .route({

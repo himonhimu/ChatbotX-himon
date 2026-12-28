@@ -166,13 +166,23 @@ export function ContactsTable({
   // existed only to skip re-fetching on mount for that same reason.
   // `placeholderData: keepPreviousData` keeps the previous page on screen
   // (rather than a blank/loading table) while a new page/filter/sort loads.
-  const { data: contactsResponse } = useQuery(
+  // The server rendered `initialResponse` for `initialContactFilter`. The
+  // filter lives in client state, so once it changes that response belongs to
+  // a different query: seeding it there would show the unfiltered page as
+  // fresh data and the filtered list would never be fetched.
+  const isServerRenderedFilter = useMemo(
+    () =>
+      JSON.stringify(contactFilter) === JSON.stringify(initialContactFilter),
+    [contactFilter, initialContactFilter],
+  )
+  const { data: fetchedContactsResponse } = useQuery(
     orpc.contactsAPIs.listContactsByPOSTAuthenticatedAPI.queryOptions({
       input: listContactsInput,
-      initialData: initialResponse,
+      initialData: isServerRenderedFilter ? initialResponse : undefined,
       placeholderData: keepPreviousData,
     }),
   )
+  const contactsResponse = fetchedContactsResponse ?? initialResponse
   const tableData = contactsResponse.data
   const tablePageCount = contactsResponse.pageCount
   const tableTotalCount = contactsResponse.totalCount
