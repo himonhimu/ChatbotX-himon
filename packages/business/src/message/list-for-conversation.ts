@@ -4,12 +4,12 @@ import {
   type MessageWithAttachments,
   type PaginationCursor,
 } from "@chatbotx.io/database/repositories"
-import { uploader } from "@chatbotx.io/filesystem"
 import { endOfHour } from "date-fns"
 import { contactInboxService } from "../contact-inbox/service"
 import { conversationService } from "../conversation/service"
 import { notFoundException } from "../errors"
 import { resolveTenantSettings } from "../platform/settings"
+import { presignReachableDownload } from "../storage/signed-download"
 import { getPublicFileUrl } from "../utils"
 
 /**
@@ -39,7 +39,7 @@ async function presignAttachments<T extends { originPath: string }>(
     attachments.map(async (attachment) => ({
       ...attachment,
       url: resolveAttachmentUrl(attachment.originPath, storageUrl)
-        ? await uploader.getPresignedDownload(attachment.originPath)
+        ? await presignReachableDownload(attachment.originPath, storageUrl)
         : attachment.originPath,
     })),
   )

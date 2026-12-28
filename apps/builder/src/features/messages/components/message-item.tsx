@@ -449,7 +449,7 @@ const RenderImageGridItem = (props: { attachment: AttachmentResource }) => {
   }
 
   return (
-    <Link href={attachmentUrl} target="_blank">
+    <Link href={attachmentUrl} prefetch={false} target="_blank">
       <div className="relative aspect-square overflow-hidden rounded-lg">
         <Image
           alt={attachmentLabel}
@@ -482,9 +482,9 @@ const RenderAttachmentItem = (props: { attachment: AttachmentResource }) => {
     case "image": {
       if (!(attachment.width && attachment.height)) {
         return (
-          <Link href={attachmentUrl} target="_blank">
+          <Link href={attachmentUrl} prefetch={false} target="_blank">
             <div
-              className="relative max-w-full overflow-hidden rounded-xl sm:max-w-80"
+              className="relative w-[min(20rem,60vw)] overflow-hidden rounded-xl"
               style={{ aspectRatio: "4/3" }}
             >
               <Image
@@ -498,7 +498,7 @@ const RenderAttachmentItem = (props: { attachment: AttachmentResource }) => {
         )
       }
       return (
-        <Link href={attachmentUrl} target="_blank">
+        <Link href={attachmentUrl} prefetch={false} target="_blank">
           <Image
             alt={attachmentLabel}
             className="max-w-full rounded-xl sm:max-w-80"
@@ -527,7 +527,7 @@ const RenderAttachmentItem = (props: { attachment: AttachmentResource }) => {
       return (
         <div className="flex items-center gap-2 overflow-hidden rounded-xl bg-secondary p-3 text-sm">
           <PaperclipIcon className="size-5 flex-none" />
-          <Link className="truncate" href={attachmentUrl}>
+          <Link className="truncate" href={attachmentUrl} prefetch={false}>
             {attachmentUrl}
           </Link>
         </div>
