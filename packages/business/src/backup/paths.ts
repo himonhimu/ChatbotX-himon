@@ -29,9 +29,19 @@ export type BackupFile = {
   createdAt: Date
 }
 
-/** Server folder holding backups. Override with `BACKUP_DIR`. */
+/**
+ * Server folder holding backups. Override with `BACKUP_DIR`.
+ *
+ * The `turbopackIgnore` comments here and in `listBackupFiles` stop the
+ * builder's production build from treating this runtime-only folder as project
+ * files to trace — without them the whole repo is copied into the standalone
+ * output.
+ */
 export const backupDirectory = (): string =>
-  resolve(process.env.BACKUP_DIR || join(homedir(), "chatbotx-backups"))
+  resolve(
+    /* turbopackIgnore: true */ process.env.BACKUP_DIR ||
+      join(homedir(), "chatbotx-backups"),
+  )
 
 export const isBackupName = (kind: BackupKind, name: string): boolean =>
   SAFE_NAME.test(name) &&
@@ -61,7 +71,7 @@ export function newBackupName(kind: BackupKind, now = new Date()): string {
 export async function listBackupFiles(kind: BackupKind): Promise<BackupFile[]> {
   const directory = backupDirectory()
   await mkdir(directory, { recursive: true })
-  const names = await readdir(directory)
+  const names = await readdir(/* turbopackIgnore: true */ directory)
   const files: BackupFile[] = []
   for (const name of names) {
     if (!isBackupName(kind, name)) {

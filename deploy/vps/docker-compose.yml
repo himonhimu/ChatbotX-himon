@@ -1,0 +1,84 @@
+# Infrastructure for a single-VPS install: PostgreSQL, Redis and object storage.
+# The apps themselves run on the host (see docs/deploy/vps.md).
+#
+# Every port is bound to 127.0.0.1, so nothing here is reachable from the
+# internet — only the apps on the same machine and the reverse proxy use them.
+#
+# Passwords come from deploy/vps/.env (copy .env.example and fill it in).
+# If the server already runs its own PostgreSQL or Redis (aaPanel App Store),
+# set POSTGRES_PORT / REDIS_PORT there to free ports, e.g. 5433 and 6380.
+
+name: chatbotx
+
+services:
+  postgres:
+    image: timescale/timescaledb-ha:pg18-all
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - db-data:/home/postgres/pgdata
+    environment:
+      - POSTGRES_DB=chatbotx
+      - POSTGRES_USER=chatbotx
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in deploy/vps/.env}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -d chatbotx -U chatbotx"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  redis:
+    image: redis:8-alpine
+    restart: unless-stopped
+    # Job queues live here: never evict keys, and keep them across restarts.
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
+    ports:
+      - "127.0.0.1:${REDIS_PORT:-6379}:6379"
+    volumes:
+      - cache-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  filesystem:
+    image: rustfs/rustfs:latest
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    ports:
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:9001:9001"
+    environment:
+      RUSTFS_ACCESS_KEY: chatbotx
+      RUSTFS_SECRET_KEY: ${S3_SECRET_ACCESS_KEY:?set S3_SECRET_ACCESS_KEY in deploy/vps/.env}
+    volumes:
+      - filesystem-data:/data
+    healthcheck:
+      test: ["CMD", "sh", "-c", "curl -f http://127.0.0.1:9000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Runs once: creates the bucket and makes only its public/ prefix readable.
+  filesystem-init:
+    image: rustfs/rc:latest
+    depends_on:
+      filesystem:
+        condition: service_healthy
+    environment:
+      RUSTFS_ACCESS_KEY: chatbotx
+      RUSTFS_SECRET_KEY: ${S3_SECRET_ACCESS_KEY}
+    entrypoint: >
+      /bin/sh -c "rc alias set local http://filesystem:9000
+      $${RUSTFS_ACCESS_KEY} $${RUSTFS_SECRET_KEY}; rc mb local/chatbotx
+      --ignore-existing; touch /tmp/empty && rc cp /tmp/empty
+      local/chatbotx/public/; rc anonymous set public local/chatbotx/public;"
+
+volumes:
+  db-data:
+  filesystem-data:
+  cache-data:

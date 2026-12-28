@@ -1,0 +1,33 @@
+# Reverse proxy for a single-VPS install. Replace chat.example.com with your
+# domain; Caddy gets and renews the HTTPS certificate on its own.
+#
+# Three things live behind the one domain:
+#   /ws/*       realtime server (inbox live updates)
+#   /storage/*  object storage (uploaded files, chat attachments)
+#   everything else  the web app
+
+chat.example.com {
+	encode zstd gzip
+
+	# Realtime: /ws/parties/... -> 127.0.0.1:1999/parties/...
+	handle_path /ws/* {
+		reverse_proxy 127.0.0.1:1999
+	}
+
+	# Storage: /storage/<key> -> 127.0.0.1:9000/chatbotx/<key>
+	# The Host header must stay "localhost:9000": browser uploads use URLs
+	# signed for that host, and storage rejects them if it sees another one.
+	handle /storage/* {
+		route {
+			uri strip_prefix /storage
+			rewrite * /chatbotx{uri}
+			reverse_proxy 127.0.0.1:9000 {
+				header_up Host localhost:9000
+			}
+		}
+	}
+
+	handle {
+		reverse_proxy 127.0.0.1:3123
+	}
+}
