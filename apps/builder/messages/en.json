@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Close",
     "copy": "Copy",
     "copyUrl": "Copy URL",
     "actions": "Actions",
@@ -14,6 +15,7 @@
     "addTextReply": "Add text reply",
     "markAsFollowUp": "Mark as Follow Up",
     "removeFromFollowUp": "Remove from Follow Up",
+    "markAsRead": "Mark as Read",
     "markAsUnread": "Mark as Unread",
     "archive": "Archive",
     "unarchive": "Unarchive",
@@ -3292,6 +3294,13 @@
     "title": "Edit Profile"
   },
   "messages": {
+    "adPreview": {
+      "label": "Opened from an ad",
+      "open": "Open the ad",
+      "showMore": "Show the full ad text",
+      "showLess": "Show less"
+    },
+    "unreadChats": "Unread chats: {count}",
     "moveFeature": "Move {feature}",
     "poweredBy": "Powered by {name}",
     "noGiphyApiKey": "No GIPHY API key found. Please add one in Platform Settings.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Select district",
       "source": "Order source",
       "products": "Products",
-      "searchPlaceholder": "Search products by name or code",
+      "searchPlaceholder": "Search products by name, slug, category or code",
+      "viewImage": "View picture of {name}",
       "noProducts": "No products found.",
       "stockOut": "Stock out",
       "chooseVariant": "Choose a variant of {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "From",
       "to": "To",
+      "refresh": "Refresh",
       "today": "Today",
       "previous": "Previous",
       "next": "Next",
@@ -6355,6 +6366,8 @@
         "hint": "Compares each confirmation with your order panel by phone number, amount and date.",
         "notConfigured": "Set the order panel link and database name in Settings → General to check whether orders were placed.",
         "check": "Check in order panel",
+        "checkOne": "Check this order",
+        "checkedOne": "Order checked.",
         "checking": "Checking…",
         "placedHere": "Placed from the chat",
         "manual": {

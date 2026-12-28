@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Kapat",
     "retry": "Yeniden dene",
     "copy": "Kopyala",
     "copyUrl": "URL'yi Kopyala",
@@ -15,6 +16,7 @@
     "addTextReply": "Metin yanıtı ekle",
     "markAsFollowUp": "Takip Edilecek Olarak İşaretle",
     "removeFromFollowUp": "Takipten Çıkar",
+    "markAsRead": "Okundu Olarak İşaretle",
     "markAsUnread": "Okunmadı Olarak İşaretle",
     "archive": "Arşivle",
     "unarchive": "Arşivden Çıkar",
@@ -3105,6 +3107,13 @@
     "title": "Profili Düzenle"
   },
   "messages": {
+    "adPreview": {
+      "label": "Bir reklamdan açıldı",
+      "open": "Reklamı aç",
+      "showMore": "Reklam metninin tamamını göster",
+      "showLess": "Daha az göster"
+    },
+    "unreadChats": "Okunmamış sohbetler: {count}",
     "moveFeature": "{feature} Taşı",
     "poweredBy": "{name} tarafından desteklenmektedir",
     "noGiphyApiKey": "GIPHY API anahtarı bulunamadı. Lütfen Platform Ayarları'na bir tane ekleyin.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "İlçe seçin",
       "source": "Sipariş kaynağı",
       "products": "Ürünler",
-      "searchPlaceholder": "Ürünleri ada veya koda göre arayın",
+      "searchPlaceholder": "Ürünleri ada, kısa ada (slug), kategoriye veya koda göre arayın",
+      "viewImage": "{name} görselini görüntüle",
       "noProducts": "Ürün bulunamadı.",
       "stockOut": "Stokta yok",
       "chooseVariant": "{name} için bir varyant seçin",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Başlangıç",
       "to": "Bitiş",
+      "refresh": "Yenile",
       "today": "Bugün",
       "previous": "Önceki",
       "next": "Sonraki",
@@ -6355,6 +6366,8 @@
         "hint": "Her onayı telefon numarası, tutar ve tarihe göre sipariş panelinizle karşılaştırır.",
         "notConfigured": "Siparişlerin girilip girilmediğini kontrol etmek için Ayarlar → Genel bölümünde sipariş paneli bağlantısını ve veritabanı adını ayarlayın.",
         "check": "Sipariş panelinde kontrol et",
+        "checkOne": "Bu siparişi kontrol et",
+        "checkedOne": "Sipariş kontrol edildi.",
         "checking": "Kontrol ediliyor…",
         "placedHere": "Sohbetten oluşturuldu",
         "manual": {

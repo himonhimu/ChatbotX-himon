@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Sluiten",
     "retry": "Opnieuw proberen",
     "copy": "Kopiëren",
     "copyUrl": "URL kopiëren",
@@ -15,6 +16,7 @@
     "addTextReply": "Tekstantwoord toevoegen",
     "markAsFollowUp": "Markeren voor opvolging",
     "removeFromFollowUp": "Uit opvolging verwijderen",
+    "markAsRead": "Markeren als gelezen",
     "markAsUnread": "Markeren als ongelezen",
     "archive": "Archiveren",
     "unarchive": "Uit archief halen",
@@ -3105,6 +3107,13 @@
     "deleteConfirmation": "Weet je het absoluut zeker?\nDeze actie kan niet ongedaan worden gemaakt.\nHiermee wordt je {feature} permanent van onze servers verwijderd."
   },
   "messages": {
+    "adPreview": {
+      "label": "Geopend vanuit een advertentie",
+      "open": "Advertentie openen",
+      "showMore": "Volledige advertentietekst tonen",
+      "showLess": "Minder tonen"
+    },
+    "unreadChats": "Ongelezen chats: {count}",
     "moveFeature": "{feature} verplaatsen",
     "poweredBy": "Mogelijk gemaakt door {name}",
     "noGiphyApiKey": "Geen GIPHY API-sleutel gevonden. Voeg er een toe in Platforminstellingen.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Kies district",
       "source": "Bestelbron",
       "products": "Producten",
-      "searchPlaceholder": "Zoek producten op naam of code",
+      "searchPlaceholder": "Zoek producten op naam, slug, categorie of code",
+      "viewImage": "Afbeelding van {name} bekijken",
       "noProducts": "Geen producten gevonden.",
       "stockOut": "Uitverkocht",
       "chooseVariant": "Kies een variant van {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Van",
       "to": "Tot",
+      "refresh": "Vernieuwen",
       "today": "Vandaag",
       "previous": "Vorige",
       "next": "Volgende",
@@ -6355,6 +6366,8 @@
         "hint": "Vergelijkt elke bevestiging met je bestelpaneel op telefoonnummer, bedrag en datum.",
         "notConfigured": "Stel de link van het bestelpaneel en de databasenaam in via Instellingen → Algemeen om te controleren of bestellingen zijn geplaatst.",
         "check": "Controleren in bestelpaneel",
+        "checkOne": "Deze bestelling controleren",
+        "checkedOne": "Bestelling gecontroleerd.",
         "checking": "Controleren…",
         "placedHere": "Geplaatst vanuit de chat",
         "manual": {

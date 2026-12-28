@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Tutup",
     "retry": "Coba lagi",
     "copy": "Salin",
     "copyUrl": "Salin URL",
@@ -15,6 +16,7 @@
     "addTextReply": "Tambah balasan teks",
     "markAsFollowUp": "Tandai untuk Ditindaklanjuti",
     "removeFromFollowUp": "Hapus dari Tindak Lanjut",
+    "markAsRead": "Tandai Sudah Dibaca",
     "markAsUnread": "Tandai Belum Dibaca",
     "archive": "Arsipkan",
     "unarchive": "Keluarkan dari Arsip",
@@ -3105,6 +3107,13 @@
     "deleteConfirmation": "Apakah Anda benar-benar yakin?\nTindakan ini tidak dapat dibatalkan.\nTindakan ini akan menghapus {feature} Anda secara permanen dari server kami."
   },
   "messages": {
+    "adPreview": {
+      "label": "Dibuka dari iklan",
+      "open": "Buka iklan",
+      "showMore": "Tampilkan teks iklan lengkap",
+      "showLess": "Tampilkan lebih sedikit"
+    },
+    "unreadChats": "Chat belum dibaca: {count}",
     "moveFeature": "Pindahkan {feature}",
     "poweredBy": "Didukung oleh {name}",
     "noGiphyApiKey": "Kunci API GIPHY tidak ditemukan. Tambahkan di Pengaturan Platform.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Pilih distrik",
       "source": "Sumber pesanan",
       "products": "Produk",
-      "searchPlaceholder": "Cari produk berdasarkan nama atau kode",
+      "searchPlaceholder": "Cari produk berdasarkan nama, slug, kategori, atau kode",
+      "viewImage": "Lihat gambar {name}",
       "noProducts": "Produk tidak ditemukan.",
       "stockOut": "Stok habis",
       "chooseVariant": "Pilih varian {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Dari",
       "to": "Sampai",
+      "refresh": "Muat ulang",
       "today": "Hari ini",
       "previous": "Sebelumnya",
       "next": "Berikutnya",
@@ -6355,6 +6366,8 @@
         "hint": "Membandingkan setiap konfirmasi dengan panel pesanan Anda berdasarkan nomor telepon, jumlah, dan tanggal.",
         "notConfigured": "Atur tautan panel pesanan dan nama database di Pengaturan → Umum untuk memeriksa apakah pesanan sudah dibuat.",
         "check": "Periksa di panel pesanan",
+        "checkOne": "Periksa pesanan ini",
+        "checkedOne": "Pesanan sudah diperiksa.",
         "checking": "Memeriksa…",
         "placedHere": "Dibuat dari chat",
         "manual": {

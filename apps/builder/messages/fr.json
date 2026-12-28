@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Fermer",
     "retry": "Réessayer",
     "copy": "Copier",
     "copyUrl": "Copier l’URL",
@@ -15,6 +16,7 @@
     "addTextReply": "Ajouter une réponse texte",
     "markAsFollowUp": "Marquer pour suivi",
     "removeFromFollowUp": "Retirer du suivi",
+    "markAsRead": "Marquer comme lu",
     "markAsUnread": "Marquer comme non lu",
     "archive": "Archiver",
     "unarchive": "Désarchiver",
@@ -3105,6 +3107,13 @@
     "deleteConfirmation": "Êtes-vous absolument sûr ?\nCette action est irréversible.\nVotre {feature} sera définitivement supprimé de nos serveurs."
   },
   "messages": {
+    "adPreview": {
+      "label": "Ouvert depuis une publicité",
+      "open": "Ouvrir la publicité",
+      "showMore": "Afficher tout le texte de la publicité",
+      "showLess": "Afficher moins"
+    },
+    "unreadChats": "Discussions non lues : {count}",
     "moveFeature": "Déplacer {feature}",
     "poweredBy": "Propulsé par {name}",
     "noGiphyApiKey": "Aucune clé API GIPHY trouvée. Ajoutez-en une dans les paramètres de la plateforme.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Choisir le district",
       "source": "Source de la commande",
       "products": "Produits",
-      "searchPlaceholder": "Rechercher des produits par nom ou code",
+      "searchPlaceholder": "Rechercher des produits par nom, slug, catégorie ou code",
+      "viewImage": "Voir l'image de {name}",
       "noProducts": "Aucun produit trouvé.",
       "stockOut": "Rupture",
       "chooseVariant": "Choisissez une variante de {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Du",
       "to": "Au",
+      "refresh": "Actualiser",
       "today": "Aujourd’hui",
       "previous": "Précédent",
       "next": "Suivant",
@@ -6355,6 +6366,8 @@
         "hint": "Compare chaque confirmation à votre panneau de commandes par numéro de téléphone, montant et date.",
         "notConfigured": "Définissez le lien du panneau de commandes et le nom de la base de données dans Paramètres → Général pour vérifier si les commandes ont été passées.",
         "check": "Vérifier dans le panneau de commandes",
+        "checkOne": "Vérifier cette commande",
+        "checkedOne": "Commande vérifiée.",
         "checking": "Vérification…",
         "placedHere": "Passée depuis la discussion",
         "manual": {

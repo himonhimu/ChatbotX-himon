@@ -13,8 +13,10 @@ import {
   type ConversationAttributes,
   dmConversationUsesSourceId,
   type LeadStage,
+  MARKED_UNREAD_ATTRIBUTE,
 } from "@chatbotx.io/database/partials"
 import {
+  conversationUnreadRepository,
   createMessageRepository,
   getSafeSinceTime,
 } from "@chatbotx.io/database/repositories"
@@ -125,6 +127,12 @@ export type ConversationWithContactInboxes = ConversationModel & {
   contactInboxes: ContactInboxModel[]
 }
 
+/** `additionalAttributes` with the hand-set "unread" flag put on or taken off. */
+const markedUnreadAttributes = (markedUnread: boolean) =>
+  markedUnread
+    ? sql`jsonb_set(COALESCE(${conversationModel.additionalAttributes}, '{}'::jsonb), '{${sql.raw(MARKED_UNREAD_ATTRIBUTE)}}', 'true'::jsonb, true)`
+    : sql`COALESCE(${conversationModel.additionalAttributes}, '{}'::jsonb) - '${sql.raw(MARKED_UNREAD_ATTRIBUTE)}'`
+
 class ConversationService extends BaseService {
   async markAgentReplied(input: { id: string; workspaceId: string; at: Date }) {
     await db
@@ -133,6 +141,8 @@ class ConversationService extends BaseService {
         agentLastReadAt: input.at,
         lastActivityAt: input.at,
         adminRepliedAt: input.at,
+        // Answering a chat ends a hand-set "unread".
+        additionalAttributes: markedUnreadAttributes(false),
       })
       .where(
         and(
@@ -1110,6 +1120,17 @@ class ConversationService extends BaseService {
     await this.invalidate({ workspaceId, ids: [id] })
   }
 
+  /**
+   * How many of a workspace's conversations are unread, by the inbox's
+   * "Unread" rule. Stops counting at `cap`.
+   */
+  async countUnread(props: {
+    workspaceId: string
+    cap: number
+  }): Promise<number> {
+    return await conversationUnreadRepository.count(props)
+  }
+
   async markUnread(props: {
     workspaceId: string
     id: string
@@ -1143,7 +1164,16 @@ class ConversationService extends BaseService {
     const lastMessage = last2Messages.at(-1)
     const agentLastReadAt = lastMessage ? lastMessage.createdAt : null
 
-    await this.updateReadStatus({ workspaceId, id, agentLastReadAt, tx })
+    // The date alone cannot make every chat unread (one with no customer
+    // message, or one a person answered last), so the choice is also kept as
+    // a flag that the list, the filter and the count all honour.
+    await this.updateReadStatus({
+      workspaceId,
+      id,
+      agentLastReadAt,
+      markedUnread: true,
+      tx,
+    })
 
     return { agentLastReadAt }
   }
@@ -1152,12 +1182,23 @@ class ConversationService extends BaseService {
     workspaceId: string
     id: string
     agentLastReadAt: Date | null
+    // Whether a person marked the chat unread by hand; reading it clears that.
+    markedUnread?: boolean
     tx?: DatabaseClient
   }): Promise<void> {
-    const { workspaceId, id, agentLastReadAt, tx = db } = props
+    const {
+      workspaceId,
+      id,
+      agentLastReadAt,
+      markedUnread = false,
+      tx = db,
+    } = props
     await tx
       .update(conversationModel)
-      .set({ agentLastReadAt })
+      .set({
+        agentLastReadAt,
+        additionalAttributes: markedUnreadAttributes(markedUnread),
+      })
       .where(
         and(
           eq(conversationModel.id, id),

@@ -77,3 +77,10 @@ export type ConversationAttributes = {
     }
   }
 }
+
+/**
+ * Key in `Conversation.additionalAttributes` set by "Mark as Unread" and
+ * cleared when the chat is read or answered. Letters only: it is written
+ * into SQL as is.
+ */
+export const MARKED_UNREAD_ATTRIBUTE = "markedUnread"

@@ -21,6 +21,7 @@ import {
   MailIcon,
   StarIcon,
   UserLockIcon,
+  XIcon,
 } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { useMemo, useState } from "react"
@@ -110,6 +111,20 @@ export function ConversationFilter({
       />
       <PopoverContent className="w-[min(calc(100vw-2rem),36rem)]">
         <div className="flex flex-col gap-4">
+          <div className="flex items-center justify-between gap-2">
+            <span className="font-medium text-sm">{t("actions.filter")}</span>
+            <Button
+              aria-label={t("actions.close")}
+              className="-me-1 size-7"
+              onClick={() => setOpen(false)}
+              size="icon"
+              title={t("actions.close")}
+              type="button"
+              variant="ghost"
+            >
+              <XIcon aria-hidden="true" className="size-4" />
+            </Button>
+          </div>
           <SelectField
             label={t("fields.channel.label")}
             name="channel"

@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "סגור",
     "retry": "נסה שוב",
     "copy": "העתקה",
     "copyUrl": "העתקת כתובת URL",
@@ -15,6 +16,7 @@
     "addTextReply": "הוספת תשובת טקסט",
     "markAsFollowUp": "סימון למעקב",
     "removeFromFollowUp": "הסרה ממעקב",
+    "markAsRead": "סימון כנקרא",
     "markAsUnread": "סימון כלא נקרא",
     "archive": "העברה לארכיון",
     "unarchive": "הוצאה מהארכיון",
@@ -1213,6 +1215,13 @@
     "deleteConfirmation": "האם אתם בטוחים לחלוטין?\nלא ניתן לבטל פעולה זו.\nפעולה זו תמחק לצמיתות את {feature} מהשרתים שלנו."
   },
   "messages": {
+    "adPreview": {
+      "label": "נפתח ממודעה",
+      "open": "פתיחת המודעה",
+      "showMore": "הצגת כל טקסט המודעה",
+      "showLess": "הצג פחות"
+    },
+    "unreadChats": "צ'אטים שלא נקראו: {count}",
     "moveFeature": "העברת {feature}",
     "poweredBy": "מופעל על ידי {name}",
     "noGiphyApiKey": "לא נמצא מפתח API של GIPHY. הוסיפו מפתח בהגדרות הפלטפורמה.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "בחרו מחוז",
       "source": "מקור ההזמנה",
       "products": "מוצרים",
-      "searchPlaceholder": "חיפוש מוצרים לפי שם או קוד",
+      "searchPlaceholder": "חיפוש מוצרים לפי שם, סלאג, קטגוריה או קוד",
+      "viewImage": "הצגת התמונה של {name}",
       "noProducts": "לא נמצאו מוצרים.",
       "stockOut": "אזל מהמלאי",
       "chooseVariant": "בחרו וריאנט של {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "מתאריך",
       "to": "עד תאריך",
+      "refresh": "רענון",
       "today": "היום",
       "previous": "הקודם",
       "next": "הבא",
@@ -6355,6 +6366,8 @@
         "hint": "משווה כל אישור לפאנל ההזמנות לפי מספר טלפון, סכום ותאריך.",
         "notConfigured": "הגדירו את קישור פאנל ההזמנות ואת שם מסד הנתונים בהגדרות ← כללי כדי לבדוק אם ההזמנות בוצעו.",
         "check": "בדיקה בפאנל ההזמנות",
+        "checkOne": "בדיקת ההזמנה הזו",
+        "checkedOne": "ההזמנה נבדקה.",
         "checking": "בודק…",
         "placedHere": "נוצרה מהצ'אט",
         "manual": {

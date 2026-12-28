@@ -10,6 +10,7 @@ import {
   SidebarFooter,
   SidebarHeader,
 } from "@chatbotx.io/ui/components/ui/sidebar"
+import { useQuery } from "@tanstack/react-query"
 import {
   AtomIcon,
   BrainIcon,
@@ -28,7 +29,6 @@ import {
   WorkflowIcon,
   WrenchIcon,
 } from "lucide-react"
-
 import Link from "next/link"
 import { useTranslations } from "next-intl"
 import type { ComponentProps } from "react"
@@ -38,6 +38,7 @@ import { NavMain } from "@/components/nav-main"
 import { NavUsage, type QuotaSummary } from "@/components/nav-usage"
 import { NavUser } from "@/components/nav-user"
 import { WorkspaceSwitcher } from "@/components/workspace-switcher"
+import { UNREAD_COUNT_CAP } from "@/features/conversations/schema/query"
 import type { WorkspaceResource } from "@/features/workspaces/schema/resource"
 import { authClient } from "@/lib/auth/auth-client"
 import {
@@ -46,6 +47,7 @@ import {
   PERMISSION_NAV,
   type WorkspacePermissionKey,
 } from "@/lib/auth/permission-routes"
+import { orpc } from "@/lib/orpc/query"
 
 type SidebarNavItem = {
   title: string
@@ -55,6 +57,7 @@ type SidebarNavItem = {
 }
 
 const SETTINGS_GENERAL_URL_SEGMENT = "/settings/general"
+const UNREAD_REFRESH_MS = 20_000
 
 export function AppSidebar({
   workspaceId,
@@ -189,6 +192,20 @@ export function AppSidebar({
         ]
       : []
 
+  // Unread chats next to "Inbox", kept fresh while the page stays open.
+  const inboxUrl = `/space/${workspaceId}/inbox`
+  const { data: unread } = useQuery(
+    orpc.conversationsAPI.countUnreadConversationsAuthenticatedAPI.queryOptions(
+      {
+        input: { workspaceId },
+        enabled: hasContactsAccess(permissions) && !scheduledForDeletion,
+        refetchInterval: UNREAD_REFRESH_MS,
+        refetchOnWindowFocus: true,
+      },
+    ),
+  )
+  const unreadCount = unread?.count ?? 0
+
   const navMain = [
     ...data.navMain.filter((item) =>
       // Items gated on the `contacts` flag (Contacts, Inbox) use the shared
@@ -200,6 +217,15 @@ export function AppSidebar({
     ...teamUsersItems,
   ].map((item) => ({
     ...item,
+    ...(item.url === inboxUrl && unreadCount > 0
+      ? {
+          badge: {
+            count: unreadCount,
+            cap: UNREAD_COUNT_CAP,
+            label: t("messages.unreadChats", { count: unreadCount }),
+          },
+        }
+      : {}),
     disabled:
       scheduledForDeletion && !item.url.endsWith(SETTINGS_GENERAL_URL_SEGMENT),
   }))

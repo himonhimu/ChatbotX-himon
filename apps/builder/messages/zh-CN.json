@@ -4,6 +4,7 @@
     "title": "QR Code"
   },
   "actions": {
+    "close": "关闭",
     "retry": "重试",
     "actions": "操作",
     "activate": "激活",
@@ -83,6 +84,7 @@
     "loginWithMagicLink": "使用 Magic Link 登录",
     "manage": "管理",
     "markAsFollowUp": "标记为待后续跟进",
+    "markAsRead": "标记为已读",
     "markAsUnread": "标记为未读",
     "messagePlaceholder": "消息...",
     "more": "更多",
@@ -3754,6 +3756,13 @@
     "toolsGroup": "工具"
   },
   "messages": {
+    "adPreview": {
+      "label": "来自广告",
+      "open": "打开广告",
+      "showMore": "显示完整广告文案",
+      "showLess": "收起"
+    },
+    "unreadChats": "未读聊天：{count}",
     "addFeature": "添加 {feature}",
     "archiveFeature": "封存 {feature}",
     "archiveFeatureDescription": "您确定要封存 {feature} 吗？",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "选择地区",
       "source": "订单来源",
       "products": "商品",
-      "searchPlaceholder": "按名称或编码搜索商品",
+      "searchPlaceholder": "按名称、别名（slug）、分类或编码搜索商品",
+      "viewImage": "查看 {name} 的图片",
       "noProducts": "未找到商品。",
       "stockOut": "缺货",
       "chooseVariant": "选择 {name} 的规格",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "开始",
       "to": "结束",
+      "refresh": "刷新",
       "today": "今天",
       "previous": "上一页",
       "next": "下一页",
@@ -6355,6 +6366,8 @@
         "hint": "按电话号码、金额和日期将每条确认与您的订单面板进行比对。",
         "notConfigured": "请在 设置 → 常规 中设置订单面板链接和数据库名称，以检查订单是否已下单。",
         "check": "在订单面板中检查",
+        "checkOne": "检查此订单",
+        "checkedOne": "订单已检查。",
         "checking": "正在检查…",
         "placedHere": "从聊天下单",
         "manual": {

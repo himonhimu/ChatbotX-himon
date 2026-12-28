@@ -4,7 +4,7 @@ import type { AgentReportUser } from "@chatbotx.io/business"
 import { Button } from "@chatbotx.io/ui/components/ui/button"
 import { Input } from "@chatbotx.io/ui/components/ui/input"
 import { Label } from "@chatbotx.io/ui/components/ui/label"
-import { ChevronLeftIcon, ChevronRightIcon } from "lucide-react"
+import { ChevronLeftIcon, ChevronRightIcon, RefreshCwIcon } from "lucide-react"
 import { useRouter } from "next/navigation"
 import { useTranslations } from "next-intl"
 import { useId, useState, useTransition } from "react"
@@ -99,6 +99,18 @@ export function ReportFilters({ basePath, params, users }: ReportFiltersProps) {
           variant="outline"
         >
           {t("filters.today")}
+        </Button>
+        <Button
+          disabled={isPending}
+          onClick={() => startTransition(() => router.refresh())}
+          type="button"
+          variant="outline"
+        >
+          <RefreshCwIcon
+            aria-hidden="true"
+            className={isPending ? "size-4 animate-spin" : "size-4"}
+          />
+          {t("filters.refresh")}
         </Button>
       </div>
 

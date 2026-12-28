@@ -6,6 +6,7 @@ import {
   parseConversationAssigneeValues,
   pruneEmailPhoneFilterConditions,
   UNASSIGNED_ASSIGNEE_VALUE,
+  unreadConversationWhere,
 } from "@chatbotx.io/database/queries"
 import type { ListConversationsRequest } from "@/features/conversations/schema/query"
 
@@ -154,13 +155,8 @@ export function buildConversationWhere(
     where.contactRepliedAt = { gt: sql`"adminRepliedAt"` }
   }
   if (tags.includes("unread")) {
-    where.lastActivityAt = {
-      ...(typeof where.lastActivityAt === "object" &&
-      where.lastActivityAt !== null
-        ? where.lastActivityAt
-        : {}),
-      gt: sql`"agentLastReadAt"`,
-    }
+    // No other part of this where sets RAW at the conversation level.
+    where.RAW = unreadConversationWhere().RAW
   }
   if (tags.includes("followUp")) {
     where.followed = true

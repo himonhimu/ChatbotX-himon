@@ -62,6 +62,20 @@ export const setPanelOrderNumberRequest = z.object({
     .regex(/^\d{0,12}$/),
 })
 
+// Looks one order confirmation up in the panel again. `from`/`to` are the
+// report range the row was shown in, so the server can find the order itself.
+export const checkOnePanelOrderRequest = z.object({
+  from: reportDay,
+  to: reportDay,
+  // Omitted on the platform admin report.
+  workspaceId: zodBigintAsString().optional(),
+  messageId: zodBigintAsString(),
+})
+
+export type CheckOnePanelOrderResult = {
+  error?: "notAllowed" | "notConfigured" | "unknownOrder"
+}
+
 export type SetPanelOrderNumberResult = {
   error?: "notAllowed" | "notConfigured" | "orderNotFound" | "unknownOrder"
   removed?: boolean

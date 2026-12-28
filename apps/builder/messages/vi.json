@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Đóng",
     "retry": "Thử lại",
     "copy": "Sao chép",
     "copyUrl": "Sao chép URL",
@@ -16,6 +17,7 @@
     "addTextReply": "Thêm phản hồi văn bản",
     "markAsFollowUp": "Đánh dấu theo dõi",
     "removeFromFollowUp": "Xóa khỏi theo dõi",
+    "markAsRead": "Đánh dấu đã đọc",
     "markAsUnread": "Đánh dấu chưa đọc",
     "archive": "Lưu trữ",
     "unarchive": "Bỏ lưu trữ",
@@ -3105,6 +3107,13 @@
     "title": "Chỉnh sửa hồ sơ"
   },
   "messages": {
+    "adPreview": {
+      "label": "Mở từ một quảng cáo",
+      "open": "Mở quảng cáo",
+      "showMore": "Hiện toàn bộ nội dung quảng cáo",
+      "showLess": "Thu gọn"
+    },
+    "unreadChats": "Cuộc trò chuyện chưa đọc: {count}",
     "moveFeature": "Di chuyển {feature}",
     "poweredBy": "Được cung cấp bởi {name}",
     "noGiphyApiKey": "Không tìm thấy khóa API GIPHY. Vui lòng thêm vào Cài đặt Nền tảng.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Chọn quận/huyện",
       "source": "Nguồn đơn hàng",
       "products": "Sản phẩm",
-      "searchPlaceholder": "Tìm sản phẩm theo tên hoặc mã",
+      "searchPlaceholder": "Tìm sản phẩm theo tên, slug, danh mục hoặc mã",
+      "viewImage": "Xem ảnh của {name}",
       "noProducts": "Không tìm thấy sản phẩm.",
       "stockOut": "Hết hàng",
       "chooseVariant": "Chọn biến thể của {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Từ",
       "to": "Đến",
+      "refresh": "Làm mới",
       "today": "Hôm nay",
       "previous": "Trước",
       "next": "Sau",
@@ -6355,6 +6366,8 @@
         "hint": "So sánh từng xác nhận với bảng đơn hàng của bạn theo số điện thoại, số tiền và ngày.",
         "notConfigured": "Đặt liên kết bảng đơn hàng và tên cơ sở dữ liệu trong Cài đặt → Chung để kiểm tra đơn đã được tạo hay chưa.",
         "check": "Kiểm tra trong bảng đơn hàng",
+        "checkOne": "Kiểm tra đơn hàng này",
+        "checkedOne": "Đã kiểm tra đơn hàng.",
         "checking": "Đang kiểm tra…",
         "placedHere": "Tạo từ cuộc trò chuyện",
         "manual": {

@@ -31,6 +31,34 @@ export const listConversationsRequest = z.object({
 })
 export type ListConversationsRequest = z.infer<typeof listConversationsRequest>
 
+// The sidebar shows the count up to this many, then "99+".
+export const UNREAD_COUNT_CAP = 100
+
+export const countUnreadConversationsRequest = z.object({
+  workspaceId: zodBigintAsString(),
+})
+
+export const countUnreadConversationsResponse = z.object({
+  count: z.number().int().min(0),
+})
+
+export const adPreviewRequest = z.object({
+  workspaceId: zodBigintAsString(),
+  id: zodBigintAsString(),
+})
+
+// The ad a chat was opened from: only these display fields leave the server,
+// never the stored referral.
+export const adPreview = z.object({
+  title: z.string().nullable(),
+  text: z.string().nullable(),
+  imageUrl: z.string().nullable(),
+  link: z.string().nullable(),
+})
+export type AdPreview = z.infer<typeof adPreview>
+
+export const adPreviewResponse = z.object({ data: adPreview.nullable() })
+
 export const searchMessagesRequest = z.object({
   workspaceId: zodBigintAsString(),
   keyword: z.string().max(200),

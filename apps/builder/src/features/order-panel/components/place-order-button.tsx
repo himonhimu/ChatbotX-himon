@@ -8,6 +8,7 @@ import type {
   PlacedPanelOrder,
 } from "@chatbotx.io/business"
 import {
+  cutPrice,
   defaultUnitPrice,
   PLACE_ORDER_SOURCES,
   type PlaceOrderSource,
@@ -39,6 +40,7 @@ import {
 } from "@chatbotx.io/ui/components/ui/tooltip"
 import {
   CheckCircle2Icon,
+  ImageIcon,
   Loader2Icon,
   ShoppingCartIcon,
   Trash2Icon,
@@ -197,6 +199,10 @@ function PlaceOrderForm({
     product: PanelProduct
     variants: PanelVariant[] | null
   } | null>(null)
+  // The product picture shown large, while one is open.
+  const [zoomed, setZoomed] = useState<{ name: string; url: string } | null>(
+    null,
+  )
 
   const [previous, setPrevious] = useState<PanelOrder[] | null>(null)
   const [items, setItems] = useState<Record<number, PanelOrderItem[]>>({})
@@ -677,29 +683,65 @@ function PlaceOrderForm({
                 {t("noProducts")}
               </p>
             )}
-            {results?.map((product) => (
-              <button
-                className="flex w-full items-center justify-between gap-3 border-b px-3 py-2 text-start text-sm last:border-b-0 hover:bg-muted"
-                key={product.productId}
-                onClick={() => pick(product)}
-                type="button"
-              >
-                <span className="min-w-0 flex-1 truncate">
-                  {product.name}
-                  {product.code && (
-                    <span className="ms-2 text-muted-foreground text-xs">
-                      #{product.code}
+            {results?.map((product) => {
+              const mrp = cutPrice(product)
+              return (
+                <div
+                  className="flex items-center gap-2 border-b ps-2 text-sm last:border-b-0 hover:bg-muted"
+                  key={product.productId}
+                >
+                  {product.imageUrl ? (
+                    <button
+                      aria-label={t("viewImage", { name: product.name })}
+                      className="size-10 shrink-0 cursor-zoom-in overflow-hidden rounded-md border bg-muted"
+                      onClick={() =>
+                        setZoomed({
+                          name: product.name,
+                          url: product.imageUrl ?? "",
+                        })
+                      }
+                      type="button"
+                    >
+                      {/* biome-ignore lint/performance/noImgElement: a picture served by the workspace's own order panel, not an optimizable static asset */}
+                      <img
+                        alt=""
+                        className="size-full object-cover"
+                        height={40}
+                        loading="lazy"
+                        src={product.imageUrl}
+                        width={40}
+                      />
+                    </button>
+                  ) : (
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-md border bg-muted text-muted-foreground">
+                      <ImageIcon aria-hidden="true" className="size-4" />
                     </span>
                   )}
-                </span>
-                {product.stockOut && (
-                  <Badge variant="outline">{t("stockOut")}</Badge>
-                )}
-                <span className="shrink-0 font-medium tabular-nums">
-                  {money(defaultUnitPrice(product))}
-                </span>
-              </button>
-            ))}
+                  <button
+                    className="flex min-w-0 flex-1 items-center justify-between gap-3 py-2 pe-3 text-start"
+                    onClick={() => pick(product)}
+                    type="button"
+                  >
+                    <span className="min-w-0 flex-1 truncate">
+                      {product.name}
+                    </span>
+                    {product.stockOut && (
+                      <Badge variant="outline">{t("stockOut")}</Badge>
+                    )}
+                    <span className="flex shrink-0 items-baseline gap-1.5 tabular-nums">
+                      {mrp !== null && (
+                        <s className="text-muted-foreground text-xs">
+                          {money(mrp)}
+                        </s>
+                      )}
+                      <span className="font-medium">
+                        {money(defaultUnitPrice(product))}
+                      </span>
+                    </span>
+                  </button>
+                </div>
+              )
+            })}
           </div>
 
           {picking && (
@@ -725,7 +767,13 @@ function PlaceOrderForm({
                     type="button"
                     variant="outline"
                   >
-                    {variant.name} · {money(defaultUnitPrice(variant))}
+                    {variant.name} ·{" "}
+                    {cutPrice(variant) !== null && (
+                      <s className="text-muted-foreground text-xs">
+                        {money(cutPrice(variant) ?? 0)}
+                      </s>
+                    )}
+                    {money(defaultUnitPrice(variant))}
                   </Button>
                 ))}
               </div>
@@ -858,6 +906,31 @@ function PlaceOrderForm({
           </Button>
         </div>
       </DialogFooter>
+
+      <Dialog
+        onOpenChange={(next) => {
+          if (!next) {
+            setZoomed(null)
+          }
+        }}
+        open={zoomed !== null}
+      >
+        <DialogContent className="sm:max-w-2xl">
+          <DialogHeader>
+            <DialogTitle className="pe-6 text-base">{zoomed?.name}</DialogTitle>
+          </DialogHeader>
+          {zoomed && (
+            // biome-ignore lint/performance/noImgElement: a picture served by the workspace's own order panel, not an optimizable static asset
+            <img
+              alt={zoomed.name}
+              className="max-h-[75vh] w-full rounded-md object-contain"
+              height={800}
+              src={zoomed.url}
+              width={800}
+            />
+          )}
+        </DialogContent>
+      </Dialog>
     </>
   )
 }

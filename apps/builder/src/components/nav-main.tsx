@@ -4,6 +4,7 @@ import {
   SidebarGroup,
   SidebarGroupLabel,
   SidebarMenu,
+  SidebarMenuBadge,
   SidebarMenuButton,
   SidebarMenuItem,
   useSidebar,
@@ -20,6 +21,8 @@ type NavItem = {
   items?: { title: string; url: string }[]
   crossZone?: boolean
   disabled?: boolean
+  // A count shown at the end of the row, e.g. unread chats; hidden at 0.
+  badge?: { count: number; cap: number; label: string }
 }
 
 function NavItemContent({
@@ -37,7 +40,18 @@ function NavItemContent({
 }) {
   const label = (
     <>
-      {item.icon && <item.icon className="size-5 shrink-0" />}
+      {item.icon && (
+        <span className="relative shrink-0">
+          <item.icon className="size-5" />
+          {/* The narrow sidebar has no room for the number: a dot instead. */}
+          {item.badge && item.badge.count > 0 && (
+            <span
+              aria-hidden="true"
+              className="absolute -end-0.5 -top-0.5 hidden size-2 rounded-full bg-primary group-data-[collapsible=icon]:block"
+            />
+          )}
+        </span>
+      )}
       <span>{item.title}</span>
     </>
   )
@@ -111,6 +125,17 @@ export function NavMain({
                   onNavigate={closeMobileSidebar}
                 />
               </SidebarMenuButton>
+              {item.badge && item.badge.count > 0 && (
+                <SidebarMenuBadge
+                  aria-label={item.badge.label}
+                  className="rounded-full bg-primary text-primary-foreground peer-hover/menu-button:text-primary-foreground peer-data-[active=true]/menu-button:text-primary-foreground"
+                  title={item.badge.label}
+                >
+                  {item.badge.count >= item.badge.cap
+                    ? `${item.badge.cap - 1}+`
+                    : item.badge.count}
+                </SidebarMenuBadge>
+              )}
             </SidebarMenuItem>
           )
         })}

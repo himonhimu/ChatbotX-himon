@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Luk",
     "retry": "Prøv igen",
     "copy": "Kopiér",
     "copyUrl": "Kopiér URL",
@@ -15,6 +16,7 @@
     "addTextReply": "Tilføj tekstsvar",
     "markAsFollowUp": "Markér som Opfølgning",
     "removeFromFollowUp": "Fjern fra Opfølgning",
+    "markAsRead": "Markér som læst",
     "markAsUnread": "Markér som ulæst",
     "archive": "Arkivér",
     "unarchive": "Fjern fra arkiv",
@@ -3105,6 +3107,13 @@
     "deleteConfirmation": "Er du absolutely sure?\nDenne action kan ikke være undone.\nDenne vil permanently slet din {feature} fra our servers."
   },
   "messages": {
+    "adPreview": {
+      "label": "Åbnet fra en annonce",
+      "open": "Åbn annoncen",
+      "showMore": "Vis hele annonceteksten",
+      "showLess": "Vis mindre"
+    },
+    "unreadChats": "Ulæste chats: {count}",
     "moveFeature": "Flyt {feature}",
     "poweredBy": "Powered af {name}",
     "noGiphyApiKey": "Ingen GIPHY API-nøgle found. Venligst tilføj one i Platform Indstillinger.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Vælg distrikt",
       "source": "Ordrekilde",
       "products": "Produkter",
-      "searchPlaceholder": "Søg produkter efter navn eller kode",
+      "searchPlaceholder": "Søg produkter efter navn, slug, kategori eller kode",
+      "viewImage": "Vis billede af {name}",
       "noProducts": "Ingen produkter fundet.",
       "stockOut": "Udsolgt",
       "chooseVariant": "Vælg en variant af {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Fra",
       "to": "Til",
+      "refresh": "Opdater",
       "today": "I dag",
       "previous": "Forrige",
       "next": "Næste",
@@ -6355,6 +6366,8 @@
         "hint": "Sammenligner hver bekræftelse med dit ordrepanel ud fra telefonnummer, beløb og dato.",
         "notConfigured": "Angiv ordrepanelets link og databasenavn under Indstillinger → Generelt for at kontrollere, om ordrer er oprettet.",
         "check": "Tjek i ordrepanelet",
+        "checkOne": "Tjek denne ordre",
+        "checkedOne": "Ordren er tjekket.",
         "checking": "Tjekker…",
         "placedHere": "Oprettet fra chatten",
         "manual": {

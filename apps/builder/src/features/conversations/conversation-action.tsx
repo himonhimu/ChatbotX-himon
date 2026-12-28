@@ -12,6 +12,7 @@ import {
   ArchiveXIcon,
   EllipsisVerticalIcon,
   MailIcon,
+  MailOpenIcon,
   StarIcon,
   StarOffIcon,
   TrashIcon,
@@ -27,10 +28,13 @@ import { unblockContactAction } from "../contacts/actions/unblock-contact.action
 import DeleteContactDialog from "../contacts/components/remove-contact-dialog"
 import { archiveConversationAction } from "./actions/archive-conversation.action"
 import { followConversationAction } from "./actions/follow-conversation.action"
+import { readConversationAction } from "./actions/read-conversation.action"
 import { unarchiveConversationAction } from "./actions/unarchive-conversation.action"
 import { unfollowConversationAction } from "./actions/unfollow-conversation.action"
 import { unreadConversationAction } from "./actions/unread-conversation.action"
+import { useRefreshUnreadCount } from "./hooks/use-refresh-unread-count"
 import type { ListConversationItemResource } from "./schema/resource"
+import { isConversationUnread, withMarkedUnread } from "./utils/unread"
 
 type ConversationActionProps = {
   conversation: ListConversationItemResource
@@ -80,13 +84,36 @@ export function ConversationAction({ conversation }: ConversationActionProps) {
       },
     )
 
+  const refreshUnreadCount = useRefreshUnreadCount()
   const { execute: unreadFn, isExecuting: isMarkingUnread } = useAction(
     unreadConversationAction.bind(null, workspaceId, conversation.id),
     {
       onSuccess: (result) => {
         updateConversation(conversation.id, {
-          agentLastReadAt: new Date(result.data?.agentLastReadAt ?? new Date()),
+          agentLastReadAt: result.data?.agentLastReadAt
+            ? new Date(result.data.agentLastReadAt)
+            : null,
+          additionalAttributes: withMarkedUnread(conversation, true),
         })
+        refreshUnreadCount()
+      },
+      onError: ({ error }) => {
+        if (error.serverError) {
+          toast.error(error.serverError)
+        }
+      },
+    },
+  )
+
+  const { execute: readFn, isExecuting: isMarkingRead } = useAction(
+    readConversationAction.bind(null, workspaceId, conversation.id),
+    {
+      onSuccess: () => {
+        updateConversation(conversation.id, {
+          agentLastReadAt: new Date(),
+          additionalAttributes: withMarkedUnread(conversation, false),
+        })
+        refreshUnreadCount()
       },
       onError: ({ error }) => {
         if (error.serverError) {
@@ -203,10 +230,20 @@ export function ConversationAction({ conversation }: ConversationActionProps) {
             {t("actions.markAsFollowUp")}
           </DropdownMenuItem>
         )}
-        <DropdownMenuItem disabled={isMarkingUnread} onClick={() => unreadFn()}>
-          <MailIcon />
-          {t("actions.markAsUnread")}
-        </DropdownMenuItem>
+        {isConversationUnread(conversation) ? (
+          <DropdownMenuItem disabled={isMarkingRead} onClick={() => readFn()}>
+            <MailOpenIcon />
+            {t("actions.markAsRead")}
+          </DropdownMenuItem>
+        ) : (
+          <DropdownMenuItem
+            disabled={isMarkingUnread}
+            onClick={() => unreadFn()}
+          >
+            <MailIcon />
+            {t("actions.markAsUnread")}
+          </DropdownMenuItem>
+        )}
         {conversation.archivedAt ? (
           <DropdownMenuItem
             disabled={isUnarchiving}

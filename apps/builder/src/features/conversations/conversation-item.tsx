@@ -18,7 +18,7 @@ import {
   TooltipTrigger,
 } from "@chatbotx.io/ui/components/ui/tooltip"
 import { cn } from "@chatbotx.io/ui/lib/utils"
-import { formatDistanceToNowStrict, isAfter } from "date-fns"
+import { formatDistanceToNowStrict } from "date-fns"
 import {
   MailIcon,
   MessageCircleMoreIcon,
@@ -36,10 +36,12 @@ import { InboxIcon } from "../inboxes/components/inbox-icon"
 import { useSenderLabel } from "../messages/lib/use-sender-label"
 import { readConversationAction } from "./actions/read-conversation.action"
 import { LeadStageBadge } from "./components/lead-stage-select"
+import { useRefreshUnreadCount } from "./hooks/use-refresh-unread-count"
 import { resolveLastMessagePreview } from "./queries/resolve-last-message-preview"
 import type { ListConversationItemResource } from "./schema/resource"
 import { adBadgeLabelKey, selectAdBadge } from "./utils/ad-badge"
 import { selectInboxLabels } from "./utils/inbox-labels"
+import { isConversationUnread } from "./utils/unread"
 
 type ConversationItemProps = {
   conversation: ListConversationItemResource
@@ -193,11 +195,7 @@ export default function ConversationItem({
   const senderLabel = useSenderLabel()
   // Who wrote the last message: the customer, a team member, MBI or the bot.
   const lastSender = lastMessage ? senderLabel(lastMessage) : null
-  const isUnread = Boolean(
-    conversation.agentLastReadAt &&
-      conversation.contactLastReadAt &&
-      !isAfter(conversation.agentLastReadAt, conversation.contactLastReadAt),
-  )
+  const isUnread = isConversationUnread(conversation)
   // Show one "Ads" badge if ANY of this conversation's contactInboxes came
   // from a Meta ad (WhatsApp CTWA or Messenger/Instagram CTM/CTID) — mirrors
   // WATI's "CTWA" tag. `adReferral` is computed server-side per contactInbox
@@ -233,6 +231,7 @@ export default function ConversationItem({
     [conversation.contact, avatarUrl, isUnread],
   )
 
+  const refreshUnreadCount = useRefreshUnreadCount()
   const { execute } = useAction(
     readConversationAction.bind(
       null,
@@ -242,6 +241,7 @@ export default function ConversationItem({
     {
       onSuccess: () => {
         readConversation(conversation.id)
+        refreshUnreadCount()
       },
       onError: ({ error }) => {
         if (error.serverError) {

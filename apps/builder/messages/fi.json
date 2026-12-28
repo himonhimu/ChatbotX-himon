@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Sulje",
     "retry": "Yritä uudelleen",
     "copy": "Kopioi",
     "copyUrl": "Kopioi URL",
@@ -15,6 +16,7 @@
     "addTextReply": "Lisää tekstivastaus",
     "markAsFollowUp": "Merkitse seurattavaksi",
     "removeFromFollowUp": "Poista seurannasta",
+    "markAsRead": "Merkitse luetuksi",
     "markAsUnread": "Merkitse lukemattomaksi",
     "archive": "Arkistoi",
     "unarchive": "Palauta arkistosta",
@@ -3105,6 +3107,13 @@
     "deleteConfirmation": "Oletko aivan varma?\nTätä toimintoa ei voi kumota.\nTämä poistaa kohteen {feature} pysyvästi palvelimiltamme."
   },
   "messages": {
+    "adPreview": {
+      "label": "Avattu mainoksesta",
+      "open": "Avaa mainos",
+      "showMore": "Näytä koko mainosteksti",
+      "showLess": "Näytä vähemmän"
+    },
+    "unreadChats": "Lukemattomat keskustelut: {count}",
     "moveFeature": "Siirrä {feature}",
     "poweredBy": "Palvelun tarjoaa {name}",
     "noGiphyApiKey": "GIPHY-API-avainta ei löytynyt. Lisää se alusta-asetuksissa.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Valitse piiri",
       "source": "Tilauksen lähde",
       "products": "Tuotteet",
-      "searchPlaceholder": "Hae tuotteita nimellä tai koodilla",
+      "searchPlaceholder": "Hae tuotteita nimellä, slugilla, kategorialla tai koodilla",
+      "viewImage": "Näytä kuva: {name}",
       "noProducts": "Tuotteita ei löytynyt.",
       "stockOut": "Loppu",
       "chooseVariant": "Valitse tuotteen {name} variantti",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Alkaen",
       "to": "Asti",
+      "refresh": "Päivitä",
       "today": "Tänään",
       "previous": "Edellinen",
       "next": "Seuraava",
@@ -6355,6 +6366,8 @@
         "hint": "Vertaa jokaista vahvistusta tilauspaneeliin puhelinnumeron, summan ja päivämäärän perusteella.",
         "notConfigured": "Määritä tilauspaneelin linkki ja tietokannan nimi kohdassa Asetukset → Yleiset tarkistaaksesi, onko tilaukset tehty.",
         "check": "Tarkista tilauspaneelista",
+        "checkOne": "Tarkista tämä tilaus",
+        "checkedOne": "Tilaus tarkistettu.",
         "checking": "Tarkistetaan…",
         "placedHere": "Tehty chatista",
         "manual": {

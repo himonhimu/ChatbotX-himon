@@ -16,6 +16,7 @@ import { ViewFacebookProfileButton } from "../coexist/components/view-facebook-p
 import { GetContactNameButton } from "../contacts/components/get-contact-name-button"
 import { ContactInboxPanel } from "../contacts/contact-inbox-panel"
 import { disableBotAction } from "../conversations/actions/disable-bot.action"
+import { AdPreviewCard } from "../conversations/components/ad-preview-card"
 import ConversationList from "../conversations/conversation-list"
 import type { ConversationResource } from "../conversations/schema/resource"
 import {
@@ -159,6 +160,11 @@ export function MessageThreadPane({
               workspaceId={workspaceId}
             />
           </div>
+          <AdPreviewCard
+            conversationId={activeConversation.id}
+            key={`ad-${activeConversation.id}`}
+            workspaceId={workspaceId}
+          />
           <MessageList />
           <MessageInput />
         </div>

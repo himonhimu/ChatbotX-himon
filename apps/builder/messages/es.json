@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Cerrar",
     "retry": "Reintentar",
     "copy": "Copiar",
     "copyUrl": "Copiar URL",
@@ -15,6 +16,7 @@
     "addTextReply": "Añadir respuesta de texto",
     "markAsFollowUp": "Marcar para seguimiento",
     "removeFromFollowUp": "Quitar del seguimiento",
+    "markAsRead": "Marcar como leído",
     "markAsUnread": "Marcar como no leído",
     "archive": "Archivar",
     "unarchive": "Desarchivar",
@@ -3105,6 +3107,13 @@
     "title": "Editar perfil"
   },
   "messages": {
+    "adPreview": {
+      "label": "Abierto desde un anuncio",
+      "open": "Abrir el anuncio",
+      "showMore": "Mostrar el texto completo del anuncio",
+      "showLess": "Mostrar menos"
+    },
+    "unreadChats": "Chats no leídos: {count}",
     "moveFeature": "Mover {feature}",
     "poweredBy": "Con tecnología de {name}",
     "noGiphyApiKey": "No GIPHY API clave found. Por favor, Añadir one en Platform Ajustes.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Selecciona el distrito",
       "source": "Origen del pedido",
       "products": "Productos",
-      "searchPlaceholder": "Busca productos por nombre o código",
+      "searchPlaceholder": "Busca productos por nombre, slug, categoría o código",
+      "viewImage": "Ver imagen de {name}",
       "noProducts": "No se encontraron productos.",
       "stockOut": "Agotado",
       "chooseVariant": "Elige una variante de {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Desde",
       "to": "Hasta",
+      "refresh": "Actualizar",
       "today": "Hoy",
       "previous": "Anterior",
       "next": "Siguiente",
@@ -6355,6 +6366,8 @@
         "hint": "Compara cada confirmación con tu panel de pedidos por teléfono, importe y fecha.",
         "notConfigured": "Configura el enlace del panel de pedidos y el nombre de la base de datos en Ajustes → General para comprobar si los pedidos se registraron.",
         "check": "Comprobar en el panel de pedidos",
+        "checkOne": "Comprobar este pedido",
+        "checkedOne": "Pedido comprobado.",
         "checking": "Comprobando…",
         "placedHere": "Creado desde el chat",
         "manual": {

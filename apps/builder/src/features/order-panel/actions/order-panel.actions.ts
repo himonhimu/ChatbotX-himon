@@ -19,7 +19,9 @@ import {
 } from "@/lib/safe-action"
 import { getUserTimezone } from "@/lib/timezone"
 import {
+  type CheckOnePanelOrderResult,
   type CheckPanelOrdersRequest,
+  checkOnePanelOrderRequest,
   checkPanelOrdersRequest,
   type OrderPanelActionResult,
   type SetPanelOrderNumberResult,
@@ -124,6 +126,58 @@ export const checkAllPanelOrdersAction = superAdminActionClient
     return result
   })
 
+// The platform admin may act on any workspace's report; anyone else needs
+// "View reports" in the workspace they name.
+async function mayUseReport(
+  user: Parameters<typeof isSuperAdmin>[0],
+  workspaceId: string | undefined,
+): Promise<boolean> {
+  if (isSuperAdmin(user)) {
+    return true
+  }
+  const current = workspaceId
+    ? await getCurrentUserAndTargetWorkspace(workspaceId)
+    : null
+  return current
+    ? hasWorkspacePermission(
+        current.targetWorkspaceMember.permissions,
+        "reports",
+      )
+    : false
+}
+
+/**
+ * Looks one order confirmation up in the panel again, e.g. after the order
+ * was typed into the panel. Same access rule as the order number action.
+ */
+export const checkOnePanelOrderAction = authActionClient
+  .inputSchema(checkOnePanelOrderRequest)
+  .action(async ({ ctx, parsedInput }): Promise<CheckOnePanelOrderResult> => {
+    const { workspaceId, messageId, from, to } = parsedInput
+    if (!(await mayUseReport(ctx.user, workspaceId))) {
+      return { error: "notAllowed" }
+    }
+    // Read again on the server, scoped the same way the report was, so a
+    // message id from another workspace is never accepted.
+    const report = await agentReportService.getOrders({
+      from,
+      to,
+      timezone: await getUserTimezone(),
+      workspaceId,
+    })
+    const order = report.recent.find((row) => row.messageId === messageId)
+    if (!order) {
+      return { error: "unknownOrder" }
+    }
+    const { checked } = await orderPanelService.checkOrders([order])
+    if (checked === 0) {
+      return { error: "notConfigured" }
+    }
+    revalidatePath("/admin/reports")
+    revalidatePath(`/space/${order.workspaceId}/reports`)
+    return {}
+  })
+
 const ORDER_NUMBER_ERRORS = {
   orderPanelNotConfigured: "notConfigured",
   orderPanelOrderNotFound: "orderNotFound",
@@ -139,19 +193,8 @@ export const setPanelOrderNumberAction = authActionClient
   .inputSchema(setPanelOrderNumberRequest)
   .action(async ({ ctx, parsedInput }): Promise<SetPanelOrderNumberResult> => {
     const { workspaceId, messageId, orderNumber, from, to } = parsedInput
-    if (!isSuperAdmin(ctx.user)) {
-      const current = workspaceId
-        ? await getCurrentUserAndTargetWorkspace(workspaceId)
-        : null
-      const allowed = current
-        ? hasWorkspacePermission(
-            current.targetWorkspaceMember.permissions,
-            "reports",
-          )
-        : false
-      if (!allowed) {
-        return { error: "notAllowed" }
-      }
+    if (!(await mayUseReport(ctx.user, workspaceId))) {
+      return { error: "notAllowed" }
     }
 
     // The order is read again on the server, scoped the same way the report

@@ -11,6 +11,7 @@ import { getCurrentUserAndTargetWorkspace } from "@/lib/auth/utils"
 import { assertWorkspaceNotBlocked } from "@/lib/workspace-quota"
 import { workspaceAuthorizedMidddleware } from "@/middlewares/auth"
 import { authorizedAPI } from "@/orpc"
+import { getAdPreviewQuery } from "../queries/get-ad-preview.query"
 import { getPostDetailsQuery } from "../queries/get-post-details.query"
 import {
   findConversation,
@@ -18,9 +19,14 @@ import {
 } from "../queries/list-conversations.query"
 import { assignConversationSchema } from "../schema/action"
 import {
+  adPreviewRequest,
+  adPreviewResponse,
+  countUnreadConversationsRequest,
+  countUnreadConversationsResponse,
   listConversationsRequest,
   searchMessagesRequest,
   searchMessagesResponse,
+  UNREAD_COUNT_CAP,
 } from "../schema/query"
 import {
   findConversationRequest,
@@ -88,6 +94,35 @@ export const conversationsAuthenticatedAPI = {
           ),
         }),
     ),
+
+  countUnreadConversationsAuthenticatedAPI: authorizedAPI
+    .route({
+      method: "GET",
+      path: "/workspaces/{workspaceId}/unread-conversations/count",
+      summary: "Count the workspace's unread conversations",
+      tags: ["Conversations"],
+    })
+    .input(countUnreadConversationsRequest)
+    .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
+    .output(countUnreadConversationsResponse)
+    .handler(async ({ input }) => ({
+      count: await conversationService.countUnread({
+        workspaceId: input.workspaceId,
+        cap: UNREAD_COUNT_CAP,
+      }),
+    })),
+
+  getAdPreviewAuthenticatedAPI: authorizedAPI
+    .route({
+      method: "GET",
+      path: "/workspaces/{workspaceId}/conversation-ads/{id}",
+      summary: "The ad a conversation was opened from",
+      tags: ["Conversations"],
+    })
+    .input(adPreviewRequest)
+    .use(workspaceAuthorizedMidddleware, (input) => input.workspaceId)
+    .output(adPreviewResponse)
+    .handler(async ({ input }) => ({ data: await getAdPreviewQuery(input) })),
 
   searchMessagesAuthenticatedAPI: authorizedAPI
     .route({

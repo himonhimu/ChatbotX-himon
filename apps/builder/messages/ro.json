@@ -784,6 +784,7 @@
     "title": "Editează profilul"
   },
   "actions": {
+    "close": "Închide",
     "retry": "Reîncearcă",
     "copy": "Copiază",
     "copyUrl": "Copiază adresa URL",
@@ -799,6 +800,7 @@
     "addTextReply": "Adaugă răspuns text",
     "markAsFollowUp": "Marchează pentru urmărire",
     "removeFromFollowUp": "Elimină din urmărire",
+    "markAsRead": "Marchează ca citit",
     "markAsUnread": "Marchează ca necitit",
     "archive": "Arhivează",
     "unarchive": "Dezarhivează",
@@ -3105,6 +3107,13 @@
     "deleteConfirmation": "Ești absolut sigur?\nAceastă acțiune nu poate fi anulată.\nAceasta va șterge definitiv {feature} de pe serverele noastre."
   },
   "messages": {
+    "adPreview": {
+      "label": "Deschisă dintr-o reclamă",
+      "open": "Deschide reclama",
+      "showMore": "Arată tot textul reclamei",
+      "showLess": "Arată mai puțin"
+    },
+    "unreadChats": "Conversații necitite: {count}",
     "moveFeature": "Mută {feature}",
     "poweredBy": "Susținut de {name}",
     "noGiphyApiKey": "Nu a fost găsită nicio cheie API GIPHY. Te rugăm să adaugi una în Setările platformei.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Alege districtul",
       "source": "Sursa comenzii",
       "products": "Produse",
-      "searchPlaceholder": "Caută produse după nume sau cod",
+      "searchPlaceholder": "Caută produse după nume, slug, categorie sau cod",
+      "viewImage": "Vezi imaginea pentru {name}",
       "noProducts": "Niciun produs găsit.",
       "stockOut": "Stoc epuizat",
       "chooseVariant": "Alege o variantă pentru {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "De la",
       "to": "Până la",
+      "refresh": "Reîmprospătează",
       "today": "Astăzi",
       "previous": "Anterior",
       "next": "Următor",
@@ -6355,6 +6366,8 @@
         "hint": "Compară fiecare confirmare cu panoul de comenzi după numărul de telefon, sumă și dată.",
         "notConfigured": "Setează linkul panoului de comenzi și numele bazei de date în Setări → General pentru a verifica dacă s-au plasat comenzile.",
         "check": "Verifică în panoul de comenzi",
+        "checkOne": "Verifică această comandă",
+        "checkedOne": "Comanda a fost verificată.",
         "checking": "Se verifică…",
         "placedHere": "Plasată din conversație",
         "manual": {

@@ -1486,6 +1486,7 @@
     }
   },
   "actions": {
+    "close": "Chiudi",
     "retry": "Riprova",
     "copy": "Copia",
     "copyUrl": "Copia URL",
@@ -1501,6 +1502,7 @@
     "addTextReply": "Aggiungi risposta testuale",
     "markAsFollowUp": "Contrassegna per il follow-up",
     "removeFromFollowUp": "Rimuovi dal follow-up",
+    "markAsRead": "Contrassegna come letto",
     "markAsUnread": "Contrassegna come non letto",
     "archive": "Archivia",
     "unarchive": "Rimuovi dall'archivio",
@@ -3105,6 +3107,13 @@
     "deleteConfirmation": "Sei assolutamente sicuro?\nQuesta azione non può essere annullata.\nIl tuo {feature} verrà eliminato definitivamente dai nostri server."
   },
   "messages": {
+    "adPreview": {
+      "label": "Aperta da un annuncio",
+      "open": "Apri l'annuncio",
+      "showMore": "Mostra tutto il testo dell'annuncio",
+      "showLess": "Mostra meno"
+    },
+    "unreadChats": "Chat non lette: {count}",
     "moveFeature": "Sposta {feature}",
     "poweredBy": "Offerto da {name}",
     "noGiphyApiKey": "Nessuna chiave API GIPHY trovata. Aggiungine una nelle Impostazioni della piattaforma.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Seleziona il distretto",
       "source": "Origine dell'ordine",
       "products": "Prodotti",
-      "searchPlaceholder": "Cerca prodotti per nome o codice",
+      "searchPlaceholder": "Cerca prodotti per nome, slug, categoria o codice",
+      "viewImage": "Visualizza l'immagine di {name}",
       "noProducts": "Nessun prodotto trovato.",
       "stockOut": "Esaurito",
       "chooseVariant": "Scegli una variante di {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Dal",
       "to": "Al",
+      "refresh": "Aggiorna",
       "today": "Oggi",
       "previous": "Precedente",
       "next": "Successivo",
@@ -6355,6 +6366,8 @@
         "hint": "Confronta ogni conferma con il pannello ordini per numero di telefono, importo e data.",
         "notConfigured": "Imposta il link del pannello ordini e il nome del database in Impostazioni → Generale per verificare se gli ordini sono stati inseriti.",
         "check": "Verifica nel pannello ordini",
+        "checkOne": "Controlla questo ordine",
+        "checkedOne": "Ordine controllato.",
         "checking": "Verifica in corso…",
         "placedHere": "Creato dalla chat",
         "manual": {

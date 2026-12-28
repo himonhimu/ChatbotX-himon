@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Schließen",
     "retry": "Erneut versuchen",
     "copy": "Kopieren",
     "copyUrl": "URL kopieren",
@@ -15,6 +16,7 @@
     "addTextReply": "Textantwort hinzufügen",
     "markAsFollowUp": "Als Wiedervorlage markieren",
     "removeFromFollowUp": "Aus Wiedervorlage entfernen",
+    "markAsRead": "Als gelesen markieren",
     "markAsUnread": "Als ungelesen markieren",
     "archive": "Archivieren",
     "unarchive": "Aus Archiv entfernen",
@@ -3105,6 +3107,13 @@
     "deleteConfirmation": "Sind Sie sich ganz sicher?\nDiese Aktion kann nicht rückgängig gemacht werden.\nDadurch wird {feature} dauerhaft von unseren Servern gelöscht."
   },
   "messages": {
+    "adPreview": {
+      "label": "Über eine Anzeige geöffnet",
+      "open": "Anzeige öffnen",
+      "showMore": "Gesamten Anzeigentext anzeigen",
+      "showLess": "Weniger anzeigen"
+    },
+    "unreadChats": "Ungelesene Chats: {count}",
     "moveFeature": "{feature} verschieben",
     "poweredBy": "Bereitgestellt von {name}",
     "noGiphyApiKey": "Kein GIPHY-API-Schlüssel gefunden. Fügen Sie einen in den Plattformeinstellungen hinzu.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Bezirk wählen",
       "source": "Bestellquelle",
       "products": "Produkte",
-      "searchPlaceholder": "Produkte nach Name oder Code suchen",
+      "searchPlaceholder": "Produkte nach Name, Slug, Kategorie oder Code suchen",
+      "viewImage": "Bild von {name} anzeigen",
       "noProducts": "Keine Produkte gefunden.",
       "stockOut": "Ausverkauft",
       "chooseVariant": "Variante von {name} wählen",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Von",
       "to": "Bis",
+      "refresh": "Aktualisieren",
       "today": "Heute",
       "previous": "Zurück",
       "next": "Weiter",
@@ -6355,6 +6366,8 @@
         "hint": "Vergleicht jede Bestätigung anhand von Telefonnummer, Betrag und Datum mit Ihrem Bestellpanel.",
         "notConfigured": "Legen Sie unter Einstellungen → Allgemein den Link und den Datenbanknamen des Bestellpanels fest, um zu prüfen, ob Bestellungen angelegt wurden.",
         "check": "Im Bestellpanel prüfen",
+        "checkOne": "Diese Bestellung prüfen",
+        "checkedOne": "Bestellung geprüft.",
         "checking": "Wird geprüft…",
         "placedHere": "Aus dem Chat angelegt",
         "manual": {

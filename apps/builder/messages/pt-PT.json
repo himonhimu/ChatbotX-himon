@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Fechar",
     "retry": "Tentar novamente",
     "copy": "Copiar",
     "copyUrl": "Copiar URL",
@@ -15,6 +16,7 @@
     "addTextReply": "Adicionar resposta de texto",
     "markAsFollowUp": "Marcar para acompanhamento",
     "removeFromFollowUp": "Remover do acompanhamento",
+    "markAsRead": "Marcar como lida",
     "markAsUnread": "Marcar como não lida",
     "archive": "Arquivar",
     "unarchive": "Desarquivar",
@@ -3105,6 +3107,13 @@
     "deleteConfirmation": "Tem a certeza absoluta?\nEsta ação não pode ser anulada.\nIsto eliminará permanentemente {feature} dos nossos servidores."
   },
   "messages": {
+    "adPreview": {
+      "label": "Aberta a partir de um anúncio",
+      "open": "Abrir o anúncio",
+      "showMore": "Mostrar o texto completo do anúncio",
+      "showLess": "Mostrar menos"
+    },
+    "unreadChats": "Conversas não lidas: {count}",
     "moveFeature": "Mover {feature}",
     "poweredBy": "Com tecnologia de {name}",
     "noGiphyApiKey": "Não foi encontrada nenhuma chave da API do GIPHY. Adicione uma nas Definições da plataforma.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Selecione o distrito",
       "source": "Origem da encomenda",
       "products": "Produtos",
-      "searchPlaceholder": "Pesquise produtos por nome ou código",
+      "searchPlaceholder": "Pesquise produtos por nome, slug, categoria ou código",
+      "viewImage": "Ver imagem de {name}",
       "noProducts": "Nenhum produto encontrado.",
       "stockOut": "Esgotado",
       "chooseVariant": "Escolha uma variante de {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "De",
       "to": "Até",
+      "refresh": "Atualizar",
       "today": "Hoje",
       "previous": "Anterior",
       "next": "Seguinte",
@@ -6355,6 +6366,8 @@
         "hint": "Compara cada confirmação com o seu painel de encomendas por telefone, valor e data.",
         "notConfigured": "Defina a ligação do painel de encomendas e o nome da base de dados em Definições → Geral para verificar se as encomendas foram registadas.",
         "check": "Verificar no painel de encomendas",
+        "checkOne": "Verificar esta encomenda",
+        "checkedOne": "Encomenda verificada.",
         "checking": "A verificar…",
         "placedHere": "Criada a partir da conversa",
         "manual": {

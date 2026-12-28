@@ -21,6 +21,7 @@ import {
 } from "lucide-react"
 import Link from "next/link"
 import { getFormatter, getTranslations } from "next-intl/server"
+import { CheckOneButton } from "@/features/order-panel/components/check-one-button"
 import { CheckPanelButton } from "@/features/order-panel/components/check-panel-button"
 import { OrderNumberButton } from "@/features/order-panel/components/order-number-button"
 import {
@@ -187,6 +188,14 @@ export async function OrdersReport({
           <span className="text-muted-foreground text-xs italic">
             {t("orders.panel.manual.badge")}
           </span>
+        )}
+        {panel.configured && (
+          <CheckOneButton
+            from={panel.from}
+            messageId={order.messageId}
+            to={panel.to}
+            workspaceId={panel.workspaceId}
+          />
         )}
         {panel.configured && (
           <OrderNumberButton

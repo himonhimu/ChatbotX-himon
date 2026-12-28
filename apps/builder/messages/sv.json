@@ -4,6 +4,7 @@
     "title": "QR-kod"
   },
   "actions": {
+    "close": "Stäng",
     "retry": "Försök igen",
     "actions": "Åtgärder",
     "activate": "Aktivera",
@@ -84,6 +85,7 @@
     "loginWithMagicLink": "Logga in med magisk länk",
     "manage": "Hantera",
     "markAsFollowUp": "Markera för uppföljning",
+    "markAsRead": "Markera som läst",
     "markAsUnread": "Markera som oläst",
     "messagePlaceholder": "Meddelande...",
     "more": "Mer",
@@ -3754,6 +3756,13 @@
     "toolsGroup": "Verktyg"
   },
   "messages": {
+    "adPreview": {
+      "label": "Öppnad från en annons",
+      "open": "Öppna annonsen",
+      "showMore": "Visa hela annonstexten",
+      "showLess": "Visa mindre"
+    },
+    "unreadChats": "Olästa chattar: {count}",
     "addFeature": "Lägg till {feature}",
     "archiveFeature": "Arkivera {feature}",
     "archiveFeatureDescription": "Är du säker på att du vill arkivera {feature}?",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Välj distrikt",
       "source": "Orderkälla",
       "products": "Produkter",
-      "searchPlaceholder": "Sök produkter efter namn eller kod",
+      "searchPlaceholder": "Sök produkter efter namn, slug, kategori eller kod",
+      "viewImage": "Visa bild av {name}",
       "noProducts": "Inga produkter hittades.",
       "stockOut": "Slut i lager",
       "chooseVariant": "Välj en variant av {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "Från",
       "to": "Till",
+      "refresh": "Uppdatera",
       "today": "Idag",
       "previous": "Föregående",
       "next": "Nästa",
@@ -6355,6 +6366,8 @@
         "hint": "Jämför varje bekräftelse med din orderpanel utifrån telefonnummer, belopp och datum.",
         "notConfigured": "Ange orderpanelens länk och databasnamn under Inställningar → Allmänt för att kontrollera om beställningar har lagts.",
         "check": "Kontrollera i orderpanelen",
+        "checkOne": "Kontrollera den här ordern",
+        "checkedOne": "Ordern har kontrollerats.",
         "checking": "Kontrollerar…",
         "placedHere": "Lagd från chatten",
         "manual": {

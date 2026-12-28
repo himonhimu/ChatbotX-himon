@@ -3,6 +3,7 @@
 type Raw = Record<string, unknown>
 
 const SPACES_RE = /\s+/
+const SLUG_SEPARATORS_RE = /[-_]+/g
 
 /** Where an order came from, as the panel names its sources. */
 export const PLACE_ORDER_SOURCES = [
@@ -19,6 +20,11 @@ export type PanelProduct = {
   productId: number
   code: string | null
   name: string
+  // The product's link name on the shop, e.g. `girls-winter-combo`.
+  slug: string | null
+  category: string | null
+  // Link of the product's picture, when it has one.
+  imageUrl: string | null
   // List price and the discounted price (0 when there is none).
   price: number
   offerPrice: number
@@ -117,7 +123,37 @@ function compact<T>(list: (T | null)[]): T[] {
   return list.filter((item): item is T => item !== null)
 }
 
-export function parsePanelProducts(body: unknown): PanelProduct[] {
+// Where the panel serves product pictures from, under its main link.
+const PRODUCT_IMAGE_FOLDER = "productimages"
+
+/** The link of a product picture, or null without a file name or a base. */
+export function panelProductImageUrl(
+  baseUrl: string | null | undefined,
+  fileName: unknown,
+): string | null {
+  const name = str(fileName)
+  if (!(baseUrl && name) || name.includes("/") || name.includes("\\")) {
+    return null
+  }
+  const base = baseUrl.replace(TRAILING_SLASHES_RE, "")
+  // Encoded as stored: some file names hold a literal "%20".
+  return `${base}/${PRODUCT_IMAGE_FOLDER}/${encodeURIComponent(name)}`
+}
+
+/**
+ * The list price to show struck through next to what is charged, or null when
+ * there is no lower offer price.
+ */
+export const cutPrice = (item: {
+  price: number
+  offerPrice: number
+}): number | null =>
+  item.offerPrice > 0 && item.offerPrice < item.price ? item.price : null
+
+export function parsePanelProducts(
+  body: unknown,
+  baseUrl?: string | null,
+): PanelProduct[] {
   return compact(
     rows(body).map((raw) => {
       const productId = id(raw.product_id)
@@ -129,6 +165,9 @@ export function parsePanelProducts(body: unknown): PanelProduct[] {
         productId,
         code: raw.product_code == null ? null : String(raw.product_code),
         name,
+        slug: str(raw.slug),
+        category: str(raw.category_name),
+        imageUrl: panelProductImageUrl(baseUrl, raw.product_image_name),
         price: num(raw.selling_price),
         offerPrice: num(raw.offerPrice ?? raw.offer_price),
         hasVariants: flag(raw.has_variance),
@@ -184,7 +223,10 @@ export const defaultUnitPrice = (item: {
   offerPrice: number
 }): number => (item.offerPrice > 0 ? item.offerPrice : item.price)
 
-/** Products whose name or code contains every word of the search. */
+/**
+ * Products whose name, slug, category or code contains every word of the
+ * search. A slug matches typed with its dashes or with spaces instead.
+ */
 export function searchPanelProducts(
   products: readonly PanelProduct[],
   search: string,
@@ -192,7 +234,16 @@ export function searchPanelProducts(
 ): PanelProduct[] {
   const words = search.toLowerCase().split(SPACES_RE).filter(Boolean)
   const found = products.filter((product) => {
-    const haystack = `${product.name} ${product.code ?? ""}`.toLowerCase()
+    const slug = product.slug ?? ""
+    const haystack = [
+      product.name,
+      slug,
+      slug.replace(SLUG_SEPARATORS_RE, " "),
+      product.category ?? "",
+      product.code ?? "",
+    ]
+      .join(" ")
+      .toLowerCase()
     return words.every((word) => haystack.includes(word))
   })
   return found.slice(0, limit)

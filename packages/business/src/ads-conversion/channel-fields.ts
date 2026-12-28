@@ -257,3 +257,53 @@ export function resolveAdReferral(
     sourceUrl: referral.sourceUrl ?? buildAdPostUrl(referral, origin),
   }
 }
+
+/** What the inbox shows about the ad a chat was opened from. */
+export type AdPreviewInfo = AdReferralInfo & {
+  /** The ad's picture (a video ad's thumbnail), when the click carried one. */
+  imageUrl: string | null
+  /**
+   * The ad's post as the Graph API names it (`<pageId>_<postId>`), for reading
+   * its text. Messenger only; null when either id is missing or not numeric.
+   */
+  graphPostId: string | null
+}
+
+const httpsUrl = (value: string | null | undefined): string | null => {
+  if (!value) {
+    return null
+  }
+  try {
+    return new URL(value).protocol === "https:" ? value : null
+  } catch {
+    return null
+  }
+}
+
+/**
+ * {@link resolveAdReferral} plus what a preview card needs. Null for a chat
+ * that did not come from a paid ad. Never returns the raw referral.
+ */
+export function resolveAdPreview(
+  referral: ContactInboxReferral | null | undefined,
+  origin?: AdReferralOrigin,
+): AdPreviewInfo | null {
+  const info = resolveAdReferral(referral, origin)
+  if (!(info && referral)) {
+    return null
+  }
+  const pageId = origin?.inboxSourceId
+  const postId = referral.postId
+  const hasGraphPost =
+    origin?.channel === "messenger" &&
+    Boolean(pageId && postId) &&
+    NUMERIC_ID_RE.test(pageId ?? "") &&
+    NUMERIC_ID_RE.test(postId ?? "")
+  return {
+    adTitle: info.adTitle,
+    // Only ever rendered as a link or an image source.
+    sourceUrl: httpsUrl(info.sourceUrl),
+    imageUrl: httpsUrl(referral.photoUrl) ?? httpsUrl(referral.videoUrl),
+    graphPostId: hasGraphPost ? `${pageId}_${postId}` : null,
+  }
+}

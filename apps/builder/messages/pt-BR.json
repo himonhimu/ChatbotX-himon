@@ -1,5 +1,6 @@
 {
   "actions": {
+    "close": "Fechar",
     "retry": "Tentar novamente",
     "copy": "Copiar",
     "copyUrl": "Copiar URL",
@@ -15,6 +16,7 @@
     "addTextReply": "Adicionar resposta de texto",
     "markAsFollowUp": "Marcar para acompanhamento",
     "removeFromFollowUp": "Remover do acompanhamento",
+    "markAsRead": "Marcar como lida",
     "markAsUnread": "Marcar como não lida",
     "archive": "Arquivar",
     "unarchive": "Desarquivar",
@@ -3084,6 +3086,13 @@
     "deleteConfirmation": "Você tem certeza absoluta?\nEsta ação não pode ser desfeita.\nIsso excluirá permanentemente {feature} dos nossos servidores."
   },
   "messages": {
+    "adPreview": {
+      "label": "Aberta a partir de um anúncio",
+      "open": "Abrir o anúncio",
+      "showMore": "Mostrar o texto completo do anúncio",
+      "showLess": "Mostrar menos"
+    },
+    "unreadChats": "Conversas não lidas: {count}",
     "moveFeature": "Mover {feature}",
     "poweredBy": "Desenvolvido por {name}",
     "noGiphyApiKey": "Nenhuma chave da API do GIPHY encontrada. Adicione uma nas Configurações da plataforma.",
@@ -6224,7 +6233,8 @@
       "selectDistrict": "Selecione o distrito",
       "source": "Origem do pedido",
       "products": "Produtos",
-      "searchPlaceholder": "Busque produtos por nome ou código",
+      "searchPlaceholder": "Busque produtos por nome, slug, categoria ou código",
+      "viewImage": "Ver imagem de {name}",
       "noProducts": "Nenhum produto encontrado.",
       "stockOut": "Sem estoque",
       "chooseVariant": "Escolha uma variante de {name}",
@@ -6274,6 +6284,7 @@
     "filters": {
       "from": "De",
       "to": "Até",
+      "refresh": "Atualizar",
       "today": "Hoje",
       "previous": "Anterior",
       "next": "Próximo",
@@ -6355,6 +6366,8 @@
         "hint": "Compara cada confirmação com o seu painel de pedidos por telefone, valor e data.",
         "notConfigured": "Defina o link do painel de pedidos e o nome do banco de dados em Configurações → Geral para verificar se os pedidos foram feitos.",
         "check": "Verificar no painel de pedidos",
+        "checkOne": "Verificar este pedido",
+        "checkedOne": "Pedido verificado.",
         "checking": "Verificando…",
         "placedHere": "Feito pela conversa",
         "manual": {

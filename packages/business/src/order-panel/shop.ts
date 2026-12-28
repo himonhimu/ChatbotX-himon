@@ -436,12 +436,13 @@ class OrderPanelShopService extends BaseService {
   private async listProducts(workspaceId: string): Promise<PanelProduct[]> {
     const settings = await this.requireSettings(workspaceId)
     return await withCache(
-      `order-panel:products:${workspaceId}:${settings.dbName}`,
+      `order-panel:products:v3:${workspaceId}:${settings.dbName}`,
       async () =>
         parsePanelProducts(
           await panelGet(settings, "products", {
             only_active: "true",
           }),
+          settings.baseUrl,
         ),
       { ttl: PRODUCT_CACHE_SECONDS },
     )

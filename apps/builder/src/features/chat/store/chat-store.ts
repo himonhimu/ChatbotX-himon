@@ -12,6 +12,7 @@ import type {
   ListConversationItemResource,
   ListConversationsResponse,
 } from "@/features/conversations/schema/resource"
+import { withMarkedUnread } from "@/features/conversations/utils/unread"
 import type {
   MessageResource,
   MessageResourceWithRelations,
@@ -395,6 +396,11 @@ export const createChatStore = () => {
         const updatedConversations = [...conversations]
         const conversation = { ...updatedConversations[conversationIndex] }
         conversation.agentLastReadAt = new Date()
+        // Opening a chat also ends a hand-set "unread".
+        conversation.additionalAttributes = withMarkedUnread(
+          conversation,
+          false,
+        )
 
         updatedConversations[conversationIndex] = conversation
         set({ conversations: updatedConversations })
@@ -782,7 +788,18 @@ export const createChatStore = () => {
         const readAt = new Date()
         updateConversation(message.conversationId, {
           agentLastReadAt: readAt,
-          ...(isAgentReply ? { adminRepliedAt: readAt } : {}),
+          ...(isAgentReply
+            ? {
+                adminRepliedAt: readAt,
+                // The server drops a hand-set "unread" on a reply too.
+                additionalAttributes: withMarkedUnread(
+                  get().conversations.find(
+                    (c) => c.id === message.conversationId,
+                  ) ?? {},
+                  false,
+                ),
+              }
+            : {}),
         })
       }
 

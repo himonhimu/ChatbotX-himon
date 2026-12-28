@@ -1,10 +1,12 @@
 import { describe, expect, it } from "vitest"
 import {
   buildPlaceOrderBody,
+  cutPrice,
   defaultUnitPrice,
   normalizePanelEndpoint,
   panelBaseUrl,
   panelEndpointUrl,
+  panelProductImageUrl,
   parsePanelDistricts,
   parsePanelOrderItems,
   parsePanelProducts,
@@ -73,6 +75,46 @@ describe("catalog parsers", () => {
     expect(find("1042")).toEqual([101])
     expect(find("shoes")).toEqual([])
     expect(searchPanelProducts(products, "", 1)).toHaveLength(1)
+  })
+
+  it("searches by category and builds the picture link", () => {
+    const [shirt, plain] = parsePanelProducts(
+      [
+        {
+          product_id: 7,
+          product_name_en: "Boys Combo",
+          category_name: "Winter Boys",
+          slug: "boys-winter-combo-red",
+          product_image_name: "177_red shirt%20a.webp",
+          selling_price: 1200,
+          offerPrice: 850,
+        },
+        { product_id: 8, product_name_en: "Plain Cap", selling_price: 300 },
+      ],
+      "https://api.shop.test/",
+    )
+    expect(shirt.imageUrl).toBe(
+      "https://api.shop.test/productimages/177_red%20shirt%2520a.webp",
+    )
+    expect(plain).toMatchObject({ category: null, imageUrl: null })
+    expect(
+      searchPanelProducts([shirt, plain], "winter", 10).map((p) => p.productId),
+    ).toEqual([7])
+    expect(
+      panelProductImageUrl("https://api.shop.test", "../a.webp"),
+    ).toBeNull()
+    const bySlug = (search: string) =>
+      searchPanelProducts([shirt, plain], search, 10).map((p) => p.productId)
+    expect(bySlug("boys-winter-combo-red")).toEqual([7])
+    expect(bySlug("Combo-Red")).toEqual([7])
+    expect(bySlug("combo red")).toEqual([7])
+    expect(panelProductImageUrl(null, "a.webp")).toBeNull()
+  })
+
+  it("shows the list price cut only above a real offer price", () => {
+    expect(cutPrice({ price: 1200, offerPrice: 850 })).toBe(1200)
+    expect(cutPrice({ price: 1200, offerPrice: 0 })).toBeNull()
+    expect(cutPrice({ price: 1200, offerPrice: 1200 })).toBeNull()
   })
 
   it("reads variants, districts and order items", () => {
