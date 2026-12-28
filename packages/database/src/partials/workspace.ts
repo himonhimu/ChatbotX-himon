@@ -56,6 +56,9 @@ export const workspaceMemberPermissionsSchema = z.object({
   // `canManageTeamUsers`.
   teamUserCreate: z.boolean().optional(),
   teamUserUpdate: z.boolean().optional(),
+  // Whether this person may open the workspace Reports page (orders and
+  // activity per user). Missing means "no" — read it with `canViewReports`.
+  reports: z.boolean().optional(),
   // Not a permission: marks a deactivated member. An inactive member has no
   // access to the workspace at all — read it with `isMemberInactive`, and
   // change it only through `teamUserService.setActive`.
@@ -109,6 +112,19 @@ export function canSyncHistory(
     return false
   }
   return permissions.superAdmin === true || permissions.syncHistory !== false
+}
+
+/**
+ * Whether a member may open the workspace Reports page. A super admin always
+ * may; anyone else needs the explicit flag (a missing flag means "no").
+ */
+export function canViewReports(
+  permissions: Record<string, unknown> | null | undefined,
+): boolean {
+  if (!permissions) {
+    return false
+  }
+  return permissions.superAdmin === true || permissions.reports === true
 }
 
 export const teamUserActions = ["create", "update"] as const

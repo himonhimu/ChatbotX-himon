@@ -1681,7 +1681,8 @@
       "syncHistory": "Messenger-Verlauf synchronisieren",
       "teamUserCreate": "Benutzer erstellen",
       "teamUserUpdate": "Benutzer bearbeiten",
-      "createWorkspace": "Arbeitsbereiche erstellen"
+      "createWorkspace": "Arbeitsbereiche erstellen",
+      "reports": "Berichte ansehen"
     },
     "member": {
       "label": "Mitglied"
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Aus Favoriten entfernen",
     "deleteFile": "Datei löschen",
     "renameFile": "Datei umbenennen",
+    "viewImage": "Bild ansehen",
     "fileName": "Dateiname",
     "renameFileFailed": "Die Datei konnte nicht umbenannt werden. Bitte versuche es erneut.",
     "play": "Abspielen",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Bot-Felder"
   },
+  "orderPanel": {
+    "title": "Bestellpanel",
+    "description": "Berichte können jede Bestellbestätigung mit Ihrem Bestellpanel abgleichen, um zu sehen, ob die Bestellung angelegt wurde.",
+    "apiUrl": "Panel-Link",
+    "dbName": "Datenbankname",
+    "saved": "Einstellungen des Bestellpanels gespeichert.",
+    "saveFailed": "Die Einstellungen des Bestellpanels konnten nicht gespeichert werden.",
+    "invalid": "Geben Sie einen vollständigen Link (https://…) und einen Datenbanknamen aus Buchstaben, Ziffern, Punkten, Binde- oder Unterstrichen ein."
+  },
   "agentReports": {
     "title": "Berichte",
     "description": "Bestellungen und Aktivität pro Nutzer, ausgelesen aus den im Chat gesendeten Nachrichten.",
@@ -6238,12 +6249,68 @@
       "recentHint": "Die im Chat gefundenen Bestellbestätigungen, neueste zuerst. Öffne den Chat, um eine zu prüfen.",
       "empty": "In diesem Zeitraum wurden keine Bestellungen gefunden.",
       "openChat": "Chat öffnen",
+      "excluded": {
+        "title": "Ausgeschlossene Bestellungen ({count})",
+        "hint": "Manuell entfernt und in den Summen oben nicht mitgezählt. Stellen Sie eine wieder her, um sie wieder zu zählen.",
+        "exclude": "Ausschließen",
+        "restore": "Wiederherstellen",
+        "dialogTitle": "Diese Bestellung ausschließen",
+        "dialogDescription": "Sie wird aus den Summen herausgenommen und mit Ihrer Notiz in einer eigenen Liste geführt.",
+        "note": "Notiz",
+        "defaultNote": "Kunde hat abgelehnt",
+        "by": "{name} · {date}",
+        "done": "Bestellung ausgeschlossen.",
+        "restored": "Bestellung wiederhergestellt.",
+        "failed": "Die Bestellung konnte nicht aktualisiert werden."
+      },
+      "panel": {
+        "hint": "Vergleicht jede Bestätigung anhand von Telefonnummer, Betrag und Datum mit Ihrem Bestellpanel.",
+        "notConfigured": "Legen Sie unter Einstellungen → Allgemein den Link und den Datenbanknamen des Bestellpanels fest, um zu prüfen, ob Bestellungen angelegt wurden.",
+        "check": "Im Bestellpanel prüfen",
+        "checking": "Wird geprüft…",
+        "manual": {
+          "add": "Bestellnummer hinzufügen",
+          "change": "Bestellnummer ändern",
+          "badge": "Bestellnummer manuell hinzugefügt",
+          "dialogTitle": "Bestellnummer aus dem Panel",
+          "dialogDescription": "Geben Sie die Bestellnummer ein, die Sie im Bestellpanel gefunden haben. Die Bestellung wird aus dem Panel gelesen und als angelegt markiert. Nummer leeren und speichern, um sie zu entfernen.",
+          "label": "Bestellnummer",
+          "saved": "Bestellnummer gespeichert.",
+          "removed": "Bestellnummer entfernt.",
+          "notFound": "Im Panel gibt es keine Bestellung mit dieser Nummer.",
+          "failed": "Die Bestellnummer konnte nicht gespeichert werden."
+        },
+        "progress": "Prüfe {done} von {total}…",
+        "summary": {
+          "all": "Alle",
+          "matched": "Übereinstimmend",
+          "partial": "Teilweise übereinstimmend",
+          "notMatched": "Nicht übereinstimmend",
+          "fetched": "Abgerufen",
+          "notFetched": "Nicht abgerufen",
+          "empty": "Keine Bestellungen in dieser Gruppe."
+        },
+        "checked": "{count} Bestellungen geprüft.",
+        "failed": "Das Bestellpanel konnte nicht geprüft werden.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Angelegt",
+          "partial": "Teilweise Übereinstimmung",
+          "no_match": "Nur andere Bestellungen",
+          "no_order": "Nicht angelegt",
+          "no_number": "Keine Telefonnummer",
+          "error": "Prüfung fehlgeschlagen",
+          "unchecked": "Nicht geprüft"
+        }
+      },
       "columns": {
         "user": "Nutzer",
         "orders": "Bestellungen",
         "amount": "Betrag",
         "average": "Durchschnitt",
         "share": "Anteil",
+        "phone": "Telefon",
+        "panel": "Bestellpanel",
         "date": "Datum",
         "time": "Uhrzeit",
         "message": "Bestätigungsnachricht"

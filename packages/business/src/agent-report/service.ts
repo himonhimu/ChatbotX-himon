@@ -4,6 +4,7 @@ import { addDays, differenceInCalendarDays, format, parseISO } from "date-fns"
 import { fromZonedTime } from "date-fns-tz"
 import { BaseService } from "../base.service"
 import { ChatbotXException } from "../errors"
+import { collectOrderPhones } from "../order-panel/phones"
 import {
   type ActivityDay,
   type ActivitySummary,
@@ -11,6 +12,7 @@ import {
   createDayResolver,
   EXTERNAL_AGENT_KEY,
 } from "./activity"
+import { type OrderExclusion, orderExclusionService } from "./exclusions"
 import {
   AGENT_REPORT_BREAK_MINUTES,
   AGENT_REPORT_DEFAULT_ALERT_MINUTES,
@@ -22,6 +24,9 @@ const MAX_ALERT_MINUTES = 240
 const ROW_LIMIT = 300_000
 const RECENT_ORDERS = 100
 const SLIP_PREVIEW_LENGTH = 400
+// A customer usually sends the number shortly before the order is confirmed.
+const PHONE_LOOKBACK_DAYS = 30
+const PHONE_MESSAGE_LIMIT = 20_000
 
 export type AgentReportUser = {
   key: string
@@ -56,6 +61,9 @@ export type AgentOrder = {
   amount: number
   user: AgentReportUser
   preview: string
+  // Bangladeshi mobile numbers for this order, most likely first. Filled for
+  // the `recent` list only.
+  phones: string[]
 }
 
 export type AgentOrderTotals = { orders: number; amount: number }
@@ -65,6 +73,10 @@ export type AgentOrderReport = {
   byUser: (AgentOrderTotals & { user: AgentReportUser })[]
   byDay: (AgentOrderTotals & { date: string })[]
   recent: AgentOrder[]
+  // Orders someone took out of the report by hand (e.g. the customer
+  // declined). Not counted in any total above. Newest first, capped like
+  // `recent`.
+  excluded: (AgentOrder & { exclusion: OrderExclusion })[]
   truncated: boolean
 }
 
@@ -139,7 +151,7 @@ class AgentReportService extends BaseService {
     // conversation on the same day is one order, and the latest copy wins.
     const unique = new Map<
       string,
-      Omit<AgentOrder, "user"> & { userKey: string }
+      Omit<AgentOrder, "user"> & { userKey: string; slipText: string }
     >()
     for (const row of candidates) {
       if (!looksLikeOrderSlip(row.text)) {
@@ -160,17 +172,46 @@ class AgentReportService extends BaseService {
         amount,
         userKey: userKeyOf(row.senderId),
         preview: row.text.slice(0, SLIP_PREVIEW_LENGTH),
+        slipText: row.text,
+        phones: [],
       })
     }
 
+    // Exclusions are applied after the de-duplication above, so excluding the
+    // latest copy of a slip also hides its earlier copies.
+    const exclusions = await this.loadExclusions(
+      input.workspaceId
+        ? [input.workspaceId]
+        : [...unique.values()].map((order) => order.workspaceId),
+    )
+    const exclusionOf = (order: { workspaceId: string; messageId: string }) =>
+      exclusions.get(order.workspaceId)?.[order.messageId]
+
     const found = [...unique.values()]
     const users = await this.resolveUsers(found.map((order) => order.userKey))
-    const orders: AgentOrder[] = found
+    const orders: (AgentOrder & { slipText: string })[] = found
       .map(({ userKey, ...order }) => ({
         ...order,
         user: users.get(userKey) ?? externalUser(),
       }))
       .sort((a, b) => b.at - a.at)
+      .filter((order) => !exclusionOf(order))
+    const excludedOrders = found
+      .filter((order) => exclusionOf(order))
+      .sort((a, b) => b.at - a.at)
+      .slice(0, RECENT_ORDERS)
+      .map(({ userKey, ...order }) => ({
+        ...order,
+        user: users.get(userKey) ?? externalUser(),
+      }))
+    const [recent, excludedWithPhones] = await Promise.all([
+      this.withPhones(orders.slice(0, RECENT_ORDERS), window),
+      this.withPhones(excludedOrders, window),
+    ])
+    const excluded = excludedWithPhones.flatMap((order) => {
+      const exclusion = exclusionOf(order)
+      return exclusion ? [{ ...order, exclusion }] : []
+    })
 
     const totals: AgentOrderTotals = { orders: 0, amount: 0 }
     const byUser = new Map<string, AgentOrderReport["byUser"][number]>()
@@ -202,9 +243,59 @@ class AgentReportService extends BaseService {
       totals,
       byUser: [...byUser.values()].sort((a, b) => b.orders - a.orders),
       byDay: [...byDay.values()].sort((a, b) => b.date.localeCompare(a.date)),
-      recent: orders.slice(0, RECENT_ORDERS),
+      recent,
+      excluded,
       truncated: candidates.length >= ROW_LIMIT,
     }
+  }
+
+  private async loadExclusions(
+    workspaceIds: string[],
+  ): Promise<Map<string, Record<string, OrderExclusion>>> {
+    const distinct = [...new Set(workspaceIds)]
+    const lists = await Promise.all(
+      distinct.map((workspaceId) => orderExclusionService.list(workspaceId)),
+    )
+    return new Map(
+      distinct.map((workspaceId, index) => [workspaceId, lists[index]]),
+    )
+  }
+
+  /** Adds each order's phone numbers and drops the full slip text. */
+  private async withPhones(
+    orders: (AgentOrder & { slipText: string })[],
+    window: { from: Date; to: Date },
+  ): Promise<AgentOrder[]> {
+    const conversationIds = [
+      ...new Set(orders.map((order) => order.conversationId)),
+    ]
+    const [contacts, messages] = await Promise.all([
+      agentReportRepository.listConversationContactPhones(conversationIds),
+      agentReportRepository.listPhoneMessages({
+        conversationIds,
+        from: addDays(window.from, -PHONE_LOOKBACK_DAYS),
+        to: addDays(window.to, 1),
+        limit: PHONE_MESSAGE_LIMIT,
+      }),
+    ])
+    const contactPhone = new Map(
+      contacts.map((row) => [row.conversationId, row.phoneNumber]),
+    )
+    const chatTexts = new Map<string, string[]>()
+    for (const row of messages) {
+      const texts = chatTexts.get(row.conversationId) ?? []
+      texts.push(row.text)
+      chatTexts.set(row.conversationId, texts)
+    }
+
+    return orders.map(({ slipText, ...order }) => ({
+      ...order,
+      phones: collectOrderPhones({
+        slipText,
+        contactPhone: contactPhone.get(order.conversationId),
+        chatTexts: chatTexts.get(order.conversationId),
+      }),
+    }))
   }
 
   private resolveWindow(input: AgentReportRange) {

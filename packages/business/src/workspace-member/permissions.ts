@@ -23,4 +23,5 @@ export const FULL_WORKSPACE_MEMBER_PERMISSIONS: WorkspaceMemberPermissions =
     syncHistory: true,
     teamUserCreate: true,
     teamUserUpdate: true,
+    reports: true,
   })

@@ -1681,7 +1681,8 @@
       "syncHistory": "Sinkronkan riwayat Messenger",
       "teamUserCreate": "Membuat pengguna",
       "teamUserUpdate": "Mengedit pengguna",
-      "createWorkspace": "Membuat ruang kerja"
+      "createWorkspace": "Membuat ruang kerja",
+      "reports": "Lihat laporan"
     },
     "member": {
       "label": "Anggota"
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Hapus dari favorit",
     "deleteFile": "Hapus file",
     "renameFile": "Ganti nama file",
+    "viewImage": "Lihat gambar",
     "fileName": "Nama file",
     "renameFileFailed": "Tidak dapat mengganti nama file. Silakan coba lagi.",
     "play": "Putar",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Kolom Bot"
   },
+  "orderPanel": {
+    "title": "Panel pesanan",
+    "description": "Laporan dapat membandingkan setiap konfirmasi pesanan dengan panel pesanan Anda untuk melihat apakah pesanan sudah dibuat.",
+    "apiUrl": "Tautan panel",
+    "dbName": "Nama database",
+    "saved": "Pengaturan panel pesanan disimpan.",
+    "saveFailed": "Tidak dapat menyimpan pengaturan panel pesanan.",
+    "invalid": "Masukkan tautan lengkap (https://…) dan nama database dengan huruf, angka, titik, tanda hubung, atau garis bawah."
+  },
   "agentReports": {
     "title": "Laporan",
     "description": "Pesanan dan aktivitas per pengguna, dibaca dari pesan yang dikirim di chat.",
@@ -6238,12 +6249,68 @@
       "recentHint": "Konfirmasi pesanan yang ditemukan di chat, terbaru lebih dulu. Buka chat untuk memeriksanya.",
       "empty": "Tidak ada pesanan yang ditemukan pada periode ini.",
       "openChat": "Buka chat",
+      "excluded": {
+        "title": "Pesanan yang dikecualikan ({count})",
+        "hint": "Dikeluarkan secara manual dan tidak dihitung dalam total di atas. Pulihkan untuk menghitungnya lagi.",
+        "exclude": "Kecualikan",
+        "restore": "Pulihkan",
+        "dialogTitle": "Kecualikan pesanan ini",
+        "dialogDescription": "Pesanan ini tidak dihitung dalam total dan disimpan di daftar terpisah beserta catatan Anda.",
+        "note": "Catatan",
+        "defaultNote": "Pelanggan menolak",
+        "by": "{name} · {date}",
+        "done": "Pesanan dikecualikan.",
+        "restored": "Pesanan dipulihkan.",
+        "failed": "Tidak dapat memperbarui pesanan."
+      },
+      "panel": {
+        "hint": "Membandingkan setiap konfirmasi dengan panel pesanan Anda berdasarkan nomor telepon, jumlah, dan tanggal.",
+        "notConfigured": "Atur tautan panel pesanan dan nama database di Pengaturan → Umum untuk memeriksa apakah pesanan sudah dibuat.",
+        "check": "Periksa di panel pesanan",
+        "checking": "Memeriksa…",
+        "manual": {
+          "add": "Tambah nomor pesanan",
+          "change": "Ubah nomor pesanan",
+          "badge": "Nomor pesanan ditambahkan manual",
+          "dialogTitle": "Nomor pesanan dari panel",
+          "dialogDescription": "Masukkan nomor pesanan yang Anda temukan di panel pesanan. Pesanan dibaca dari panel dan ditandai sudah dibuat. Kosongkan nomor lalu simpan untuk menghapusnya.",
+          "label": "Nomor pesanan",
+          "saved": "Nomor pesanan disimpan.",
+          "removed": "Nomor pesanan dihapus.",
+          "notFound": "Panel tidak memiliki pesanan dengan nomor ini.",
+          "failed": "Tidak dapat menyimpan nomor pesanan."
+        },
+        "progress": "Memeriksa {done} dari {total}…",
+        "summary": {
+          "all": "Semua",
+          "matched": "Cocok",
+          "partial": "Cocok sebagian",
+          "notMatched": "Tidak cocok",
+          "fetched": "Sudah diambil",
+          "notFetched": "Belum diambil",
+          "empty": "Tidak ada pesanan dalam kelompok ini."
+        },
+        "checked": "{count} pesanan diperiksa.",
+        "failed": "Tidak dapat memeriksa panel pesanan.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Sudah dibuat",
+          "partial": "Cocok sebagian",
+          "no_match": "Hanya pesanan lain",
+          "no_order": "Belum dibuat",
+          "no_number": "Tidak ada nomor telepon",
+          "error": "Pemeriksaan gagal",
+          "unchecked": "Belum diperiksa"
+        }
+      },
       "columns": {
         "user": "Pengguna",
         "orders": "Pesanan",
         "amount": "Jumlah",
         "average": "Rata-rata",
         "share": "Porsi",
+        "phone": "Telepon",
+        "panel": "Panel pesanan",
         "date": "Tanggal",
         "time": "Waktu",
         "message": "Pesan konfirmasi"

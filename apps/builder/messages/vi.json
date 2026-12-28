@@ -1781,6 +1781,7 @@
       "syncHistory": "Đồng bộ lịch sử Messenger",
       "teamUserCreate": "Tạo người dùng",
       "teamUserUpdate": "Sửa người dùng",
+      "reports": "Xem báo cáo",
       "createWorkspace": "Tạo không gian làm việc",
       "mediaLibraryDelete": "Thư viện phương tiện: xóa"
     },
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Bỏ khỏi yêu thích",
     "deleteFile": "Xoá tệp",
     "renameFile": "Đổi tên tệp",
+    "viewImage": "Xem ảnh",
     "fileName": "Tên tệp",
     "renameFileFailed": "Không thể đổi tên tệp. Vui lòng thử lại.",
     "play": "Phát",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Trường bot"
   },
+  "orderPanel": {
+    "title": "Bảng đơn hàng",
+    "description": "Báo cáo có thể so sánh từng xác nhận đơn hàng với bảng đơn hàng của bạn để xem đơn đã được tạo hay chưa.",
+    "apiUrl": "Liên kết bảng",
+    "dbName": "Tên cơ sở dữ liệu",
+    "saved": "Đã lưu cài đặt bảng đơn hàng.",
+    "saveFailed": "Không thể lưu cài đặt bảng đơn hàng.",
+    "invalid": "Nhập liên kết đầy đủ (https://…) và tên cơ sở dữ liệu gồm chữ, số, dấu chấm, gạch ngang hoặc gạch dưới."
+  },
   "agentReports": {
     "title": "Báo cáo",
     "description": "Đơn hàng và hoạt động theo từng người dùng, đọc từ các tin nhắn đã gửi trong chat.",
@@ -6238,12 +6249,68 @@
       "recentHint": "Các xác nhận đơn tìm thấy trong chat, mới nhất trước. Mở chat để kiểm tra.",
       "empty": "Không tìm thấy đơn hàng nào trong khoảng thời gian này.",
       "openChat": "Mở chat",
+      "excluded": {
+        "title": "Đơn hàng đã loại ({count})",
+        "hint": "Được loại thủ công và không tính vào tổng ở trên. Khôi phục để tính lại.",
+        "exclude": "Loại trừ",
+        "restore": "Khôi phục",
+        "dialogTitle": "Loại trừ đơn hàng này",
+        "dialogDescription": "Đơn sẽ không được tính vào tổng và được giữ trong danh sách riêng kèm ghi chú của bạn.",
+        "note": "Ghi chú",
+        "defaultNote": "Khách hàng từ chối",
+        "by": "{name} · {date}",
+        "done": "Đã loại đơn hàng.",
+        "restored": "Đã khôi phục đơn hàng.",
+        "failed": "Không thể cập nhật đơn hàng."
+      },
+      "panel": {
+        "hint": "So sánh từng xác nhận với bảng đơn hàng của bạn theo số điện thoại, số tiền và ngày.",
+        "notConfigured": "Đặt liên kết bảng đơn hàng và tên cơ sở dữ liệu trong Cài đặt → Chung để kiểm tra đơn đã được tạo hay chưa.",
+        "check": "Kiểm tra trong bảng đơn hàng",
+        "checking": "Đang kiểm tra…",
+        "manual": {
+          "add": "Thêm số đơn hàng",
+          "change": "Đổi số đơn hàng",
+          "badge": "Số đơn hàng được thêm thủ công",
+          "dialogTitle": "Số đơn hàng từ bảng",
+          "dialogDescription": "Nhập số đơn hàng bạn tìm thấy trong bảng đơn hàng. Đơn được đọc từ bảng và đánh dấu là đã tạo. Xóa số rồi lưu để gỡ bỏ.",
+          "label": "Số đơn hàng",
+          "saved": "Đã lưu số đơn hàng.",
+          "removed": "Đã gỡ số đơn hàng.",
+          "notFound": "Bảng không có đơn hàng nào với số này.",
+          "failed": "Không thể lưu số đơn hàng."
+        },
+        "progress": "Đang kiểm tra {done} / {total}…",
+        "summary": {
+          "all": "Tất cả",
+          "matched": "Khớp",
+          "partial": "Khớp một phần",
+          "notMatched": "Không khớp",
+          "fetched": "Đã lấy",
+          "notFetched": "Chưa lấy",
+          "empty": "Không có đơn hàng nào trong nhóm này."
+        },
+        "checked": "Đã kiểm tra {count} đơn hàng.",
+        "failed": "Không thể kiểm tra bảng đơn hàng.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Đã tạo",
+          "partial": "Khớp một phần",
+          "no_match": "Chỉ có đơn khác",
+          "no_order": "Chưa tạo",
+          "no_number": "Không có số điện thoại",
+          "error": "Kiểm tra thất bại",
+          "unchecked": "Chưa kiểm tra"
+        }
+      },
       "columns": {
         "user": "Người dùng",
         "orders": "Đơn hàng",
         "amount": "Số tiền",
         "average": "Trung bình",
         "share": "Tỷ lệ",
+        "phone": "Số điện thoại",
+        "panel": "Bảng đơn hàng",
         "date": "Ngày",
         "time": "Giờ",
         "message": "Tin nhắn xác nhận"

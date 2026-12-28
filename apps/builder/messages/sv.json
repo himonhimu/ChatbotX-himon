@@ -2499,6 +2499,7 @@
       "syncHistory": "Synkronisera Messenger-historik",
       "teamUserCreate": "Skapa användare",
       "teamUserUpdate": "Redigera användare",
+      "reports": "Visa rapporter",
       "createWorkspace": "Skapa arbetsytor",
       "mediaLibraryDelete": "Mediebibliotek: ta bort",
       "emailAndPhone": "E-post och telefon",
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Ta bort som favorit",
     "deleteFile": "Ta bort fil",
     "renameFile": "Byt namn på fil",
+    "viewImage": "Visa bild",
     "fileName": "Filnamn",
     "renameFileFailed": "Det gick inte att byta namn på filen. Försök igen.",
     "play": "Spela upp",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Botfält"
   },
+  "orderPanel": {
+    "title": "Orderpanel",
+    "description": "Rapporter kan jämföra varje orderbekräftelse med din orderpanel för att se om beställningen har lagts.",
+    "apiUrl": "Panellänk",
+    "dbName": "Databasnamn",
+    "saved": "Inställningarna för orderpanelen har sparats.",
+    "saveFailed": "Det gick inte att spara inställningarna för orderpanelen.",
+    "invalid": "Ange en fullständig länk (https://…) och ett databasnamn med bokstäver, siffror, punkter, bindestreck eller understreck."
+  },
   "agentReports": {
     "title": "Rapporter",
     "description": "Beställningar och aktivitet per användare, avlästa från meddelandena som skickats i chatten.",
@@ -6238,12 +6249,68 @@
       "recentHint": "De orderbekräftelser som hittats i chatten, nyaste först. Öppna chatten för att kontrollera en.",
       "empty": "Inga beställningar hittades under den här perioden.",
       "openChat": "Öppna chatt",
+      "excluded": {
+        "title": "Uteslutna beställningar ({count})",
+        "hint": "Borttagna manuellt och räknas inte i summorna ovan. Återställ en för att räkna den igen.",
+        "exclude": "Uteslut",
+        "restore": "Återställ",
+        "dialogTitle": "Uteslut den här beställningen",
+        "dialogDescription": "Den räknas inte i summorna och sparas i en separat lista med din anteckning.",
+        "note": "Anteckning",
+        "defaultNote": "Kunden avböjde",
+        "by": "{name} · {date}",
+        "done": "Beställningen har uteslutits.",
+        "restored": "Beställningen har återställts.",
+        "failed": "Det gick inte att uppdatera beställningen."
+      },
+      "panel": {
+        "hint": "Jämför varje bekräftelse med din orderpanel utifrån telefonnummer, belopp och datum.",
+        "notConfigured": "Ange orderpanelens länk och databasnamn under Inställningar → Allmänt för att kontrollera om beställningar har lagts.",
+        "check": "Kontrollera i orderpanelen",
+        "checking": "Kontrollerar…",
+        "manual": {
+          "add": "Lägg till ordernummer",
+          "change": "Ändra ordernummer",
+          "badge": "Ordernummer tillagt manuellt",
+          "dialogTitle": "Ordernummer från panelen",
+          "dialogDescription": "Ange ordernumret du hittade i orderpanelen. Beställningen läses från panelen och markeras som lagd. Rensa numret och spara för att ta bort det.",
+          "label": "Ordernummer",
+          "saved": "Ordernumret har sparats.",
+          "removed": "Ordernumret har tagits bort.",
+          "notFound": "Panelen har ingen beställning med det här numret.",
+          "failed": "Det gick inte att spara ordernumret."
+        },
+        "progress": "Kontrollerar {done} av {total}…",
+        "summary": {
+          "all": "Alla",
+          "matched": "Matchar",
+          "partial": "Matchar delvis",
+          "notMatched": "Matchar inte",
+          "fetched": "Hämtade",
+          "notFetched": "Inte hämtade",
+          "empty": "Inga beställningar i den här gruppen."
+        },
+        "checked": "{count} beställningar kontrollerade.",
+        "failed": "Det gick inte att kontrollera orderpanelen.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Lagd",
+          "partial": "Delvis matchning",
+          "no_match": "Endast andra beställningar",
+          "no_order": "Inte lagd",
+          "no_number": "Inget telefonnummer",
+          "error": "Kontrollen misslyckades",
+          "unchecked": "Inte kontrollerad"
+        }
+      },
       "columns": {
         "user": "Användare",
         "orders": "Beställningar",
         "amount": "Belopp",
         "average": "Snitt",
         "share": "Andel",
+        "phone": "Telefon",
+        "panel": "Orderpanel",
         "date": "Datum",
         "time": "Tid",
         "message": "Bekräftelsemeddelande"

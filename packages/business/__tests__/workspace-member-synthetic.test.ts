@@ -43,6 +43,7 @@ describe("buildSupportMembership", () => {
       syncHistory: true,
       teamUserCreate: true,
       teamUserUpdate: true,
+      reports: true,
       createWorkspace: true,
     })
   })

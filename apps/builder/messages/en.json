@@ -1827,7 +1827,8 @@
       "syncHistory": "Sync Messenger history",
       "teamUserCreate": "Create users",
       "teamUserUpdate": "Edit users",
-      "createWorkspace": "Create workspaces"
+      "createWorkspace": "Create workspaces",
+      "reports": "View reports"
     },
     "member": {
       "label": "Member"
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Remove from favourites",
     "deleteFile": "Delete file",
     "renameFile": "Rename file",
+    "viewImage": "View image",
     "fileName": "File name",
     "renameFileFailed": "Couldn't rename the file. Please try again.",
     "play": "Play",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Bot Fields"
   },
+  "orderPanel": {
+    "title": "Order panel",
+    "description": "Reports can check each order confirmation against your order panel to see whether the order was placed.",
+    "apiUrl": "Panel link",
+    "dbName": "Database name",
+    "saved": "Order panel settings saved.",
+    "saveFailed": "Could not save the order panel settings.",
+    "invalid": "Enter a full link (https://…) and a database name using letters, numbers, dots, dashes or underscores."
+  },
   "agentReports": {
     "title": "Reports",
     "description": "Orders and activity per user, read from the messages sent in chat.",
@@ -6238,12 +6249,68 @@
       "recentHint": "The order confirmations found in chat, newest first. Open the chat to check one.",
       "empty": "No orders were found in this period.",
       "openChat": "Open chat",
+      "excluded": {
+        "title": "Excluded orders ({count})",
+        "hint": "Taken out by hand and not counted in the totals above. Restore one to count it again.",
+        "exclude": "Exclude",
+        "restore": "Restore",
+        "dialogTitle": "Exclude this order",
+        "dialogDescription": "It will be left out of the totals and kept in a separate list with your note.",
+        "note": "Note",
+        "defaultNote": "Customer declined",
+        "by": "{name} · {date}",
+        "done": "Order excluded.",
+        "restored": "Order restored.",
+        "failed": "Could not update the order."
+      },
+      "panel": {
+        "hint": "Compares each confirmation with your order panel by phone number, amount and date.",
+        "notConfigured": "Set the order panel link and database name in Settings → General to check whether orders were placed.",
+        "check": "Check in order panel",
+        "checking": "Checking…",
+        "manual": {
+          "add": "Add order number",
+          "change": "Change order number",
+          "badge": "Order number added by hand",
+          "dialogTitle": "Order number from the panel",
+          "dialogDescription": "Enter the order number you found in the order panel. The order is read from the panel and marked as placed. Clear the number and save to remove it.",
+          "label": "Order number",
+          "saved": "Order number saved.",
+          "removed": "Order number removed.",
+          "notFound": "The panel has no order with this number.",
+          "failed": "Could not save the order number."
+        },
+        "progress": "Checking {done} of {total}…",
+        "summary": {
+          "all": "All",
+          "matched": "Matched",
+          "partial": "Partly matched",
+          "notMatched": "Not matched",
+          "fetched": "Fetched",
+          "notFetched": "Not fetched",
+          "empty": "No orders in this group."
+        },
+        "checked": "Checked {count} orders.",
+        "failed": "Could not check the order panel.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Placed",
+          "partial": "Partly matches",
+          "no_match": "Other orders only",
+          "no_order": "Not placed",
+          "no_number": "No phone number",
+          "error": "Check failed",
+          "unchecked": "Not checked"
+        }
+      },
       "columns": {
         "user": "User",
         "orders": "Orders",
         "amount": "Amount",
         "average": "Average",
         "share": "Share",
+        "phone": "Phone",
+        "panel": "Order panel",
         "date": "Date",
         "time": "Time",
         "message": "Confirmation message"

@@ -3,6 +3,7 @@ import {
   asc,
   type DatabaseClient,
   db,
+  desc,
   eq,
   gte,
   inArray,
@@ -11,7 +12,12 @@ import {
   or,
   sql,
 } from "../../client"
-import { messageModel, userModel } from "../../schema"
+import {
+  contactModel,
+  conversationModel,
+  messageModel,
+  userModel,
+} from "../../schema"
 
 export type AgentReportWindow = {
   from: Date
@@ -134,6 +140,66 @@ export const agentReportRepository = {
       .where(and(agentMessageWhere(window), orderSlipCandidate()))
       .orderBy(asc(messageModel.createdAt))
       .limit(window.limit)
+
+    return rows.map((row) => ({ ...row, text: row.text ?? "" }))
+  },
+
+  /** The contact's own phone number per conversation (missing when unset). */
+  async listConversationContactPhones(
+    conversationIds: string[],
+    tx: DatabaseClient = db,
+  ): Promise<{ conversationId: string; phoneNumber: string | null }[]> {
+    if (conversationIds.length === 0) {
+      return []
+    }
+    return await tx
+      .select({
+        conversationId: conversationModel.id,
+        phoneNumber: contactModel.phoneNumber,
+      })
+      .from(conversationModel)
+      .innerJoin(contactModel, eq(contactModel.id, conversationModel.contactId))
+      .where(inArray(conversationModel.id, conversationIds))
+  },
+
+  /**
+   * Messages of these conversations that contain a Bangladeshi mobile number,
+   * customer messages first, then newest first. Time-bounded like every other
+   * read here so it never scans the whole `Message` table.
+   */
+  async listPhoneMessages(
+    input: {
+      conversationIds: string[]
+      from: Date
+      to: Date
+      limit: number
+    },
+    tx: DatabaseClient = db,
+  ): Promise<{ conversationId: string; text: string }[]> {
+    if (input.conversationIds.length === 0) {
+      return []
+    }
+    const rows = await tx
+      .select({
+        conversationId: messageModel.conversationId,
+        text: messageModel.text,
+      })
+      .from(messageModel)
+      .where(
+        and(
+          inArray(messageModel.conversationId, input.conversationIds),
+          gte(messageModel.createdAt, input.from),
+          lt(messageModel.createdAt, input.to),
+          eq(messageModel.type, "message"),
+          isNull(messageModel.deletedAt),
+          sql`${messageModel.text} ~ '[0০][ -]?[1১]([ -]?[0-9০-৯]){9}'`,
+        ),
+      )
+      .orderBy(
+        sql`(${messageModel.messageType} = 'incoming') DESC`,
+        desc(messageModel.createdAt),
+      )
+      .limit(input.limit)
 
     return rows.map((row) => ({ ...row, text: row.text ?? "" }))
   },

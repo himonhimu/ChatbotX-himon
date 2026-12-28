@@ -55,6 +55,7 @@ export const DEFAULT_TEAM_USER_PERMISSIONS = {
   syncHistory: false,
   teamUserCreate: false,
   teamUserUpdate: false,
+  reports: false,
 } satisfies z.infer<typeof workspaceMemberPermissionsSchema>
 
 const PASSWORD_ALPHABET =

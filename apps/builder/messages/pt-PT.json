@@ -1681,6 +1681,7 @@
       "syncHistory": "Sincronizar histórico do Messenger",
       "teamUserCreate": "Criar utilizadores",
       "teamUserUpdate": "Editar utilizadores",
+      "reports": "Ver relatórios",
       "createWorkspace": "Criar espaços de trabalho"
     },
     "member": {
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Remover dos favoritos",
     "deleteFile": "Eliminar ficheiro",
     "renameFile": "Mudar o nome do ficheiro",
+    "viewImage": "Ver imagem",
     "fileName": "Nome do ficheiro",
     "renameFileFailed": "Não foi possível mudar o nome do ficheiro. Tente novamente.",
     "play": "Reproduzir",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Campos do bot"
   },
+  "orderPanel": {
+    "title": "Painel de encomendas",
+    "description": "Os relatórios podem comparar cada confirmação de encomenda com o seu painel de encomendas para ver se a encomenda foi registada.",
+    "apiUrl": "Ligação do painel",
+    "dbName": "Nome da base de dados",
+    "saved": "Definições do painel de encomendas guardadas.",
+    "saveFailed": "Não foi possível guardar as definições do painel de encomendas.",
+    "invalid": "Introduza uma ligação completa (https://…) e um nome de base de dados com letras, números, pontos, hífenes ou sublinhados."
+  },
   "agentReports": {
     "title": "Relatórios",
     "description": "Encomendas e atividade por utilizador, lidas a partir das mensagens enviadas no chat.",
@@ -6238,12 +6249,68 @@
       "recentHint": "As confirmações de encomenda encontradas no chat, das mais recentes para as mais antigas. Abra o chat para verificar uma.",
       "empty": "Não foram encontradas encomendas neste período.",
       "openChat": "Abrir chat",
+      "excluded": {
+        "title": "Encomendas excluídas ({count})",
+        "hint": "Removidas manualmente e não contadas nos totais acima. Restaure uma para voltar a contá-la.",
+        "exclude": "Excluir",
+        "restore": "Restaurar",
+        "dialogTitle": "Excluir esta encomenda",
+        "dialogDescription": "Ficará fora dos totais e será guardada numa lista separada com a sua nota.",
+        "note": "Nota",
+        "defaultNote": "Cliente recusou",
+        "by": "{name} · {date}",
+        "done": "Encomenda excluída.",
+        "restored": "Encomenda restaurada.",
+        "failed": "Não foi possível atualizar a encomenda."
+      },
+      "panel": {
+        "hint": "Compara cada confirmação com o seu painel de encomendas por telefone, valor e data.",
+        "notConfigured": "Defina a ligação do painel de encomendas e o nome da base de dados em Definições → Geral para verificar se as encomendas foram registadas.",
+        "check": "Verificar no painel de encomendas",
+        "checking": "A verificar…",
+        "manual": {
+          "add": "Adicionar número da encomenda",
+          "change": "Alterar número da encomenda",
+          "badge": "Número da encomenda adicionado manualmente",
+          "dialogTitle": "Número da encomenda no painel",
+          "dialogDescription": "Introduza o número da encomenda que encontrou no painel de encomendas. A encomenda é lida do painel e marcada como registada. Apague o número e guarde para o remover.",
+          "label": "Número da encomenda",
+          "saved": "Número da encomenda guardado.",
+          "removed": "Número da encomenda removido.",
+          "notFound": "O painel não tem nenhuma encomenda com este número.",
+          "failed": "Não foi possível guardar o número da encomenda."
+        },
+        "progress": "A verificar {done} de {total}…",
+        "summary": {
+          "all": "Todas",
+          "matched": "Correspondem",
+          "partial": "Correspondem em parte",
+          "notMatched": "Não correspondem",
+          "fetched": "Consultadas",
+          "notFetched": "Não consultadas",
+          "empty": "Nenhuma encomenda neste grupo."
+        },
+        "checked": "{count} encomendas verificadas.",
+        "failed": "Não foi possível verificar o painel de encomendas.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Registada",
+          "partial": "Correspondência parcial",
+          "no_match": "Apenas outras encomendas",
+          "no_order": "Não registada",
+          "no_number": "Sem número de telefone",
+          "error": "Falha na verificação",
+          "unchecked": "Não verificada"
+        }
+      },
       "columns": {
         "user": "Utilizador",
         "orders": "Encomendas",
         "amount": "Valor",
         "average": "Média",
         "share": "Quota",
+        "phone": "Telefone",
+        "panel": "Painel de encomendas",
         "date": "Data",
         "time": "Hora",
         "message": "Mensagem de confirmação"

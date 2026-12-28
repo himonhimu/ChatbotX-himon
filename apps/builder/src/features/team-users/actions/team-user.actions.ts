@@ -53,6 +53,7 @@ function normalizePermissions(
     syncHistory: permissions.superAdmin || input.syncHistory === true,
     teamUserCreate: permissions.superAdmin || input.teamUserCreate === true,
     teamUserUpdate: permissions.superAdmin || input.teamUserUpdate === true,
+    reports: permissions.superAdmin || input.reports === true,
     // Never taken from the form — only `setTeamUserActiveAction` changes it.
     inactive: undefined,
   }

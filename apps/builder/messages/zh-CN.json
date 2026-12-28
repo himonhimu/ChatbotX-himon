@@ -2502,6 +2502,7 @@
       "syncHistory": "同步 Messenger 历史记录",
       "teamUserCreate": "创建用户",
       "teamUserUpdate": "编辑用户",
+      "reports": "查看报告",
       "createWorkspace": "创建工作区",
       "mediaLibraryDelete": "媒体库：删除",
       "emailAndPhone": "电子邮件和电话",
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "取消收藏",
     "deleteFile": "删除文件",
     "renameFile": "重命名文件",
+    "viewImage": "查看图片",
     "fileName": "文件名",
     "renameFileFailed": "无法重命名文件，请重试。",
     "play": "播放",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "机器人字段"
   },
+  "orderPanel": {
+    "title": "订单面板",
+    "description": "报告可以将每条订单确认与您的订单面板比对，查看订单是否已下单。",
+    "apiUrl": "面板链接",
+    "dbName": "数据库名称",
+    "saved": "订单面板设置已保存。",
+    "saveFailed": "无法保存订单面板设置。",
+    "invalid": "请输入完整链接（https://…）以及由字母、数字、点、连字符或下划线组成的数据库名称。"
+  },
   "agentReports": {
     "title": "报表",
     "description": "按用户统计的订单和活动，数据来自聊天中发送的消息。",
@@ -6238,12 +6249,68 @@
       "recentHint": "在聊天中找到的订单确认，按时间从新到旧排列。打开聊天可核对。",
       "empty": "此期间未找到订单。",
       "openChat": "打开聊天",
+      "excluded": {
+        "title": "已排除的订单（{count}）",
+        "hint": "已手动排除，不计入上方的合计。恢复后将重新计入。",
+        "exclude": "排除",
+        "restore": "恢复",
+        "dialogTitle": "排除此订单",
+        "dialogDescription": "它将不计入合计，并连同您的备注保存在单独的列表中。",
+        "note": "备注",
+        "defaultNote": "客户拒绝",
+        "by": "{name} · {date}",
+        "done": "订单已排除。",
+        "restored": "订单已恢复。",
+        "failed": "无法更新订单。"
+      },
+      "panel": {
+        "hint": "按电话号码、金额和日期将每条确认与您的订单面板进行比对。",
+        "notConfigured": "请在 设置 → 常规 中设置订单面板链接和数据库名称，以检查订单是否已下单。",
+        "check": "在订单面板中检查",
+        "checking": "正在检查…",
+        "manual": {
+          "add": "添加订单号",
+          "change": "更改订单号",
+          "badge": "订单号为手动添加",
+          "dialogTitle": "面板中的订单号",
+          "dialogDescription": "输入您在订单面板中找到的订单号。系统会从面板读取该订单并标记为已下单。清空订单号并保存即可移除。",
+          "label": "订单号",
+          "saved": "订单号已保存。",
+          "removed": "订单号已移除。",
+          "notFound": "面板中没有此订单号的订单。",
+          "failed": "无法保存订单号。"
+        },
+        "progress": "正在检查 {done} / {total}…",
+        "summary": {
+          "all": "全部",
+          "matched": "匹配",
+          "partial": "部分匹配",
+          "notMatched": "不匹配",
+          "fetched": "已获取",
+          "notFetched": "未获取",
+          "empty": "此分组中没有订单。"
+        },
+        "checked": "已检查 {count} 个订单。",
+        "failed": "无法检查订单面板。",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "已下单",
+          "partial": "部分匹配",
+          "no_match": "仅有其他订单",
+          "no_order": "未下单",
+          "no_number": "没有电话号码",
+          "error": "检查失败",
+          "unchecked": "未检查"
+        }
+      },
       "columns": {
         "user": "用户",
         "orders": "订单",
         "amount": "金额",
         "average": "平均",
         "share": "占比",
+        "phone": "电话",
+        "panel": "订单面板",
         "date": "日期",
         "time": "时间",
         "message": "确认消息"

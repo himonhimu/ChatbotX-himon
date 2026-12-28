@@ -13,6 +13,7 @@ import {
 import {
   AtomIcon,
   BrainIcon,
+  ChartColumnIcon,
   ChartPieIcon,
   ChevronsRight,
   ImagesIcon,
@@ -150,6 +151,12 @@ export function AppSidebar({
         url: `/space/${workspaceId}/media-library`,
         icon: ImagesIcon,
         permission: PERMISSION_NAV.contacts,
+      },
+      {
+        title: t("agentReports.title"),
+        url: `/space/${workspaceId}/reports`,
+        icon: ChartColumnIcon,
+        permission: "reports",
       },
       {
         title: t("tools.title"),

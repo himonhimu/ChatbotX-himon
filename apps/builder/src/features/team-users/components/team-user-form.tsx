@@ -37,6 +37,7 @@ const OPTIONAL_PERMISSIONS = [
   "mediaLibraryDelete",
   "createWorkspace",
   "syncHistory",
+  "reports",
   "teamUserCreate",
   "teamUserUpdate",
 ] as const

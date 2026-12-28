@@ -22,6 +22,7 @@ export const TEAM_USER_PERMISSION_KEYS = [
   "syncHistory",
   "teamUserCreate",
   "teamUserUpdate",
+  "reports",
 ] as const
 export type TeamUserPermissionKey = (typeof TEAM_USER_PERMISSION_KEYS)[number]
 

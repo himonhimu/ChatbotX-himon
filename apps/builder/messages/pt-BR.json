@@ -1681,7 +1681,8 @@
       "syncHistory": "Sincronizar histórico do Messenger",
       "teamUserCreate": "Criar usuários",
       "teamUserUpdate": "Editar usuários",
-      "createWorkspace": "Criar espaços de trabalho"
+      "createWorkspace": "Criar espaços de trabalho",
+      "reports": "Ver relatórios"
     },
     "member": {
       "label": "Membro"
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Remover dos favoritos",
     "deleteFile": "Excluir arquivo",
     "renameFile": "Renomear arquivo",
+    "viewImage": "Ver imagem",
     "fileName": "Nome do arquivo",
     "renameFileFailed": "Não foi possível renomear o arquivo. Tente novamente.",
     "play": "Reproduzir",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Campos do bot"
   },
+  "orderPanel": {
+    "title": "Painel de pedidos",
+    "description": "Os relatórios podem comparar cada confirmação de pedido com o seu painel de pedidos para ver se o pedido foi feito.",
+    "apiUrl": "Link do painel",
+    "dbName": "Nome do banco de dados",
+    "saved": "Configurações do painel de pedidos salvas.",
+    "saveFailed": "Não foi possível salvar as configurações do painel de pedidos.",
+    "invalid": "Informe um link completo (https://…) e um nome de banco de dados com letras, números, pontos, hifens ou sublinhados."
+  },
   "agentReports": {
     "title": "Relatórios",
     "description": "Pedidos e atividade por usuário, lidos das mensagens enviadas no chat.",
@@ -6238,12 +6249,68 @@
       "recentHint": "As confirmações de pedido encontradas no chat, das mais recentes às mais antigas. Abra o chat para conferir uma.",
       "empty": "Nenhum pedido foi encontrado neste período.",
       "openChat": "Abrir chat",
+      "excluded": {
+        "title": "Pedidos excluídos ({count})",
+        "hint": "Removidos manualmente e não contados nos totais acima. Restaure um para contá-lo novamente.",
+        "exclude": "Excluir",
+        "restore": "Restaurar",
+        "dialogTitle": "Excluir este pedido",
+        "dialogDescription": "Ele ficará fora dos totais e será mantido em uma lista separada com a sua nota.",
+        "note": "Nota",
+        "defaultNote": "Cliente recusou",
+        "by": "{name} · {date}",
+        "done": "Pedido excluído.",
+        "restored": "Pedido restaurado.",
+        "failed": "Não foi possível atualizar o pedido."
+      },
+      "panel": {
+        "hint": "Compara cada confirmação com o seu painel de pedidos por telefone, valor e data.",
+        "notConfigured": "Defina o link do painel de pedidos e o nome do banco de dados em Configurações → Geral para verificar se os pedidos foram feitos.",
+        "check": "Verificar no painel de pedidos",
+        "checking": "Verificando…",
+        "manual": {
+          "add": "Adicionar número do pedido",
+          "change": "Alterar número do pedido",
+          "badge": "Número do pedido adicionado manualmente",
+          "dialogTitle": "Número do pedido no painel",
+          "dialogDescription": "Informe o número do pedido que você encontrou no painel de pedidos. O pedido é lido do painel e marcado como feito. Apague o número e salve para removê-lo.",
+          "label": "Número do pedido",
+          "saved": "Número do pedido salvo.",
+          "removed": "Número do pedido removido.",
+          "notFound": "O painel não tem pedido com este número.",
+          "failed": "Não foi possível salvar o número do pedido."
+        },
+        "progress": "Verificando {done} de {total}…",
+        "summary": {
+          "all": "Todos",
+          "matched": "Correspondem",
+          "partial": "Correspondem em parte",
+          "notMatched": "Não correspondem",
+          "fetched": "Consultados",
+          "notFetched": "Não consultados",
+          "empty": "Nenhum pedido neste grupo."
+        },
+        "checked": "{count} pedidos verificados.",
+        "failed": "Não foi possível verificar o painel de pedidos.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Feito",
+          "partial": "Correspondência parcial",
+          "no_match": "Apenas outros pedidos",
+          "no_order": "Não feito",
+          "no_number": "Sem número de telefone",
+          "error": "Falha na verificação",
+          "unchecked": "Não verificado"
+        }
+      },
       "columns": {
         "user": "Usuário",
         "orders": "Pedidos",
         "amount": "Valor",
         "average": "Média",
         "share": "Participação",
+        "phone": "Telefone",
+        "panel": "Painel de pedidos",
         "date": "Data",
         "time": "Hora",
         "message": "Mensagem de confirmação"

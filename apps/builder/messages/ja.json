@@ -1681,7 +1681,8 @@
       "syncHistory": "Messenger履歴の同期",
       "teamUserCreate": "ユーザーの作成",
       "teamUserUpdate": "ユーザーの編集",
-      "createWorkspace": "ワークスペースの作成"
+      "createWorkspace": "ワークスペースの作成",
+      "reports": "レポートを表示"
     },
     "member": {
       "label": "メンバー"
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "お気に入りから削除",
     "deleteFile": "ファイルを削除",
     "renameFile": "ファイル名を変更",
+    "viewImage": "画像を表示",
     "fileName": "ファイル名",
     "renameFileFailed": "ファイル名を変更できませんでした。もう一度お試しください。",
     "play": "再生",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "ボットフィールド"
   },
+  "orderPanel": {
+    "title": "注文パネル",
+    "description": "レポートで各注文確認を注文パネルと照合し、注文が登録されたかを確認できます。",
+    "apiUrl": "パネルのリンク",
+    "dbName": "データベース名",
+    "saved": "注文パネルの設定を保存しました。",
+    "saveFailed": "注文パネルの設定を保存できませんでした。",
+    "invalid": "完全なリンク（https://…）と、英数字・ドット・ハイフン・アンダースコアのデータベース名を入力してください。"
+  },
   "agentReports": {
     "title": "レポート",
     "description": "チャットで送信されたメッセージから集計した、ユーザー別の注文数とアクティビティです。",
@@ -6238,12 +6249,68 @@
       "recentHint": "チャットで見つかった注文確認を新しい順に表示します。チャットを開いて確認できます。",
       "empty": "この期間に注文は見つかりませんでした。",
       "openChat": "チャットを開く",
+      "excluded": {
+        "title": "除外した注文（{count}）",
+        "hint": "手動で除外され、上の合計には含まれません。復元すると再び集計されます。",
+        "exclude": "除外",
+        "restore": "復元",
+        "dialogTitle": "この注文を除外",
+        "dialogDescription": "合計から外し、メモと一緒に別のリストに保存します。",
+        "note": "メモ",
+        "defaultNote": "顧客が辞退",
+        "by": "{name} · {date}",
+        "done": "注文を除外しました。",
+        "restored": "注文を復元しました。",
+        "failed": "注文を更新できませんでした。"
+      },
+      "panel": {
+        "hint": "電話番号・金額・日付で各確認メッセージを注文パネルと照合します。",
+        "notConfigured": "注文が登録されたか確認するには、設定 → 一般 で注文パネルのリンクとデータベース名を設定してください。",
+        "check": "注文パネルで確認",
+        "checking": "確認中…",
+        "manual": {
+          "add": "注文番号を追加",
+          "change": "注文番号を変更",
+          "badge": "注文番号は手動で追加",
+          "dialogTitle": "パネルの注文番号",
+          "dialogDescription": "注文パネルで見つけた注文番号を入力してください。注文はパネルから読み込まれ、登録済みになります。番号を消して保存すると削除されます。",
+          "label": "注文番号",
+          "saved": "注文番号を保存しました。",
+          "removed": "注文番号を削除しました。",
+          "notFound": "この番号の注文はパネルにありません。",
+          "failed": "注文番号を保存できませんでした。"
+        },
+        "progress": "確認中 {done} / {total}…",
+        "summary": {
+          "all": "すべて",
+          "matched": "一致",
+          "partial": "一部一致",
+          "notMatched": "不一致",
+          "fetched": "取得済み",
+          "notFetched": "未取得",
+          "empty": "このグループに注文はありません。"
+        },
+        "checked": "{count} 件の注文を確認しました。",
+        "failed": "注文パネルを確認できませんでした。",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "登録済み",
+          "partial": "一部一致",
+          "no_match": "他の注文のみ",
+          "no_order": "未登録",
+          "no_number": "電話番号なし",
+          "error": "確認に失敗",
+          "unchecked": "未確認"
+        }
+      },
       "columns": {
         "user": "ユーザー",
         "orders": "注文数",
         "amount": "金額",
         "average": "平均",
         "share": "割合",
+        "phone": "電話番号",
+        "panel": "注文パネル",
         "date": "日付",
         "time": "時刻",
         "message": "確認メッセージ"

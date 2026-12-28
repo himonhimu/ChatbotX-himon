@@ -1681,6 +1681,7 @@
       "syncHistory": "Synkroniser Messenger-historik",
       "teamUserCreate": "Opret brugere",
       "teamUserUpdate": "Rediger brugere",
+      "reports": "Se rapporter",
       "createWorkspace": "Opret arbejdsområder"
     },
     "member": {
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Fjern fra favoritter",
     "deleteFile": "Slet fil",
     "renameFile": "Omdøb fil",
+    "viewImage": "Vis billede",
     "fileName": "Filnavn",
     "renameFileFailed": "Filen kunne ikke omdøbes. Prøv igen.",
     "play": "Afspil",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Bot Felter"
   },
+  "orderPanel": {
+    "title": "Ordrepanel",
+    "description": "Rapporter kan sammenligne hver ordrebekræftelse med dit ordrepanel for at se, om ordren er oprettet.",
+    "apiUrl": "Panellink",
+    "dbName": "Databasenavn",
+    "saved": "Indstillinger for ordrepanel gemt.",
+    "saveFailed": "Indstillingerne for ordrepanelet kunne ikke gemmes.",
+    "invalid": "Angiv et fuldt link (https://…) og et databasenavn med bogstaver, tal, punktummer, bindestreger eller understregninger."
+  },
   "agentReports": {
     "title": "Rapporter",
     "description": "Ordrer og aktivitet pr. bruger, aflæst fra de beskeder, der er sendt i chatten.",
@@ -6238,12 +6249,68 @@
       "recentHint": "De ordrebekræftelser, der er fundet i chatten, nyeste først. Åbn chatten for at kontrollere en.",
       "empty": "Der blev ikke fundet nogen ordrer i denne periode.",
       "openChat": "Åbn chat",
+      "excluded": {
+        "title": "Udelukkede ordrer ({count})",
+        "hint": "Fjernet manuelt og tælles ikke med i totalerne ovenfor. Gendan en for at tælle den igen.",
+        "exclude": "Udeluk",
+        "restore": "Gendan",
+        "dialogTitle": "Udeluk denne ordre",
+        "dialogDescription": "Den udelades fra totalerne og gemmes på en separat liste med din note.",
+        "note": "Note",
+        "defaultNote": "Kunden afviste",
+        "by": "{name} · {date}",
+        "done": "Ordre udelukket.",
+        "restored": "Ordre gendannet.",
+        "failed": "Ordren kunne ikke opdateres."
+      },
+      "panel": {
+        "hint": "Sammenligner hver bekræftelse med dit ordrepanel ud fra telefonnummer, beløb og dato.",
+        "notConfigured": "Angiv ordrepanelets link og databasenavn under Indstillinger → Generelt for at kontrollere, om ordrer er oprettet.",
+        "check": "Tjek i ordrepanelet",
+        "checking": "Tjekker…",
+        "manual": {
+          "add": "Tilføj ordrenummer",
+          "change": "Skift ordrenummer",
+          "badge": "Ordrenummer tilføjet manuelt",
+          "dialogTitle": "Ordrenummer fra panelet",
+          "dialogDescription": "Indtast det ordrenummer, du fandt i ordrepanelet. Ordren læses fra panelet og markeres som oprettet. Ryd nummeret og gem for at fjerne det.",
+          "label": "Ordrenummer",
+          "saved": "Ordrenummer gemt.",
+          "removed": "Ordrenummer fjernet.",
+          "notFound": "Panelet har ingen ordre med dette nummer.",
+          "failed": "Ordrenummeret kunne ikke gemmes."
+        },
+        "progress": "Tjekker {done} af {total}…",
+        "summary": {
+          "all": "Alle",
+          "matched": "Matcher",
+          "partial": "Delvist match",
+          "notMatched": "Ingen match",
+          "fetched": "Hentet",
+          "notFetched": "Ikke hentet",
+          "empty": "Ingen ordrer i denne gruppe."
+        },
+        "checked": "{count} ordrer tjekket.",
+        "failed": "Ordrepanelet kunne ikke tjekkes.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Oprettet",
+          "partial": "Delvist match",
+          "no_match": "Kun andre ordrer",
+          "no_order": "Ikke oprettet",
+          "no_number": "Intet telefonnummer",
+          "error": "Tjek mislykkedes",
+          "unchecked": "Ikke tjekket"
+        }
+      },
       "columns": {
         "user": "Bruger",
         "orders": "Ordrer",
         "amount": "Beløb",
         "average": "Gennemsnit",
         "share": "Andel",
+        "phone": "Telefon",
+        "panel": "Ordrepanel",
         "date": "Dato",
         "time": "Tid",
         "message": "Bekræftelsesbesked"

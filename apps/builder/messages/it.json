@@ -983,7 +983,8 @@
       "syncHistory": "Sincronizza cronologia Messenger",
       "teamUserCreate": "Creare utenti",
       "teamUserUpdate": "Modificare utenti",
-      "createWorkspace": "Creare spazi di lavoro"
+      "createWorkspace": "Creare spazi di lavoro",
+      "reports": "Visualizza report"
     },
     "member": {
       "label": "Membro"
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Rimuovi dai preferiti",
     "deleteFile": "Elimina file",
     "renameFile": "Rinomina file",
+    "viewImage": "Visualizza immagine",
     "fileName": "Nome del file",
     "renameFileFailed": "Impossibile rinominare il file. Riprova.",
     "play": "Riproduci",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Campi del bot"
   },
+  "orderPanel": {
+    "title": "Pannello ordini",
+    "description": "I report possono confrontare ogni conferma d'ordine con il pannello ordini per vedere se l'ordine è stato inserito.",
+    "apiUrl": "Link del pannello",
+    "dbName": "Nome del database",
+    "saved": "Impostazioni del pannello ordini salvate.",
+    "saveFailed": "Impossibile salvare le impostazioni del pannello ordini.",
+    "invalid": "Inserisci un link completo (https://…) e un nome di database con lettere, numeri, punti, trattini o trattini bassi."
+  },
   "agentReports": {
     "title": "Report",
     "description": "Ordini e attività per utente, ricavati dai messaggi inviati nella chat.",
@@ -6238,12 +6249,68 @@
       "recentHint": "Le conferme d’ordine trovate nella chat, dalla più recente. Apri la chat per verificarne una.",
       "empty": "Nessun ordine trovato in questo periodo.",
       "openChat": "Apri chat",
+      "excluded": {
+        "title": "Ordini esclusi ({count})",
+        "hint": "Rimossi manualmente e non conteggiati nei totali qui sopra. Ripristinane uno per conteggiarlo di nuovo.",
+        "exclude": "Escludi",
+        "restore": "Ripristina",
+        "dialogTitle": "Escludi questo ordine",
+        "dialogDescription": "Verrà escluso dai totali e conservato in un elenco separato con la tua nota.",
+        "note": "Nota",
+        "defaultNote": "Rifiutato dal cliente",
+        "by": "{name} · {date}",
+        "done": "Ordine escluso.",
+        "restored": "Ordine ripristinato.",
+        "failed": "Impossibile aggiornare l'ordine."
+      },
+      "panel": {
+        "hint": "Confronta ogni conferma con il pannello ordini per numero di telefono, importo e data.",
+        "notConfigured": "Imposta il link del pannello ordini e il nome del database in Impostazioni → Generale per verificare se gli ordini sono stati inseriti.",
+        "check": "Verifica nel pannello ordini",
+        "checking": "Verifica in corso…",
+        "manual": {
+          "add": "Aggiungi numero d'ordine",
+          "change": "Cambia numero d'ordine",
+          "badge": "Numero d'ordine aggiunto a mano",
+          "dialogTitle": "Numero d'ordine dal pannello",
+          "dialogDescription": "Inserisci il numero d'ordine trovato nel pannello ordini. L'ordine viene letto dal pannello e segnato come inserito. Cancella il numero e salva per rimuoverlo.",
+          "label": "Numero d'ordine",
+          "saved": "Numero d'ordine salvato.",
+          "removed": "Numero d'ordine rimosso.",
+          "notFound": "Il pannello non ha ordini con questo numero.",
+          "failed": "Impossibile salvare il numero d'ordine."
+        },
+        "progress": "Verifica {done} di {total}…",
+        "summary": {
+          "all": "Tutti",
+          "matched": "Corrispondono",
+          "partial": "Corrispondono in parte",
+          "notMatched": "Non corrispondono",
+          "fetched": "Recuperati",
+          "notFetched": "Non recuperati",
+          "empty": "Nessun ordine in questo gruppo."
+        },
+        "checked": "{count} ordini verificati.",
+        "failed": "Impossibile verificare il pannello ordini.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Inserito",
+          "partial": "Corrispondenza parziale",
+          "no_match": "Solo altri ordini",
+          "no_order": "Non inserito",
+          "no_number": "Nessun numero di telefono",
+          "error": "Verifica non riuscita",
+          "unchecked": "Non verificato"
+        }
+      },
       "columns": {
         "user": "Utente",
         "orders": "Ordini",
         "amount": "Importo",
         "average": "Media",
         "share": "Quota",
+        "phone": "Telefono",
+        "panel": "Pannello ordini",
         "date": "Data",
         "time": "Ora",
         "message": "Messaggio di conferma"

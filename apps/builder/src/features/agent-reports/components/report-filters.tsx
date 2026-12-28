@@ -11,6 +11,8 @@ import { useId, useState, useTransition } from "react"
 import { buildReportQuery, type ReportParams, shiftRange } from "../lib/params"
 
 type ReportFiltersProps = {
+  // The page these filters belong to, e.g. `/admin/reports`.
+  basePath: string
   params: ReportParams
   // Activity only: who can be picked, and the slow-reply limit.
   users?: AgentReportUser[]
@@ -19,7 +21,7 @@ type ReportFiltersProps = {
 const SELECT_CLASS =
   "h-9 w-full min-w-40 rounded-md border border-input bg-transparent px-3 text-sm shadow-xs outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 dark:bg-input/30"
 
-export function ReportFilters({ params, users }: ReportFiltersProps) {
+export function ReportFilters({ basePath, params, users }: ReportFiltersProps) {
   const t = useTranslations("agentReports")
   const router = useRouter()
   const [isPending, startTransition] = useTransition()
@@ -28,7 +30,7 @@ export function ReportFilters({ params, users }: ReportFiltersProps) {
 
   const go = (next: Partial<ReportParams>) => {
     const query = buildReportQuery({ ...params, ...next })
-    startTransition(() => router.push(`/admin/reports?${query}`))
+    startTransition(() => router.push(`${basePath}?${query}`))
   }
 
   const applyAlert = () => {

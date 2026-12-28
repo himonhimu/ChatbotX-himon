@@ -1681,7 +1681,8 @@
       "syncHistory": "Synchroniser l'historique Messenger",
       "teamUserCreate": "Créer des utilisateurs",
       "teamUserUpdate": "Modifier les utilisateurs",
-      "createWorkspace": "Créer des espaces de travail"
+      "createWorkspace": "Créer des espaces de travail",
+      "reports": "Voir les rapports"
     },
     "member": {
       "label": "Membre"
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Retirer des favoris",
     "deleteFile": "Supprimer le fichier",
     "renameFile": "Renommer le fichier",
+    "viewImage": "Voir l'image",
     "fileName": "Nom du fichier",
     "renameFileFailed": "Impossible de renommer le fichier. Veuillez réessayer.",
     "play": "Lire",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Champs du bot"
   },
+  "orderPanel": {
+    "title": "Panneau de commandes",
+    "description": "Les rapports peuvent comparer chaque confirmation de commande à votre panneau de commandes pour voir si la commande a été passée.",
+    "apiUrl": "Lien du panneau",
+    "dbName": "Nom de la base de données",
+    "saved": "Paramètres du panneau de commandes enregistrés.",
+    "saveFailed": "Impossible d'enregistrer les paramètres du panneau de commandes.",
+    "invalid": "Saisissez un lien complet (https://…) et un nom de base de données composé de lettres, chiffres, points, tirets ou tirets bas."
+  },
   "agentReports": {
     "title": "Rapports",
     "description": "Commandes et activité par utilisateur, lues à partir des messages envoyés dans le chat.",
@@ -6238,12 +6249,68 @@
       "recentHint": "Les confirmations de commande trouvées dans le chat, les plus récentes d’abord. Ouvrez le chat pour en vérifier une.",
       "empty": "Aucune commande trouvée sur cette période.",
       "openChat": "Ouvrir le chat",
+      "excluded": {
+        "title": "Commandes exclues ({count})",
+        "hint": "Retirées manuellement et non comptées dans les totaux ci-dessus. Restaurez-en une pour la compter à nouveau.",
+        "exclude": "Exclure",
+        "restore": "Restaurer",
+        "dialogTitle": "Exclure cette commande",
+        "dialogDescription": "Elle sera retirée des totaux et conservée dans une liste séparée avec votre note.",
+        "note": "Note",
+        "defaultNote": "Refusée par le client",
+        "by": "{name} · {date}",
+        "done": "Commande exclue.",
+        "restored": "Commande restaurée.",
+        "failed": "Impossible de mettre à jour la commande."
+      },
+      "panel": {
+        "hint": "Compare chaque confirmation à votre panneau de commandes par numéro de téléphone, montant et date.",
+        "notConfigured": "Définissez le lien du panneau de commandes et le nom de la base de données dans Paramètres → Général pour vérifier si les commandes ont été passées.",
+        "check": "Vérifier dans le panneau de commandes",
+        "checking": "Vérification…",
+        "manual": {
+          "add": "Ajouter le numéro de commande",
+          "change": "Modifier le numéro de commande",
+          "badge": "Numéro de commande ajouté à la main",
+          "dialogTitle": "Numéro de commande du panneau",
+          "dialogDescription": "Saisissez le numéro de commande trouvé dans le panneau de commandes. La commande est lue depuis le panneau et marquée comme passée. Effacez le numéro et enregistrez pour le retirer.",
+          "label": "Numéro de commande",
+          "saved": "Numéro de commande enregistré.",
+          "removed": "Numéro de commande retiré.",
+          "notFound": "Le panneau n'a aucune commande avec ce numéro.",
+          "failed": "Impossible d'enregistrer le numéro de commande."
+        },
+        "progress": "Vérification {done} sur {total}…",
+        "summary": {
+          "all": "Toutes",
+          "matched": "Correspondent",
+          "partial": "Correspondent en partie",
+          "notMatched": "Ne correspondent pas",
+          "fetched": "Récupérées",
+          "notFetched": "Non récupérées",
+          "empty": "Aucune commande dans ce groupe."
+        },
+        "checked": "{count} commandes vérifiées.",
+        "failed": "Impossible de vérifier le panneau de commandes.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Passée",
+          "partial": "Correspondance partielle",
+          "no_match": "Autres commandes uniquement",
+          "no_order": "Non passée",
+          "no_number": "Aucun numéro de téléphone",
+          "error": "Échec de la vérification",
+          "unchecked": "Non vérifiée"
+        }
+      },
       "columns": {
         "user": "Utilisateur",
         "orders": "Commandes",
         "amount": "Montant",
         "average": "Moyenne",
         "share": "Part",
+        "phone": "Téléphone",
+        "panel": "Panneau de commandes",
         "date": "Date",
         "time": "Heure",
         "message": "Message de confirmation"

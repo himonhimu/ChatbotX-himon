@@ -5,6 +5,7 @@ import {
 import { isRealCalendarDate } from "@chatbotx.io/utils/datetime"
 import { addDays, differenceInCalendarDays, format, parseISO } from "date-fns"
 import { formatInTimeZone } from "date-fns-tz"
+import { PANEL_FILTERS, type PanelFilter } from "./panel-filter"
 
 export const REPORT_TABS = ["orders", "activity"] as const
 export type ReportTab = (typeof REPORT_TABS)[number]
@@ -16,6 +17,8 @@ export type ReportParams = {
   today: string
   userKey?: string
   alertMinutes: number
+  // Orders only: narrows "Latest orders" to one order-panel group.
+  panelFilter?: PanelFilter
   // True when the requested range was unusable and had to be corrected.
   adjusted: boolean
 }
@@ -62,6 +65,7 @@ export function parseReportParams(
 
   const userParam = first(raw.user)
   const alertParam = Number(first(raw.alert))
+  const panelParam = first(raw.panel)
 
   return {
     tab,
@@ -73,6 +77,7 @@ export function parseReportParams(
       Number.isInteger(alertParam) && alertParam >= 1 && alertParam <= 240
         ? alertParam
         : AGENT_REPORT_DEFAULT_ALERT_MINUTES,
+    panelFilter: PANEL_FILTERS.find((value) => value === panelParam),
     adjusted,
   }
 }
@@ -81,7 +86,7 @@ export function parseReportParams(
 export function buildReportQuery(
   params: Pick<
     ReportParams,
-    "tab" | "from" | "to" | "userKey" | "alertMinutes"
+    "tab" | "from" | "to" | "userKey" | "alertMinutes" | "panelFilter"
   >,
 ): string {
   const query = new URLSearchParams({
@@ -94,6 +99,9 @@ export function buildReportQuery(
   }
   if (params.alertMinutes !== AGENT_REPORT_DEFAULT_ALERT_MINUTES) {
     query.set("alert", String(params.alertMinutes))
+  }
+  if (params.panelFilter && params.tab === "orders") {
+    query.set("panel", params.panelFilter)
   }
   return query.toString()
 }

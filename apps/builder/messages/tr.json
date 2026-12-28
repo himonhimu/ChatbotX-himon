@@ -1817,6 +1817,7 @@
       "syncHistory": "Messenger geçmişini eşitleme",
       "teamUserCreate": "Kullanıcı oluşturma",
       "teamUserUpdate": "Kullanıcı düzenleme",
+      "reports": "Raporları görüntüle",
       "createWorkspace": "Çalışma alanı oluşturma",
       "mediaLibraryDelete": "Medya Kitaplığı: sil"
     },
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Favorilerden kaldır",
     "deleteFile": "Dosyayı sil",
     "renameFile": "Dosyayı yeniden adlandır",
+    "viewImage": "Görseli görüntüle",
     "fileName": "Dosya adı",
     "renameFileFailed": "Dosya yeniden adlandırılamadı. Lütfen tekrar deneyin.",
     "play": "Oynat",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Bot Alanları"
   },
+  "orderPanel": {
+    "title": "Sipariş paneli",
+    "description": "Raporlar, siparişin girilip girilmediğini görmek için her sipariş onayını sipariş panelinizle karşılaştırabilir.",
+    "apiUrl": "Panel bağlantısı",
+    "dbName": "Veritabanı adı",
+    "saved": "Sipariş paneli ayarları kaydedildi.",
+    "saveFailed": "Sipariş paneli ayarları kaydedilemedi.",
+    "invalid": "Tam bir bağlantı (https://…) ve harf, rakam, nokta, tire veya alt çizgi içeren bir veritabanı adı girin."
+  },
   "agentReports": {
     "title": "Raporlar",
     "description": "Sohbette gönderilen mesajlardan okunan, kullanıcı başına sipariş ve etkinlik.",
@@ -6238,12 +6249,68 @@
       "recentHint": "Sohbette bulunan sipariş onayları, en yeniden eskiye. Birini kontrol etmek için sohbeti açın.",
       "empty": "Bu dönemde sipariş bulunamadı.",
       "openChat": "Sohbeti aç",
+      "excluded": {
+        "title": "Hariç tutulan siparişler ({count})",
+        "hint": "Elle çıkarıldı ve yukarıdaki toplamlara dahil edilmiyor. Yeniden saymak için geri yükleyin.",
+        "exclude": "Hariç tut",
+        "restore": "Geri yükle",
+        "dialogTitle": "Bu siparişi hariç tut",
+        "dialogDescription": "Toplamlardan çıkarılır ve notunuzla birlikte ayrı bir listede tutulur.",
+        "note": "Not",
+        "defaultNote": "Müşteri vazgeçti",
+        "by": "{name} · {date}",
+        "done": "Sipariş hariç tutuldu.",
+        "restored": "Sipariş geri yüklendi.",
+        "failed": "Sipariş güncellenemedi."
+      },
+      "panel": {
+        "hint": "Her onayı telefon numarası, tutar ve tarihe göre sipariş panelinizle karşılaştırır.",
+        "notConfigured": "Siparişlerin girilip girilmediğini kontrol etmek için Ayarlar → Genel bölümünde sipariş paneli bağlantısını ve veritabanı adını ayarlayın.",
+        "check": "Sipariş panelinde kontrol et",
+        "checking": "Kontrol ediliyor…",
+        "manual": {
+          "add": "Sipariş numarası ekle",
+          "change": "Sipariş numarasını değiştir",
+          "badge": "Sipariş numarası elle eklendi",
+          "dialogTitle": "Paneldeki sipariş numarası",
+          "dialogDescription": "Sipariş panelinde bulduğunuz sipariş numarasını girin. Sipariş panelden okunur ve girildi olarak işaretlenir. Kaldırmak için numarayı silip kaydedin.",
+          "label": "Sipariş numarası",
+          "saved": "Sipariş numarası kaydedildi.",
+          "removed": "Sipariş numarası kaldırıldı.",
+          "notFound": "Panelde bu numaraya sahip sipariş yok.",
+          "failed": "Sipariş numarası kaydedilemedi."
+        },
+        "progress": "Kontrol ediliyor: {done} / {total}…",
+        "summary": {
+          "all": "Tümü",
+          "matched": "Eşleşen",
+          "partial": "Kısmen eşleşen",
+          "notMatched": "Eşleşmeyen",
+          "fetched": "Getirildi",
+          "notFetched": "Getirilmedi",
+          "empty": "Bu grupta sipariş yok."
+        },
+        "checked": "{count} sipariş kontrol edildi.",
+        "failed": "Sipariş paneli kontrol edilemedi.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Girildi",
+          "partial": "Kısmen eşleşiyor",
+          "no_match": "Yalnızca başka siparişler",
+          "no_order": "Girilmedi",
+          "no_number": "Telefon numarası yok",
+          "error": "Kontrol başarısız",
+          "unchecked": "Kontrol edilmedi"
+        }
+      },
       "columns": {
         "user": "Kullanıcı",
         "orders": "Siparişler",
         "amount": "Tutar",
         "average": "Ortalama",
         "share": "Pay",
+        "phone": "Telefon",
+        "panel": "Sipariş paneli",
         "date": "Tarih",
         "time": "Saat",
         "message": "Onay mesajı"

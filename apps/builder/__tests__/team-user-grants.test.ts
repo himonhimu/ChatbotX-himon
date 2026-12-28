@@ -22,6 +22,7 @@ const base: WorkspaceMemberPermissions = {
   syncHistory: false,
   teamUserCreate: false,
   teamUserUpdate: false,
+  reports: false,
 }
 const superAdmin = { ...base, superAdmin: true }
 // May edit users, and holds the inbox and broadcasts.

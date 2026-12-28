@@ -1494,7 +1494,8 @@
       "syncHistory": "Messenger-geschiedenis synchroniseren",
       "teamUserCreate": "Gebruikers aanmaken",
       "teamUserUpdate": "Gebruikers bewerken",
-      "createWorkspace": "Werkruimtes aanmaken"
+      "createWorkspace": "Werkruimtes aanmaken",
+      "reports": "Rapporten bekijken"
     },
     "member": {
       "label": "Lid"
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Verwijderen uit favorieten",
     "deleteFile": "Bestand verwijderen",
     "renameFile": "Bestand hernoemen",
+    "viewImage": "Afbeelding bekijken",
     "fileName": "Bestandsnaam",
     "renameFileFailed": "Het bestand kon niet worden hernoemd. Probeer het opnieuw.",
     "play": "Afspelen",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Botvelden"
   },
+  "orderPanel": {
+    "title": "Bestelpaneel",
+    "description": "Rapporten kunnen elke orderbevestiging vergelijken met je bestelpaneel om te zien of de bestelling is geplaatst.",
+    "apiUrl": "Paneellink",
+    "dbName": "Databasenaam",
+    "saved": "Instellingen van het bestelpaneel opgeslagen.",
+    "saveFailed": "De instellingen van het bestelpaneel konden niet worden opgeslagen.",
+    "invalid": "Voer een volledige link (https://…) en een databasenaam in met letters, cijfers, punten, streepjes of underscores."
+  },
   "agentReports": {
     "title": "Rapporten",
     "description": "Bestellingen en activiteit per gebruiker, afgeleid uit de berichten die in de chat zijn verzonden.",
@@ -6238,12 +6249,68 @@
       "recentHint": "De bestelbevestigingen die in de chat zijn gevonden, nieuwste eerst. Open de chat om er een te controleren.",
       "empty": "In deze periode zijn geen bestellingen gevonden.",
       "openChat": "Chat openen",
+      "excluded": {
+        "title": "Uitgesloten bestellingen ({count})",
+        "hint": "Handmatig verwijderd en niet meegeteld in de totalen hierboven. Herstel er een om die weer mee te tellen.",
+        "exclude": "Uitsluiten",
+        "restore": "Herstellen",
+        "dialogTitle": "Deze bestelling uitsluiten",
+        "dialogDescription": "Deze wordt niet meegeteld in de totalen en met je notitie in een aparte lijst bewaard.",
+        "note": "Notitie",
+        "defaultNote": "Klant heeft afgezien",
+        "by": "{name} · {date}",
+        "done": "Bestelling uitgesloten.",
+        "restored": "Bestelling hersteld.",
+        "failed": "De bestelling kon niet worden bijgewerkt."
+      },
+      "panel": {
+        "hint": "Vergelijkt elke bevestiging met je bestelpaneel op telefoonnummer, bedrag en datum.",
+        "notConfigured": "Stel de link van het bestelpaneel en de databasenaam in via Instellingen → Algemeen om te controleren of bestellingen zijn geplaatst.",
+        "check": "Controleren in bestelpaneel",
+        "checking": "Controleren…",
+        "manual": {
+          "add": "Bestelnummer toevoegen",
+          "change": "Bestelnummer wijzigen",
+          "badge": "Bestelnummer handmatig toegevoegd",
+          "dialogTitle": "Bestelnummer uit het paneel",
+          "dialogDescription": "Voer het bestelnummer in dat je in het bestelpaneel hebt gevonden. De bestelling wordt uit het paneel gelezen en als geplaatst gemarkeerd. Wis het nummer en sla op om het te verwijderen.",
+          "label": "Bestelnummer",
+          "saved": "Bestelnummer opgeslagen.",
+          "removed": "Bestelnummer verwijderd.",
+          "notFound": "Het paneel heeft geen bestelling met dit nummer.",
+          "failed": "Het bestelnummer kon niet worden opgeslagen."
+        },
+        "progress": "Controleren {done} van {total}…",
+        "summary": {
+          "all": "Alle",
+          "matched": "Komt overeen",
+          "partial": "Komt deels overeen",
+          "notMatched": "Komt niet overeen",
+          "fetched": "Opgehaald",
+          "notFetched": "Niet opgehaald",
+          "empty": "Geen bestellingen in deze groep."
+        },
+        "checked": "{count} bestellingen gecontroleerd.",
+        "failed": "Het bestelpaneel kon niet worden gecontroleerd.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Geplaatst",
+          "partial": "Gedeeltelijke overeenkomst",
+          "no_match": "Alleen andere bestellingen",
+          "no_order": "Niet geplaatst",
+          "no_number": "Geen telefoonnummer",
+          "error": "Controle mislukt",
+          "unchecked": "Niet gecontroleerd"
+        }
+      },
       "columns": {
         "user": "Gebruiker",
         "orders": "Bestellingen",
         "amount": "Bedrag",
         "average": "Gemiddelde",
         "share": "Aandeel",
+        "phone": "Telefoon",
+        "panel": "Bestelpaneel",
         "date": "Datum",
         "time": "Tijd",
         "message": "Bevestigingsbericht"

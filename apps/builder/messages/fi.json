@@ -1681,6 +1681,7 @@
       "syncHistory": "Synkronoi Messenger-historia",
       "teamUserCreate": "Luo käyttäjiä",
       "teamUserUpdate": "Muokkaa käyttäjiä",
+      "reports": "Näytä raportit",
       "createWorkspace": "Luo työtiloja"
     },
     "member": {
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Poista suosikeista",
     "deleteFile": "Poista tiedosto",
     "renameFile": "Nimeä tiedosto uudelleen",
+    "viewImage": "Näytä kuva",
     "fileName": "Tiedoston nimi",
     "renameFileFailed": "Tiedoston nimeäminen epäonnistui. Yritä uudelleen.",
     "play": "Toista",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Bottikentät"
   },
+  "orderPanel": {
+    "title": "Tilauspaneeli",
+    "description": "Raportit voivat verrata jokaista tilausvahvistusta tilauspaneeliin ja näyttää, onko tilaus tehty.",
+    "apiUrl": "Paneelin linkki",
+    "dbName": "Tietokannan nimi",
+    "saved": "Tilauspaneelin asetukset tallennettu.",
+    "saveFailed": "Tilauspaneelin asetuksia ei voitu tallentaa.",
+    "invalid": "Anna koko linkki (https://…) ja tietokannan nimi, jossa on kirjaimia, numeroita, pisteitä, viivoja tai alaviivoja."
+  },
   "agentReports": {
     "title": "Raportit",
     "description": "Tilaukset ja aktiivisuus käyttäjittäin chatissa lähetetyistä viesteistä luettuna.",
@@ -6238,12 +6249,68 @@
       "recentHint": "Chatista löydetyt tilausvahvistukset, uusin ensin. Avaa chat tarkistaaksesi yhden.",
       "empty": "Tältä ajalta ei löytynyt tilauksia.",
       "openChat": "Avaa chat",
+      "excluded": {
+        "title": "Poissuljetut tilaukset ({count})",
+        "hint": "Poistettu käsin, eikä niitä lasketa yllä oleviin summiin. Palauta tilaus laskeaksesi sen uudelleen.",
+        "exclude": "Sulje pois",
+        "restore": "Palauta",
+        "dialogTitle": "Sulje tämä tilaus pois",
+        "dialogDescription": "Se jätetään pois summista ja säilytetään erillisessä luettelossa huomautuksesi kanssa.",
+        "note": "Huomautus",
+        "defaultNote": "Asiakas kieltäytyi",
+        "by": "{name} · {date}",
+        "done": "Tilaus suljettu pois.",
+        "restored": "Tilaus palautettu.",
+        "failed": "Tilausta ei voitu päivittää."
+      },
+      "panel": {
+        "hint": "Vertaa jokaista vahvistusta tilauspaneeliin puhelinnumeron, summan ja päivämäärän perusteella.",
+        "notConfigured": "Määritä tilauspaneelin linkki ja tietokannan nimi kohdassa Asetukset → Yleiset tarkistaaksesi, onko tilaukset tehty.",
+        "check": "Tarkista tilauspaneelista",
+        "checking": "Tarkistetaan…",
+        "manual": {
+          "add": "Lisää tilausnumero",
+          "change": "Vaihda tilausnumero",
+          "badge": "Tilausnumero lisätty käsin",
+          "dialogTitle": "Tilausnumero paneelista",
+          "dialogDescription": "Anna tilauspaneelista löytämäsi tilausnumero. Tilaus luetaan paneelista ja merkitään tehdyksi. Tyhjennä numero ja tallenna poistaaksesi sen.",
+          "label": "Tilausnumero",
+          "saved": "Tilausnumero tallennettu.",
+          "removed": "Tilausnumero poistettu.",
+          "notFound": "Paneelissa ei ole tilausta tällä numerolla.",
+          "failed": "Tilausnumeroa ei voitu tallentaa."
+        },
+        "progress": "Tarkistetaan {done} / {total}…",
+        "summary": {
+          "all": "Kaikki",
+          "matched": "Täsmää",
+          "partial": "Täsmää osittain",
+          "notMatched": "Ei täsmää",
+          "fetched": "Haettu",
+          "notFetched": "Ei haettu",
+          "empty": "Tässä ryhmässä ei ole tilauksia."
+        },
+        "checked": "{count} tilausta tarkistettu.",
+        "failed": "Tilauspaneelia ei voitu tarkistaa.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Tehty",
+          "partial": "Osittainen vastaavuus",
+          "no_match": "Vain muita tilauksia",
+          "no_order": "Ei tehty",
+          "no_number": "Ei puhelinnumeroa",
+          "error": "Tarkistus epäonnistui",
+          "unchecked": "Ei tarkistettu"
+        }
+      },
       "columns": {
         "user": "Käyttäjä",
         "orders": "Tilaukset",
         "amount": "Summa",
         "average": "Keskiarvo",
         "share": "Osuus",
+        "phone": "Puhelin",
+        "panel": "Tilauspaneeli",
         "date": "Päivä",
         "time": "Aika",
         "message": "Vahvistusviesti"

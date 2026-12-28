@@ -23,6 +23,7 @@ import { getMimeTypeFromFile } from "@chatbotx.io/ui/lib/file-types"
 import { cn } from "@chatbotx.io/ui/lib/utils"
 import {
   ChevronLeftIcon,
+  EyeIcon,
   FileIcon,
   FolderIcon,
   HeartIcon,
@@ -284,6 +285,7 @@ export function MediaLibraryDialog({
   const [newFolderName, setNewFolderName] = useState("")
   const [renamingFile, setRenamingFile] = useState<MediaFile | null>(null)
   const [renameFileName, setRenameFileName] = useState("")
+  const [viewingFile, setViewingFile] = useState<MediaFile | null>(null)
   const [playingFileId, setPlayingFileId] = useState<string | null>(null)
   const audioRef = useRef<HTMLAudioElement | null>(null)
   const [renamingFolderId, setRenamingFolderId] = useState<string | null>(null)
@@ -896,7 +898,29 @@ export function MediaLibraryDialog({
                         </p>
 
                         {/* File actions */}
-                        <div className="absolute top-1 right-1 hidden gap-1 group-hover:flex">
+                        <div className="absolute top-1 right-1 hidden gap-1 group-hover:flex [@media(hover:none)]:flex">
+                          {file.mimeType.startsWith("image/") && (
+                            // biome-ignore lint/a11y/useKeyWithClickEvents: mouse-only secondary action, mirrors the codebase's existing pattern for nested actions inside a button
+                            // biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer file-card <button>
+                            <div
+                              className={cn(
+                                buttonVariants({
+                                  variant: "ghost",
+                                  size: "icon",
+                                }),
+                                "size-auto rounded bg-background/80 p-1 shadow-sm",
+                              )}
+                              onClick={(e) => {
+                                e.stopPropagation()
+                                setViewingFile(file)
+                              }}
+                              role="button"
+                              tabIndex={0}
+                              title={t("viewImage")}
+                            >
+                              <EyeIcon className="size-3" />
+                            </div>
+                          )}
                           {/* biome-ignore lint/a11y/useKeyWithClickEvents: mouse-only secondary action, mirrors the codebase's existing pattern for nested actions inside a button */}
                           {/* biome-ignore lint/a11y/useSemanticElements: a <button> can't nest inside the outer file-card <button> */}
                           <div
@@ -1080,6 +1104,31 @@ export function MediaLibraryDialog({
               {tActions("delete")}
             </Button>
           </DialogFooter>
+        </DialogContent>
+      </Dialog>
+
+      {/* View image */}
+      <Dialog
+        onOpenChange={(open) => !open && setViewingFile(null)}
+        open={!!viewingFile}
+      >
+        <DialogContent className="max-w-[min(96vw,64rem)] sm:max-w-[min(96vw,64rem)]">
+          <DialogHeader>
+            <DialogTitle className="truncate pe-8">
+              {viewingFile?.name}
+            </DialogTitle>
+          </DialogHeader>
+          {viewingFile && (
+            <div className="relative h-[75vh] w-full overflow-hidden rounded-md bg-muted">
+              <Image
+                alt={viewingFile.name}
+                className="object-contain"
+                fill
+                sizes="(min-width: 1024px) 1024px, 96vw"
+                src={viewingFile.url}
+              />
+            </div>
+          )}
         </DialogContent>
       </Dialog>
 

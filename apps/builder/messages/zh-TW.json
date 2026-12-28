@@ -982,6 +982,7 @@
       "syncHistory": "同步 Messenger 歷史記錄",
       "teamUserCreate": "建立使用者",
       "teamUserUpdate": "編輯使用者",
+      "reports": "查看報告",
       "createWorkspace": "建立工作區",
       "mediaLibraryDelete": "媒體庫：刪除"
     },
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "取消收藏",
     "deleteFile": "刪除檔案",
     "renameFile": "重新命名檔案",
+    "viewImage": "查看圖片",
     "fileName": "檔案名稱",
     "renameFileFailed": "無法重新命名檔案，請再試一次。",
     "play": "播放",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "機器人欄位"
   },
+  "orderPanel": {
+    "title": "訂單面板",
+    "description": "報表可將每則訂單確認與您的訂單面板比對，查看訂單是否已成立。",
+    "apiUrl": "面板連結",
+    "dbName": "資料庫名稱",
+    "saved": "訂單面板設定已儲存。",
+    "saveFailed": "無法儲存訂單面板設定。",
+    "invalid": "請輸入完整連結（https://…）以及由字母、數字、點、連字號或底線組成的資料庫名稱。"
+  },
   "agentReports": {
     "title": "報表",
     "description": "依使用者統計的訂單與活動，資料來自聊天中傳送的訊息。",
@@ -6238,12 +6249,68 @@
       "recentHint": "在聊天中找到的訂單確認，由新到舊排列。開啟聊天即可核對。",
       "empty": "此期間找不到訂單。",
       "openChat": "開啟聊天",
+      "excluded": {
+        "title": "已排除的訂單（{count}）",
+        "hint": "已手動排除，不計入上方的合計。還原後將重新計入。",
+        "exclude": "排除",
+        "restore": "還原",
+        "dialogTitle": "排除此訂單",
+        "dialogDescription": "它將不計入合計，並連同您的備註保存在獨立的清單中。",
+        "note": "備註",
+        "defaultNote": "客戶拒絕",
+        "by": "{name} · {date}",
+        "done": "訂單已排除。",
+        "restored": "訂單已還原。",
+        "failed": "無法更新訂單。"
+      },
+      "panel": {
+        "hint": "依電話號碼、金額和日期將每則確認與您的訂單面板比對。",
+        "notConfigured": "請在 設定 → 一般 中設定訂單面板連結與資料庫名稱，以檢查訂單是否已成立。",
+        "check": "在訂單面板中檢查",
+        "checking": "檢查中…",
+        "manual": {
+          "add": "新增訂單編號",
+          "change": "變更訂單編號",
+          "badge": "訂單編號為手動新增",
+          "dialogTitle": "面板中的訂單編號",
+          "dialogDescription": "輸入您在訂單面板中找到的訂單編號。系統會從面板讀取該訂單並標記為已成立。清空編號並儲存即可移除。",
+          "label": "訂單編號",
+          "saved": "訂單編號已儲存。",
+          "removed": "訂單編號已移除。",
+          "notFound": "面板中沒有此編號的訂單。",
+          "failed": "無法儲存訂單編號。"
+        },
+        "progress": "檢查中 {done} / {total}…",
+        "summary": {
+          "all": "全部",
+          "matched": "相符",
+          "partial": "部分相符",
+          "notMatched": "不相符",
+          "fetched": "已取得",
+          "notFetched": "未取得",
+          "empty": "此群組中沒有訂單。"
+        },
+        "checked": "已檢查 {count} 筆訂單。",
+        "failed": "無法檢查訂單面板。",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "已成立",
+          "partial": "部分相符",
+          "no_match": "僅有其他訂單",
+          "no_order": "未成立",
+          "no_number": "沒有電話號碼",
+          "error": "檢查失敗",
+          "unchecked": "未檢查"
+        }
+      },
       "columns": {
         "user": "使用者",
         "orders": "訂單",
         "amount": "金額",
         "average": "平均",
         "share": "占比",
+        "phone": "電話",
+        "panel": "訂單面板",
         "date": "日期",
         "time": "時間",
         "message": "確認訊息"

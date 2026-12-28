@@ -2465,6 +2465,7 @@
       "syncHistory": "Sincronizează istoricul Messenger",
       "teamUserCreate": "Creează utilizatori",
       "teamUserUpdate": "Editează utilizatori",
+      "reports": "Vezi rapoartele",
       "createWorkspace": "Creează spații de lucru"
     },
     "member": {
@@ -5962,6 +5963,7 @@
     "removeFromFavourites": "Elimină din favorite",
     "deleteFile": "Șterge fișierul",
     "renameFile": "Redenumește fișierul",
+    "viewImage": "Vezi imaginea",
     "fileName": "Numele fișierului",
     "renameFileFailed": "Fișierul nu a putut fi redenumit. Încearcă din nou.",
     "play": "Redă",
@@ -6165,6 +6167,15 @@
   "accountFields": {
     "title": "Câmpurile botului"
   },
+  "orderPanel": {
+    "title": "Panou de comenzi",
+    "description": "Rapoartele pot compara fiecare confirmare de comandă cu panoul de comenzi pentru a vedea dacă a fost plasată comanda.",
+    "apiUrl": "Linkul panoului",
+    "dbName": "Numele bazei de date",
+    "saved": "Setările panoului de comenzi au fost salvate.",
+    "saveFailed": "Setările panoului de comenzi nu au putut fi salvate.",
+    "invalid": "Introdu un link complet (https://…) și un nume de bază de date cu litere, cifre, puncte, cratime sau liniuțe de subliniere."
+  },
   "agentReports": {
     "title": "Rapoarte",
     "description": "Comenzi și activitate pe utilizator, citite din mesajele trimise în chat.",
@@ -6238,12 +6249,68 @@
       "recentHint": "Confirmările de comandă găsite în chat, cele mai noi primele. Deschide chatul pentru a verifica una.",
       "empty": "Nu au fost găsite comenzi în această perioadă.",
       "openChat": "Deschide chatul",
+      "excluded": {
+        "title": "Comenzi excluse ({count})",
+        "hint": "Scoase manual și necontorizate în totalurile de mai sus. Restaurează una pentru a o număra din nou.",
+        "exclude": "Exclude",
+        "restore": "Restaurează",
+        "dialogTitle": "Exclude această comandă",
+        "dialogDescription": "Va fi scoasă din totaluri și păstrată într-o listă separată, împreună cu nota ta.",
+        "note": "Notă",
+        "defaultNote": "Clientul a refuzat",
+        "by": "{name} · {date}",
+        "done": "Comandă exclusă.",
+        "restored": "Comandă restaurată.",
+        "failed": "Comanda nu a putut fi actualizată."
+      },
+      "panel": {
+        "hint": "Compară fiecare confirmare cu panoul de comenzi după numărul de telefon, sumă și dată.",
+        "notConfigured": "Setează linkul panoului de comenzi și numele bazei de date în Setări → General pentru a verifica dacă s-au plasat comenzile.",
+        "check": "Verifică în panoul de comenzi",
+        "checking": "Se verifică…",
+        "manual": {
+          "add": "Adaugă numărul comenzii",
+          "change": "Schimbă numărul comenzii",
+          "badge": "Numărul comenzii adăugat manual",
+          "dialogTitle": "Numărul comenzii din panou",
+          "dialogDescription": "Introdu numărul comenzii găsit în panoul de comenzi. Comanda este citită din panou și marcată ca plasată. Șterge numărul și salvează pentru a-l elimina.",
+          "label": "Numărul comenzii",
+          "saved": "Numărul comenzii a fost salvat.",
+          "removed": "Numărul comenzii a fost eliminat.",
+          "notFound": "Panoul nu are nicio comandă cu acest număr.",
+          "failed": "Numărul comenzii nu a putut fi salvat."
+        },
+        "progress": "Se verifică {done} din {total}…",
+        "summary": {
+          "all": "Toate",
+          "matched": "Se potrivesc",
+          "partial": "Se potrivesc parțial",
+          "notMatched": "Nu se potrivesc",
+          "fetched": "Preluate",
+          "notFetched": "Nepreluate",
+          "empty": "Nicio comandă în acest grup."
+        },
+        "checked": "{count} comenzi verificate.",
+        "failed": "Panoul de comenzi nu a putut fi verificat.",
+        "order": "#{id} · {total} · {status}",
+        "state": {
+          "matched": "Plasată",
+          "partial": "Potrivire parțială",
+          "no_match": "Doar alte comenzi",
+          "no_order": "Neplasată",
+          "no_number": "Fără număr de telefon",
+          "error": "Verificare eșuată",
+          "unchecked": "Neverificată"
+        }
+      },
       "columns": {
         "user": "Utilizator",
         "orders": "Comenzi",
         "amount": "Sumă",
         "average": "Medie",
         "share": "Pondere",
+        "phone": "Telefon",
+        "panel": "Panou de comenzi",
         "date": "Data",
         "time": "Ora",
         "message": "Mesaj de confirmare"

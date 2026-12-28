@@ -1,6 +1,8 @@
+import { orderPanelService } from "@chatbotx.io/business"
 import { getIdFromParams } from "@chatbotx.io/utils"
 import { notFound } from "next/navigation"
 import { FlowStoreProvider } from "@/features/flows/provider/flow-store-context"
+import { OrderPanelSettingsCard } from "@/features/order-panel/components/order-panel-settings-card"
 import { UpdateWorkspaceForm } from "@/features/workspaces/update-workspace-form"
 import { hasWorkspacePermission } from "@/lib/auth/permission-routes"
 import { getCurrentUserAndTargetWorkspace } from "@/lib/auth/utils"
@@ -18,17 +20,30 @@ export default async function GeneralPage(props: {
     return notFound()
   }
 
+  const isWorkspaceSuperAdmin = hasWorkspacePermission(
+    userAndWorkspace.targetWorkspaceMember.permissions,
+    "superAdmin",
+  )
+  const orderPanelSettings = isWorkspaceSuperAdmin
+    ? await orderPanelService.getSettings(workspaceId)
+    : null
+
   return (
     <FlowStoreProvider workspaceId={workspaceId}>
-      <UpdateWorkspaceForm
-        canManageSupportAccess={
-          hasWorkspacePermission(
-            userAndWorkspace.targetWorkspaceMember.permissions,
-            "superAdmin",
-          ) && !userAndWorkspace.isSupportSession
-        }
-        workspace={userAndWorkspace.targetWorkspace}
-      />
+      <div className="flex flex-col gap-4">
+        <UpdateWorkspaceForm
+          canManageSupportAccess={
+            isWorkspaceSuperAdmin && !userAndWorkspace.isSupportSession
+          }
+          workspace={userAndWorkspace.targetWorkspace}
+        />
+        {isWorkspaceSuperAdmin && (
+          <OrderPanelSettingsCard
+            settings={orderPanelSettings}
+            workspaceId={workspaceId}
+          />
+        )}
+      </div>
     </FlowStoreProvider>
   )
 }
