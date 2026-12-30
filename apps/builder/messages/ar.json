@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "اختر تاريخ انتهاء العرض المحدود المدة قبل الإرسال.",
     "waTemplateMpmIncompleteProducts": "يحتاج كل قسم إلى منتج واحد محدد على الأقل — احذف الصفوف الفارغة أو اختر منتجًا لها.",
     "mediaStepUnsupported": "لا يمكن لهذه القناة إرسال هذا النوع من الوسائط. أزِل الخطوة أو وجِّه هذه العقدة إلى قناة تدعمها.",
-    "mediaButtonsUnsupported": "لا يمكن لهذه القناة إرسال أزرار مع رسالة وسائط. أزِل الأزرار أو انقلها إلى خطوة نصية بعد هذه الخطوة."
+    "mediaButtonsUnsupported": "لا يمكن لهذه القناة إرسال أزرار مع رسالة وسائط. أزِل الأزرار أو انقلها إلى خطوة نصية بعد هذه الخطوة.",
+    "sendProgress": {
+      "sending": "جارٍ الإرسال…",
+      "sent": "تم الإرسال",
+      "summary": "تم إرسال {sent} من {total} · {waiting} في الانتظار",
+      "failed": "فشل {count}"
+    },
+    "replyQuote": {
+      "toYours": "رد على رسالتك",
+      "toTheirs": "رد على رسالته",
+      "attachments": "{count, plural, one {# مرفقات} other {# مرفقات}}",
+      "unavailable": "رد على رسالة",
+      "jump": "الانتقال إلى الرسالة"
+    }
   },
   "instagram": {
     "description": "يتيح لك هذا التكامل إنشاء بوتات Instagram.",

@@ -135,6 +135,8 @@ export type ChatActions = {
   /** Drops the loaded messages of the active conversation and refetches the first page. */
   reloadMessages: (workspaceId: string, perPage: number) => Promise<void>
   handleNewMessage: (message: MessageResourceWithRelations) => void
+  // Fetches what a dropped live connection may have missed.
+  catchUp: (workspaceId: string) => Promise<void>
   setReplyToMessage: (
     message: MessageResourceWithRelations | null,
     isPrivate?: boolean,
@@ -148,6 +150,29 @@ export type ChatActions = {
 }
 
 export type ChatStore = ChatState & ChatActions
+
+// How much is asked for again after the live connection comes back.
+const CATCH_UP_CONVERSATIONS = 20
+const CATCH_UP_MESSAGES = 30
+
+/**
+ * The open chat's messages with the ones a dropped connection missed put in,
+ * oldest first. A message already on screen is left as it is.
+ */
+export const mergeMissedMessages = <
+  T extends { id: string; createdAt: Date | string },
+>(
+  current: T[],
+  recent: T[],
+): T[] => {
+  const known = new Set(current.map((message) => message.id))
+  const missed = recent.filter((message) => !known.has(message.id))
+  if (missed.length === 0) {
+    return current
+  }
+  const time = (message: T) => new Date(message.createdAt).getTime()
+  return [...current, ...missed].sort((a, b) => time(a) - time(b))
+}
 
 const appendUniqueConversations = (
   current: ListConversationsResponse["data"],
@@ -182,7 +207,40 @@ export type FocusMessage = {
   createdAt: Date
 }
 
+const EARLY_SOURCE_IDS_KEPT = 200
+
+/** Remembers a provider id whose message has not reached this tab yet. */
+export const rememberEarlySourceId = (
+  early: Map<string, string>,
+  messageId: string,
+  sourceId: string,
+) => {
+  early.set(messageId, sourceId)
+  if (early.size > EARLY_SOURCE_IDS_KEPT) {
+    const oldest = early.keys().next().value
+    if (oldest !== undefined) {
+      early.delete(oldest)
+    }
+  }
+}
+
+/** Gives a newly arrived message the provider id that got here before it. */
+export const withEarlySourceId = <
+  T extends { id: string; sourceId?: string | null },
+>(
+  early: Map<string, string>,
+  message: T,
+): T => {
+  const sourceId = early.get(message.id)
+  if (sourceId === undefined) {
+    return message
+  }
+  early.delete(message.id)
+  return message.sourceId ? message : { ...message, sourceId }
+}
+
 export const createChatStore = () => {
+  const earlySourceIds = new Map<string, string>()
   return createStore<ChatStore>((set, get, store) => ({
     // default conversation state
     isFirstLoadConversation: true,
@@ -538,6 +596,12 @@ export const createChatStore = () => {
     },
 
     assignMessageCommentId: (messageId, commentId) => {
+      // The "sent" notice can overtake the "created" one (two separate queue
+      // jobs). Keep the id so the message gets it when it does arrive.
+      if (!get().messages.some((message) => message.id === messageId)) {
+        rememberEarlySourceId(earlySourceIds, messageId, commentId)
+        return
+      }
       set((state) => ({
         messages: state.messages.map((message): typeof message =>
           message.id === messageId
@@ -731,7 +795,59 @@ export const createChatStore = () => {
       set({ conversations: updatedConversations })
     },
 
-    handleNewMessage: async (message: MessageResourceWithRelations) => {
+    catchUp: async (workspaceId: string) => {
+      const { filters, isFirstLoadConversation } = get()
+      // Nothing is on screen yet: the first load brings everything anyway.
+      if (isFirstLoadConversation) {
+        return
+      }
+      const { data: latest } =
+        await client.conversationsAPI.listConversationsByPOSTAuthenticatedAPI(
+          {
+            workspaceId,
+            perPage: CATCH_UP_CONVERSATIONS,
+            cursor: "",
+            ...filters,
+          },
+          { signal: AbortSignal.timeout(30_000) },
+        )
+      // The filters changed while this was on its way: its answer is stale.
+      if (get().filters !== filters) {
+        return
+      }
+      // Fresh rows first, in the server's order; the rest keep their place.
+      // The paging cursor is left alone, so scrolling down continues as before.
+      const latestIds = new Set(latest.map((conversation) => conversation.id))
+      set((state) => ({
+        conversations: [
+          ...latest,
+          ...state.conversations.filter(
+            (conversation) => !latestIds.has(conversation.id),
+          ),
+        ],
+      }))
+
+      const { activeConversationId } = get()
+      if (!activeConversationId) {
+        return
+      }
+      const { data: recent } =
+        await client.messagesAPI.listMessagesAuthenticatedAPI({
+          workspaceId,
+          perPage: CATCH_UP_MESSAGES,
+          cursor: "",
+          conversationId: activeConversationId,
+        })
+      if (get().activeConversationId !== activeConversationId) {
+        return
+      }
+      set((state) => ({
+        messages: mergeMissedMessages(state.messages, recent),
+      }))
+    },
+
+    handleNewMessage: async (received: MessageResourceWithRelations) => {
+      const message = withEarlySourceId(earlySourceIds, received)
       const {
         messages,
         activeConversationId,

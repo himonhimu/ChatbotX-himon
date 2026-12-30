@@ -26,6 +26,7 @@ import {
   type OutgoingMessage,
   type SendFlowStepProps,
 } from "@chatbotx.io/sdk"
+import { uploadAttachmentFile } from "../../../apis/attachment"
 import { sendPrivateReplyMessage } from "../../../apis/comment"
 import { sendPageMessage } from "../../../apis/message"
 import { ensureMessengerWhitelistedDomain } from "../../../apis/page"
@@ -40,6 +41,10 @@ import {
   type MessengerAuthValue,
   type MessengerIntegrationDetail,
 } from "../../../schema"
+import {
+  downloadAttachment,
+  sendWithAttachmentFallback,
+} from "./attachment-fallback"
 import { resolveMessengerPersonaId } from "./persona"
 import { getAttachmentTemplate } from "./send-attachment"
 import { convertFlowStepCarousel } from "./send-carousel"
@@ -146,22 +151,32 @@ export const sendMessage: MessageHandlers<MessengerAuthValue>["sendMessage"] =
           convertCanonicalFacebookQuickReplies(nativeQuickReplies)
       }
       for (const facebookMessage of facebookMessages) {
-        const payload = buildMessagePayload({
-          contact,
+        const responses = await sendWithAttachmentFallback({
           message: facebookMessage,
-          ...policy,
-          personaId: resolveMessengerPersonaId(
-            ctx.integrationDetail as MessengerIntegrationDetail,
-            contact,
-          ),
+          send: (toSend) =>
+            sendPageMessageWithMessengerExtensionWhitelistRetry(
+              ctx,
+              buildMessagePayload({
+                contact,
+                message: toSend,
+                ...policy,
+                personaId: resolveMessengerPersonaId(
+                  ctx.integrationDetail as MessengerIntegrationDetail,
+                  contact,
+                ),
+              }),
+            ),
+          upload: async (attachment) =>
+            uploadAttachmentFile(
+              ctx.auth,
+              await downloadAttachment(attachment.url),
+              attachment.type,
+            ),
         })
-        const response =
-          await sendPageMessageWithMessengerExtensionWhitelistRetry(
-            ctx,
-            payload,
-          )
-        if (response.message_id) {
-          messageIds.push(response.message_id)
+        for (const response of responses) {
+          if (response.message_id) {
+            messageIds.push(response.message_id)
+          }
         }
         logger.info(`Message sent for PSID: ${contact.sourceId}`)
       }

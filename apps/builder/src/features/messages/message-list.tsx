@@ -18,7 +18,10 @@ import { deleteMessageAction } from "./actions/delete-message.action"
 import { editMessageAction } from "./actions/edit-message.action"
 import { reactToMessageAction } from "./actions/react-to-message.action"
 import { MessageItem } from "./components/message-item"
+import { useSendClock } from "./hooks/use-send-clock"
 import { resolveMessageReactions } from "./lib/reactions"
+import { resolveReplyQuotes } from "./lib/reply-quote"
+import { hasSending, sendStatusOf } from "./lib/send-progress"
 import { useSenderLabel } from "./lib/use-sender-label"
 import type { MessageResourceWithRelations } from "./schema/resource"
 
@@ -352,6 +355,21 @@ export function MessageList() {
     })
   }, [focusMessage, messages, isLoadMoreMessage, activeConversationId])
 
+  const replyQuotes = useMemo(() => resolveReplyQuotes(messages), [messages])
+  const now = useSendClock(hasSending(messages, Date.now()))
+
+  const jumpToMessage = (id: string) => {
+    const index = visibleMessages.findIndex((message) => message.id === id)
+    if (index < 0) {
+      return
+    }
+    virtuosoRef.current?.scrollToIndex({ index, align: "center" })
+    setHighlightedId(id)
+    setTimeout(() => {
+      setHighlightedId((current) => (current === id ? null : current))
+    }, HIGHLIGHT_MS)
+  }
+
   const loadMoreItems = () => {
     if (isLoadMoreMessage || !hasNextMessagePage || messages.length === 0) {
       return
@@ -375,41 +393,51 @@ export function MessageList() {
         firstItemIndex={firstItemIndex}
         followOutput
         initialTopMostItemIndex={{ index: "LAST" }}
-        itemContent={(_, message) => (
-          <MessageItem
-            highlighted={message.id === highlightedId}
-            isReactPending={
-              isReactPending && reactInput?.messageId === message.id
-            }
-            key={message.id}
-            message={message}
-            onChangeHide={() => handleChangeHideState(message)}
-            onChangeLike={() => handleChangeLikeState(message)}
-            onDelete={() => {
-              handleDeleteComment({
-                id: message.id,
-                createdAt: message.createdAt,
-              })
-            }}
-            onEdit={handleEditMessage}
-            onPrivateReply={handlePrivateReplyComment}
-            onReact={
-              canReactTo(message)
-                ? (emoji) =>
-                    reactToMessage({
-                      messageId: message.id,
-                      createdAt: message.createdAt,
-                      emoji,
-                    })
-                : undefined
-            }
-            onReply={handleReplyComment}
-            reaction={reactions.get(message.id)}
-            senderLabel={
-              message.messageType === "outgoing" ? senderLabel(message) : null
-            }
-          />
-        )}
+        itemContent={(_, message) => {
+          const replyQuote = replyQuotes.get(message.id)
+          const quotedId = replyQuote?.message?.id
+          return (
+            <MessageItem
+              highlighted={message.id === highlightedId}
+              isReactPending={
+                isReactPending && reactInput?.messageId === message.id
+              }
+              key={message.id}
+              message={message}
+              onChangeHide={() => handleChangeHideState(message)}
+              onChangeLike={() => handleChangeLikeState(message)}
+              onDelete={() => {
+                handleDeleteComment({
+                  id: message.id,
+                  createdAt: message.createdAt,
+                })
+              }}
+              onEdit={handleEditMessage}
+              onJumpToQuoted={
+                quotedId ? () => jumpToMessage(quotedId) : undefined
+              }
+              onPrivateReply={handlePrivateReplyComment}
+              onReact={
+                canReactTo(message)
+                  ? (emoji) =>
+                      reactToMessage({
+                        messageId: message.id,
+                        createdAt: message.createdAt,
+                        emoji,
+                      })
+                  : undefined
+              }
+              onReply={handleReplyComment}
+              reaction={reactions.get(message.id)}
+              replyQuote={replyQuote}
+              senderLabel={
+                message.messageType === "outgoing" ? senderLabel(message) : null
+              }
+              sendStatus={sendStatusOf(message, now)}
+              showTime
+            />
+          )
+        }}
         ref={virtuosoRef}
         startReached={loadMoreItems}
       />

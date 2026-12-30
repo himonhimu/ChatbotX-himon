@@ -7,6 +7,7 @@ import {
   type IncomingMessage,
   type MessageHandlers,
   type MessageReferral,
+  type MessageReplyEntity,
   messageTypes,
   type ReceivedMessageResult,
 } from "@chatbotx.io/sdk"
@@ -78,6 +79,14 @@ const getMessageLocation = (message: MessengerMessage) => {
   }
 }
 
+/** Which earlier message the contact replied to, when they used "Reply". */
+const getMessageReply = (
+  message: MessengerMessage,
+): MessageReplyEntity | null => {
+  const mid = message.reply_to?.mid
+  return mid ? { type: "message_reply", replyTo: { sourceId: mid } } : null
+}
+
 export const receiveMessage: MessageHandlers<MessengerAuthValue>["receiveMessage"] =
   async (props) => {
     const { ctx, data } = props
@@ -129,7 +138,8 @@ const getMessageEntity = async (
       contentType: location
         ? contentTypes.enum.location
         : contentTypes.enum.text,
-      contentAttributes: location ?? undefined,
+      contentAttributes:
+        location ?? getMessageReply(messaging.message) ?? undefined,
       attachments: await getMessageAttachments(ctx, messaging.message),
     }
     quickReplyAction = messaging.message.quick_reply?.payload ?? null

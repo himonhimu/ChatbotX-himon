@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "Valitse määräaikaisen tarjouksen päättymisaika ennen lähettämistä.",
     "waTemplateMpmIncompleteProducts": "Jokaisessa osiossa on oltava vähintään yksi valittu tuote — poista tyhjät rivit tai valitse niille tuote.",
     "mediaStepUnsupported": "Tämä kanava ei voi lähettää tätä mediatyyppiä. Poista vaihe tai osoita tämä solmu kanavalle, joka tukee sitä.",
-    "mediaButtonsUnsupported": "Tämä kanava ei voi lähettää painikkeita mediaviestin mukana. Poista painikkeet tai siirrä ne tämän jälkeiseen tekstivaiheeseen."
+    "mediaButtonsUnsupported": "Tämä kanava ei voi lähettää painikkeita mediaviestin mukana. Poista painikkeet tai siirrä ne tämän jälkeiseen tekstivaiheeseen.",
+    "sendProgress": {
+      "sending": "Lähetetään…",
+      "sent": "Lähetetty",
+      "summary": "{sent}/{total} lähetetty · {waiting} odottaa",
+      "failed": "{count} epäonnistui"
+    },
+    "replyQuote": {
+      "toYours": "Vastasi viestiisi",
+      "toTheirs": "Vastasi omaan viestiinsä",
+      "attachments": "{count, plural, one {# liitettä} other {# liitettä}}",
+      "unavailable": "Vastasi viestiin",
+      "jump": "Siirry viestiin"
+    }
   },
   "instagram": {
     "description": "Tämän integraation avulla voit luoda Instagram-botteja.",

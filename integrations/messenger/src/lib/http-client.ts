@@ -81,6 +81,8 @@ type GetOptions = {
 type PostOptions = {
   headers?: Record<string, string>
   json?: unknown
+  // A multipart form, e.g. a file pushed to Meta. Not combined with `json`.
+  body?: FormData
   retry?: number
 }
 

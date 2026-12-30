@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "Alege o dată de expirare pentru oferta pe timp limitat înainte de a trimite.",
     "waTemplateMpmIncompleteProducts": "Fiecare secțiune are nevoie de cel puțin un produs selectat — elimină rândurile goale sau alege un produs.",
     "mediaStepUnsupported": "Acest canal nu poate trimite acest tip de conținut media. Elimină pasul sau îndreaptă acest nod spre un canal compatibil.",
-    "mediaButtonsUnsupported": "Acest canal nu poate trimite butoane împreună cu un mesaj media. Elimină butoanele sau mută-le într-un pas text de după acesta."
+    "mediaButtonsUnsupported": "Acest canal nu poate trimite butoane împreună cu un mesaj media. Elimină butoanele sau mută-le într-un pas text de după acesta.",
+    "sendProgress": {
+      "sending": "Se trimite…",
+      "sent": "Trimis",
+      "summary": "{sent} din {total} trimise · {waiting} în așteptare",
+      "failed": "{count} eșuate"
+    },
+    "replyQuote": {
+      "toYours": "A răspuns la mesajul tău",
+      "toTheirs": "A răspuns la propriul mesaj",
+      "attachments": "{count, plural, one {# atașamente} other {# atașamente}}",
+      "unavailable": "A răspuns la un mesaj",
+      "jump": "Mergi la mesaj"
+    }
   },
   "instagram": {
     "description": "Această integrare îți permite să creezi boți Instagram.",

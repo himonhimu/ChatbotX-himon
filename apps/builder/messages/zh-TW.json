@@ -1641,7 +1641,20 @@
     "waTemplateLtoExpirationRequired": "傳送前請為限時優惠選擇到期時間。",
     "waTemplateMpmIncompleteProducts": "每個分組至少需要一個已選擇的商品——請刪除空白列或為其選擇商品。",
     "mediaStepUnsupported": "此管道無法傳送該類型的媒體。請刪除該步驟，或將此節點指向支援的管道。",
-    "mediaButtonsUnsupported": "此管道無法隨媒體訊息傳送按鈕。請刪除按鈕，或移到此步驟之後的文字步驟中。"
+    "mediaButtonsUnsupported": "此管道無法隨媒體訊息傳送按鈕。請刪除按鈕，或移到此步驟之後的文字步驟中。",
+    "sendProgress": {
+      "sending": "傳送中…",
+      "sent": "已傳送",
+      "summary": "已傳送 {sent}/{total} · {waiting} 則等待中",
+      "failed": "{count} 則失敗"
+    },
+    "replyQuote": {
+      "toYours": "回覆了你的訊息",
+      "toTheirs": "回覆了自己的訊息",
+      "attachments": "{count, plural, one {# 個附件} other {# 個附件}}",
+      "unavailable": "回覆了一則訊息",
+      "jump": "跳至該訊息"
+    }
   },
   "productCategories": {
     "deleteDescription": "{count, plural, =0 {此分類尚未指派任何商品。} one {# 項商品將移至未分類。} other {# 項商品將移至未分類。}}",

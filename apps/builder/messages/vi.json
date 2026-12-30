@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "Chọn thời điểm hết hạn cho ưu đãi có thời hạn trước khi gửi.",
     "waTemplateMpmIncompleteProducts": "Mỗi nhóm cần ít nhất một sản phẩm đã chọn — xóa dòng trống hoặc chọn sản phẩm cho dòng đó.",
     "mediaStepUnsupported": "Kênh này không gửi được loại media này. Hãy xoá bước, hoặc trỏ node này sang kênh có hỗ trợ.",
-    "mediaButtonsUnsupported": "Kênh này không gửi được nút kèm tin nhắn media. Hãy xoá các nút, hoặc chuyển sang một bước văn bản ngay sau bước này."
+    "mediaButtonsUnsupported": "Kênh này không gửi được nút kèm tin nhắn media. Hãy xoá các nút, hoặc chuyển sang một bước văn bản ngay sau bước này.",
+    "sendProgress": {
+      "sending": "Đang gửi…",
+      "sent": "Đã gửi",
+      "summary": "Đã gửi {sent}/{total} · {waiting} đang chờ",
+      "failed": "{count} thất bại"
+    },
+    "replyQuote": {
+      "toYours": "Đã trả lời tin nhắn của bạn",
+      "toTheirs": "Đã trả lời tin nhắn của chính họ",
+      "attachments": "{count, plural, one {# tệp đính kèm} other {# tệp đính kèm}}",
+      "unavailable": "Đã trả lời một tin nhắn",
+      "jump": "Đi tới tin nhắn"
+    }
   },
   "instagram": {
     "description": "Tích hợp này cho phép bạn tạo bot Instagram.",

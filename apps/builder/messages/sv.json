@@ -3911,7 +3911,20 @@
     "waTemplateLtoExpirationRequired": "Välj ett utgångsdatum för det tidsbegränsade erbjudandet innan du skickar.",
     "waTemplateMpmIncompleteProducts": "Varje sektion behöver minst en vald produkt — ta bort tomma rader eller välj en produkt.",
     "mediaStepUnsupported": "Den här kanalen kan inte skicka den här medietypen. Ta bort steget eller peka noden mot en kanal som stöder det.",
-    "mediaButtonsUnsupported": "Den här kanalen kan inte skicka knappar tillsammans med ett mediemeddelande. Ta bort knapparna eller flytta dem till ett textsteg efter det här."
+    "mediaButtonsUnsupported": "Den här kanalen kan inte skicka knappar tillsammans med ett mediemeddelande. Ta bort knapparna eller flytta dem till ett textsteg efter det här.",
+    "sendProgress": {
+      "sending": "Skickar…",
+      "sent": "Skickat",
+      "summary": "{sent} av {total} skickade · {waiting} väntar",
+      "failed": "{count} misslyckades"
+    },
+    "replyQuote": {
+      "toYours": "Svarade på ditt meddelande",
+      "toTheirs": "Svarade på sitt eget meddelande",
+      "attachments": "{count, plural, one {# bilagor} other {# bilagor}}",
+      "unavailable": "Svarade på ett meddelande",
+      "jump": "Gå till meddelandet"
+    }
   },
   "messenger": {
     "botProfile": "Botprofil",

@@ -24,6 +24,7 @@ import {
   isConversationActive,
 } from "../conversations/utils/bot-state"
 import { MessageInput } from "../messages/components/message-input"
+import { SendProgressBar } from "../messages/components/send-progress-bar"
 import MessageHead from "../messages/message-head"
 import { MessageList } from "../messages/message-list"
 import { useChatStore } from "./store/chat-store-provider"
@@ -166,6 +167,7 @@ export function MessageThreadPane({
             workspaceId={workspaceId}
           />
           <MessageList />
+          <SendProgressBar key={`sending-${activeConversation.id}`} />
           <MessageInput />
         </div>
       )}

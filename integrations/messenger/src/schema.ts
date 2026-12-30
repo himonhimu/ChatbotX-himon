@@ -182,6 +182,12 @@ export const messengerMessageSchema = z.object({
   // the whole webhook over an attribution field, losing the customer's message
   // to save a label. Attribution degrades; delivery does not.
   referral: messengerReferralSchema.optional().catch(undefined),
+  // Set when the contact used "Reply" on one specific earlier message.
+  // `.catch` so an unexpected shape never rejects the whole webhook.
+  reply_to: z
+    .object({ mid: z.string().optional() })
+    .optional()
+    .catch(undefined),
 })
 export type MessengerMessage = z.infer<typeof messengerMessageSchema>
 

@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "Scegli una data di scadenza per l'offerta a tempo limitato prima di inviare.",
     "waTemplateMpmIncompleteProducts": "Ogni sezione richiede almeno un prodotto selezionato: rimuovi le righe vuote o scegli un prodotto.",
     "mediaStepUnsupported": "Questo canale non può inviare questo tipo di contenuto. Rimuovi il passaggio o imposta questo nodo su un canale che lo supporta.",
-    "mediaButtonsUnsupported": "Questo canale non può inviare pulsanti con un messaggio multimediale. Rimuovi i pulsanti o spostali in un passaggio di testo successivo."
+    "mediaButtonsUnsupported": "Questo canale non può inviare pulsanti con un messaggio multimediale. Rimuovi i pulsanti o spostali in un passaggio di testo successivo.",
+    "sendProgress": {
+      "sending": "Invio in corso…",
+      "sent": "Inviato",
+      "summary": "{sent} di {total} inviati · {waiting} in attesa",
+      "failed": "{count} non riusciti"
+    },
+    "replyQuote": {
+      "toYours": "Ha risposto al tuo messaggio",
+      "toTheirs": "Ha risposto al proprio messaggio",
+      "attachments": "{count, plural, one {# allegati} other {# allegati}}",
+      "unavailable": "Ha risposto a un messaggio",
+      "jump": "Vai al messaggio"
+    }
   },
   "instagram": {
     "description": "Questa integrazione ti consente di creare bot Instagram.",

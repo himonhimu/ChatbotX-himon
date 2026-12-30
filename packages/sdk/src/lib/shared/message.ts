@@ -173,6 +173,19 @@ export const getStoryReply = (
   return attrs.type === "story_reply" ? attrs.story : attrs.storyReply
 }
 
+/**
+ * Carried on a message the contact sent as a reply to one specific earlier
+ * message (Meta's `reply_to.mid` webhook field). `replyTo.sourceId` is the
+ * provider id of the quoted message, i.e. that row's `Message.sourceId`, so
+ * the inbox can show the quote above the reply.
+ */
+export type MessageReplyEntity = {
+  type: "message_reply"
+  replyTo: {
+    sourceId: string
+  }
+}
+
 export const MessageEntitySchema = z.custom<IncomingMessage>(
   (data) => typeof data === "object",
 )

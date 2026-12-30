@@ -185,6 +185,11 @@ export async function sendMessageToChannel(
         new Date(message.createdAt),
         result,
       )
+      await announceMessageSent(
+        conversation.workspaceId,
+        message.id,
+        result?.messageIds?.[0],
+      )
 
       if (attemptsMade > 0) {
         await clearMessageSendError(
@@ -514,6 +519,30 @@ async function clearMessageSendError(
   }
 }
 
+/**
+ * Tells open inboxes the channel accepted the message, so the bubble can go
+ * from "sending" to "sent". The message is already delivered at this point, so
+ * a failure here is only logged: throwing would retry the job and send the
+ * message a second time.
+ */
+async function announceMessageSent(
+  workspaceId: string,
+  messageId: string | undefined,
+  providerMessageId: string | undefined,
+) {
+  if (!(messageId && providerMessageId)) {
+    return
+  }
+  try {
+    await broadcastChatEvent(workspaceId, {
+      eventType: RealtimeEventType.messageIdAssigned,
+      data: { messageId, commentId: providerMessageId },
+    })
+  } catch (err) {
+    logger.warn({ err }, "Failed to announce a sent message to the inbox")
+  }
+}
+
 async function updateMessageSourceId(
   messageId: string | undefined,
   workspaceId: string,
@@ -616,6 +645,11 @@ export async function sendFlowStepToChannel({
     conversation.workspaceId,
     messageCreatedAt,
     result,
+  )
+  await announceMessageSent(
+    conversation.workspaceId,
+    messageId,
+    result?.messageIds?.[0],
   )
   await contactInboxService.recordOutboundMessageSent({
     contactInboxId: contactInbox.id,

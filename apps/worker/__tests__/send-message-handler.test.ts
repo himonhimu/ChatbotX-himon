@@ -117,6 +117,13 @@ const contactInbox = {
   source: "messenger",
 }
 
+const broadcastEventTypes = () =>
+  mockChatQueueAdd.mock.calls.map(
+    (call) =>
+      (call[1] as { data?: { event?: { eventType?: string } } })?.data?.event
+        ?.eventType,
+  )
+
 describe("chat send-message handlers", () => {
   beforeEach(() => {
     vi.clearAllMocks()
@@ -444,7 +451,8 @@ describe("chat send-message handlers", () => {
     })
 
     expect(mockUpdateSendError).not.toHaveBeenCalled()
-    expect(mockChatQueueAdd).not.toHaveBeenCalled()
+    // The only broadcast is the "sent" notice — never a failure.
+    expect(broadcastEventTypes()).not.toContain("messageFailed")
   })
 
   test("clears a prior sendError when a retry (attemptsMade > 0) succeeds", async () => {
@@ -490,6 +498,66 @@ describe("chat send-message handlers", () => {
     )
   })
 
+  test("tells the inbox a direct message was sent, with the channel's id", async () => {
+    mockRunChannelHandler.mockResolvedValueOnce({
+      messageIds: ["m_provider-1"],
+    })
+
+    await sendMessageToChannel({
+      conversation: conversation as never,
+      contactInbox: contactInbox as never,
+      message: {
+        id: "msg-1",
+        workspaceId: "ws-1",
+        conversationId: "conv-1",
+        contactInboxId: "ci-1",
+        contentType: "text",
+        messageType: "outgoing",
+        senderType: "user",
+        text: "hello",
+        createdAt: new Date("2026-07-09T08:37:21.108Z"),
+      } as never,
+    })
+
+    expect(mockChatQueueAdd).toHaveBeenCalledWith(
+      "broadcastEvent",
+      expect.objectContaining({
+        data: {
+          workspaceId: "ws-1",
+          event: {
+            eventType: "messageIdAssigned",
+            data: { messageId: "msg-1", commentId: "m_provider-1" },
+          },
+        },
+      }),
+    )
+  })
+
+  test("a failed 'sent' notice does not fail (and so re-send) the message", async () => {
+    mockRunChannelHandler.mockResolvedValueOnce({
+      messageIds: ["m_provider-1"],
+    })
+    mockChatQueueAdd.mockRejectedValueOnce(new Error("redis down"))
+
+    await expect(
+      sendMessageToChannel({
+        conversation: conversation as never,
+        contactInbox: contactInbox as never,
+        message: {
+          id: "msg-1",
+          workspaceId: "ws-1",
+          conversationId: "conv-1",
+          contactInboxId: "ci-1",
+          contentType: "text",
+          messageType: "outgoing",
+          senderType: "user",
+          text: "hello",
+          createdAt: new Date("2026-07-09T08:37:21.108Z"),
+        } as never,
+      }),
+    ).resolves.not.toThrow()
+  })
+
   test("does not clear sendError on a first-attempt (non-retry) successful send", async () => {
     await sendMessageToChannel({
       conversation: conversation as never,
@@ -508,7 +576,8 @@ describe("chat send-message handlers", () => {
     })
 
     expect(mockUpdateSendError).not.toHaveBeenCalled()
-    expect(mockChatQueueAdd).not.toHaveBeenCalled()
+    // The only broadcast is the "sent" notice — never a failure.
+    expect(broadcastEventTypes()).not.toContain("messageFailed")
   })
 
   test("does not retry a retryable ChannelError for messenger/instagram channels", async () => {

@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "Vælg en udløbsdato for tilbuddet, før du sender.",
     "waTemplateMpmIncompleteProducts": "Hver sektion skal have mindst ét valgt produkt — fjern tomme rækker, eller vælg et produkt til dem.",
     "mediaStepUnsupported": "Denne kanal kan ikke sende denne medietype. Fjern trinnet, eller peg noden mod en kanal der understøtter det.",
-    "mediaButtonsUnsupported": "Denne kanal kan ikke sende knapper sammen med en mediebesked. Fjern knapperne, eller flyt dem til et teksttrin efter dette."
+    "mediaButtonsUnsupported": "Denne kanal kan ikke sende knapper sammen med en mediebesked. Fjern knapperne, eller flyt dem til et teksttrin efter dette.",
+    "sendProgress": {
+      "sending": "Sender…",
+      "sent": "Sendt",
+      "summary": "{sent} af {total} sendt · {waiting} venter",
+      "failed": "{count} mislykkedes"
+    },
+    "replyQuote": {
+      "toYours": "Svarede på din besked",
+      "toTheirs": "Svarede på sin egen besked",
+      "attachments": "{count, plural, one {# vedhæftede filer} other {# vedhæftede filer}}",
+      "unavailable": "Svarede på en besked",
+      "jump": "Gå til beskeden"
+    }
   },
   "instagram": {
     "description": "Denne integration lets du opret Instagram bots.",

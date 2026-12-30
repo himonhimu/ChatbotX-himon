@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "Göndermeden önce sınırlı süreli teklif için bir bitiş tarihi seçin.",
     "waTemplateMpmIncompleteProducts": "Her bölümde en az bir seçili ürün olmalı — boş satırları silin veya onlara ürün seçin.",
     "mediaStepUnsupported": "Bu kanal bu medya türünü gönderemez. Adımı kaldırın veya bu düğümü destekleyen bir kanala yönlendirin.",
-    "mediaButtonsUnsupported": "Bu kanal, düğmeleri bir medya mesajıyla birlikte gönderemez. Düğmeleri kaldırın veya bundan sonraki bir metin adımına taşıyın."
+    "mediaButtonsUnsupported": "Bu kanal, düğmeleri bir medya mesajıyla birlikte gönderemez. Düğmeleri kaldırın veya bundan sonraki bir metin adımına taşıyın.",
+    "sendProgress": {
+      "sending": "Gönderiliyor…",
+      "sent": "Gönderildi",
+      "summary": "{total} mesajdan {sent} gönderildi · {waiting} bekliyor",
+      "failed": "{count} başarısız"
+    },
+    "replyQuote": {
+      "toYours": "Mesajınıza yanıt verdi",
+      "toTheirs": "Kendi mesajına yanıt verdi",
+      "attachments": "{count, plural, one {# ek} other {# ek}}",
+      "unavailable": "Bir mesaja yanıt verdi",
+      "jump": "Mesaja git"
+    }
   },
   "instagram": {
     "description": "Bu entegrasyon, Instagram botları oluşturmanızı sağlar.",

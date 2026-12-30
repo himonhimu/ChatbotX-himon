@@ -3449,7 +3449,20 @@
     "waTemplateLtoExpirationRequired": "Pick an expiration date for the limited-time offer before sending.",
     "waTemplateMpmIncompleteProducts": "Every section needs at least one selected product — remove empty rows or pick a product for them.",
     "mediaStepUnsupported": "This channel can't send this media type. Remove the step, or point this node at a channel that supports it.",
-    "mediaButtonsUnsupported": "This channel can't send buttons with a media message. Remove the buttons, or move them to a text step after this one."
+    "mediaButtonsUnsupported": "This channel can't send buttons with a media message. Remove the buttons, or move them to a text step after this one.",
+    "sendProgress": {
+      "sending": "Sending…",
+      "sent": "Sent",
+      "summary": "{sent} of {total} sent · {waiting} waiting",
+      "failed": "{count} failed"
+    },
+    "replyQuote": {
+      "toYours": "Replied to your message",
+      "toTheirs": "Replied to their own message",
+      "attachments": "{count, plural, one {# attachment} other {# attachments}}",
+      "unavailable": "Replied to a message",
+      "jump": "Go to the message"
+    }
   },
   "instagram": {
     "description": "This integration lets you create Instagram bots.",

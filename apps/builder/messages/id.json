@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "Pilih tanggal berakhir untuk penawaran waktu terbatas sebelum mengirim.",
     "waTemplateMpmIncompleteProducts": "Setiap bagian membutuhkan minimal satu produk terpilih — hapus baris kosong atau pilih produknya.",
     "mediaStepUnsupported": "Saluran ini tidak dapat mengirim jenis media ini. Hapus langkahnya, atau arahkan node ini ke saluran yang mendukungnya.",
-    "mediaButtonsUnsupported": "Saluran ini tidak dapat mengirim tombol bersama pesan media. Hapus tombolnya, atau pindahkan ke langkah teks setelah langkah ini."
+    "mediaButtonsUnsupported": "Saluran ini tidak dapat mengirim tombol bersama pesan media. Hapus tombolnya, atau pindahkan ke langkah teks setelah langkah ini.",
+    "sendProgress": {
+      "sending": "Mengirim…",
+      "sent": "Terkirim",
+      "summary": "{sent} dari {total} terkirim · {waiting} menunggu",
+      "failed": "{count} gagal"
+    },
+    "replyQuote": {
+      "toYours": "Membalas pesan Anda",
+      "toTheirs": "Membalas pesannya sendiri",
+      "attachments": "{count, plural, one {# lampiran} other {# lampiran}}",
+      "unavailable": "Membalas sebuah pesan",
+      "jump": "Buka pesan"
+    }
   },
   "instagram": {
     "description": "Integrasi ini memungkinkan Anda membuat bot Instagram.",

@@ -45,6 +45,42 @@ export const uploadAttachment = (
 }
 
 /**
+ * Pushes a file's bytes to Meta and returns its reusable `attachment_id`.
+ *
+ * {@link uploadAttachment} and a plain Send API call both hand Meta a link and
+ * leave the download to Meta's servers, which gives up after a few seconds on
+ * a slow route (error subcode 2018386). Here this server does the transfer
+ * itself, so a slow route only makes the call take longer.
+ */
+export const uploadAttachmentFile = async (
+  auth: MessengerAuthValue,
+  file: { bytes: ArrayBuffer; mimeType: string; name: string },
+  type: FileType,
+): Promise<string> => {
+  const endpoint = `${auth.metadata.version}/me/message_attachments`
+  const form = new FormData()
+  form.set(
+    "message",
+    JSON.stringify({ attachment: { type, payload: { is_reusable: true } } }),
+  )
+  form.set(
+    "filedata",
+    new Blob([file.bytes], { type: file.mimeType }),
+    file.name,
+  )
+  const response = await rescue(endpoint, () =>
+    facebookAttachmentClient.post<FacebookSendMessageResponse>(endpoint, {
+      headers: { Authorization: `Bearer ${auth.tokens.accessToken}` },
+      body: form,
+    }),
+  )
+  if (!response.attachment_id) {
+    throw new Error("Meta returned no attachment id for the uploaded file")
+  }
+  return response.attachment_id
+}
+
+/**
  * Messenger ships voice clips in an MP4 container, so the CDN labels them
  * `video/mp4`. Going by that alone files a voice message as a video and the
  * inbox renders an empty video player. The webhook's own attachment type is

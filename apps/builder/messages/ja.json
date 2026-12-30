@@ -3241,7 +3241,20 @@
     "waTemplateLtoExpirationRequired": "送信する前に期間限定オファーの有効期限を選択してください。",
     "waTemplateMpmIncompleteProducts": "各セクションには選択済みの商品が少なくとも1つ必要です。空の行を削除するか、商品を選択してください。",
     "mediaStepUnsupported": "このチャネルではこの種類のメディアを送信できません。ステップを削除するか、対応しているチャネルにこのノードを向けてください。",
-    "mediaButtonsUnsupported": "このチャネルではメディアメッセージと一緒にボタンを送信できません。ボタンを削除するか、この後のテキストステップに移動してください。"
+    "mediaButtonsUnsupported": "このチャネルではメディアメッセージと一緒にボタンを送信できません。ボタンを削除するか、この後のテキストステップに移動してください。",
+    "sendProgress": {
+      "sending": "送信中…",
+      "sent": "送信済み",
+      "summary": "{total}件中{sent}件送信済み · {waiting}件待機中",
+      "failed": "{count}件失敗"
+    },
+    "replyQuote": {
+      "toYours": "あなたのメッセージに返信",
+      "toTheirs": "自分のメッセージに返信",
+      "attachments": "{count, plural, one {添付ファイル#件} other {添付ファイル#件}}",
+      "unavailable": "メッセージに返信",
+      "jump": "メッセージへ移動"
+    }
   },
   "instagram": {
     "description": "この連携を使用すると、Instagramボットを作成できます。",

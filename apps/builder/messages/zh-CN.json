@@ -3911,7 +3911,20 @@
     "waTemplateLtoExpirationRequired": "发送前请为限时优惠选择到期时间。",
     "waTemplateMpmIncompleteProducts": "每个分组至少需要一个已选择的商品——请删除空行或为其选择商品。",
     "mediaStepUnsupported": "此渠道无法发送该类型的媒体。请删除该步骤，或将此节点指向支持的渠道。",
-    "mediaButtonsUnsupported": "此渠道无法随媒体消息发送按钮。请删除按钮，或将其移到此步骤之后的文本步骤中。"
+    "mediaButtonsUnsupported": "此渠道无法随媒体消息发送按钮。请删除按钮，或将其移到此步骤之后的文本步骤中。",
+    "sendProgress": {
+      "sending": "发送中…",
+      "sent": "已发送",
+      "summary": "已发送 {sent}/{total} · {waiting} 条等待中",
+      "failed": "{count} 条失败"
+    },
+    "replyQuote": {
+      "toYours": "回复了你的消息",
+      "toTheirs": "回复了自己的消息",
+      "attachments": "{count, plural, one {# 个附件} other {# 个附件}}",
+      "unavailable": "回复了一条消息",
+      "jump": "跳转到该消息"
+    }
   },
   "messenger": {
     "botProfile": "机器人个人数据",

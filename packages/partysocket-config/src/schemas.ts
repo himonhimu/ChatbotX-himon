@@ -29,6 +29,8 @@ export type RealtimeEventMessageIdAssigned = {
   eventType: typeof RealtimeEventType.messageIdAssigned
   data: {
     messageId: string
+    // The id the channel gave the message once it accepted it: a comment id
+    // for a comment reply, the provider message id for a direct message.
     commentId: string
   }
 }

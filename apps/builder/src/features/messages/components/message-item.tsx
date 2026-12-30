@@ -29,6 +29,9 @@ import { format } from "date-fns"
 import {
   AlertCircleIcon,
   BotIcon,
+  CheckIcon,
+  ClockIcon,
+  CornerUpLeftIcon,
   ExternalLinkIcon,
   ImageIcon,
   LockIcon,
@@ -44,6 +47,8 @@ import type { AttachmentResource } from "@/features/attachments/schema/resource"
 import { useAttachmentUrl } from "@/features/attachments/utils"
 import { SaveAttachmentButton } from "@/features/media-library/components/save-attachment-button"
 import type { MessageReaction } from "../lib/reactions"
+import type { ReplyQuote } from "../lib/reply-quote"
+import type { SendStatus } from "../lib/send-progress"
 import type { MessageResourceWithRelations } from "../schema/resource"
 import { MessageActions, MessageActionsEditor } from "./message-actions"
 import { MessageBubble } from "./message-bubble"
@@ -69,6 +74,17 @@ type MessageItemProps = {
   senderLabel?: string | null
   /** Marks the message a search result jumped to. */
   highlighted?: boolean
+  /** Shows the date and time above the bubble. Inbox-only. */
+  showTime?: boolean
+  /**
+   * How far an agent's own message has got (waiting, sent). Inbox-only; a
+   * failed send keeps showing through `message.sendError`.
+   */
+  sendStatus?: SendStatus | null
+  /** Set when the contact sent this as a reply to one specific message. */
+  replyQuote?: ReplyQuote
+  /** Scrolls to the quoted message. Absent when it is not loaded. */
+  onJumpToQuoted?: () => void
   onChangeHide?: () => void
   onChangeLike?: () => void
   /** Reactions pinned on the bubble's corner (contact's and the Page's). */
@@ -100,6 +116,10 @@ export const MessageItem = (props: MessageItemProps) => {
     avatarUrl,
     senderLabel,
     highlighted = false,
+    showTime = false,
+    sendStatus,
+    replyQuote,
+    onJumpToQuoted,
     reaction,
     onReact,
     isReactPending,
@@ -143,6 +163,9 @@ export const MessageItem = (props: MessageItemProps) => {
   const hasAttachments = !!message.attachments?.length
   const storyReply = getStoryReplyEntity(message.contentAttributes)
   const hasReaction = Boolean(reaction?.contact || reaction?.page)
+  const sentAt = showTime
+    ? format(new Date(message.createdAt), "d MMM yyyy, h:mm a")
+    : null
 
   return (
     <MessageBubble
@@ -166,7 +189,7 @@ export const MessageItem = (props: MessageItemProps) => {
             "rounded-xl ring-2 ring-amber-400 ring-offset-2 ring-offset-background",
         )}
       >
-        {senderLabel && variant !== "full" && (
+        {(senderLabel || sentAt) && variant !== "full" && (
           <span
             className={cn(
               "px-1 text-[11px] text-muted-foreground leading-none",
@@ -174,9 +197,14 @@ export const MessageItem = (props: MessageItemProps) => {
             )}
           >
             {senderLabel}
+            {senderLabel && sentAt && " · "}
+            {sentAt}
           </span>
         )}
         {storyReply && <StoryReplyContext story={storyReply.story} />}
+        {replyQuote && !isDeleted && (
+          <ReplyQuoteContext onJump={onJumpToQuoted} quote={replyQuote} />
+        )}
         {isComment ? (
           (message.text ||
             (message.attachments && message.attachments.length > 0)) && (
@@ -244,6 +272,20 @@ export const MessageItem = (props: MessageItemProps) => {
           </>
         )}
         {RenderContentAttributes(props)}
+        {sendStatus === "sending" && (
+          <span className="flex items-center gap-1 self-end px-1 text-[11px] text-muted-foreground leading-none">
+            <ClockIcon aria-hidden className="size-3" />
+            {t("sendProgress.sending")}
+          </span>
+        )}
+        {sendStatus === "sent" && (
+          <span
+            className="flex items-center self-end px-1 text-muted-foreground"
+            title={t("sendProgress.sent")}
+          >
+            <CheckIcon aria-label={t("sendProgress.sent")} className="size-3" />
+          </span>
+        )}
         {hasReaction && (
           <span className="absolute end-1 -bottom-3 flex h-5 min-w-5 items-center justify-center rounded-full border bg-background px-1 text-xs leading-none shadow-sm">
             {reaction?.contact}
@@ -594,6 +636,75 @@ const StoryReplyContext = (props: {
       <span>{t("repliedToStory")}</span>
     </div>
   )
+}
+
+const ReplyQuoteContext = (props: {
+  quote: ReplyQuote
+  onJump?: () => void
+}) => {
+  const { quote, onJump } = props
+  const t = useTranslations("messages")
+  const quoted = quote.message
+  const attachments = quoted?.attachments ?? []
+  const image = attachments.find(
+    (attachment) => attachment.fileType === "image",
+  )
+  const imageUrl = useAttachmentUrl(image)
+  const quotedGone = quoted?.deletedAt != null
+
+  let preview: string | null = null
+  if (quoted && !quotedGone) {
+    preview =
+      quoted.text?.trim() ||
+      (attachments.length > 0
+        ? t("replyQuote.attachments", { count: attachments.length })
+        : null)
+  }
+
+  const body = (
+    <>
+      <CornerUpLeftIcon aria-hidden className="size-3.5 flex-none" />
+      {imageUrl && !quotedGone && (
+        <Image
+          alt=""
+          className="size-9 flex-none rounded-md object-cover"
+          height={36}
+          src={imageUrl}
+          width={36}
+        />
+      )}
+      {quoted ? (
+        <span className="flex min-w-0 flex-col text-start">
+          <span className="font-medium text-[11px] leading-tight">
+            {quoted.messageType === "outgoing"
+              ? t("replyQuote.toYours")
+              : t("replyQuote.toTheirs")}
+          </span>
+          <span className="line-clamp-2 break-words">
+            {preview ?? t("messageDeleted")}
+          </span>
+        </span>
+      ) : (
+        <span>{t("replyQuote.unavailable")}</span>
+      )}
+    </>
+  )
+  const className =
+    "flex max-w-full items-center gap-2 rounded-lg border bg-secondary/50 px-2 py-1.5 text-muted-foreground text-xs"
+
+  if (quoted && onJump) {
+    return (
+      <button
+        className={cn(className, "hover:bg-secondary")}
+        onClick={onJump}
+        title={t("replyQuote.jump")}
+        type="button"
+      >
+        {body}
+      </button>
+    )
+  }
+  return <div className={className}>{body}</div>
 }
 
 const RenderContentAttributes = (props: MessageItemProps) => {

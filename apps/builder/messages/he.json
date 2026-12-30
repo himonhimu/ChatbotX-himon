@@ -1370,7 +1370,20 @@
     "waTemplateLtoExpirationRequired": "בחרו תאריך תפוגה למבצע המוגבל בזמן לפני השליחה.",
     "waTemplateMpmIncompleteProducts": "כל מקטע צריך לפחות מוצר אחד שנבחר — הסירו שורות ריקות או בחרו להן מוצר.",
     "mediaStepUnsupported": "ערוץ זה לא יכול לשלוח סוג מדיה זה. הסר את השלב או הפנה את הצומת לערוץ שתומך בכך.",
-    "mediaButtonsUnsupported": "ערוץ זה לא יכול לשלוח כפתורים עם הודעת מדיה. הסר את הכפתורים או העבר אותם לשלב טקסט שלאחר שלב זה."
+    "mediaButtonsUnsupported": "ערוץ זה לא יכול לשלוח כפתורים עם הודעת מדיה. הסר את הכפתורים או העבר אותם לשלב טקסט שלאחר שלב זה.",
+    "sendProgress": {
+      "sending": "שולח…",
+      "sent": "נשלח",
+      "summary": "{sent} מתוך {total} נשלחו · {waiting} ממתינות",
+      "failed": "{count} נכשלו"
+    },
+    "replyQuote": {
+      "toYours": "הגיב להודעה שלך",
+      "toTheirs": "הגיב להודעה שלו",
+      "attachments": "{count, plural, one {# קבצים מצורפים} other {# קבצים מצורפים}}",
+      "unavailable": "הגיב להודעה",
+      "jump": "מעבר להודעה"
+    }
   },
   "instagram": {
     "description": "שילוב זה מאפשר ליצור בוטים ל-Instagram.",

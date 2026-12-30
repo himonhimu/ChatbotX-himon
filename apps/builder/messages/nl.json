@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "Kies een vervaldatum voor de tijdelijke aanbieding voordat je verzendt.",
     "waTemplateMpmIncompleteProducts": "Elke sectie heeft minstens één geselecteerd product nodig — verwijder lege rijen of kies er een product voor.",
     "mediaStepUnsupported": "Dit kanaal kan dit mediatype niet verzenden. Verwijder de stap of richt deze node op een kanaal dat het ondersteunt.",
-    "mediaButtonsUnsupported": "Dit kanaal kan geen knoppen bij een mediabericht verzenden. Verwijder de knoppen of verplaats ze naar een tekststap hierna."
+    "mediaButtonsUnsupported": "Dit kanaal kan geen knoppen bij een mediabericht verzenden. Verwijder de knoppen of verplaats ze naar een tekststap hierna.",
+    "sendProgress": {
+      "sending": "Verzenden…",
+      "sent": "Verzonden",
+      "summary": "{sent} van {total} verzonden · {waiting} wachten",
+      "failed": "{count} mislukt"
+    },
+    "replyQuote": {
+      "toYours": "Reageerde op je bericht",
+      "toTheirs": "Reageerde op eigen bericht",
+      "attachments": "{count, plural, one {# bijlagen} other {# bijlagen}}",
+      "unavailable": "Reageerde op een bericht",
+      "jump": "Ga naar het bericht"
+    }
   },
   "instagram": {
     "description": "Met deze integratie kun je Instagram-bots maken.",

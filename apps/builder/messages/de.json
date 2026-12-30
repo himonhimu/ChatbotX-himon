@@ -3262,7 +3262,20 @@
     "waTemplateLtoExpirationRequired": "Wähle ein Ablaufdatum für das zeitlich begrenzte Angebot, bevor du sendest.",
     "waTemplateMpmIncompleteProducts": "Jeder Abschnitt braucht mindestens ein ausgewähltes Produkt — entferne leere Zeilen oder wähle ein Produkt aus.",
     "mediaStepUnsupported": "Dieser Kanal kann diesen Medientyp nicht senden. Entferne den Schritt oder richte diesen Node auf einen Kanal aus, der ihn unterstützt.",
-    "mediaButtonsUnsupported": "Dieser Kanal kann keine Buttons mit einer Mediennachricht senden. Entferne die Buttons oder verschiebe sie in einen Textschritt nach diesem."
+    "mediaButtonsUnsupported": "Dieser Kanal kann keine Buttons mit einer Mediennachricht senden. Entferne die Buttons oder verschiebe sie in einen Textschritt nach diesem.",
+    "sendProgress": {
+      "sending": "Wird gesendet…",
+      "sent": "Gesendet",
+      "summary": "{sent} von {total} gesendet · {waiting} warten",
+      "failed": "{count} fehlgeschlagen"
+    },
+    "replyQuote": {
+      "toYours": "Antwort auf Ihre Nachricht",
+      "toTheirs": "Antwort auf eigene Nachricht",
+      "attachments": "{count, plural, one {# Anhänge} other {# Anhänge}}",
+      "unavailable": "Antwort auf eine Nachricht",
+      "jump": "Zur Nachricht springen"
+    }
   },
   "instagram": {
     "description": "Mit dieser Integration können Sie Instagram-Bots erstellen.",
